@@ -1,0 +1,137 @@
+{
+  "rq4": {
+    "en_title": "2025 India\u2013Pakistan conflict",
+    "hi_title": "2025 \u092d\u093e\u0930\u0924-\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0938\u0902\u0918\u0930\u094d\u0937",
+    "en_tokens": 3407,
+    "hi_tokens": 2849,
+    "jaccard_raw_tokens": 0.21546531960365262,
+    "latin_tokens_in_hi": 1428,
+    "note": "Raw token Jaccard across scripts is expected to be near-zero. This is a feature check (texts exist), not an H4 test. H4 needs machine-translated English."
+  },
+  "rq1_globaluserinfo": {
+    "n": 20,
+    "resolved": 18,
+    "homes": [
+      {
+        "editor": "Editor_001",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_002",
+        "home": null,
+        "id": false,
+        "missing": false
+      },
+      {
+        "editor": "Editor_003",
+        "home": null,
+        "id": false,
+        "missing": false
+      },
+      {
+        "editor": "Editor_004",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_005",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_006",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_007",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_008",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_009",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_010",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_011",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_012",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_013",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_014",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_015",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_016",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_017",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_018",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_019",
+        "home": "bnwiki",
+        "id": true,
+        "missing": false
+      },
+      {
+        "editor": "Editor_020",
+        "home": "enwiki",
+        "id": true,
+        "missing": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "resource": "mediawiki_en",
+    "status": "pass",
+    "checked_at": "2026-08-31T21:17:49Z",
+    "sitename": "Wikipedia"
+  },
+  {
+    "resource": "mediawiki_hi",
+    "status": "pass",
+    "checked_at": "2026-08-31T21:17:49Z",
+    "sitename": "\u0935\u093f\u0915\u093f\u092a\u0940\u0921\u093f\u092f\u093e"
+  },
+  {
+    "resource": "mediawiki_ur",
+    "status": "pass",
+    "checked_at": "2026-08-31T21:17:49Z",
+    "sitename": "\u0648\u06cc\u06a9\u06cc\u067e\u06cc\u0688\u06cc\u0627"
+  },
+  {
+    "resource": "xtools_en_conflict",
+    "status": "pass",
+    "checked_at": "2026-08-31T21:17:49Z",
+    "revisions": 3923,
+    "editors": 361,
+    "url": "https://xtools.wmcloud.org/api/page/articleinfo/en.wikipedia.org/2025_India\u2013Pakistan_conflict"
+  },
+  {
+    "resource": "langlinks_main_article",
+    "status": "pass",
+    "checked_at": "2026-08-31T21:17:49Z",
+    "count": 38,
+    "hi": "2025 \u092d\u093e\u0930\u0924-\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0938\u0902\u0918\u0930\u094d\u0937",
+    "ur": "\u067e\u0627\u06a9 \u0628\u06be\u0627\u0631\u062a \u062a\u0646\u0627\u0632\u0639 2025\u0621",
+    "correction": "PROJECT.md now says 33, not 38"
+  },
+  {
+    "resource": "operation_sindoor_redirect",
+    "status": "pass",
+    "checked_at": "2026-08-31T21:17:49Z",
+    "redirects": [
+      {
+        "from": "Operation Sindoor",
+        "to": "2025 India\u2013Pakistan conflict"
+      }
+    ]
+  },
+  {
+    "resource": "dumps_wikimedia",
+    "status": "pass",
+    "checked_at": "2026-08-31T21:17:51Z",
+    "url": "https://dumps.wikimedia.org/",
+    "http": 200
+  },
+  {
+    "resource": "pypi_mwreverts",
+    "status": "pass",
+    "checked_at": "2026-08-31T21:17:52Z",
+    "url": "https://pypi.org/pypi/mwreverts/json",
+    "http": 200
+  },
+  {
+    "resource": "wikiwho",
+    "status": "pass",
+    "checked_at": "2026-08-31T21:17:55Z",
+    "url": "https://wikiwho.wmcloud.org/",
+    "http": 200
+  },
+  {
+    "resource": "shi_arxiv",
+    "status": "pass",
+    "checked_at": "2026-08-31T21:17:57Z",
+    "url": "https://arxiv.org/abs/2509.18403",
+    "http": 200
+  },
+  {
+    "resource": "boom_sindoor_report",
+    "status": "pass",
+    "checked_at": "2026-08-31T21:17:58Z",
+    "url": "https://www.boomlive.in/boom-research/boom-misinformation-report-may-2025-operation-sindoor-india-pakistan-armed-conflict-28733",
+    "http": 200
+  },
+  {
+    "resource": "pageviews_api_en_conflict",
+    "status": "pass",
+    "checked_at": "2026-08-31T21:18:00Z",
+    "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/2025_India\u2013Pakistan_conflict/daily/20250422/20250630",
+    "http": 200
+  }
+]

@@ -1,0 +1,214 @@
+{
+  "elapsed_s": 3547.4914498329163,
+  "f10_pass": 12,
+  "f10_fail": 0,
+  "collection": {
+    "map": [
+      {
+        "seed": "2025 India\u2013Pakistan conflict",
+        "en": "2025 India\u2013Pakistan conflict",
+        "en_pageid": 79896622,
+        "en_langlink_count": 38,
+        "hi": "2025 \u092d\u093e\u0930\u0924-\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0938\u0902\u0918\u0930\u094d\u0937",
+        "ur": "\u067e\u0627\u06a9 \u0628\u06be\u0627\u0631\u062a \u062a\u0646\u0627\u0632\u0639 2025\u0621",
+        "redirects": []
+      },
+      {
+        "seed": "2025 Pahalgam attack",
+        "en": "2025 Pahalgam attack",
+        "en_pageid": 79778862,
+        "en_langlink_count": 41,
+        "hi": "\u092a\u0939\u0932\u0917\u093e\u092e \u0939\u092e\u0932\u093e 2025",
+        "ur": "\u067e\u06c1\u0644\u06af\u0627\u0645 \u062d\u0645\u0644\u06c1 2025\u0621",
+        "redirects": []
+      },
+      {
+        "seed": "Dassault Rafale",
+        "en": "Dassault Rafale",
+        "en_pageid": 33731380,
+        "en_langlink_count": 68,
+        "hi": "\u0921\u0938\u0949\u0932\u094d\u091f \u0930\u093e\u092b\u0947\u0932",
+        "ur": "\u062f\u0627\u0633\u0648 \u0631\u0627\u0641\u0627\u0644",
+        "redirects": []
+      },
+      {
+        "seed": "Indus Waters Treaty",
+        "en": "Indus Waters Treaty",
+        "en_pageid": 3603967,
+        "en_langlink_count": 32,
+        "hi": "\u0938\u093f\u0902\u0927\u0941 \u091c\u0932 \u0938\u092e\u091d\u094c\u0924\u093e",
+        "ur": "\u0633\u0646\u062f\u06be \u0637\u0627\u0633 \u0645\u0639\u0627\u06c1\u062f\u06c1",
+        "redirects": []
+      },
+      {
+        "seed": "PL-15",
+        "en": "PL-15",
+        "en_pageid": 59016233,
+        "en_langlink_count": 13,
+        "hi": null,
+        "ur": null,
+        "redirects": []
+      }
+    ],
+    "collected": [
+      {
+        "edition": "en",
+        "seed": "2025 India\u2013Pakistan conflict",
+        "title": "2025 India\u2013Pakistan conflict",
+        "missing": false,
+        "revision_count": 3923,
+        "content_revision_count": 3923,
+        "talk_revision_count": 6807,
+        "moves": 1,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/en__2025 India\u2013Pakistan conflict.json"
+      },
+      {
+        "edition": "hi",
+        "seed": "2025 India\u2013Pakistan conflict",
+        "title": "2025 \u092d\u093e\u0930\u0924-\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0938\u0902\u0918\u0930\u094d\u0937",
+        "missing": false,
+        "revision_count": 27,
+        "content_revision_count": 27,
+        "talk_revision_count": 0,
+        "moves": 0,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/hi__2025 \u092d\u093e\u0930\u0924-\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0938\u0902\u0918\u0930\u094d\u0937.json"
+      },
+      {
+        "edition": "ur",
+        "seed": "2025 India\u2013Pakistan conflict",
+        "title": "\u067e\u0627\u06a9 \u0628\u06be\u0627\u0631\u062a \u062a\u0646\u0627\u0632\u0639 2025\u0621",
+        "missing": false,
+        "revision_count": 298,
+        "content_revision_count": 298,
+        "talk_revision_count": 18,
+        "moves": 0,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/ur__\u067e\u0627\u06a9 \u0628\u06be\u0627\u0631\u062a \u062a\u0646\u0627\u0632\u0639 2025\u0621.json"
+      },
+      {
+        "edition": "en",
+        "seed": "2025 Pahalgam attack",
+        "title": "2025 Pahalgam attack",
+        "missing": false,
+        "revision_count": 2161,
+        "content_revision_count": 2161,
+        "talk_revision_count": 1430,
+        "moves": 1,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/en__2025 Pahalgam attack.json"
+      },
+      {
+        "edition": "hi",
+        "seed": "2025 Pahalgam attack",
+        "title": "\u092a\u0939\u0932\u0917\u093e\u092e \u0939\u092e\u0932\u093e 2025",
+        "missing": false,
+        "revision_count": 93,
+        "content_revision_count": 93,
+        "talk_revision_count": 10,
+        "moves": 0,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/hi__\u092a\u0939\u0932\u0917\u093e\u092e \u0939\u092e\u0932\u093e 2025.json"
+      },
+      {
+        "edition": "ur",
+        "seed": "2025 Pahalgam attack",
+        "title": "\u067e\u06c1\u0644\u06af\u0627\u0645 \u062d\u0645\u0644\u06c1 2025\u0621",
+        "missing": false,
+        "revision_count": 17,
+        "content_revision_count": 17,
+        "talk_revision_count": 0,
+        "moves": 0,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/ur__\u067e\u06c1\u0644\u06af\u0627\u0645 \u062d\u0645\u0644\u06c1 2025\u0621.json"
+      },
+      {
+        "edition": "en",
+        "seed": "Dassault Rafale",
+        "title": "Dassault Rafale",
+        "missing": false,
+        "revision_count": 7611,
+        "content_revision_count": 832,
+        "talk_revision_count": 570,
+        "moves": 1,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/en__Dassault Rafale.json"
+      },
+      {
+        "edition": "hi",
+        "seed": "Dassault Rafale",
+        "title": "\u0921\u0938\u0949\u0932\u094d\u091f \u0930\u093e\u092b\u0947\u0932",
+        "missing": false,
+        "revision_count": 59,
+        "content_revision_count": 59,
+        "talk_revision_count": 1,
+        "moves": 0,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/hi__\u0921\u0938\u0949\u0932\u094d\u091f \u0930\u093e\u092b\u0947\u0932.json"
+      },
+      {
+        "edition": "ur",
+        "seed": "Dassault Rafale",
+        "title": "\u062f\u0627\u0633\u0648 \u0631\u0627\u0641\u0627\u0644",
+        "missing": false,
+        "revision_count": 37,
+        "content_revision_count": 37,
+        "talk_revision_count": 3,
+        "moves": 1,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/ur__\u062f\u0627\u0633\u0648 \u0631\u0627\u0641\u0627\u0644.json"
+      },
+      {
+        "edition": "en",
+        "seed": "Indus Waters Treaty",
+        "title": "Indus Waters Treaty",
+        "missing": false,
+        "revision_count": 1515,
+        "content_revision_count": 1509,
+        "talk_revision_count": 110,
+        "moves": 0,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/en__Indus Waters Treaty.json"
+      },
+      {
+        "edition": "hi",
+        "seed": "Indus Waters Treaty",
+        "title": "\u0938\u093f\u0902\u0927\u0941 \u091c\u0932 \u0938\u092e\u091d\u094c\u0924\u093e",
+        "missing": false,
+        "revision_count": 81,
+        "content_revision_count": 81,
+        "talk_revision_count": 0,
+        "moves": 0,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/hi__\u0938\u093f\u0902\u0927\u0941 \u091c\u0932 \u0938\u092e\u091d\u094c\u0924\u093e.json"
+      },
+      {
+        "edition": "ur",
+        "seed": "Indus Waters Treaty",
+        "title": "\u0633\u0646\u062f\u06be \u0637\u0627\u0633 \u0645\u0639\u0627\u06c1\u062f\u06c1",
+        "missing": false,
+        "revision_count": 46,
+        "content_revision_count": 46,
+        "talk_revision_count": 3,
+        "moves": 0,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/ur__\u0633\u0646\u062f\u06be \u0637\u0627\u0633 \u0645\u0639\u0627\u06c1\u062f\u06c1.json"
+      },
+      {
+        "edition": "en",
+        "seed": "PL-15",
+        "title": "PL-15",
+        "missing": false,
+        "revision_count": 506,
+        "content_revision_count": 504,
+        "talk_revision_count": 31,
+        "moves": 0,
+        "path": "/Users/owlxshri/Desktop/social_computing/data/raw/en__PL-15.json"
+      },
+      {
+        "edition": "hi",
+        "seed": "PL-15",
+        "missing": true
+      },
+      {
+        "edition": "ur",
+        "seed": "PL-15",
+        "missing": true
+      }
+    ]
+  },
+  "analysis_path": "/Users/owlxshri/Desktop/social_computing/data/derived/pilot_analysis_summary.json",
+  "scope_path": "/Users/owlxshri/Desktop/social_computing/data/derived/claim_catalogue_scope.json",
+  "matches_path": "/Users/owlxshri/Desktop/social_computing/data/derived/pilot_claim_matches.csv",
+  "n_claims": 10,
+  "n_match_hits": 17
+}

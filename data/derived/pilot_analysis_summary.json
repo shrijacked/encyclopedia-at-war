@@ -1,0 +1,786 @@
+{
+  "n_bundles": 13,
+  "census_as_of": "2026-09-01",
+  "rq1_network": {
+    "editors_nonbot": 3565,
+    "nodes": 3565,
+    "signed_revert_edges": 1149,
+    "sha1_reverts": 1444,
+    "summary_reverts": 1469,
+    "weakly_connected_components": 2594,
+    "density": 9.043213811797262e-05,
+    "mean_degree": 0.6446002805049088,
+    "max_degree": 177,
+    "top_betweenness": [
+      {
+        "editor": "Editor_190",
+        "betweenness": 0.003271310828534767
+      },
+      {
+        "editor": "Editor_036",
+        "betweenness": 0.0027969584725751504
+      },
+      {
+        "editor": "Editor_054",
+        "betweenness": 0.0019325164065083554
+      },
+      {
+        "editor": "Editor_173",
+        "betweenness": 0.0018634660552364112
+      },
+      {
+        "editor": "Editor_182",
+        "betweenness": 0.0018375899858420845
+      },
+      {
+        "editor": "Editor_541",
+        "betweenness": 0.0010823273940341325
+      },
+      {
+        "editor": "Editor_818",
+        "betweenness": 0.000845924552538829
+      },
+      {
+        "editor": "Editor_047",
+        "betweenness": 0.0007672022921344642
+      }
+    ]
+  },
+  "rq1_figure": "/Users/owlxshri/Desktop/social_computing/figures/pilot_en_degree_hist.png",
+  "rq3_citations": {
+    "articles": [
+      {
+        "edition": "en",
+        "title": "2025 India\u2013Pakistan conflict",
+        "content_revisions": 3923,
+        "unique_domains": 266,
+        "top_domains": [
+          [
+            "news.sky.com",
+            3916
+          ],
+          [
+            "apnews.com",
+            3915
+          ],
+          [
+            "reuters.com",
+            3910
+          ],
+          [
+            "nytimes.com",
+            3905
+          ],
+          [
+            "theguardian.com",
+            3893
+          ],
+          [
+            "aljazeera.com",
+            3818
+          ],
+          [
+            "bbc.com",
+            3815
+          ],
+          [
+            "indiatoday.in",
+            3743
+          ]
+        ],
+        "country_counts": {
+          "PK": 17972,
+          "UNK": 301058,
+          "INTL": 24275,
+          "IN": 29267
+        },
+        "in_count": 29267,
+        "pk_count": 17972,
+        "intl_count": 24275,
+        "unk_count": 301058
+      },
+      {
+        "edition": "en",
+        "title": "2025 Pahalgam attack",
+        "content_revisions": 2161,
+        "unique_domains": 175,
+        "top_domains": [
+          [
+            "ndtv.com",
+            2148
+          ],
+          [
+            "hindustantimes.com",
+            2148
+          ],
+          [
+            "deccanherald.com",
+            2133
+          ],
+          [
+            "thehindu.com",
+            2109
+          ],
+          [
+            "pib.gov.in",
+            2092
+          ],
+          [
+            "livemint.com",
+            2073
+          ],
+          [
+            "indiatoday.in",
+            2038
+          ],
+          [
+            "web.archive.org",
+            2015
+          ]
+        ],
+        "country_counts": {
+          "IN": 17611,
+          "INTL": 11025,
+          "UNK": 83370,
+          "PK": 1077
+        },
+        "in_count": 17611,
+        "pk_count": 1077,
+        "intl_count": 11025,
+        "unk_count": 83370
+      },
+      {
+        "edition": "en",
+        "title": "Dassault Rafale",
+        "content_revisions": 832,
+        "unique_domains": 239,
+        "top_domains": [
+          [
+            "theaviationist.com",
+            831
+          ],
+          [
+            "wordreference.com",
+            831
+          ],
+          [
+            "web.archive.org",
+            831
+          ],
+          [
+            "nationalinterest.org",
+            831
+          ],
+          [
+            "iiss.org",
+            831
+          ],
+          [
+            "dassault-aviation.com",
+            831
+          ],
+          [
+            "nytimes.com",
+            831
+          ],
+          [
+            "museeairespace.fr",
+            831
+          ]
+        ],
+        "country_counts": {
+          "UNK": 141313,
+          "INTL": 9139,
+          "IN": 5817,
+          "PK": 732
+        },
+        "in_count": 5817,
+        "pk_count": 732,
+        "intl_count": 9139,
+        "unk_count": 141313
+      },
+      {
+        "edition": "en",
+        "title": "Indus Waters Treaty",
+        "content_revisions": 1509,
+        "unique_domains": 153,
+        "top_domains": [
+          [
+            "stimson.org",
+            1505
+          ],
+          [
+            "ppl.nl",
+            1485
+          ],
+          [
+            "books.google.com",
+            1298
+          ],
+          [
+            "siteresources.worldbank.org",
+            1296
+          ],
+          [
+            "gee-21.org",
+            1296
+          ],
+          [
+            "indiawaterreview.in",
+            1288
+          ],
+          [
+            "strategicforesight.com",
+            1278
+          ],
+          [
+            "web.archive.org",
+            1218
+          ]
+        ],
+        "country_counts": {
+          "UNK": 70620,
+          "PK": 2584,
+          "IN": 6606,
+          "INTL": 1307
+        },
+        "in_count": 6606,
+        "pk_count": 2584,
+        "intl_count": 1307,
+        "unk_count": 70620
+      },
+      {
+        "edition": "en",
+        "title": "PL-15",
+        "content_revisions": 504,
+        "unique_domains": 64,
+        "top_domains": [
+          [
+            "bloomberg.com",
+            501
+          ],
+          [
+            "ainonline.com",
+            472
+          ],
+          [
+            "static.rusi.org",
+            390
+          ],
+          [
+            "warontherocks.com",
+            355
+          ],
+          [
+            "airuniversity.af.edu",
+            353
+          ],
+          [
+            "thedrive.com",
+            343
+          ],
+          [
+            "iiss.org",
+            343
+          ],
+          [
+            "web.archive.org",
+            338
+          ]
+        ],
+        "country_counts": {
+          "UNK": 6402,
+          "PK": 48,
+          "INTL": 317,
+          "IN": 62
+        },
+        "in_count": 62,
+        "pk_count": 48,
+        "intl_count": 317,
+        "unk_count": 6402
+      },
+      {
+        "edition": "hi",
+        "title": "2025 \u092d\u093e\u0930\u0924-\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0938\u0902\u0918\u0930\u094d\u0937",
+        "content_revisions": 27,
+        "unique_domains": 92,
+        "top_domains": [
+          [
+            "referenceworks.brillonline.com",
+            27
+          ],
+          [
+            "web.archive.org",
+            27
+          ],
+          [
+            "firstpost.com",
+            27
+          ],
+          [
+            "aljazeera.com",
+            27
+          ],
+          [
+            "mea.gov.in",
+            27
+          ],
+          [
+            "bbc.com",
+            27
+          ],
+          [
+            "reuters.com",
+            27
+          ],
+          [
+            "newsweek.com",
+            27
+          ]
+        ],
+        "country_counts": {
+          "UNK": 1944,
+          "INTL": 162,
+          "IN": 243,
+          "PK": 135
+        },
+        "in_count": 243,
+        "pk_count": 135,
+        "intl_count": 162,
+        "unk_count": 1944
+      },
+      {
+        "edition": "hi",
+        "title": "\u0921\u0938\u0949\u0932\u094d\u091f \u0930\u093e\u092b\u0947\u0932",
+        "content_revisions": 59,
+        "unique_domains": 20,
+        "top_domains": [
+          [
+            "wordreference.com",
+            59
+          ],
+          [
+            "dassault-aviation.com",
+            59
+          ],
+          [
+            "web.archive.org",
+            59
+          ],
+          [
+            "janes.com",
+            57
+          ],
+          [
+            "english.ahram.org.eg",
+            57
+          ],
+          [
+            "senat.fr",
+            57
+          ],
+          [
+            "defensenews.com",
+            52
+          ],
+          [
+            "aviationweek.com",
+            52
+          ]
+        ],
+        "country_counts": {
+          "UNK": 773
+        },
+        "in_count": 0,
+        "pk_count": 0,
+        "intl_count": 0,
+        "unk_count": 773
+      },
+      {
+        "edition": "hi",
+        "title": "\u092a\u0939\u0932\u0917\u093e\u092e \u0939\u092e\u0932\u093e 2025",
+        "content_revisions": 93,
+        "unique_domains": 43,
+        "top_domains": [
+          [
+            "timesofindia.indiatimes.com",
+            92
+          ],
+          [
+            "indianexpress.com",
+            92
+          ],
+          [
+            "livemint.com",
+            92
+          ],
+          [
+            "firstpost.com",
+            92
+          ],
+          [
+            "amarujala.com",
+            90
+          ],
+          [
+            "aljazeera.com",
+            90
+          ],
+          [
+            "ndtv.com",
+            90
+          ],
+          [
+            "thehindu.com",
+            89
+          ]
+        ],
+        "country_counts": {
+          "IN": 613,
+          "UNK": 1986,
+          "INTL": 338
+        },
+        "in_count": 613,
+        "pk_count": 0,
+        "intl_count": 338,
+        "unk_count": 1986
+      },
+      {
+        "edition": "hi",
+        "title": "\u0938\u093f\u0902\u0927\u0941 \u091c\u0932 \u0938\u092e\u091d\u094c\u0924\u093e",
+        "content_revisions": 81,
+        "unique_domains": 13,
+        "top_domains": [
+          [
+            "wrmin.nic.in",
+            81
+          ],
+          [
+            "guardian.co.uk",
+            81
+          ],
+          [
+            "strategicforesight.com",
+            81
+          ],
+          [
+            "books.google.com",
+            81
+          ],
+          [
+            "siteresources.worldbank.org",
+            81
+          ],
+          [
+            "gee-21.org",
+            81
+          ],
+          [
+            "web.archive.org",
+            81
+          ],
+          [
+            "web.worldbank.org",
+            81
+          ]
+        ],
+        "country_counts": {
+          "UNK": 788,
+          "PK": 49,
+          "IN": 76
+        },
+        "in_count": 76,
+        "pk_count": 49,
+        "intl_count": 0,
+        "unk_count": 788
+      },
+      {
+        "edition": "ur",
+        "title": "\u062f\u0627\u0633\u0648 \u0631\u0627\u0641\u0627\u0644",
+        "content_revisions": 37,
+        "unique_domains": 2,
+        "top_domains": [
+          [
+            "senat.fr",
+            36
+          ],
+          [
+            "ccomptes.fr",
+            32
+          ]
+        ],
+        "country_counts": {
+          "UNK": 68
+        },
+        "in_count": 0,
+        "pk_count": 0,
+        "intl_count": 0,
+        "unk_count": 68
+      },
+      {
+        "edition": "ur",
+        "title": "\u0633\u0646\u062f\u06be \u0637\u0627\u0633 \u0645\u0639\u0627\u06c1\u062f\u06c1",
+        "content_revisions": 46,
+        "unique_domains": 2,
+        "top_domains": [
+          [
+            "64.17.184.140",
+            44
+          ],
+          [
+            "web.archive.org",
+            26
+          ]
+        ],
+        "country_counts": {
+          "UNK": 70
+        },
+        "in_count": 0,
+        "pk_count": 0,
+        "intl_count": 0,
+        "unk_count": 70
+      },
+      {
+        "edition": "ur",
+        "title": "\u067e\u0627\u06a9 \u0628\u06be\u0627\u0631\u062a \u062a\u0646\u0627\u0632\u0639 2025\u0621",
+        "content_revisions": 298,
+        "unique_domains": 134,
+        "top_domains": [
+          [
+            "reuters.com",
+            285
+          ],
+          [
+            "nytimes.com",
+            282
+          ],
+          [
+            "edition.cnn.com",
+            269
+          ],
+          [
+            "apnews.com",
+            262
+          ],
+          [
+            "ndtv.com",
+            262
+          ],
+          [
+            "indiatoday.in",
+            261
+          ],
+          [
+            "newsx.com",
+            253
+          ],
+          [
+            "bbc.com",
+            248
+          ]
+        ],
+        "country_counts": {
+          "PK": 786,
+          "UNK": 10118,
+          "IN": 1710,
+          "INTL": 1505
+        },
+        "in_count": 1710,
+        "pk_count": 786,
+        "intl_count": 1505,
+        "unk_count": 10118
+      },
+      {
+        "edition": "ur",
+        "title": "\u067e\u06c1\u0644\u06af\u0627\u0645 \u062d\u0645\u0644\u06c1 2025\u0621",
+        "content_revisions": 17,
+        "unique_domains": 7,
+        "top_domains": [
+          [
+            "timesofindia.indiatimes.com",
+            17
+          ],
+          [
+            "indianexpress.com",
+            17
+          ],
+          [
+            "livemint.com",
+            17
+          ],
+          [
+            "firstpost.com",
+            17
+          ],
+          [
+            "indiatoday.in",
+            17
+          ],
+          [
+            "aljazeera.com",
+            17
+          ],
+          [
+            "ndtv.com",
+            17
+          ]
+        ],
+        "country_counts": {
+          "IN": 68,
+          "UNK": 34,
+          "INTL": 17
+        },
+        "in_count": 68,
+        "pk_count": 0,
+        "intl_count": 17,
+        "unk_count": 34
+      }
+    ]
+  },
+  "rq5_pageview_edit": [
+    {
+      "edition": "en",
+      "title": "2025 India\u2013Pakistan conflict",
+      "views": 1082150,
+      "edits": 3923,
+      "event_window_edits": 3340,
+      "peak_event_day": "2025-05-07",
+      "peak_event_edits": 692,
+      "pageviews_error": null,
+      "pageviews_per_edit": 275.84756563854194
+    },
+    {
+      "edition": "en",
+      "title": "2025 Pahalgam attack",
+      "views": 2326691,
+      "edits": 2161,
+      "event_window_edits": 1831,
+      "peak_event_day": "2025-04-23",
+      "peak_event_edits": 431,
+      "pageviews_error": null,
+      "pageviews_per_edit": 1076.6732993984267
+    },
+    {
+      "edition": "en",
+      "title": "Dassault Rafale",
+      "views": 971148,
+      "edits": 7611,
+      "event_window_edits": 460,
+      "peak_event_day": "2025-05-07",
+      "peak_event_edits": 121,
+      "pageviews_error": null,
+      "pageviews_per_edit": 127.59795033504139
+    },
+    {
+      "edition": "en",
+      "title": "Indus Waters Treaty",
+      "views": 1025521,
+      "edits": 1515,
+      "event_window_edits": 294,
+      "peak_event_day": "2025-04-23",
+      "peak_event_edits": 58,
+      "pageviews_error": null,
+      "pageviews_per_edit": 676.9115511551155
+    },
+    {
+      "edition": "en",
+      "title": "PL-15",
+      "views": 352178,
+      "edits": 506,
+      "event_window_edits": 142,
+      "peak_event_day": "2025-05-16",
+      "peak_event_edits": 16,
+      "pageviews_error": null,
+      "pageviews_per_edit": 696.00395256917
+    },
+    {
+      "edition": "hi",
+      "title": "2025 \u092d\u093e\u0930\u0924-\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0938\u0902\u0918\u0930\u094d\u0937",
+      "views": 7222,
+      "edits": 27,
+      "event_window_edits": 18,
+      "peak_event_day": "2025-05-12",
+      "peak_event_edits": 15,
+      "pageviews_error": null,
+      "pageviews_per_edit": 267.48148148148147
+    },
+    {
+      "edition": "hi",
+      "title": "\u0921\u0938\u0949\u0932\u094d\u091f \u0930\u093e\u092b\u0947\u0932",
+      "views": 10365,
+      "edits": 59,
+      "event_window_edits": 0,
+      "peak_event_day": null,
+      "peak_event_edits": 0,
+      "pageviews_error": null,
+      "pageviews_per_edit": 175.67796610169492
+    },
+    {
+      "edition": "hi",
+      "title": "\u092a\u0939\u0932\u0917\u093e\u092e \u0939\u092e\u0932\u093e 2025",
+      "views": 46371,
+      "edits": 93,
+      "event_window_edits": 90,
+      "peak_event_day": "2025-04-24",
+      "peak_event_edits": 56,
+      "pageviews_error": null,
+      "pageviews_per_edit": 498.61290322580646
+    },
+    {
+      "edition": "hi",
+      "title": "\u0938\u093f\u0902\u0927\u0941 \u091c\u0932 \u0938\u092e\u091d\u094c\u0924\u093e",
+      "views": 143053,
+      "edits": 81,
+      "event_window_edits": 11,
+      "peak_event_day": "2025-04-26",
+      "peak_event_edits": 3,
+      "pageviews_error": null,
+      "pageviews_per_edit": 1766.0864197530864
+    },
+    {
+      "edition": "ur",
+      "title": "\u062f\u0627\u0633\u0648 \u0631\u0627\u0641\u0627\u0644",
+      "views": 457,
+      "edits": 37,
+      "event_window_edits": 8,
+      "peak_event_day": "2025-06-19",
+      "peak_event_edits": 8,
+      "pageviews_error": null,
+      "pageviews_per_edit": 12.35135135135135
+    },
+    {
+      "edition": "ur",
+      "title": "\u0633\u0646\u062f\u06be \u0637\u0627\u0633 \u0645\u0639\u0627\u06c1\u062f\u06c1",
+      "views": 25535,
+      "edits": 46,
+      "event_window_edits": 4,
+      "peak_event_day": "2025-06-12",
+      "peak_event_edits": 4,
+      "pageviews_error": null,
+      "pageviews_per_edit": 555.1086956521739
+    },
+    {
+      "edition": "ur",
+      "title": "\u067e\u0627\u06a9 \u0628\u06be\u0627\u0631\u062a \u062a\u0646\u0627\u0632\u0639 2025\u0621",
+      "views": 4404,
+      "edits": 298,
+      "event_window_edits": 281,
+      "peak_event_day": "2025-05-10",
+      "peak_event_edits": 61,
+      "pageviews_error": null,
+      "pageviews_per_edit": 14.778523489932885
+    },
+    {
+      "edition": "ur",
+      "title": "\u067e\u06c1\u0644\u06af\u0627\u0645 \u062d\u0645\u0644\u06c1 2025\u0621",
+      "views": 271,
+      "edits": 17,
+      "event_window_edits": 14,
+      "peak_event_day": "2025-04-24",
+      "peak_event_edits": 8,
+      "pageviews_error": null,
+      "pageviews_per_edit": 15.941176470588236
+    }
+  ],
+  "f3_daily_intensity_provisional": true
+}
