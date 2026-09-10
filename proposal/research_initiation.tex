@@ -1,0 +1,194 @@
+% Research Initiation & Preparation
+% Source of record: PROJECT.md and RATIONALE.md only.
+\documentclass[10pt,a4paper,twocolumn]{article}
+
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setsansfont{Helvetica Neue}
+\usepackage[
+  a4paper,
+  top=15mm,
+  left=15mm,
+  right=15mm,
+  bottom=22mm,
+  footskip=14mm,
+  columnsep=5.5mm
+]{geometry}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{setspace}
+\usepackage{balance}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{navy}{HTML}{1B3A5F}
+\definecolor{muted}{HTML}{5A6570}
+
+\setlength{\parindent}{1.1em}
+\setlength{\parskip}{0pt}
+\setstretch{0.99}
+\setlist[itemize]{leftmargin=1.15em,itemsep=2pt,topsep=3pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.25em,itemsep=2pt,topsep=3pt,parsep=0pt}
+\titleformat{\section}{\normalsize\bfseries\color{navy}}{\thesection.}{0.45em}{}
+\titlespacing*{\section}{0pt}{6.5pt}{3pt}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[L]{\footnotesize\color{muted}Encyclopedia at War}
+\fancyfoot[C]{\footnotesize\color{muted}\thepage}
+\fancyfoot[R]{\footnotesize\color{muted}Social Computing \textperiodcentered\ Monsoon 2026}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.35pt}
+\renewcommand{\footruleskip}{5pt}
+
+\begin{document}
+\raggedbottom
+\fontsize{9.5}{11.6}\selectfont
+
+\begin{center}
+{\sffamily\footnotesize\color{navy}Research Initiation \& Preparation \textperiodcentered\
+Social Computing \textperiodcentered\ 5th semester \textperiodcentered\
+Plaksha University \textperiodcentered\ Monsoon 2026}\\[4pt]
+{\LARGE\bfseries\color{navy} Encyclopedia at War}\\[3pt]
+{\small\itshape Editor Conflict Networks, National Sourcing, and the Survival of\\
+Fact-Checked Misinformation on Wikipedia during the May 2025 India--Pakistan Conflict}\\[4pt]
+{\sffamily\footnotesize Shrijak Kumar \textperiodcentered\ U20230037 \textperiodcentered\
+Instructor: Prof.\ Rajesh Sharma\\[2pt]
+27 August 2026 \textperiodcentered\ Project 80\%, paper presentations 20\%}\\[3pt]
+{\color{navy}\rule{0.92\linewidth}{0.6pt}}
+\end{center}
+
+\vspace{2pt}
+\noindent\textit{Master research question.}
+When a two-sided nationalist information war strikes a multilingual crowdsourced encyclopedia, where does the epistemic conflict concentrate, and how long does externally fact-checked misinformation survive, per language edition?
+
+\section{Topic Selection and Problem Identification}
+
+The May 2025 India--Pakistan conflict (Pahalgam attack, Operation Sindoor, ceasefire) produced one of the most intense documented misinformation storms in South Asian history. It had to be written, in real time, on Wikipedia, in English, Hindi, and Urdu. This project uses the complete public revision record to ask where the epistemic fight actually happens, and how long fact-checked war misinformation survives inside the encyclopedia.
+
+English Wikipedia is the high-attention \emph{arbitration arena}: 360+ editors, 298 reverted edits, and a 6{,}796-revision talk page on the main article (live API). Hindi and Urdu are \emph{low-attention dependencies}, with 8 and 13 editors on their main articles. The hypothesis is that false claims survive longest there. External ground truth, which misinformation research almost never has, is the itemized catalogue of claims debunked by BOOM Live, AltNews, DFRAC, and PIB Fact Check. BOOM reports that 68\% of its May 2025 fact-checks were conflict-related.
+
+The idea was selected against six course constraints: a genuine gap (R1); both SNA and NLP/LLM (R2); instructor themes of misinformation, polarization, and related topics (R3); public data with zero mid-semester collection risk (R4); one undergraduate, about 13 weeks, laptop-scale (R5); and distinctiveness versus generic classifier projects (R6). Ideation was seeded by SPAR Spring 2026, MATS Summer 2026, and 2025--26 CSS+LLM surveys that name English/Western bias and weak ground truth as open problems.
+
+Selection ran as a two-round tournament: 15 agents, 24 ideas, live web verification. Round 1 used four lenses (network science, NLP/LLM, AI-safety/epistemics, India/multilingual) and three judges (feasibility, gap, impact). Round 2 used four anti-generic lenses and a 15-idea final. The winner was Encyclopedia at War at 41.7/50. A deep-dive then ran 10+ literature searches and queried the live MediaWiki API before the semester was committed. It won because the gap is verified, Wikimedia data has no collection risk, the fact-check catalogues exist, the methods sit on the course, Wikipedia edit histories are distinctive, and the design cannot come up empty: if few catalogued claims entered the text, the finding is ``Wikipedia's filter at the door.''
+
+\paragraph{RQ1 (arena).}
+On English conflict articles, does the revert network polarize into two national camps, or is conflict brokered by a veteran policy core? Camps are inferred only from public on-wiki signals: home-edition activity, circadian editing hours, and userboxes. \emph{H1:} two antagonistic clusters bridged by a high-betweenness broker core with long pre-conflict tenure. Method: signed revert networks, community detection, $k$-core, brokerage.
+
+\paragraph{RQ2 (survival).}
+For BOOM/AltNews/DFRAC/PIB claims from May 2025, what is survival from insertion to stable removal, per edition? \emph{H2a:} longest on Hindi/Urdu, shortest on English. \emph{H2b:} in-group-flattering claims last longer in that edition. Method: Kaplan--Meier and Cox regression.
+
+\paragraph{RQ3 (sourcing).}
+Do citation networks show national-media skew per edition? On English, are unreliable or state-affiliated insertions reverted faster than wire sources? \emph{H3a:} Hindi skews Indian, Urdu Pakistani, English toward international sources over time. \emph{H3b:} unreliable insertions on English have shorter half-lives. Method: bipartite article--domain networks plus survival.
+
+\paragraph{RQ4 (dependency, secondary).}
+Are Hindi and Urdu independent narratives, or translations of English? \emph{H4:} high overlap with machine-translated English plus positive insertion lag implies dependency. Method: embedding and $n$-gram overlap, lag analysis.
+
+\section{Literature Search and Paper Collection}
+
+All ten papers below were verified to exist. They are the starting reading list and the pool for the course paper presentations (20\%).
+
+{\small
+\begin{enumerate}[itemsep=0.8pt,topsep=2pt]
+\item Keegan, Gergle and Contractor, WikiSym 2012. Breaking-news editor networks; English-only, pre-2015. The method this project updates.
+\item Twyman, Keegan and Shaw, CSCW 2017. Contested-event collaboration; single-sided, English-only.
+\item Yasseri, Spoerri, Graham and Kert\'esz, 2014 / arXiv:1305.5566. Multilingual revert-based controversy; static, pre-2015.
+\item Rogers and Sendijarevi\'c, Wikipedia Academy 2012. National point of view across language versions (Srebrenica). The thesis this project quantifies.
+\item Dammak and Lemmerich, Wiki Workshop 2023. Closest design: ua/ru/en activity and reverts. No ground truth, no citations.
+\item \emph{Wikipedia in Wartime}, CSCW 2025 / arXiv:2409.02304. Qualitative complement; wartime Wikipedia as a live CSCW agenda.
+\item Kharazian, Starbird and Hill, CSCW 2024. Nationalist capture of small Balkan editions. Motivates the low-attention hypothesis.
+\item Shi, Yu, Romero and Horv\'at, arXiv:2509.18403 (2025). Nearest method analog: Kaplan--Meier survival of retracted-paper citations on English Wikipedia (median 3.68 years). Same method, different domain.
+\item Baigutanova et al., CIKM 2023. Cross-lingual reference reliability; platform-wide, not event-scoped.
+\item ACM TWEB 2025 / arXiv:2410.18803. Language-agnostic source-reliability scores, used as RQ3 features.
+\end{enumerate}
+}
+
+\noindent Selection also drew on \emph{LLMs in CSS} (SNAM 2025), \emph{Can LLMs Transform CSS?} (arXiv:2305.03514), \emph{Characterizing AI-Generated Misinformation} (arXiv:2505.10266), and \emph{Governance of AI-Generated Content} (CHI 2026).
+
+\section{Dataset Identification and Collection}
+
+Access was tested in August 2026. The planned corpus is about 60{,}000 revisions and 7{,}000 talk posts. That is laptop-scale. No GPU is required; any LLM use is via API on small, human-validated subsets.
+
+{\footnotesize\setlength{\tabcolsep}{3pt}\noindent
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.26\linewidth} X@{}}
+\toprule
+Source & What it provides, as tested \\
+\midrule
+MediaWiki Action and REST APIs (en, hi, ur) &
+Revisions, talk, langlinks, protection, move, and block logs, global-user info. Free and keyless. Returns 403 without a descriptive User-Agent; 429 on bursts. Pace about 1 request per second and cache locally. \\
+Wikimedia XML dumps &
+Full revision text. No rate limits. Hindi and Urdu full-history dumps are under 5\,GB compressed each. \\
+Python tooling &
+\texttt{mwreverts} 0.1.5 (SHA1 identity reverts), \texttt{mwxml}, \texttt{mwclient}, \texttt{mwparserfromhell}; WikiWho/WhoColor for English token authorship. Verified on PyPI and live. \\
+Fact-check catalogues &
+BOOM Live May 2025 report (\emph{Recycled Footage And AI Fueled Operation Sindoor Disinfo}), AltNews, DFRAC, PIB Fact Check. Public. Catalogue compiled in Week 2. \\
+Meta-artifacts and pageviews &
+Talk page of 6{,}796 revisions; protection and move logs; WP:Perennial sources. Histories must be stitched: the article was renamed standoff to conflict; Operation Sindoor is a 48-edit redirect. Pageviews API supplies attention series. \\
+\bottomrule
+\end{tabularx}
+}
+
+\noindent English seed, to be expanded to about 50--60 articles by category crawl, main-article links, and pageview spikes, then mapped to Hindi and Urdu by langlinks (the main article exists in 38 editions): 2025 India--Pakistan conflict (3{,}920 edits / 360 editors / 298 reverted); 2025 Pahalgam attack (2{,}160 / 330 / 87); Dassault Rafale (7{,}609); Indus Waters Treaty (1{,}509); PL-15 (503); Pakistan and state-sponsored terrorism (1{,}109). Live Hindi sparsity, already in the design: 27 edits, 8 editors, 0 reverts, 176\,KB of text. Urdu is about 300 edits; the Urdu talk corpus is 18 revisions.
+
+\section{Initial Problem Analysis and Research Gap}
+
+Verified August 2026. First, no published study examines any Wikipedia edition's coverage of the May 2025 conflict. Searches return military-strategy papers, television-news disinformation studies, and one cyber-warfare preprint. None touch Wikipedia editing. Second, no study anywhere measures survival of externally fact-checked misinformation on Wikipedia. The closest analog is Shi et al.\ 2025, Kaplan--Meier of retracted-paper citations on English Wikipedia. Same method, different domain, English-only, no conflict. Third, wartime Wikipedia work is Europe-focused. Dammak and Lemmerich (2023) compared ru/uk/en activity and revert rates only. \emph{Wikipedia in Wartime} (CSCW 2025) is qualitative interviews. Fourth, after verification the novelty is: this event; fact-check-anchored survival on Wikipedia; a Global-South language-pair wartime case; and the arena versus low-attention framing.
+
+Do not claim ``first adversary-pair edition comparison during a live war.'' Dammak and Lemmerich already compared ru/uk/en. The original plan of three parallel revert networks is dead: Hindi and Urdu have single-digit reverts. The design already pivots. English is the arena. Hindi and Urdu are low-attention conditions. Sparsity is the second headline: a 176\,KB war narrative maintained by eight editors.
+
+Runners-up lost on scoop risk, causal caps, weak course fit, or annotation budget. The designated backup (PROJECT.md \S12) is \emph{Does the Annotator Change the Map?} (41.3/50).
+
+\section{Proposed Methodology and Research Design}
+
+Collection, then preprocessing, then three independent strands---SNA, citation/NLP, and survival---then integration. After Stage 2, delay in one strand does not block the others.
+
+\vspace{3pt}
+\begin{center}
+\begin{tikzpicture}[
+  font=\sffamily\scriptsize,
+  box/.style={draw=navy, rounded corners=2pt, inner sep=4pt, align=center,
+              minimum height=6.4mm, text=navy, font=\sffamily\bfseries\scriptsize}]
+  \node[box] (s1) {S1 Collection};
+  \node[box, right=2.4mm of s1] (s2) {S2 Preprocess};
+  \node[box, right=6mm of s2] (s4) {S4 Citation};
+  \node[box, above=1.6mm of s4] (s3) {S3 SNA};
+  \node[box, below=1.6mm of s4] (s5) {S5 Survival};
+  \node[box, right=2.4mm of s4] (s6) {S6 Integrate};
+  \draw[-{Latex[length=2.2pt]}, navy, thick] (s1) -- (s2);
+  \draw[-{Latex[length=2.2pt]}, navy, thick] (s2) |- (s3);
+  \draw[-{Latex[length=2.2pt]}, navy, thick] (s2) -- (s4);
+  \draw[-{Latex[length=2.2pt]}, navy, thick] (s2) |- (s5);
+  \draw[-{Latex[length=2.2pt]}, navy, thick] (s3) -| (s6);
+  \draw[-{Latex[length=2.2pt]}, navy, thick] (s4) -- (s6);
+  \draw[-{Latex[length=2.2pt]}, navy, thick] (s5) -| (s6);
+\end{tikzpicture}
+\end{center}
+
+S1 defines about 60 English articles, maps them to Hindi and Urdu, downloads revision text (API at 1 request per second, plus dumps), pulls talk and logs, and stitches renames. S2 parses with \texttt{mwxml} and \texttt{mwparserfromhell}, detects reverts with SHA1 plus edit-summary regex and WikiWho on English, pseudonymizes editors at ingestion, drops bots, and excludes oversighted revisions.
+
+S3 (RQ1) builds directed signed revert networks and co-revision networks on English. Camp alignment is tested with permutation null models, never raw modularity. Structure uses Louvain or Leiden, $k$-core, and betweenness. Tenure is the veteran covariate. Growth is sliced into 22 April--6 May buildup, 7--10 May war, and post-ceasefire.
+
+S4 (RQ3) extracts cited domains into bipartite article--domain networks, labelled by outlet country, perennial-sources class, and TWEB 2025 reliability scores, then computes a weekly national-media-skew index. H3b is time-to-revert of unreliable versus wire insertions on English. Talk-page LLM classification is secondary and droppable: 200 double-coded threads, Cohen's~$\kappa$; Hindi coded natively; Urdu via translation with spot checks. RQ4 measures overlap of Hindi/Urdu text with machine-translated English, plus insertion lag.
+
+S5 (RQ2) is the novel contribution. Week 2 compiles 25--40 text-encodable claims (jet-loss counts, airbase damage, ``Karachi port attack,'' ceasefire credit). Kill criterion: at least 15 usable claims, else widen the window to 22 April--30 June. Matching is keyword search plus LLM assist; every match is human-verified. Events are insertion, contest (revert, \texttt{\{\{cn\}\}}, talk), and stable removal, with right-censoring. Analysis is Kaplan--Meier by edition and valence, and Cox with attention, protection, claim type, and source. Robustness drops PIB.
+
+Evaluation. RQ1: permutation tests, broker metrics, and detector agreement on 100 hand-checked reverts. RQ2: Kaplan--Meier, Cox, PIB-exclusion, 100\% human-verified matches. RQ3: skew series and revert-speed. RQ4: overlap and lag.
+
+{\small
+\balance
+Thirteen weeks: W1 article set and ethics (go/no-go already passed); W2 download and catalogue; W3 revert validation; W4--W5 RQ1; W6 RQ3a; W7--W8 RQ2, after which a complete project exists; W9 RQ4 and H3b; W10 talk classification; W11 freeze; W12 CSCW draft with instructor ethics review; W13 presentation. Under time pressure drop talk classification, then Urdu, then H3b, then Hindi dependency. Irreducible core by Week 8: English revert networks plus fact-check-anchored survival.
+
+Risks already in the design: Hindi/Urdu revert sparsity; visual misinformation that may never enter text; move/rename stitching; API 403/429; Urdu script; LLM validity (no unvalidated labels in survival data); virality bias in catalogues.
+
+Ethics: pseudonymize at ingestion; never name accounts; report camps only at cluster level from public signals; exclude oversighted revisions; descriptive not accusatory; instructor review before presenting; local storage; aggregate releases only.
+
+Deliverables: repository; derived datasets; CSCW paper (80\%); presentation with network, Kaplan--Meier, and skew figures; paper presentations (20\%) from Section 2. Backup if the Week-2 kill fails badly and the filter-at-the-door reframe is too thin: \mbox{}\emph{Does the Annotator Change the Map?}~(41.3/50).
+}
+
+\end{document}
