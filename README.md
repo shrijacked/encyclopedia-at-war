@@ -2,6 +2,8 @@
 
 Stage-0 pilot for a Social Computing project (Plaksha, Monsoon 2026): Wikipedia editor conflict, national sourcing, and survival of fact-checked misinformation during the May 2025 India–Pakistan conflict.
 
+Repository name: **encyclopedia-at-war**. Local folder may still be `social_computing`.
+
 **Spec:** [PROJECT.md](PROJECT.md) · **Feedback map:** [FEEDBACK-REVISION.md](FEEDBACK-REVISION.md) · **State:** [PROGRESS.md](PROGRESS.md)
 
 ## Setup
