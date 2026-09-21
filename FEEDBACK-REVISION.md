@@ -40,6 +40,19 @@ Each feedback point from the meeting notes, how it was interpreted, what changed
 5. **F14:** the demographic hypothesis can only be a discussion point, not a tested claim (no age/urbanity data in public Wikipedia records) — OK to scope it that way?
 6. **F1:** if fewer than 100 text-encodable fact-checked claims exist across all four fact-checkers, is a full census (e.g., ~60 claims + the penetration-rate finding) acceptable?
 
+## Student lock (2026-09-22)
+
+Shrijak approved these readings. The professor has not countersigned. Code uses them from this date.
+
+| Item | Locked reading |
+|---|---|
+| F3 | First-24h survival is primary. Daily edit intensity is the attention covariate. Half-life is a Kaplan–Meier output, not a third study. |
+| F7 | Six case studies if each can be traced end to end. Stop at five if the sixth is visual-only. Both valences, three editions. |
+| F8 | Metadata on the wide set. Full text on about 60 event-core articles. Not 300–400 full histories. |
+| F9 | The Stage-0 pilot is the micro-analysis. It is done. |
+| F14 | Age and city stay discussion-only. The testable piece is whether India-linked editors write English instead of Hindi. |
+| F1 | Aim for 100 text claims. If the census is smaller, take every text-encodable claim and report penetration. Do not pad with videos. |
+
 ## What did NOT change
 
 The core design survives the feedback intact: English-as-arena network analysis (RQ1), fact-check-anchored survival analysis (RQ2), citation skew (RQ3), hi/ur dependency (RQ4), ethics protocol, de-scope ladder, and backup plan. The feedback *scaled* RQ2 (100 claims, case studies, 24h dynamics), *sharpened* RQ3 (avoidance + attribution hypotheses), *added* RQ5 (the Hindi gap), and *front-loaded* a pilot gate before anything is locked.

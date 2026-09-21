@@ -15,17 +15,35 @@ FIGURES = ROOT / "figures"
 for _p in (CACHE, RAW, DERIVED, FIGURES):
     _p.mkdir(parents=True, exist_ok=True)
 
-# F3 default: both first-24h checkpoint AND daily-intensity covariate. PROVISIONAL.
-F3_MODE = "both_24h_and_daily_intensity"  # PROVISIONAL until prof confirms
+# Student-locked 2026-09-22. Professor has not countersigned.
+# F3: first-24h survival is primary; daily intensity is the attention covariate.
+# Half-life is a Kaplan–Meier output, not a third study.
+F3_MODE = "both_24h_and_daily_intensity"
 
-# F8 default: 300–400 is post-pilot; Stage-0 stays at 5×3. PROVISIONAL.
+# F8: metadata on the wide set; full text on the ~60-article event core.
+# Not 300–400 full histories. One English conflict article was 449 MB.
 PILOT_ARTICLE_COUNT = 5
+F8_SCALE = "metadata_wide_fulltext_core_60"
 
-# F7 default: 5–6 case studies after catalogue exists. PROVISIONAL.
+# F7: six case studies if each can be traced; stop at five if the sixth is visual-only.
 CASE_STUDY_TARGET = 6
+CASE_STUDY_FLOOR = 5
 
-# F14: demographic hypothesis is discussion-only. Never tested.
+# F9: the Stage-0 pilot is the micro-analysis. It is done.
+F9_PILOT_IS_MICRO = True
+
+# F14: age and city stay discussion-only. Never tested from public Wikipedia data.
 F14_DEMOGRAPHICS = "discussion_only"
+
+# F1: aim for ~100 text claims. If the census is smaller, take all text-encodable
+# claims and report penetration. Do not pad with video-only items.
+F1_IF_UNDER_100 = "full_census_plus_penetration"
+
+# RQ1 arena: conflict-born English articles only. Rafale / IWT / PL-15 stay out.
+ARENA_TITLES = (
+    "2025 India–Pakistan conflict",
+    "2025 Pahalgam attack",
+)
 
 CONTACT = os.environ.get("EAW_CONTACT", "").strip()
 USER_AGENT = (

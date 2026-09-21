@@ -10,3 +10,4 @@ data/raw/
 data/derived/editor_map.json
 data/derived/editor_map.jsonl
 *.log
+.mplconfig/

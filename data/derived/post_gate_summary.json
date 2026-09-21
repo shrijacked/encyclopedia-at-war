@@ -1,0 +1,28 @@
+{
+  "matches": {
+    "n_claims": 10,
+    "n_rows": 130,
+    "n_insertion_hits": 6,
+    "match_basis": "coded_claim_patterns",
+    "verification": "UNVERIFIED",
+    "note": "Keyword hits only. Not survival findings. Student must read each hit."
+  },
+  "rq1_event_window": {
+    "articles": [
+      "2025 India\u2013Pakistan conflict",
+      "2025 Pahalgam attack"
+    ],
+    "window": "2025-04-22..2025-06-30",
+    "nodes": 500,
+    "signed_revert_edges": 139,
+    "sha1_reverts": 211,
+    "max_degree": 13,
+    "excluded": [
+      "Dassault Rafale",
+      "Indus Waters Treaty",
+      "PL-15"
+    ],
+    "figure": "/Users/owlxshri/Desktop/social_computing/figures/event_window_en_degree_hist.png",
+    "note": "Descriptive arena graph. Not an RQ1 finding. Camps not labeled."
+  }
+}

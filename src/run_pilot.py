@@ -14,7 +14,7 @@ from src.analyze import load_bundles, run_analysis
 from src.catalogue import scope_catalogue
 from src.collect import collect_pilot
 from src.config import DERIVED
-from src.match import match_all, write_pilot_claims_from_scope
+from src.match import load_pilot_claims, match_all, write_pilot_claims_from_scope
 from src.verify_resources import run_f10
 
 
@@ -42,8 +42,13 @@ def main() -> None:
     scope = scope_catalogue()
     print("  pages_200", scope["pages_200"], "text_encodable_guess", scope["text_encodable_guess"])
 
-    print("F3/F2 matching on scoped titles (UNVERIFIED)…", flush=True)
-    claims = write_pilot_claims_from_scope(scope, n=10)
+    coded = load_pilot_claims()
+    if coded and any(c.get("valence") for c in coded):
+        print("F3/F2 matching on coded pilot_claims.json (UNVERIFIED)…", flush=True)
+        claims = coded
+    else:
+        print("F3/F2 matching on scoped titles (UNVERIFIED)…", flush=True)
+        claims = write_pilot_claims_from_scope(scope, n=10)
     bundles = load_bundles()
     matches = match_all(claims, bundles) if claims else []
     hits = sum(1 for m in matches if m.get("inserted_at"))

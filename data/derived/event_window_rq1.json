@@ -1,0 +1,57 @@
+{
+  "editors_nonbot": 500,
+  "nodes": 500,
+  "signed_revert_edges": 139,
+  "sha1_reverts": 211,
+  "summary_reverts": 267,
+  "weakly_connected_components": 405,
+  "density": 0.0005571142284569138,
+  "mean_degree": 0.556,
+  "max_degree": 13,
+  "top_betweenness": [
+    {
+      "editor": "Editor_047",
+      "betweenness": 0.002243126528444152
+    },
+    {
+      "editor": "Editor_052",
+      "betweenness": 0.001953323361199354
+    },
+    {
+      "editor": "Editor_032",
+      "betweenness": 0.0017025732474702706
+    },
+    {
+      "editor": "Editor_023",
+      "betweenness": 0.0017008965339361073
+    },
+    {
+      "editor": "Editor_054",
+      "betweenness": 0.0016088114266398544
+    },
+    {
+      "editor": "Editor_058",
+      "betweenness": 0.001569202662352818
+    },
+    {
+      "editor": "Editor_013",
+      "betweenness": 0.0014109592296085763
+    },
+    {
+      "editor": "Editor_038",
+      "betweenness": 0.001267097208377359
+    }
+  ],
+  "articles": [
+    "2025 India\u2013Pakistan conflict",
+    "2025 Pahalgam attack"
+  ],
+  "window": "2025-04-22..2025-06-30",
+  "excluded": [
+    "Dassault Rafale",
+    "Indus Waters Treaty",
+    "PL-15"
+  ],
+  "figure": "/Users/owlxshri/Desktop/social_computing/figures/event_window_en_degree_hist.png",
+  "note": "Descriptive arena graph. Not an RQ1 finding. Camps not labeled."
+}

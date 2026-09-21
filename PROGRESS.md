@@ -1,12 +1,18 @@
 # PROGRESS.md
 
-**Course week:** entering 3 (Weeks 1–2 Stage-0 / T0 computed)  
-**Updated:** 2026-09-01  
-**Mode this session:** WORK — professor-facing deck update (not analysis)
+**Course week:** 3 (student-locked F3/F7/F8/F9/F14/F1 on 2026-09-22)  
+**Updated:** 2026-09-22  
+**Mode this session:** WORK — coded-claim rematch + event-window RQ1
 
 ## Status this session
 
-Updated the existing generator `proposal/build_slides.py` and regenerated `proposal/research_proposal_slides.pptx` (11 slides, footer `n / 11`). Corrected stale facts on slides 1–7 (RQ tags; langlinks 38; 3,923 revisions / 449 MB; F8 scale; Weeks 1–2 DONE). Added four slides: what we ran, provisional observations, F1–F14 implemented, decisions needed. Speaker notes rewritten into spoken first-person (contractions, short beats, Sindoor newsroom hook); `proposal/speaker_script.md` matches. python-pptx round-trip: 11 slides, notes present. Pre-pilot `proposal/research_proposal_slides.tex` / `.pdf` left untouched. Title slide now shows the Pahalgam → Sindoor → ceasefire line.
+Student locked the six open readings (see FEEDBACK-REVISION.md). Professor has not countersigned.
+
+Re-ran the matcher on the 10 coded claims in `pilot_claims.json` (not fact-check titles). `data/derived/pilot_claim_matches.csv`: 130 rows, **6 insertion hits, all `UNVERIFIED`**. These are keyword hits, not survival findings. `run_pilot.py` will not overwrite coded claims.
+
+Rebuilt the English revert network on the event window (22 Apr–30 Jun 2025) for *2025 India–Pakistan conflict* and *2025 Pahalgam attack* only. Rafale, Indus Waters Treaty, and PL-15 are excluded. Result: **500 nodes, 139 signed edges, 211 SHA1 reverts**, max degree 13. Files: `data/derived/event_window_en_revert_edges.csv`, `data/derived/event_window_rq1.json`, `figures/event_window_en_degree_hist.png`. The old all-history pilot graph is unchanged. This is a descriptive arena graph, not an RQ1 finding. No camps labeled.
+
+22 tests passed.
 
 Prior session: Stage-0 pilot **ran to completion** (`src/run_pilot.py`, 3,547.5 s). Outputs: `PILOT-REPORT.md`, `PROF-UPDATE-2026-09-01.md`, `data/derived/*`, `figures/pilot_en_degree_hist.png`. Gate is **open**: RQs are recommended lock/modify in the pilot report, not locked by the student/professor.
 
@@ -27,20 +33,20 @@ Prior session: Stage-0 pilot **ran to completion** (`src/run_pilot.py`, 3,547.5 
 
 ## Provisional decisions
 
-| Q | Default used | Marker |
+| Q | Decision | Marker |
 |---|---|---|
-| F3 | both 24h checkpoint and daily intensity (peak 692 on 2025-05-07) | PROVISIONAL |
-| F7 | 5–6 case studies after catalogue | PROVISIONAL |
-| F8 | metadata-wide, full text on ~60; not 300–400 full histories | PROVISIONAL (pilot cost) |
-| F9 | this run is the micro-analysis | PROVISIONAL |
-| F14 | discussion only | PROVISIONAL |
-| F1 if <100 text-encodable | census fallback | ask at Week-4 |
+| F3 | first-24h survival primary; daily intensity is the covariate; half-life comes from the survival curve | **student-locked 2026-09-22** |
+| F7 | 6 case studies, floor 5 if the sixth is visual-only | **student-locked 2026-09-22** |
+| F8 | metadata-wide, full text on ~60; not 300–400 full histories | **student-locked 2026-09-22** |
+| F9 | Stage-0 pilot is the micro-analysis | **student-locked 2026-09-22** |
+| F14 | discussion only; testable piece is en-vs-hi editing, not age/city | **student-locked 2026-09-22** |
+| F1 if <100 text-encodable | full census + penetration rate; do not pad with video | **student-locked 2026-09-22** |
 
 ## Human-verification queue
 
 - [x] Replace `data/derived/pilot_claims.json` with 10 real false-claim sentences + valence — DONE 2026-09-01 via web recheck: claim wording extracted from the actual AltNews roundup + BOOM May-2025 report pages (source URLs in file). 7 pro-India / 3 pro-Pakistan valence (imbalance noted; rebalance at Week-4 census). **Student eyeball pass still owed** (`user_verified` stays false until then)
 - [x] Keep/drop rows in `claim_catalogue_scope.json` — DONE 2026-09-01: 7 keep / 6 drop with reasons; "drop" rows retained for the visual-share (filter-at-the-door) statistic; PIB PDF (406) needs an alternate URL at census time. **Student eyeball pass still owed**
-- [ ] Do not approve `pilot_claim_matches.csv` as-is (title keywords) — still stands; RE-RUN matcher on the new real claims
+- [ ] Do not treat `pilot_claim_matches.csv` hits as findings — rematch on coded patterns DONE 2026-09-22 (6 insertion hits, all UNVERIFIED). Student must read each hit.
 - [ ] T4: 100 hand-checked reverts
 - [ ] Hindi reading; Urdu spot-checks
 
@@ -65,9 +71,10 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 
 ## Results log
 
-- RQ1 pooled network: 3,565 nodes, 1,149 edges (polluted by old articles) — `pilot_analysis_summary.json`
+- RQ1 event-window arena (conflict + Pahalgam, 22 Apr–30 Jun 2025): 500 nodes, 139 edges, 211 SHA1 reverts — `event_window_rq1.json`. Not a finding.
+- RQ1 pooled network (old, polluted): 3,565 nodes, 1,149 edges — `pilot_analysis_summary.json`
+- RQ2 coded-claim matcher: 10 claims, 130 rows, 6 UNVERIFIED insertion hits — `pilot_claim_matches.csv` (replaces the earlier title-keyword run of 17 hits)
 - RQ5 pageviews/edits: `pilot_pageview_edit.csv`
-- RQ2 matcher: 10 patterns, 130 rows, 17 unverified insertions
 - RQ4 feature check: texts exist; Jaccard 0.215 (not H4)
 - Global-user home: 18/20 resolved (17 enwiki, 1 bnwiki)
 
@@ -85,4 +92,4 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 - 2026-09-01 (later still): speaker-notes review pass: fixed slide-5 langlinks phrasing, slide-7 tournament reference (notes + on-slide text), slide-10 'all twelve passed' inaccuracy (PIB PDF 406). PPTX regenerated, speaker_script.md synced.
 - 2026-09-01 (later again): full speaker-notes rewrite into verbatim read-aloud script — flowing spoken sentences, all numbers preserved, ~2,150 words (~16 min at 130 wpm). NOTES dict in build_slides.py replaced, PPTX regenerated (11 slides verified), speaker_script.md re-synced from the PPTX notes.
 - 2026-09-01 (round 2 feedback): F15–F17 logged. RQ-DATA-MAP.md written; 2 real figures + 3 watermarked projections generated (palette CVD-validated via dataviz checks; bar-clipping and label bugs caught in render review and fixed). RQ5 now has a first REAL result figure. Next session: matcher on 10 coded claims, then event-windowed RQ1.
-- 2026-09-10: local git catch-up in incremental commits (gitignore → spec → pipeline → derived → figures → reports → proposal archive → spoken-notes deck). Intended GitHub name: `encyclopedia-at-war`. Course outline PDF left untracked. Raw dumps and `editor_map.json` stay gitignored.
+- 2026-09-22: student locked F3/F7/F8/F9/F14/F1. Rematch on coded claims (6 UNVERIFIED hits). Event-window RQ1 graph written separately from the polluted pilot graph.

@@ -7,7 +7,7 @@ from collections import Counter
 import networkx as nx
 import pandas as pd
 
-from src.config import DERIVED, FIGURES
+from src.config import ARENA_TITLES, DERIVED, EVENT_END, EVENT_START, FIGURES
 from src.preprocess import (
     EditorMap,
     is_revert_summary,
@@ -16,7 +16,38 @@ from src.preprocess import (
 )
 
 
-def build_en_revert_network(bundles: list[dict], editor_map: EditorMap) -> dict:
+def is_arena_bundle(bundle: dict) -> bool:
+    """English conflict-born pages only. Long-lived seeds are not the arena."""
+    return bundle.get("edition") == "en" and bundle.get("title") in ARENA_TITLES
+
+
+def revisions_in_event_window(revisions: list[dict]) -> list[dict]:
+    """Keep revisions whose UTC date falls in 22 Apr–30 Jun 2025."""
+    kept = []
+    for rev in revisions:
+        day = (rev.get("timestamp") or "")[:10]
+        if len(day) == 10 and EVENT_START <= day <= EVENT_END:
+            kept.append(rev)
+    return kept
+
+
+def arena_bundles(bundles: list[dict]) -> list[dict]:
+    """Event-window slices of the English arena articles."""
+    out = []
+    for bundle in bundles:
+        if not is_arena_bundle(bundle) or bundle.get("missing"):
+            continue
+        sliced = dict(bundle)
+        sliced["revisions"] = revisions_in_event_window(bundle.get("revisions") or [])
+        out.append(sliced)
+    return out
+
+
+def build_en_revert_network(
+    bundles: list[dict],
+    editor_map: EditorMap,
+    edge_csv=None,
+) -> dict:
     nodes_users = set()
     edges_raw = []
     summary_reverts = 0
@@ -66,7 +97,7 @@ def build_en_revert_network(bundles: list[dict], editor_map: EditorMap) -> dict:
         {"source": a, "target": b, "weight": w, "sign": -1}
         for (a, b), w in counts.items()
     ]
-    pd.DataFrame(edge_rows).to_csv(DERIVED / "pilot_en_revert_edges.csv", index=False)
+    pd.DataFrame(edge_rows).to_csv(edge_csv or (DERIVED / "pilot_en_revert_edges.csv"), index=False)
 
     stats = {
         "editors_nonbot": len(nodes_users),
@@ -83,7 +114,7 @@ def build_en_revert_network(bundles: list[dict], editor_map: EditorMap) -> dict:
     return {"graph": G, "stats": stats}
 
 
-def save_degree_figure(G: nx.DiGraph, path=None) -> str:
+def save_degree_figure(G: nx.DiGraph, path=None, title=None) -> str:
     import matplotlib.pyplot as plt
 
     path = path or (FIGURES / "pilot_en_degree_hist.png")
@@ -93,7 +124,7 @@ def save_degree_figure(G: nx.DiGraph, path=None) -> str:
         ax.hist(degrees, bins=min(20, max(degrees) + 1), color="#1B3A5F", edgecolor="white")
     ax.set_xlabel("Degree (revert network)")
     ax.set_ylabel("Editors")
-    ax.set_title("Pilot English revert network — degree histogram")
+    ax.set_title(title or "Pilot English revert network — degree histogram")
     fig.tight_layout()
     fig.savefig(path, dpi=140)
     plt.close(fig)
