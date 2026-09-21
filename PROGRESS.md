@@ -2,13 +2,13 @@
 
 **Course week:** 3 (student-locked F3/F7/F8/F9/F14/F1 on 2026-09-22)  
 **Updated:** 2026-09-22  
-**Mode this session:** WORK — matcher fix after the keyword cross-check
+**Mode this session:** WORK — fact-check page census, 22 Apr–30 Jun 2025
 
 ## Status this session
 
 Fixed claim matching in `src/match.py`. Alternate phrases are OR. Words inside one phrase must sit within 500 characters. Short words are whole words, so `coup` does not match `couple`. A claim is removed only when the phrase stays gone. Each hit has `mention_frame`: `mentioned_as_false` or `stated_as_fact` (no denial cue next to the words). `stated_as_fact` is not a human reading. All rows stay `UNVERIFIED`.
 
-Rematch of the 10 coded claims: 130 rows, 12 insertion hits. The Sharif-surrender co-occurrence dropped. Karachi is no longer marked dead after two minutes. 26 tests passed before the frame-cluster tweak; matcher tests passed after it.
+Fact-check page census written to `data/derived/claim_census.json`. AltNews search (8 pages, page 9 is 404), BOOM search (10 pages, last page empty), and the DFRAC Operation Sindoor tag HTML. 138 pages fetched, 91 published inside 22 Apr–30 Jun 2025. Title keyword guess: 25 text-encodable, 66 visual. Under 100, so the locked fallback stands: do not pad with video. These are pages, not coded claims, and `user_verified` stays false. PIB PDFs are not in the count. DFRAC's tag HTML listed 3 English articles.
 
 Prior this day: student locked F3/F7/F8/F9/F14/F1. Event-window RQ1 graph is unchanged (500 nodes, 139 edges).
 
@@ -27,7 +27,7 @@ Prior session: Stage-0 pilot **ran to completion** (`src/run_pilot.py`, 3,547.5 
 ## Gate outcomes
 
 - Week-2 Stage-0: **pilot computed; lock not signed**
-- Week-4 catalogue: not yet; sample suggests many visual claims
+- Week-4 catalogue: page census done 2026-09-22 (91 in-window pages, 25 text-guess / 66 visual-guess). Coded claim sentences not written yet. Fallback applies.
 
 ## Provisional decisions
 
@@ -72,6 +72,7 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 - RQ1 event-window arena (conflict + Pahalgam, 22 Apr–30 Jun 2025): 500 nodes, 139 edges, 211 SHA1 reverts — `event_window_rq1.json`. Not a finding.
 - RQ1 pooled network (old, polluted): 3,565 nodes, 1,149 edges — `pilot_analysis_summary.json`
 - RQ2 coded-claim matcher (fixed 2026-09-22): 10 claims, 130 rows, 12 UNVERIFIED insertion hits with mention_frame — `pilot_claim_matches.csv`
+- Fact-check page census (2026-09-22): 138 pages, 91 in the publication window, 25 text-guess / 66 visual-guess — `claim_census.json`. Not a claim coding and not a survival result.
 - RQ5 pageviews/edits: `pilot_pageview_edit.csv`
 - RQ4 feature check: texts exist; Jaccard 0.215 (not H4)
 - Global-user home: 18/20 resolved (17 enwiki, 1 bnwiki)
@@ -92,3 +93,4 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 - 2026-09-01 (round 2 feedback): F15–F17 logged. RQ-DATA-MAP.md written; 2 real figures + 3 watermarked projections generated (palette CVD-validated via dataviz checks; bar-clipping and label bugs caught in render review and fixed). RQ5 now has a first REAL result figure. Next session: matcher on 10 coded claims, then event-windowed RQ1.
 - 2026-09-22: student locked F3/F7/F8/F9/F14/F1. Event-window RQ1 graph written separately from the polluted pilot graph (500 nodes, 139 edges).
 - 2026-09-22 (later): matcher fix. OR phrases, whole words, proximity, removal only if the phrase stays gone, mention_frame on each hit. Rematch written to `pilot_claim_matches.csv`. Not survival findings.
+- 2026-09-22 (census): pooled AltNews, BOOM, and DFRAC pages for the publication window. 25 text-guess pages, so the under-100 fallback is the working plan. PIB not counted.

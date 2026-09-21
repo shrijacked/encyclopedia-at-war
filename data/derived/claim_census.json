@@ -1,0 +1,1404 @@
+{
+  "checked_at": "2026-09-21T20:48:54Z",
+  "window": "2025-04-22..2025-06-30",
+  "what_this_is": "Page inventory from AltNews and BOOM search pages and the DFRAC Operation Sindoor tag, plus 2026-09-01 seed URLs those pages missed. Titles are copied from the pages. text_encodable_guess is a title keyword check (video, footage, photo, image, deepfake, clip), not a reading of the article. A page is not one claim: roundups contain many. DFRAC's tag page is server-rendered and listed only the English articles present in that HTML. PIB fact-check PDFs are not in this count. This is not a coded claim list and not a survival result. user_verified stays false.",
+  "discovered_counts": {
+    "AltNews": 76,
+    "BOOM": 59,
+    "DFRAC": 3
+  },
+  "search_meta": {
+    "altnews_pages": 8,
+    "altnews_truncated": false,
+    "boom_pages": 10
+  },
+  "pages_fetched": 138,
+  "pages_200": 138,
+  "in_window": 91,
+  "date_unknown": 0,
+  "in_window_text_encodable_guess": 25,
+  "in_window_visual_guess": 66,
+  "f1_status": "under_100_pages",
+  "rows": [
+    {
+      "url": "https://www.altnews.in/operation-sindoo-did-rajnath-singh-claim-no-soldiers-were-killed/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Operation Sindoor: Did Rajnath Singh claim no soldiers were killed?",
+      "published": "2026-07-13",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/operation-sindoor-grief-on-the-ground-glory-on-tv-screens/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Operation Sindoor: Grief on the ground, glory on TV screens",
+      "published": "2025-06-13",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/deep-dive-into-news-on-x-who-posted-first-about-operation-sindoor/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "‘Ya Allah. This was a fighter jet!!!!’: Pak X user’s tweet could be first ‘report’ on Operation Sindoor",
+      "published": "2025-06-11",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/video-unrelated-to-operation-sindoor-shared-with-claims-that-pakistani-jets-in-sialkot-moving-toward-jk/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Video unrelated to Operation Sindoor shared with claims that Pakistani jets in Sialkot moving toward J&K",
+      "published": "2025-05-12",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/more-unrelated-clips-go-viral-as-state-of-karachi-after-operation-sindoor/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "More unrelated clips go viral as ‘state of Karachi’ after Operation Sindoor",
+      "published": "2025-05-10",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/viral-video-of-injured-pakistan-pilot-has-nothing-to-do-with-current-india-pak-conflict-operation-sindoor/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Viral video of injured Pakistan pilot has nothing to do with current India-Pak conflict, Operation Sindoor",
+      "published": "2025-05-09",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/video-of-a-fire-in-indonesia-goes-viral-as-pakistan-attacking-indian-military-base-amid-operation-sindoor/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Video of a fire in Indonesia goes viral as Pakistan attacking Indian military base amid Operation Sindoor",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/war-ravaged-gaza-video-from-april-shared-as-operation-sindoor-aftermath-in-pakistan/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "War-ravaged Gaza video from April shared as Operation Sindoor aftermath in Pakistan",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/aaj-tak-abp-zee-news-others-air-2023-footage-of-israeli-airstrikes-in-gaza-as-visuals-of-indias-operation-sindoor/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Aaj Tak, ABP, Zee News, others air 2023 footage of Israeli airstrikes in Gaza as visuals of India’s Operation Sindoor",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/operation-sindoor-edited-republic-video-old-visuals-of-iaf-jet-crash-used-to-claim-pak-army-shot-down-indian-plane/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Operation Sindoor: Edited Republic video, old visuals of IAF jet crash used to claim Pak army shot down Indian plane",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/old-footage-of-russian-air-defence-hitting-targets-over-moscow-shared-as-visuals-from-operation-sindoor/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Old footage of Russian air defence hitting targets over Moscow shared as visuals from Operation Sindoor",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/op-sindoor-did-amit-shah-say-modi-should-resign-over-pakistans-attacks-no-clip-is-digitally-manipulated/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Op Sindoor: Did Amit Shah say Modi should resign over Pakistan’s attacks? No; clip is digitally manipulated",
+      "published": "2025-09-25",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/did-indias-army-chief-admit-to-losing-6-jets-250-soldiers-in-op-sindoor-no-viral-video-is-digitally-altered/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Did India’s army chief ‘admit’ to losing 6 jets & 250 soldiers in Op Sindoor? No, viral video is digitally altered",
+      "published": "2025-08-13",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/op-sindoor-as-indian-media-made-false-outrageous-claims-pib-looked-the-other-way/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Op Sindoor: As Indian media made false, outrageous claims, PIB looked the other way",
+      "published": "2025-05-31",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/shashi-tharoors-scathing-remarks-on-trump-2024-video-falsely-linked-to-op-sindoor-global-outreach/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Shashi Tharoor’s scathing remarks on Trump: 2024 video falsely linked to Op Sindoor global outreach",
+      "published": "2025-05-28",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/not-operation-bunyan-marsoos-image-held-by-pakistan-pm-army-chief-asim-munir-shows-old-chinese-military-drill/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Not Operation Bunyan Marsoos, image held by Pakistan PM, army chief Asim Munir shows old Chinese military drill",
+      "published": "2025-05-27",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/sindoor-operation-pib-press-briefing-used-2007-video-while-showing-pulwana-attacks-in-2019/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "In first MEA briefing on Op Sindoor, 2007 footage of Iraq explosion shown as visuals of 2019 Pulwama attack",
+      "published": "2025-05-12",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/gaming-video-shared-as-real-footage-of-pakistani-jet-being-shoot-down-operation-sindoor/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Footage does not show Pakistani jets shot down by Indian army; videos by gamers, predating Op Sindoor go viral",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/pakistani-media-misreport-used-old-images-of-2-iaf-fighter-jets-as-counter-strike/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Pakistani media shows old images of crashed IAF aircraft claiming Indian jets shot down post Op Sindoor",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/godi-media-haye-haye-to-heckling-on-the-ground-why-tv-reporters-became-a-target-during-cjp-protests/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "‘Godi Media Haye Haye’ to heckling on the ground: Why TV reporters became a target during CJP protests",
+      "published": "2026-09-04",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/gaza-like-lesson-to-everyones-cm-suvendus-inclusive-pitch-contrasts-sharply-with-his-polarizing-campaign/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "‘Gaza-like lesson’ to ‘everyone’s CM’ — Suvendu’s inclusive pitch contrasts sharply with past communal rhetoric",
+      "published": "2026-05-12",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/viral-clip-of-army-chief-upendra-dwivedi-admitting-india-gave-away-iranian-ships-location-is-a-deepfake/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Viral clip of Army Chief Upendra Dwivedi ‘admitting’ India gave away Iranian ship’s location is a deepfake",
+      "published": "2026-03-09",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/footage-from-philadelphia-plane-crash-site-falsely-viral-as-confirmed-visuals-from-tel-aviv/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Footage from Philadelphia plane crash site falsely viral as ‘confirmed’ visuals from Tel Aviv",
+      "published": "2026-03-09",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/political-misinformation-in-2025-who-shared-who-was-targeted-how-did-it-shape-narratives/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Political misinformation in 2025: Who shared the most? Who were targeted? How did it shape narratives?",
+      "published": "2026-01-07",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/you-know-nothing-grok-why-xs-ai-bot-cant-be-a-trusted-with-fact-checks/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "You know nothing, Grok! Why X’s AI bot can’t be trusted with fact checks",
+      "published": "2025-12-19",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/deepfake-alert-videos-of-ravish-kumar-shiv-aroor-and-palki-sharma-reporting-on-nda-leaders-pak-overtures-viral/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Deepfake alert: Videos of Ravish Kumar, Shiv Aroor and Palki Sharma reporting on NDA leaders’ Pak overtures viral",
+      "published": "2025-12-01",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/sonam-wangchuk-safe-sound-confirms-his-wife-amid-deepfakes-announcing-his-death-going-viral/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Sonam Wangchuk ‘safe & sound’, confirms his wife amid deepfakes announcing his ‘death’ going viral",
+      "published": "2025-11-29",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/ai-video-of-coas-upendra-dwivedi-saying-indian-army-to-reduce-non-hindu-soldiers-by-50-goes-viral/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "AI video of COAS Upendra Dwivedi saying Indian Army to reduce non-Hindu soldiers by 50% goes viral",
+      "published": "2025-11-14",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/video-of-deputy-coas-lt-gen-rajiv-ghai-talking-about-saffronisation-of-indian-army-is-a-deepfake/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Video of deputy COAS Lt Gen Rajiv Ghai talking about saffronisation of Indian Army is a deepfake",
+      "published": "2025-10-29",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/scrolling-through-assam-bjps-x-handle-an-exhibition-of-hate-xenophobia-anti-muslim-propaganda/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Scrolling through Assam BJP’s X handle: An exhibition of hate, xenophobia & anti-Muslim propaganda",
+      "published": "2025-10-13",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/pakistani-actresss-image-wrongly-viral-as-wife-of-late-paf-commander-arrested-over-affair-with-indian-diplomat/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Pakistani actress’s image wrongly viral as wife of late PAF commander arrested over ‘affair’ with Indian diplomat",
+      "published": "2025-09-23",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/why-pm-modis-dig-at-infiltrators-in-independence-day-speech-could-spell-trouble/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Why PM Modi’s dig at ‘infiltrators’ in Independence Day speech could spell trouble",
+      "published": "2025-08-19",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/ai-generated-video-shared-to-falsly-claim-bilawal-bhutto-said-our-agents-are-sitting-in-their-parliament/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Did Bilawal Bhutto claim Pak has ‘its people’ in Indian Parliament? Rijiju, others allude to doctored video",
+      "published": "2025-08-11",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/dont-go-to-kashmir-muslim-majority-areas-says-bengal-lop-suvendu-amid-new-state-bjp-chiefs-minority-outreach/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Don’t go to Kashmir & Muslim majority areas, says Bengal LoP Suvendu amid new state BJP chief’s minority outreach",
+      "published": "2025-07-15",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/viral-video-of-jaishankar-admitting-that-india-lost-3-rafales-in-clash-with-pakistan-is-digitally-manipulated/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Viral video of Jaishankar ‘admitting’ that India lost 3 Rafales in clash with Pakistan is digitally manipulated",
+      "published": "2025-07-15",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/media-misreport-fact-check-toll-tax-on-scooter-bike-two-wheeler-from-july-15/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "‘News’ about two-wheelers having to pay toll is not true; TV9 Bharatvarsh, India Today, others misreport",
+      "published": "2025-06-27",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Did Trump make a ‘u-turn’ on his role in the India‑Pakistan ceasefire, as news outlets claimed?",
+      "published": "2025-06-24",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "News18, TOI, India Today among others misreport that Pak army chief Asim Munir was invited for US Army parade",
+      "published": "2025-06-19",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/news-outlets-first-publish-then-delete-reports-based-on-fake-video-of-paks-ahmed-sharif-confirming-loss-of-jets/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "News outlets first publish, then delete reports based on fake video of Pak’s Ahmed Sharif ‘confirming’ loss of jets",
+      "published": "2025-05-31",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/ai-generated-video-of-donald-trump-roasting-indian-air-force-goes-viral/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "AI-generated video of Donald Trump ‘roasting’ Indian Air Force goes viral",
+      "published": "2025-05-30",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/operation-sindoor-khartoum-airport-in-sudan-viral-as-damage-in-pakistans-noor-khan-airbase/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Video from Sudan shared as visuals of Pakistan’s Noor Khan airbase after Indian attack",
+      "published": "2025-05-23",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/2021-video-shared-as-pakistan-recently-attacking-gujarat-airport-amid-rising-tensions-between-india-and-pakistan/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Pak propaganda: 2021 Dubai fire video shared as Adani-owned Hazira port gutted in missile attack",
+      "published": "2025-05-22",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/republic-uses-unrelated-image-of-istanbul-congress-center-as-congress-partys-turkey-office-stirs-political-storm/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Republic uses unrelated image of Istanbul Congress Center as Congress party’s Turkey office, stirs political storm",
+      "published": "2025-05-20",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/optics-of-disproportionate-action-posts-that-led-to-ashoka-professor-ali-khans-arrest-far-from-anti-women-seditious/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Optics of disproportionate action: Posts that led to Ashoka professor Ali Khan’s arrest far from anti-women, seditious",
+      "published": "2025-05-18",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/the-fictional-strikes-on-the-karachi-port-and-what-it-says-about-indian-media/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "The fictional strikes on the Karachi port and what it says about Indian media",
+      "published": "2025-05-17",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/gaming-footage-of-arma-3-shared-as-four-pak-air-force-personnel-were-killed-in-bhuj-in-ahead-of-india-pak-conflict/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Video game footage of helicopters being struck shared with claims IAF downing Pakistan helicopters",
+      "published": "2025-05-17",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/pakistani-propaganda-accounts-alleging-that-an-indian-post-was-destroyed-by-the-pakistani-army/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "52 Indian soldiers killed by Pakistan in shelling? No; viral video is staged, says PIB",
+      "published": "2025-05-16",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/operation-sindoor-old-footage-of-russian-jet-shot-shared-as-india-brought-down-t-pakistani-fighter-jets/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Old footage of Russian aircraft shot mid-air shared as Pakistani fighter jet taken down by India",
+      "published": "2025-05-16",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Exclusive: Turkey tourism ministry denies issuing viral letter urging Indians not to cancel travel plans",
+      "published": "2025-05-15",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/act-check-old-video-falsely-claims-pakistan-army-strikes-killed-12-army-persons/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Image from 2011 shared with false claims that it shows corpses of 12 Indian soldiers killed by Pakistan",
+      "published": "2025-05-14",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/ceasefire-announcement-triggered-attacks-on-foreign-secretary-vikram-misri-daughter-shows-timeline-analysis/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Ceasefire announcement triggered attacks on foreign secretary Vikram Misri, daughter, shows timeline analysis",
+      "published": "2025-05-14",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/pakistan-uses-edited-clip-of-indian-wing-commander-vyomika-singh-in-briefing-to-claim-it-did-not-target-civilians/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Pakistan uses edited clip of Indian wing commander Vyomika Singh in briefing to claim it ‘did not target civilians’",
+      "published": "2025-05-14",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/17-year-old-image-of-mass-cremation-shared-as-last-rites-of-iaf-pilot-killed-in-pakistan-airstrike/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "17-year old image of mass cremation shared as last rites of IAF pilot killed in Pakistan airstrike",
+      "published": "2025-05-14",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/viral-video-of-injured-iaf-pilot-is-from-march-unrelated-to-the-india-pakistan-conflict/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Viral video of injured IAF pilot is from March, unrelated to the India-Pakistan conflict",
+      "published": "2025-05-14",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Viral memo ‘confirming’ radiation leak in Pakistan is fake",
+      "published": "2025-05-13",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "India-Pakistan Conflict: CNN denies it made viral infographic showing Indian side suffered more losses",
+      "published": "2025-05-13",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/video-of-paraglider-stuck-in-manali-viral-with-claims-that-indian-air-force-pilot-shivangi-singh-caught-in-pakistan/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Video of paraglider stuck in Manali viral with claims that Indian Air Force pilot Shivangi Singh caught in Pakistan",
+      "published": "2025-05-12",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/viral-video-of-pakistani-aircraft-shot-down-in-amritsar-actually-shows-hezbollah-rockets-targeting-israel/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Viral video of ‘Pakistani aircraft shot down in Amritsar’ actually shows Hezbollah rockets targeting Israel",
+      "published": "2025-05-12",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/from-tragedy-to-trolling-himanshi-narwal-widow-of-naval-officer-killed-in-pahalgam-faces-social-media-trial/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "From tragedy to trolling: Himanshi Narwal, widow of naval officer killed in Pahalgam, faces social media trial",
+      "published": "2025-05-12",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/more-false-claims-about-karachi-port-destroyed-photo-of-israeli-airstrike-on-rafah-viral/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "More false claims about ‘Karachi port destroyed’: Photo of Israeli airstrike on Rafah viral",
+      "published": "2025-05-10",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/fact-check-old-footage-shared-as-drone-attack-near-faisal-mosque-islamabad/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Old video of fire near Shah Faisal mosque shared as Indian drone strike in Islamabad amid escalating tensions",
+      "published": "2025-05-10",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/old-video-shared-as-pakistan-strikes-military-base-in-amritsar-operation-sindoor/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Same video shared as Pak attack in Amritsar and Indian strike in Sialkot. In reality, it shows neither",
+      "published": "2025-05-10",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/his-name-was-qari-mohammad-iqbal-he-was-not-a-terrorist/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "His name was Qari Mohammad Iqbal. He was not a terrorist.",
+      "published": "2025-05-09",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/old-video-of-mumbai-cylinder-blast-shared-as-india-launched-missiles-on-sialkot/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Video of cylinder-laden truck exploding in Dharavi, Mumbai, viral as Indian missile attack in Sialkot",
+      "published": "2025-05-09",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/april-video-of-pakistani-aircraft-crash-shared-with-false-claims-that-pak-took-down-indian-rafale-jet/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "April video of Pakistani aircraft crash shared with false claims that Pak took down Indian Rafale jet",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/2020-video-shared-as-pakistan-launching-a-missile-attack-on-india-in-retaliation-after-operation-sindoor/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Beirut port explosion video from 2020 shared as retaliatory missile attack by Pakistan",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/indian-army-waving-white-flag-no-viral-clip-is-from-2019-shows-pak-army-retrieving-soldiers-body/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Indian Army waving white flag? No viral clip is from 2019; shows Pak army retrieving soldier’s body",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/sunrise-in-sialkot-images-from-2021-israeli-air-strikes-in-gaza-falsely-viral/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "‘Sunrise in Sialkot’? Images from 2021 Israeli air strikes in Gaza falsely viral",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/viral-clip-claiming-to-show-pakistani-retaliation-to-indian-strikes-at-least-a-month-old-unrelated-to-ongoing-confict/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Viral clip claiming to show Pakistani retaliation to Indian strikes at least a month old, unrelated to ongoing confict",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/aaj-taks-anjana-om-kashyap-called-the-1979-story-breaking-news-apologized-after-the-correction/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Aaj Tak’s Anjana Om Kashyap calls 1979 Iran hostage crisis ‘Breaking News’, apologizes after being corrected",
+      "published": "2026-03-13",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/no-dogs-and-muslims-day-after-delhi-blast-isi-kolkata-boys-hostel-defaced-with-hateful-graffiti/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "‘No dogs and Muslims’: Day after Delhi blast, ISI Kolkata boys’ hostel defaced with hateful graffiti",
+      "published": "2025-11-12",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/col-sofia-qureshis-video-on-saffronisation-and-using-indian-army-for-gimmicks-ahead-of-bihar-elections-is-fake/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Col Sofia Qureshi’s video on ‘saffronisation’ and using Indian Army for gimmicks ahead of Bihar Elections is fake",
+      "published": "2025-11-05",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/old-unrelated-video-from-west-bengal-shared-as-assam-police-lathicharged-on-pakistani-supporters/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Assam Police beating up ‘pro-Pakistan Bangladeshis’? Old video from Bengal shared with misleading communal claims",
+      "published": "2025-06-02",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/republic-bharat-and-other-use-morphed-image-of-priety-zinta-rajasthan-royals-player-vaibhav-suryavanshi-hugging/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Republic, Times, TV9 et al amplified morphed photo of Preity Zinta hugging Vaibhav Suryavanshi",
+      "published": "2025-06-02",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/sikhs-sloganeering-against-indian-army-no-viral-video-is-unrelated-to-india-pakistan-conflict/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "Sikhs sloganeering against Indian army? No; viral video is unrelated to India-Pakistan conflict",
+      "published": "2025-05-12",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.altnews.in/july-2019-round-up-child-abduction-rumours-return-with-vengeance/",
+      "http": 200,
+      "outlet": "AltNews",
+      "title": "July 2019 round-up: Child abduction rumours return with vengeance",
+      "published": "2019-08-09",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/all-the-misinformation-around-operation-sindoor-28569",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Fact-Check: Debunking Misinformation on ‘Operation Sindoor’",
+      "published": "2025-05-15",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/viral-photo-operation-sindoor-iaf-rafale-squadron-leader-rohit-kataria-death-fact-check-28571",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Operation Sindoor: 2008 Photo Shared As IAF Pilot’s Last Rites",
+      "published": "2025-05-15",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/india-pakistan-kashmir-operation-sindoor-pahalgam-military-army-fact-check-fake-news-28491",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video of Iran Missile Strike On Israel Linked To India's 'Operation Sindoor'",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/operation-sindoor-indian-army-rafale-jet-pakistan-army-kashmir-soldiers-airstrike-28495",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Old Video Viral Claiming IAF Pilot Rescued After 'Operation Sindoor'",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-video-amit-shah-blames-ajit-doval-pakistan-strikes-modi-resign-operation-sindoor-factcheck-29572",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "No, Amit Shah Did Not Demand PM Modi's Resignation Over Operation Sindoor",
+      "published": "2025-09-24",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/operation-sindoor-chief-of-naval-staff-dinesh-kumar-tripathi-government-criticism-claim-fact-check-29390",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Indian Navy Chief Blaming Govt For Op Sindoor Is A Deepfake",
+      "published": "2025-08-29",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-indian-pilot-injured-pakistan-strikes-operation-sindoor-old-video-injured-iaf-pilot-factcheck-28496",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Pilot Injured In 2019 IAF Plane Crash Viral As Operation Sindoor",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/viral-video-indian-army-attack-pakistan-sialkot-claim-fact-check-28515",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Chile Wildfire Viral As Visuals Of Indian Attack On Sialkot",
+      "published": "2025-05-09",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-unrelated-video-dharavi-cylinder-blast-fire-pakistan-airstrike-sialkot-operation-sindoor-28501",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "No, This Viral Video Does Not Show India's Strikes On Sialkot",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/viral-video-indian-air-chief-marshal-ap-singh-loss-six-indian-jets-operation-sindoor-claim-fact-check-29244",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of IAF Chief Admitting To Loss Of 6 Indian Jets In Op Sindoor Is Altered",
+      "published": "2025-08-11",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/viral-video-chief-of-naval-staff-dinesh-k-tripathi-operation-sindoor-claim-fact-check-30180",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Navy Chief Slamming IAF Over Operation Sindoor Is A Deepfake",
+      "published": "2025-12-04",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-viral-video-helle-lyngs-question-to-modi-on-press-freedom-pak-handles-operation-sindoor-question-31598",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Helle Lyng’s Question To Modi On Press Freedom Falsely Linked To Op Sindoor",
+      "published": "2026-05-21",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/boom-research/boom-misinformation-report-may-2025-operation-sindoor-india-pakistan-armed-conflict-28733",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "BOOM Report: Recycled Footage And AI Fueled Operation Sindoor Disinfo",
+      "published": "2025-06-04",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/india-operation-sindoor-pakistan-army-conflict-pahalgam-vyomika-singh-air-force-28570",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Pakistan Army Falsely Claims No Civilians Targetted; Uses Clipped, Edited Videos",
+      "published": "2025-05-15",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/indian-spy-lucky-bisht-praising-pakistan-sushant-sinha-interview-video-deepfake-fact-check-28707",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Former Indian Spy Praising Pakistan For Operation Sindoor Is A Deepfake",
+      "published": "2025-05-30",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+      "http": 200,
+      "outlet": "DFRAC",
+      "title": "Old Nasr Missile Test Falsely shared as a Pakistan Strike on India",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://dfrac.org/en/2025/05/30/fact-check-viral-video-of-jammu-airbase-attack-is-misleading/",
+      "http": 200,
+      "outlet": "DFRAC",
+      "title": "Fact Check: Viral video of \"Jammu Airbase Attack\" is misleading - DFRAC_ORG",
+      "published": "2025-05-30",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://dfrac.org/en/2025/06/13/viral-video-of-operation-sindoor-on-social-media-stands-misleading/",
+      "http": 200,
+      "outlet": "DFRAC",
+      "title": "A video of ‘Operation Sindoor’ on Social Media, stands misleading",
+      "published": "2025-06-13",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-viral-video-ravish-kumar-nda-bihar-funded-pti-imran-khan-pro-india-operation-sindoor-success-factcheck-30048",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Ravish Kumar Saying NDA Funded Pakistan's PTI Is Altered With AI",
+      "published": "2025-11-21",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/pakistan-prime-minister-shehbaz-sharif-defeat-ai-generated-deepfake-viral-video-india-conflict-28523",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Viral Video Of Pakistan PM Shehbaz Sharif Admitting Defeat Is A Deepfake",
+      "published": "2025-05-10",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/operation-sindoor-indian-army-ins-vikrant-karachi-attack-pakistan-viral-video-fact-check-28511",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video From Philadelphia Viral As INS Vikrant Attack On Karachi Port",
+      "published": "2025-05-09",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/operation-sindoor-india-pakistan-military-damage-graphic-cnn-fact-check-28538",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Fake CNN Graphic Claims India Suffered Higher Military Losses Than Pakistan",
+      "published": "2025-05-12",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/deepfake-general-anil-chauhan-jet-loss-claim-fact-check-operation-sindoor-29151",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of CDS Gen Anil Chauhan Admitting 7 Jet Losses To Pakistan Is A Deepfake",
+      "published": "2025-07-29",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/indian-jaguar-jet-shot-down-pakistan-air-force-indian-media-reporting-claim-fact-check-28490",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Doctored Republic Bharat Clip Viral As Pak Army Shooting Down Indian Jet",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-viral-video-india-pakistan-attack-visuals-nur-khan-airbase-operation-sindoor-28536",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Sudan Airport Video Viral As Damage To Pakistan's Nur Khan Airbase",
+      "published": "2025-05-12",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-video-journalist-questioning-coas-operation-sindoor-ai-audio-30490",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Heated Exchange Between Reporter And COAS Is A Deepfake",
+      "published": "2026-01-19",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/ai-video-falsely-shows-akshay-kumar-slamming-op-sindoor-documentary-32085",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "AI Video Falsely Shows Akshay Kumar Slamming Op Sindoor Documentary",
+      "published": "2026-08-18",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/india-pakistan-operation-sindoor-pahalgam-attack-gaza-airstrike-israel-army-kashmir-fact-check-28486",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Media Outlets Falsely Share Video From Gaza As India's 'Operation Sindoor'",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-viral-photos-indian-rafale-jet-pakistan-attack-operation-sindoor-factcheck-28489",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Photos From Old IAF Crashes Peddled As Indian Rafales Shot Down By Pakistan",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-viral-videos-s-jaishankar-pakistan-retaliation-caught-india-off-guard-army-general-saying-india-paid-taliban-31593",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Videos Of Jaishankar And Army General Pushing Pro-Pak Claims Are Deepfakes",
+      "published": "2026-05-19",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/operation-sindoor-pakistan-army-white-flag-indian-soldiers-dead-attack-airstrike-28494",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Pak Soldiers Viral As Indian Army Waving White Flags To Retrieve Bodies",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-pakistan-india-nuclear-leak-letter-28550",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Fake Letter Claims Radiation Leak In Pakistan",
+      "published": "2025-05-13",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-indian-airforce-pilot-shivangi-singh-rafale-captured-pakistan-india-conflict-factcheck-28526",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "No, IAF Pilot Shivangi Singh Has Not Been Captured In Pakistan",
+      "published": "2025-05-11",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-viral-video-indian-chief-of-defence-staff-general-anil-chauhan-pakistan-army-superior-operation-sindoor-factcheck-29386",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "No, CDS General Anil Chauhan Did Not Say Pakistan’s Army Is Superior",
+      "published": "2025-08-28",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/narendra-modi-jaishankar-amit-shah-india-pakistan-operation-sindoor-pahalgam-deepfakes-ai-28534",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "AI Videos Of PM Modi, Amit Shah & Jaishankar Apologising To Pakistan Viral",
+      "published": "2025-05-12",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/india-s400-missile-false-claim-pakistan-viral-video-fact-check-29079",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of DY Chief Of Army Staff Claiming India Lost S-400s Is A Deepfake",
+      "published": "2025-07-21",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/old-video-hafiz-saeed-kashmir-demand-india-pakistan-tensions-let-terrorist-operation-sindoor-28590",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Old Video Of LeT's Hafiz Saeed Shared As Recent Amid Ind-Pak Tensions",
+      "published": "2025-05-16",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/video-of-foreign-sec-statement-on-op-sindoor-casualties-is-a-deepfake-31841",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Foreign Sec Statement On Op Sindoor Casualties Is A Deepfake",
+      "published": "2026-07-01",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/wing-commander-vyomika-singh-colonel-sofia-qureshi-india-pakistan-operation-sindoor-ceasefire-28522",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Viral Accounts of Wing Commander Vyomika Singh, Col Qureshi Are Parody",
+      "published": "2025-05-10",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/sofiya-qureshi-indian-army-operation-sindoor-colonel-india-pakistan-pahalgam-28545",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Colonel Sofiya Qureshi Declaring Her Religion Is A Deepfake",
+      "published": "2025-05-13",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-viral-video-bilawal-bhutto-zardari-pakistan-parliament-fake-audio-factcheck-29213",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Viral Video Falsely Claims Bilawal Bhutto Said Pak Has Support In Indian Parliament",
+      "published": "2025-08-04",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "No, ATMs In India Not Shut Down Due To A Pak Ransomware Attack",
+      "published": "2025-05-10",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/aishwarya-rai-questions-pm-modi-rafale-loss-to-pakistan-operation-sindoor-viral-video-false-claim-fact-check-30052",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Aishwarya Rai Asking Modi About Military Losses in Op Sindoor Is A Deepfake",
+      "published": "2025-11-21",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-trkiye-photo-2016-pakistan-pilot-captured-india-pakistan-conflict-operation-sindoor-factcheck-28509",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Old Photo From Türkiye Falsely Viral As Pakistani Pilot Captured In India",
+      "published": "2025-05-09",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Viral Post Poetically Describing Pakistan's Victory Is Not By The Telegraph UK",
+      "published": "2025-05-13",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/viral-video-us-president-donald-trump-india-pakistan-conflict-pahalgam-terror-attack-claim-fact-check-29451",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Trump Saying India Asked For Help With A Ceasefire Is A Deepfake",
+      "published": "2025-09-04",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/videos-of-indian-army-chiefs-criticising-withholding-of-op-sindoor-deaths-are-deepfakes-31843",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Videos of Indian Army Chiefs Criticising Withholding Of Op Sindoor Deaths Are Deepfakes",
+      "published": "2026-07-02",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/operation-sindoor-jf-17-loss-pakistan-army-deepfake-ai-viral-indian-army-28505",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Pakistan Admitting To Losing Two Fighter Jets Is A Deepfake",
+      "published": "2025-05-09",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-viral-video-coas-army-chief-general-upendra-dwivedi-criticising-pakistan-gaza-peace-board-deepfake-30563",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video of COAS Criticising Pakistan's Entry On US Peace Board Is A Deepfake",
+      "published": "2026-01-28",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/indian-media-misreporting-operation-sindoor-pakistan-pahalgam-kashmir-jammu-army-28517",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Indian News Outlets On Misreporting Spree Over Indo-Pak Conflict",
+      "published": "2025-05-09",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/viral-video-external-affairs-minister-s-jaishankar-loss-rafale-jets-pakistan-claim-fact-check-28982",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of S Jaishankar Admitting Loss Of 3 Rafale Jets Is Manipulated",
+      "published": "2025-07-05",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fact-check-indian-army-pakistan-isi-conference-link-hacked-false-claim-28560",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Viral Photo Claiming Pakistan's ISI Hacked Indian Army's Conference Link is False",
+      "published": "2025-05-14",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-match-referee-andy-pycroft-statement-against-pakistani-players-india-pak-match-handshake-row-factcheck-29523",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Fake Statement Attributed To Referee Andy Pycroft After Pak Handshake Controversy",
+      "published": "2025-09-17",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-asia-cup-2025-ricky-ponting-fake-quote-india-sore-loser-pakistan-handshake-factcheck-29518",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Asia Cup 2025: No, Ricky Ponting Did Not Slam India Over Pak Handshake Row",
+      "published": "2025-09-16",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Viral Posts Falsely Claim Pakistan Influenced UN Resolution on Pahalgam Attack",
+      "published": "2025-06-05",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-rahul-gandhi-with-vlogger-jyoti-malhotra-pakistan-factcheck-28628",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Viral Photos Of Rahul Gandhi With YouTuber Jyoti Malhotra Are Edited",
+      "published": "2025-05-23",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/trump-fake-video-claims-india-caused-pakistan-floods-fact-check-29430",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Trump Blaming India For Pakistan Floods Is A Deepfake",
+      "published": "2025-09-01",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Pakistan's Deputy PM Quotes Fake Article To Hail PAF Over Indian Air Force",
+      "published": "2025-05-16",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/viral-video-pakistan-nuclear-site-kirana-hills-indian-army-attack-claim-fact-check-28611",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Old Video Shared As India's Attack In Pakistan's Kirana Hills",
+      "published": "2025-05-20",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/viral-video-union-home-minister-amit-shah-pakistan-mediation-us-iran-war-win-for-india-claim-fact-check-30963",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Video Of Amit Shah Supporting Pakistan’s Mediation In US-Iran War Is Deepfake",
+      "published": "2026-04-02",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-trump-said-pakistan-pm-would-have-died-if-not-for-intervention-speech-misreporting-indian-news-30737",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Did Trump Say ‘Pak PM Would Have Died If India-Pak War Escalated?'",
+      "published": "2026-02-25",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.boomlive.in/fact-check/fake-news-viral-photos-us-department-of-energy-pakistan-kirana-hills-fact-check-28577",
+      "http": 200,
+      "outlet": "BOOM",
+      "title": "Old Kazak Nuke Test Site Photos Falsely Shared As Pakistan's Kirana Hills",
+      "published": "2025-05-15",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    }
+  ]
+}
