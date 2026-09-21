@@ -2,13 +2,15 @@
 
 **Course week:** 3 (student-locked F3/F7/F8/F9/F14/F1 on 2026-09-22)  
 **Updated:** 2026-09-22  
-**Mode this session:** WORK — fact-check page census, 22 Apr–30 Jun 2025
+**Mode this session:** WORK — quoted the 25 text-titled fact-check pages
 
 ## Status this session
 
 Fixed claim matching in `src/match.py`. Alternate phrases are OR. Words inside one phrase must sit within 500 characters. Short words are whole words, so `coup` does not match `couple`. A claim is removed only when the phrase stays gone. Each hit has `mention_frame`: `mentioned_as_false` or `stated_as_fact` (no denial cue next to the words). `stated_as_fact` is not a human reading. All rows stay `UNVERIFIED`.
 
 Fact-check page census written to `data/derived/claim_census.json`. AltNews search (8 pages, page 9 is 404), BOOM search (10 pages, last page empty), and the DFRAC Operation Sindoor tag HTML. 138 pages fetched, 91 published inside 22 Apr–30 Jun 2025. Title keyword guess: 25 text-encodable, 66 visual. Under 100, so the locked fallback stands: do not pad with video. These are pages, not coded claims, and `user_verified` stays false. PIB PDFs are not in the count. DFRAC's tag HTML listed 3 English articles.
+
+Those 25 text-titled pages are quoted in `data/derived/text_claim_quotes.json`. 16 carry a false-claim sentence copied from the page. 4 are roundups. 5 are not a single false claim. Nothing has been matched to Wikipedia.
 
 Prior this day: student locked F3/F7/F8/F9/F14/F1. Event-window RQ1 graph is unchanged (500 nodes, 139 edges).
 
@@ -73,6 +75,7 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 - RQ1 pooled network (old, polluted): 3,565 nodes, 1,149 edges — `pilot_analysis_summary.json`
 - RQ2 coded-claim matcher (fixed 2026-09-22): 10 claims, 130 rows, 12 UNVERIFIED insertion hits with mention_frame — `pilot_claim_matches.csv`
 - Fact-check page census (2026-09-22): 138 pages, 91 in the publication window, 25 text-guess / 66 visual-guess — `claim_census.json`. Not a claim coding and not a survival result.
+- Text-page quotes (2026-09-22): 25 pages read. 16 false-claim quotes, 4 roundups, 5 pages that are not a single false claim — `text_claim_quotes.json`. `user_verified` stays false.
 - RQ5 pageviews/edits: `pilot_pageview_edit.csv`
 - RQ4 feature check: texts exist; Jaccard 0.215 (not H4)
 - Global-user home: 18/20 resolved (17 enwiki, 1 bnwiki)
@@ -94,3 +97,4 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 - 2026-09-22: student locked F3/F7/F8/F9/F14/F1. Event-window RQ1 graph written separately from the polluted pilot graph (500 nodes, 139 edges).
 - 2026-09-22 (later): matcher fix. OR phrases, whole words, proximity, removal only if the phrase stays gone, mention_frame on each hit. Rematch written to `pilot_claim_matches.csv`. Not survival findings.
 - 2026-09-22 (census): pooled AltNews, BOOM, and DFRAC pages for the publication window. 25 text-guess pages, so the under-100 fallback is the working plan. PIB not counted.
+- 2026-09-22 (quotes): copied ClaimReview lines and opening paragraphs from those 25 pages into `text_claim_quotes.json`. 16 are false-claim quotes. Not matched to Wikipedia yet.

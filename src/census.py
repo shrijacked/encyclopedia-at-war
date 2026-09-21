@@ -267,3 +267,60 @@ def write_census(summary: dict) -> None:
     (DERIVED / "claim_census.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2)
     )
+
+
+def _clean_html(fragment: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", fragment)
+    text = unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def boom_claim_review(html: str) -> dict:
+    """Copy the ClaimReview block. Empty strings if the page has none."""
+    block = re.search(
+        r'itemtype="https://schema.org/ClaimReview"(.*?)</article>',
+        html,
+        re.S,
+    )
+    chunk = block.group(1) if block else ""
+
+    def _span(prop: str) -> str:
+        match = re.search(rf'itemprop="{prop}"[^>]*>(.*?)</span>', chunk, re.S)
+        return _clean_html(match.group(1)) if match else ""
+
+    def _labeled(label: str) -> str:
+        match = re.search(
+            rf"{label}\s*:.*?<span class=\"value\">(.*?)</span>",
+            chunk,
+            re.S,
+        )
+        return _clean_html(match.group(1)) if match else ""
+
+    return {
+        "claim_text": _span("reviewBody"),
+        "claimed_by": _labeled("Claimed By"),
+        "verdict": _labeled("Fact Check"),
+    }
+
+
+def article_opening(html: str, limit: int = 2) -> list[str]:
+    """First paragraphs inside article-body, before the related-stories rail."""
+    match = re.search(r'class="article-body"(.*)', html, re.S)
+    chunk = match.group(1) if match else ""
+    stop = re.search(r'class="related-articles"', chunk)
+    if stop:
+        chunk = chunk[: stop.start()]
+    paras = []
+    for raw in re.findall(r"<p[^>]*>(.*?)</p>", chunk, re.S | re.I):
+        text = _clean_html(raw)
+        if len(text) < 80:
+            continue
+        paras.append(text)
+        if len(paras) >= limit:
+            break
+    return paras
+
+
+def og_description(html: str) -> str:
+    match = re.search(r'property="og:description"\s+content="([^"]*)"', html)
+    return _clean_html(match.group(1)) if match else ""

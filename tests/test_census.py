@@ -2,7 +2,9 @@
 
 from src.census import (
     altnews_article_urls,
+    article_opening,
     boom_article_urls,
+    boom_claim_review,
     dfrac_article_urls,
     in_event_window,
     published_date,
@@ -43,6 +45,33 @@ def test_dfrac_keeps_apr_through_jun_2025():
     assert urls == [
         "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/"
     ]
+
+
+def test_boom_claim_review_copies_the_labeled_claim():
+    html = """
+    <div itemtype="https://schema.org/ClaimReview" class="claim-review-block">
+      <div class="claim-value"><span itemprop="reviewBody" class="value">Visuals show IAF officer Shivangi Singh captured by Pakistan</span></div>
+      <div class="claim-value"><span class="heading">Claimed By : </span><span class="value">Social media posts</span></div>
+      <div class="claim-value"><span class="heading">Fact Check : </span><span class="value">False</span></div>
+    </div></article>
+    """
+    got = boom_claim_review(html)
+    assert got["claim_text"] == "Visuals show IAF officer Shivangi Singh captured by Pakistan"
+    assert got["claimed_by"] == "Social media posts"
+    assert got["verdict"] == "False"
+
+
+def test_article_opening_stops_before_related_stories():
+    html = """
+    <div class="article-body">
+      <p>On the morning of May 7, the death of Qari Mohammad Iqbal became the focal point of news segments across media channels.</p>
+      <p>Short.</p>
+      <div class="related-articles"><p>Bengal bypolls: Suvendu Adhikari tells minorities to pass October 6 test to stay with government today.</p></div>
+    </div>
+    """
+    paras = article_opening(html, limit=2)
+    assert len(paras) == 1
+    assert paras[0].startswith("On the morning of May 7")
 
 
 def test_published_date_and_window():
