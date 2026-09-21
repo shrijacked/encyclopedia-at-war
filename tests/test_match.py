@@ -1,4 +1,4 @@
-from src.match import first_hit, last_presence_then_gone
+from src.match import first_hit, last_presence_then_gone, mention_frame
 from src.survival import event_row, within_first_24h
 
 
@@ -23,3 +23,65 @@ def test_removal_timestamp_is_first_absent_revision():
     row = event_row("x", "en", last["timestamp"], None, gone["timestamp"], "2026-09-01")
     assert row["still_alive"] is False
     assert within_first_24h(last["timestamp"], gone["timestamp"]) is True
+
+
+def test_coup_does_not_match_inside_couple():
+    revs = [
+        {
+            "revid": 1,
+            "timestamp": "2025-05-01T21:48:24Z",
+            "content": "Asim Munir spoke. The couple was having snacks.",
+        }
+    ]
+    assert first_hit(revs, ["coup"]) is None
+    assert first_hit(revs, ["asim munir", "coup"]) is None
+
+
+def test_alternate_phrases_match_if_any_group_hits():
+    revs = [
+        {
+            "revid": 1,
+            "timestamp": "2025-05-26T13:25:51Z",
+            "content": "False reports of Pakistan capturing Indian pilot Shivangi Singh were circulated.",
+        }
+    ]
+    hit = first_hit(revs, [["shivangi"], ["female pilot"]])
+    assert hit["revid"] == 1
+
+
+def test_removal_ignores_a_gap_if_the_phrase_returns():
+    revs = [
+        {"revid": 1, "timestamp": "2025-05-08T19:12:44Z", "content": "Karachi port on alert"},
+        {"revid": 2, "timestamp": "2025-05-08T19:14:16Z", "content": "sentence removed"},
+        {"revid": 3, "timestamp": "2025-05-08T19:30:58Z", "content": "Karachi port discredited"},
+        {"revid": 4, "timestamp": "2026-08-31T20:51:48Z", "content": "Karachi port still here"},
+    ]
+    last, gone = last_presence_then_gone(revs, ["karachi port"])
+    assert last["revid"] == 4
+    assert gone is None
+
+
+def test_and_terms_must_sit_near_each_other():
+    far = "Asim Munir spoke. " + ("word " * 150) + "a coup was reported elsewhere."
+    near = "Pakistan army chief Asim Munir was deposed in a coup, which have since been discredited."
+    revs_far = [{"revid": 1, "timestamp": "2025-05-21T08:00:53Z", "content": far}]
+    revs_near = [{"revid": 2, "timestamp": "2025-05-21T08:00:53Z", "content": near}]
+    assert first_hit(revs_far, ["asim munir", "coup"]) is None
+    assert first_hit(revs_near, ["asim munir", "coup"])["revid"] == 2
+    assert mention_frame(near, "coup") == "mentioned_as_false"
+    denied = "Pakistan army chief Asim Munir was deposed in a coup, which have since been discredited."
+    stated = "Karachi (Port areas) – Naval assets placed on alert, unconfirmed reports of drone threats."
+    assert mention_frame(denied, "coup") == "mentioned_as_false"
+    assert mention_frame(stated, "Karachi") == "stated_as_fact"
+
+
+def test_frame_uses_the_nearby_denial_not_an_earlier_name():
+    from src.match import frame_and_snippet
+
+    text = (
+        "Asim Munir gave a speech about the army. "
+        + ("pad " * 80)
+        + "Pakistan army chief Asim Munir was deposed in a coup, which have since been discredited."
+    )
+    frame, _snippet = frame_and_snippet(text, ["asim munir", "coup"])
+    assert frame == "mentioned_as_false"

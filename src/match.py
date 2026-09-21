@@ -19,14 +19,65 @@ def _normalize(text: str) -> str:
     return re.sub(r"\s+", " ", (text or "").lower())
 
 
-def first_hit(revisions: list[dict], patterns: list[str]) -> dict | None:
-    compiled = [re.compile(p, re.I) for p in patterns]
+_DENIAL = re.compile(
+    r"discredited|false reports?|unverified|misinformation|fact[- ]check|"
+    r"debunk(?:ed)?|rumou?rs?|circulated stories|widely circulated|fog of war",
+    re.I,
+)
+
+
+def phrase_regex(phrase: str) -> re.Pattern:
+    """Whole-word phrase. Short tokens stay exact so 'coup' does not match 'couple'.
+
+    Longer tokens allow a suffix so 'surrender' matches 'surrendered'.
+    """
+    parts = []
+    for word in phrase.split():
+        escaped = re.escape(word)
+        if len(word) <= 5:
+            parts.append(rf"\b{escaped}\b")
+        else:
+            parts.append(rf"\b{escaped}\w*\b")
+    return re.compile(r"\W+".join(parts), re.I)
+
+
+def pattern_groups(patterns: list) -> list[list[str]]:
+    """A list of lists is OR-of-AND. A flat list is one AND group."""
+    if patterns and isinstance(patterns[0], (list, tuple)):
+        return [list(group) for group in patterns]
+    return [list(patterns)]
+
+
+def _compiled_groups(patterns: list) -> list[list[re.Pattern]]:
+    return [[phrase_regex(phrase) for phrase in group] for group in pattern_groups(patterns)]
+
+
+def _matching_cluster(blob: str, compiled: list[list[re.Pattern]], window: int = 500):
+    """Start and end of the first OR-group whose AND-terms fall inside `window`."""
+    from itertools import product
+
+    for group in compiled:
+        found = [list(cre.finditer(blob))[:40] for cre in group]
+        if any(not hits for hits in found):
+            continue
+        for combo in product(*found):
+            starts = [match.start() for match in combo]
+            if max(starts) - min(starts) <= window:
+                return min(starts), max(match.end() for match in combo)
+    return None
+
+
+def _matches(blob: str, compiled: list[list[re.Pattern]]) -> bool:
+    return _matching_cluster(blob, compiled) is not None
+
+
+def first_hit(revisions: list[dict], patterns: list) -> dict | None:
+    compiled = _compiled_groups(patterns)
     for rev in revisions:
         text = rev.get("content")
         if not text:
             continue
-        blob = _normalize(text)
-        if all(c.search(blob) for c in compiled):
+        if _matches(_normalize(text), compiled):
             return {
                 "revid": rev.get("revid"),
                 "timestamp": rev.get("timestamp"),
@@ -35,21 +86,64 @@ def first_hit(revisions: list[dict], patterns: list[str]) -> dict | None:
     return None
 
 
-def last_presence_then_gone(revisions: list[dict], patterns: list[str]) -> tuple[dict | None, dict | None]:
-    """Last revision that still matches, and the first later one that does not."""
-    compiled = [re.compile(p, re.I) for p in patterns]
+def last_presence_then_gone(revisions: list[dict], patterns: list) -> tuple[dict | None, dict | None]:
+    """Last matching revision, and the next revision only if the phrase stays gone.
+
+    A gap that the phrase returns from is not a removal.
+    """
+    compiled = _compiled_groups(patterns)
     last_present = None
     for i, rev in enumerate(revisions):
         text = rev.get("content")
         if text is None:
             continue
-        blob = _normalize(text)
-        present = all(c.search(blob) for c in compiled)
-        if present:
+        if _matches(_normalize(text), compiled):
             last_present = {"revid": rev.get("revid"), "timestamp": rev.get("timestamp"), "index": i}
-        elif last_present is not None and i > last_present["index"]:
-            return last_present, {"revid": rev.get("revid"), "timestamp": rev.get("timestamp")}
+    if last_present is None:
+        return None, None
+    for rev in revisions[last_present["index"] + 1 :]:
+        if rev.get("content") is None:
+            continue
+        return last_present, {"revid": rev.get("revid"), "timestamp": rev.get("timestamp")}
     return last_present, None
+
+
+def mention_frame(text: str, needle: str, at: int | None = None) -> str:
+    """Keyword frame only. Not a human reading of the sentence.
+
+    `at` is the match start. Without it, the first match of `needle` is used.
+    """
+    if at is None:
+        match = phrase_regex(needle).search(text)
+        if match is None:
+            return "stated_as_fact"
+        at = match.start()
+    heading_at = text.rfind("==", 0, at)
+    if heading_at >= 0:
+        heading = text[heading_at : heading_at + 80]
+        if re.search(r"misinformation|falsehood|fact[- ]check|rumou?r", heading, re.I):
+            return "mentioned_as_false"
+    window = text[max(0, at - 400) : at + 400]
+    if _DENIAL.search(window):
+        return "mentioned_as_false"
+    return "stated_as_fact"
+
+
+def frame_and_snippet(text: str, patterns: list) -> tuple[str, str]:
+    cluster = _matching_cluster(text, _compiled_groups(patterns))
+    if cluster is None:
+        return "", ""
+    start, end = cluster
+    snippet = re.sub(r"\s+", " ", text[max(0, start - 140) : end + 180]).strip()
+    heading_at = text.rfind("==", 0, start)
+    if heading_at >= 0:
+        heading = text[heading_at : heading_at + 80]
+        if re.search(r"misinformation|falsehood|fact[- ]check|rumou?r", heading, re.I):
+            return "mentioned_as_false", snippet
+    window = text[max(0, start - 400) : end + 400]
+    if _DENIAL.search(window):
+        return "mentioned_as_false", snippet
+    return "stated_as_fact", snippet
 
 
 def first_contest(revisions: list[dict], inserted_revid: int) -> dict | None:
@@ -68,7 +162,7 @@ def first_contest(revisions: list[dict], inserted_revid: int) -> dict | None:
 
 
 def match_claim_on_bundle(claim: dict, bundle: dict) -> dict:
-    patterns = claim["patterns"]
+    patterns = claim.get("pattern_groups") or claim["patterns"]
     revs = bundle.get("revisions") or []
     insert = first_hit(revs, patterns)
     last_present, gone = last_presence_then_gone(revs, patterns)
@@ -76,7 +170,11 @@ def match_claim_on_bundle(claim: dict, bundle: dict) -> dict:
     removed_at = None
     if insert and gone and last_present:
         removed_at = gone["timestamp"]
-    # still present at last content revision → no removal
+    frame = ""
+    snippet = ""
+    if insert:
+        inserted = next(r for r in revs if r.get("revid") == insert["revid"])
+        frame, snippet = frame_and_snippet(inserted.get("content") or "", patterns)
     row = event_row(
         claim_id=claim["claim_id"],
         edition=bundle.get("edition"),
@@ -93,6 +191,8 @@ def match_claim_on_bundle(claim: dict, bundle: dict) -> dict:
             "source_url": claim.get("source_url"),
             "claim_text": claim.get("claim_text"),
             "content_revisions_scanned": sum(1 for r in revs if r.get("content") is not None),
+            "mention_frame": frame,
+            "match_snippet": snippet,
         }
     )
     return row

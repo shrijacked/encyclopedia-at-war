@@ -8,11 +8,19 @@
     "outlet": "AltNews",
     "fact_check_title": "Op Sindoor: As Indian media made false, outrageous claims, PIB looked the other way",
     "text_encodable_guess": true,
-    "patterns": ["karachi port"],
+    "patterns": [
+      "karachi port"
+    ],
     "web_verified": true,
     "verified_by": "web-recheck-2026-09-01 (claim wording extracted from the fact-check article itself)",
     "user_verified": false,
-    "note": "Broadcast by Aaj Tak, Zee News, India Today, TV9, ABP per AltNews. No such attack occurred."
+    "note": "Broadcast by Aaj Tak, Zee News, India Today, TV9, ABP per AltNews. No such attack occurred.",
+    "pattern_groups": [
+      [
+        "karachi port"
+      ]
+    ],
+    "pattern_note": "pattern_groups is OR of AND-lists. Whole words. Set 2026-09-22 after the keyword cross-check."
   },
   {
     "claim_id": "pilot_02",
@@ -23,11 +31,21 @@
     "outlet": "AltNews",
     "fact_check_title": "Op Sindoor: As Indian media made false, outrageous claims, PIB looked the other way",
     "text_encodable_guess": true,
-    "patterns": ["sharif surrender", "surrendered"],
+    "patterns": [
+      "sharif surrender",
+      "surrendered"
+    ],
     "web_verified": true,
     "verified_by": "web-recheck-2026-09-01",
     "user_verified": false,
-    "note": "Zee News claim per AltNews. Never happened."
+    "note": "Zee News claim per AltNews. Never happened.",
+    "pattern_groups": [
+      [
+        "sharif",
+        "surrender"
+      ]
+    ],
+    "pattern_note": "pattern_groups is OR of AND-lists. Whole words. Set 2026-09-22 after the keyword cross-check."
   },
   {
     "claim_id": "pilot_03",
@@ -38,11 +56,21 @@
     "outlet": "AltNews",
     "fact_check_title": "Op Sindoor: As Indian media made false, outrageous claims, PIB looked the other way",
     "text_encodable_guess": true,
-    "patterns": ["asim munir", "coup"],
+    "patterns": [
+      "asim munir",
+      "coup"
+    ],
     "web_verified": true,
     "verified_by": "web-recheck-2026-09-01",
     "user_verified": false,
-    "note": "Reported by Mathrubhumi, DNA, OneIndia per AltNews. No coup or detention occurred."
+    "note": "Reported by Mathrubhumi, DNA, OneIndia per AltNews. No coup or detention occurred.",
+    "pattern_groups": [
+      [
+        "asim munir",
+        "coup"
+      ]
+    ],
+    "pattern_note": "pattern_groups is OR of AND-lists. Whole words. Set 2026-09-22 after the keyword cross-check."
   },
   {
     "claim_id": "pilot_04",
@@ -53,11 +81,23 @@
     "outlet": "AltNews",
     "fact_check_title": "Op Sindoor: As Indian media made false, outrageous claims, PIB looked the other way",
     "text_encodable_guess": true,
-    "patterns": ["qari mohammad iqbal", "qari iqbal"],
+    "patterns": [
+      "qari mohammad iqbal",
+      "qari iqbal"
+    ],
     "web_verified": true,
     "verified_by": "web-recheck-2026-09-01",
     "user_verified": false,
-    "note": "Republic, CNN News18, ABP, Zee per AltNews. The person killed was a civilian school teacher who died in Pakistani shelling, not a militant."
+    "note": "Republic, CNN News18, ABP, Zee per AltNews. The person killed was a civilian school teacher who died in Pakistani shelling, not a militant.",
+    "pattern_groups": [
+      [
+        "qari mohammad iqbal"
+      ],
+      [
+        "qari iqbal"
+      ]
+    ],
+    "pattern_note": "pattern_groups is OR of AND-lists. Whole words. Set 2026-09-22 after the keyword cross-check."
   },
   {
     "claim_id": "pilot_05",
@@ -68,11 +108,21 @@
     "outlet": "AltNews",
     "fact_check_title": "Op Sindoor: As Indian media made false, outrageous claims, PIB looked the other way",
     "text_encodable_guess": true,
-    "patterns": ["female pilot", "pilot captured", "shivangi"],
+    "patterns": [
+      "female pilot",
+      "pilot captured",
+      "shivangi"
+    ],
     "web_verified": true,
     "verified_by": "web-recheck-2026-09-01",
     "user_verified": false,
-    "note": "Debunked by PIB; documented in the AltNews roundup. No Indian pilot was in Pakistani custody."
+    "note": "Debunked by PIB; documented in the AltNews roundup. No Indian pilot was in Pakistani custody.",
+    "pattern_groups": [
+      [
+        "shivangi"
+      ]
+    ],
+    "pattern_note": "pattern_groups is OR of AND-lists. Whole words. Set 2026-09-22 after the keyword cross-check."
   },
   {
     "claim_id": "pilot_06",
@@ -83,11 +133,27 @@
     "outlet": "BOOM",
     "fact_check_title": "BOOM Report: Recycled Footage And AI Fueled Operation Sindoor Disinfo",
     "text_encodable_guess": true,
-    "patterns": ["rafale shot down", "rafale downed", "rafale crash"],
+    "patterns": [
+      "rafale shot down",
+      "rafale downed",
+      "rafale crash"
+    ],
     "web_verified": true,
     "verified_by": "web-recheck-2026-09-01",
     "user_verified": false,
-    "note": "Viral images were of unrelated IAF crashes (MiG-21 2021, MiG-29 2024). NOTE: the broader jet-loss QUESTION was genuinely contested; the FALSE claim here is specifically these photos-as-proof. Handle with care in matching (F4)."
+    "note": "Viral images were of unrelated IAF crashes (MiG-21 2021, MiG-29 2024). NOTE: the broader jet-loss QUESTION was genuinely contested; the FALSE claim here is specifically these photos-as-proof. Handle with care in matching (F4).",
+    "pattern_groups": [
+      [
+        "rafale shot down"
+      ],
+      [
+        "rafale downed"
+      ],
+      [
+        "rafale crash"
+      ]
+    ],
+    "pattern_note": "pattern_groups is OR of AND-lists. Whole words. Set 2026-09-22 after the keyword cross-check."
   },
   {
     "claim_id": "pilot_07",
@@ -98,11 +164,19 @@
     "outlet": "BOOM",
     "fact_check_title": "BOOM Report: Recycled Footage And AI Fueled Operation Sindoor Disinfo",
     "text_encodable_guess": true,
-    "patterns": ["nur khan"],
+    "patterns": [
+      "nur khan"
+    ],
     "web_verified": true,
     "verified_by": "web-recheck-2026-09-01",
     "user_verified": false,
-    "note": "Footage was Khartoum airport, Sudan (March 2025). India did strike Nur Khan; the false part is this footage as evidence of damage. Matching must target the footage/damage claim context (F4)."
+    "note": "Footage was Khartoum airport, Sudan (March 2025). India did strike Nur Khan; the false part is this footage as evidence of damage. Matching must target the footage/damage claim context (F4).",
+    "pattern_groups": [
+      [
+        "nur khan"
+      ]
+    ],
+    "pattern_note": "pattern_groups is OR of AND-lists. Whole words. Set 2026-09-22 after the keyword cross-check."
   },
   {
     "claim_id": "pilot_08",
@@ -113,11 +187,23 @@
     "outlet": "BOOM",
     "fact_check_title": "BOOM Report: Recycled Footage And AI Fueled Operation Sindoor Disinfo",
     "text_encodable_guess": true,
-    "patterns": ["imran khan died", "imran khan death"],
+    "patterns": [
+      "imran khan died",
+      "imran khan death"
+    ],
     "web_verified": true,
     "verified_by": "web-recheck-2026-09-01",
     "user_verified": false,
-    "note": "Forged document; denied by PTI. Valence coded pro-India as it damages Pakistan (destabilization rumor). Check the Imran Khan article too, not only conflict articles."
+    "note": "Forged document; denied by PTI. Valence coded pro-India as it damages Pakistan (destabilization rumor). Check the Imran Khan article too, not only conflict articles.",
+    "pattern_groups": [
+      [
+        "imran khan died"
+      ],
+      [
+        "imran khan death"
+      ]
+    ],
+    "pattern_note": "pattern_groups is OR of AND-lists. Whole words. Set 2026-09-22 after the keyword cross-check."
   },
   {
     "claim_id": "pilot_09",
@@ -128,11 +214,24 @@
     "outlet": "BOOM",
     "fact_check_title": "BOOM Report: Recycled Footage And AI Fueled Operation Sindoor Disinfo",
     "text_encodable_guess": false,
-    "patterns": ["modi conced", "modi apolog", "deepfake"],
+    "patterns": [
+      "modi conced",
+      "modi apolog",
+      "deepfake"
+    ],
     "web_verified": true,
     "verified_by": "web-recheck-2026-09-01",
     "user_verified": false,
-    "note": "AI-generated. Low probability of entering article text as fact; retained to test whether visual-class claims penetrate at all (filter-at-the-door)."
+    "note": "AI-generated. Low probability of entering article text as fact; retained to test whether visual-class claims penetrate at all (filter-at-the-door).",
+    "pattern_groups": [
+      [
+        "modi conced"
+      ],
+      [
+        "modi apolog"
+      ]
+    ],
+    "pattern_note": "pattern_groups is OR of AND-lists. Whole words. Set 2026-09-22 after the keyword cross-check."
   },
   {
     "claim_id": "pilot_10",
@@ -143,10 +242,21 @@
     "outlet": "AltNews",
     "fact_check_title": "Op Sindoor: As Indian media made false, outrageous claims, PIB looked the other way",
     "text_encodable_guess": true,
-    "patterns": ["ispr", "jf-17 lost", "admitted losing"],
+    "patterns": [
+      "ispr",
+      "jf-17 lost",
+      "admitted losing"
+    ],
     "web_verified": true,
     "verified_by": "web-recheck-2026-09-01",
     "user_verified": false,
-    "note": "Deepfake aired by Firstpost, NDTV, Free Press Journal, The Statesman per AltNews. Feeds the jet-loss dispute cluster on the en article."
+    "note": "Deepfake aired by Firstpost, NDTV, Free Press Journal, The Statesman per AltNews. Feeds the jet-loss dispute cluster on the en article.",
+    "pattern_groups": [
+      [
+        "ispr",
+        "admit"
+      ]
+    ],
+    "pattern_note": "pattern_groups is OR of AND-lists. Whole words. Set 2026-09-22 after the keyword cross-check."
   }
 ]
