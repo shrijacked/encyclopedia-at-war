@@ -42,7 +42,7 @@ Each feedback point from the meeting notes, how it was interpreted, what changed
 
 ## Student lock (2026-09-22)
 
-Shrijak approved these readings. The professor has not countersigned. Code uses them from this date.
+Shrijak approved these readings on 2026-09-22. He reported the same day that the professor agreed to them in conversation. The repo has no written countersignature. Code uses these readings from this date.
 
 | Item | Locked reading |
 |---|---|
