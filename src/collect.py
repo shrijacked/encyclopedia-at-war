@@ -90,8 +90,16 @@ def _revision_from_api(rev: dict, include_content: bool) -> dict:
     }
 
 
-def fetch_revisions(edition: str, title: str, with_content: bool = False) -> list[dict]:
-    """Page through all revisions. Content is expensive; caller decides."""
+def fetch_revisions(
+    edition: str,
+    title: str,
+    with_content: bool = False,
+    rvstart: str | None = None,
+) -> list[dict]:
+    """Page through revisions. Content is expensive; caller decides.
+
+    rvstart limits the walk to revisions at or after that UTC timestamp.
+    """
     params = {
         "action": "query",
         "titles": title,
@@ -101,6 +109,8 @@ def fetch_revisions(edition: str, title: str, with_content: bool = False) -> lis
         "rvprop": "ids|timestamp|user|comment|sha1|size" + ("|content" if with_content else ""),
         "rvslots": "main",
     }
+    if rvstart:
+        params["rvstart"] = rvstart
     out: list[dict] = []
     while True:
         data = api_query(edition, params)
@@ -138,6 +148,17 @@ def fetch_content_for_revids(edition: str, revids: list[int]) -> dict[int, str]:
                 if "content" in slot:
                     content[rev["revid"]] = slot["content"]
     return content
+
+
+# Pages at or under this size get every revision. Larger pages get text from CONTENT_FROM.
+FULL_HISTORY_MAX = 2500
+
+
+def collect_mode(revision_count: int) -> str:
+    """full_history, or from_content_cutoff when paging the whole page would not fit."""
+    if revision_count <= FULL_HISTORY_MAX:
+        return "full_history"
+    return "from_content_cutoff"
 
 
 def select_content_revids(revisions: list[dict]) -> list[int]:
@@ -232,6 +253,56 @@ def collect_one(edition: str, title: str) -> dict:
     }
     out = RAW / f"{edition}__{resolved.replace('/', '_')}.json"
     # Do not write raw usernames into a committed file; raw/ is gitignored.
+    out.write_text(json.dumps(bundle, ensure_ascii=False))
+    bundle["_path"] = str(out)
+    return bundle
+
+
+def collect_core_english(title: str) -> dict:
+    """One frozen-core page. Large pages keep full-history count, text from CONTENT_FROM."""
+    info = resolve_page("en", title)
+    if info.get("missing"):
+        return info
+    resolved = info["title"]
+    out = RAW / f"en__{resolved.replace('/', '_')}.json"
+    if out.exists():
+        bundle = json.loads(out.read_text())
+        if bundle.get("content_revision_count"):
+            bundle["_path"] = str(out)
+            bundle["_resumed"] = True
+            return bundle
+    total = _revision_count("en", resolved)
+    mode = collect_mode(total)
+    moves = fetch_move_logs("en", resolved)
+    talk_info = resolve_page("en", "Talk:" + resolved)
+    talk_count = 0
+    if not talk_info.get("missing"):
+        talk_count = _revision_count("en", talk_info["title"])
+    rvstart = None if mode == "full_history" else f"{CONTENT_FROM}T00:00:00Z"
+    revisions = fetch_revisions("en", resolved, with_content=False, rvstart=rvstart)
+    need = [r["revid"] for r in revisions if r.get("revid")] if mode == "from_content_cutoff" else select_content_revids(revisions)
+    print(f"    en {resolved}: {mode}, history={total}, fetching {len(need)} texts", flush=True)
+    contents = fetch_content_for_revids("en", need)
+    for rev in revisions:
+        rev["content"] = contents.get(rev["revid"])
+    bundle = {
+        "edition": "en",
+        "requested": title,
+        "title": resolved,
+        "pageid": info.get("pageid"),
+        "langlink_count": info.get("langlink_count"),
+        "langlinks": info.get("langlinks"),
+        "redirects": info.get("redirects"),
+        "moves": moves,
+        "revision_count": total,
+        "revisions_stored": len(revisions),
+        "collect_mode": mode,
+        "content_revision_count": sum(1 for rev in revisions if rev.get("content") is not None),
+        "talk_title": talk_info.get("title"),
+        "talk_revision_count": talk_count,
+        "revisions": revisions,
+        "talk_revisions": [],
+    }
     out.write_text(json.dumps(bundle, ensure_ascii=False))
     bundle["_path"] = str(out)
     return bundle
