@@ -1,0 +1,1011 @@
+{
+  "what_this_is": "Week-4 check of 100 identity reverts. For each edit, the stored wikitext was compared with the earlier revision that has the same hash. Usernames and IP addresses are removed. Not a network finding. user_verified stays false.",
+  "sample_size": 100,
+  "content_matches_earlier": 100,
+  "missing_content": 0,
+  "read_as_content_revert": 72,
+  "hash_restore_without_revert_summary": 38,
+  "rows": [
+    {
+      "rev_id": 1286882707,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T15:57:28Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286882360,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "[[Help:Reverting|Reverting]] unexplained content removal [[Help:Reverting|Reverting]] [[Wikipedia:Vandalism|vandalism]] or test edit"
+    },
+    {
+      "rev_id": 1286883436,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T16:01:59Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286883187,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Reverting edit(s) by Editor (Editor) to rev. 1286883187 by Editor: per [[WP:NPOV]] [[w:en:WP:RW|(RW 16.1)]]"
+    },
+    {
+      "rev_id": 1286885170,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T16:14:40Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286883922,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Reverting disruptive edits."
+    },
+    {
+      "rev_id": 1286885886,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T16:19:59Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286883922,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Reverted edit by Editor (Editor) to last version by Editor"
+    },
+    {
+      "rev_id": 1286889545,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T16:48:27Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286887804,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Reverted 1 edit by Editor (Editor) to last revision by Editor"
+    },
+    {
+      "rev_id": 1286890837,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T16:58:20Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286890505,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Reverted 1 edit by Editor (Editor): Unsourced"
+    },
+    {
+      "rev_id": 1286897906,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T17:49:42Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286897816,
+      "parent_text_differs": false,
+      "read_as_content_revert": false,
+      "summary": "Protected \"[[2025 Pahalgam attack]]\": Arbitration enforcement ([[WP:ARBIPA]]); unsourced edits, POV, vandalism; requested at [[WP:RfPP]] ([Edit=Require autoconfirmed or confirmed access] (expires 17:4"
+    },
+    {
+      "rev_id": 1286898919,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T17:57:10Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286898691,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1286898757|1286898757]] by Editor (Editor) See source"
+    },
+    {
+      "rev_id": 1286901128,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T18:13:23Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286900356,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1286900902|1286900902]] by Editor (Editor) it is SOURCED. Kindly counter-source to disprove it"
+    },
+    {
+      "rev_id": 1286910067,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T19:25:24Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286909997,
+      "parent_text_differs": false,
+      "read_as_content_revert": false,
+      "summary": "Editor moved page [[2025 Pahalgam attack]] to [[2025 Pahalgam massacre]]: per notability--the mass killings of civilians are what make the incident notable and this is already how many [[WP:RS]] are d"
+    },
+    {
+      "rev_id": 1286913248,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T19:49:36Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286913215,
+      "parent_text_differs": false,
+      "read_as_content_revert": true,
+      "summary": "Editor moved page [[2025 Pahalgam massacre]] to [[2025 Pahalgam attack]] over redirect: Revert undiscussed move ([[WP:RMUM]])"
+    },
+    {
+      "rev_id": 1286928857,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T21:53:04Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286926645,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "[[Help:Reverting|Reverting]] unexplained content removal mumbai is not in kashmir valley."
+    },
+    {
+      "rev_id": 1286928965,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T21:54:08Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286926645,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1286928884|1286928884]] by Editor (Editor) [[Help:Reverting|Reverting]] unexplained content removal"
+    },
+    {
+      "rev_id": 1286929220,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T21:56:35Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286926645,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1286929071|1286929071]] by Editor (Editor) goodfaith"
+    },
+    {
+      "rev_id": 1286929885,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T22:02:10Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286929248,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "Revision of an unsourced edit."
+    },
+    {
+      "rev_id": 1286930103,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-22T22:04:10Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286926645,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1286929248|1286929248]] by Editor (Editor) we go as per [[WP:RS]] no source mention\u2019s involvement of foriegn nationals."
+    },
+    {
+      "rev_id": 1286965527,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T03:47:08Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286964116,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1286965392|1286965392]] by Editor (Editor)"
+    },
+    {
+      "rev_id": 1286987096,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T08:00:40Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286986693,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": ""
+    },
+    {
+      "rev_id": 1286988925,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T08:25:26Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286988811,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": ""
+    },
+    {
+      "rev_id": 1286991560,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T08:58:00Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286991305,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1286991392|1286991392]] by Editor (Editor) POV push that was previously reverted"
+    },
+    {
+      "rev_id": 1286997018,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T10:04:36Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1286996847,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1286996930|1286996930]] by Editor (Editor) Rollback unexplained revert of changes"
+    },
+    {
+      "rev_id": 1287005077,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T11:37:19Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287004637,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Restored revision 1287004637 by Editor (Editor): My bad"
+    },
+    {
+      "rev_id": 1287006113,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T11:49:52Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287005696,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Restored revision 1287005696 by Editor (Editor): Self revert."
+    },
+    {
+      "rev_id": 1287006262,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T11:51:41Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287006086,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Restored revision 1287006086 by Editor (Editor)"
+    },
+    {
+      "rev_id": 1287008895,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T12:19:33Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287008304,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Restored revision 1287008304 by Editor (Editor)"
+    },
+    {
+      "rev_id": 1287011888,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T12:48:36Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287011771,
+      "parent_text_differs": false,
+      "read_as_content_revert": false,
+      "summary": "Changed protection settings for \"[[2025 Pahalgam attack]]\": [[WP:30/500|Arbitration enforcement]]; requested at [[WP:RfPP]] ([Edit=Require extended confirmed access] (expires 12:48, 30 April 2025 (UTC"
+    },
+    {
+      "rev_id": 1287017744,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T13:33:57Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287017303,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1287017628|1287017628]] by Editor (Editor) ditto. reverted so go to talk"
+    },
+    {
+      "rev_id": 1287018060,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T13:37:07Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287017303,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1287017902|1287017902]] by Editor (Editor) p"
+    },
+    {
+      "rev_id": 1287018105,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T13:37:30Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287017902,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1287018060|1287018060]] by Editor (Editor)"
+    },
+    {
+      "rev_id": 1287018657,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T13:41:59Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287018265,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "Read [[WP:NOTMEMORIAL]]"
+    },
+    {
+      "rev_id": 1287019953,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T13:51:49Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287018451,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Restored revision 1287018451 by Editor (Editor): Per [[WP:NOTMEMORIAL]] we do not add list of victims."
+    },
+    {
+      "rev_id": 1287020592,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T13:56:41Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287020146,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1287020274|1287020274]] by Editor (Editor) per [[WP:NOTMEMORIAL]]. Sorry brother but the privacy of the victims is important"
+    },
+    {
+      "rev_id": 1287027725,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T14:53:30Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287026386,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Restored revision 1287026386 by Editor (Editor): Self revert."
+    },
+    {
+      "rev_id": 1287027866,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T14:54:28Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287027105,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Restored revision 1287027105 by Editor (Editor): Still source should be added."
+    },
+    {
+      "rev_id": 1287082550,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-23T21:56:51Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287081840,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1287082208|1287082208]] by Editor (Editor), how is this an update ?"
+    },
+    {
+      "rev_id": 1287167908,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-24T13:06:47Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287166616,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1287167712|1287167712]] by Editor (Editor) [[MOS:TERRORIST]]"
+    },
+    {
+      "rev_id": 1287168527,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-24T13:12:37Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287167712,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "I edit Militant to Terrorist attack with official US government embassy source. But someone undo my edit without specifying any valid cause ."
+    },
+    {
+      "rev_id": 1287231197,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-24T21:21:24Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287222079,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "misuse of mos:terrorist. Terrorist attacks described by Editor are described as such (see 9/11, Boston marathon bombing etc)"
+    },
+    {
+      "rev_id": 1287327606,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-25T14:14:54Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287326310,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1287326705|1287326705]] by Editor (Editor); will reinstate in the next edit"
+    },
+    {
+      "rev_id": 1287476083,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-26T14:22:54Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287473243,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Restored revision 1287473243 by Editor (Editor): It's covered and sourced in the Responsibility section."
+    },
+    {
+      "rev_id": 1287512324,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-26T18:55:21Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287511617,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undo per MOS:TERRORIST: \"Value-laden labels \u2013 such as calling an organization a cult, an individual a racist, sexist, terrorist, or freedom fighter, or a sexual practice a perversion \u2013 may express con"
+    },
+    {
+      "rev_id": 1287514869,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-26T19:14:26Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287514446,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1287514760|1287514760]] by Editor (Editor) Actually I see there are multiple diplomatic effects"
+    },
+    {
+      "rev_id": 1287523845,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-26T20:18:15Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287523564,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "Please discuss and respond in talk page before attempting this again."
+    },
+    {
+      "rev_id": 1287523871,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-26T20:18:31Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287522605,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "Please discuss and respond in talk page before attempting this again."
+    },
+    {
+      "rev_id": 1287588654,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-27T06:19:12Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287588432,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "Every sources are RS. don't push POV"
+    },
+    {
+      "rev_id": 1287588921,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-27T06:22:46Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287588521,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1287588654|1287588654]] by Editor (Editor) See your talk page. You refuse to discuss, keep pushing and I will take further action as edit warring and WP:OWNING"
+    },
+    {
+      "rev_id": 1287659585,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-27T17:16:12Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287649832,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1287653563|1287653563]] by Editor (Editor) Per talk page; request contested."
+    },
+    {
+      "rev_id": 1287820641,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-28T17:32:25Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287784824,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Restored revision 1287784824 by Editor (Editor)"
+    },
+    {
+      "rev_id": 1287981468,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-29T17:08:40Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287979265,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1287981394|1287981394]] by Editor (Editor) Saw kautilya3's point"
+    },
+    {
+      "rev_id": 1287997758,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-29T19:13:02Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1287989028,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1287995134|1287995134]] by Editor (Editor) Those changes were not made specifically at that edit. Please discuss in talk page before making this revert"
+    },
+    {
+      "rev_id": 1288113068,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-30T14:43:45Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1288106691,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Reverted edit by Editor (Editor) to last version by Editor"
+    },
+    {
+      "rev_id": 1288118481,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-30T15:27:57Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1288113763,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Reverted edits by Editor (Editor) to last version by Editor"
+    },
+    {
+      "rev_id": 1288119587,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-04-30T15:36:27Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1288118840,
+      "parent_text_differs": false,
+      "read_as_content_revert": false,
+      "summary": "Protected \"[[2025 Pahalgam attack]]\": [[WP:Arbitration Committee/Procedures#Enforcement|Arbitration enforcement]] ([Edit=Require extended confirmed access] (expires 15:36, 30 October 2025 (UTC)) [Move"
+    },
+    {
+      "rev_id": 1288571017,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-05-03T14:41:52Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1288552585,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Reverted source removals and original research statements"
+    },
+    {
+      "rev_id": 1289150278,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-05-06T19:51:38Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289087554,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289141563|1289141563]] by Editor (Editor); unsourced"
+    },
+    {
+      "rev_id": 1289156798,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-06T20:36:35Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289156774,
+      "parent_text_differs": false,
+      "read_as_content_revert": false,
+      "summary": "Editor moved page [[2025 Indian missile strikes]] to [[2025 Indian missile strike on Pakistan]]"
+    },
+    {
+      "rev_id": 1289157948,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-06T20:43:56Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289157750,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Reverted 1 edit by Editor (Editor) to last revision by Editor"
+    },
+    {
+      "rev_id": 1289158947,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-06T20:50:03Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289158675,
+      "parent_text_differs": false,
+      "read_as_content_revert": false,
+      "summary": "Editor moved page [[2025 Indian missile strike on Pakistan]] to [[Operation Sindoor]] over redirect: [[WP:COMMONNAME]]"
+    },
+    {
+      "rev_id": 1289159243,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-06T20:51:58Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289159158,
+      "parent_text_differs": false,
+      "read_as_content_revert": true,
+      "summary": "Editor moved page [[Operation Sindoor]] to [[2025 Indian missile strike on Pakistan]] over redirect: Revert undiscussed move ([[WP:RMUM]])"
+    },
+    {
+      "rev_id": 1289162173,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-06T21:09:25Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289160955,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "restore before ai content"
+    },
+    {
+      "rev_id": 1289162304,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-06T21:10:24Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289162046,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "rv IP"
+    },
+    {
+      "rev_id": 1289162356,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-06T21:10:53Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289162021,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289162046|1289162046]] by Editor (Editor) It literally says per Geo TV"
+    },
+    {
+      "rev_id": 1289162896,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-06T21:14:47Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289162862,
+      "parent_text_differs": false,
+      "read_as_content_revert": false,
+      "summary": "Protected \"[[2025 Indian missile strike on Pakistan]]\": [[WP:CTOP|Contentious topic]] restriction: [[Wikipedia:CT/IPA]] ([Edit=Require extended confirmed access] (expires 21:14, 6 November 2025 (UTC))"
+    },
+    {
+      "rev_id": 1289168301,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-06T22:01:12Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289168264,
+      "parent_text_differs": false,
+      "read_as_content_revert": false,
+      "summary": "Editor moved page [[2025 Indian missile strike on Pakistan]] to [[2025 Indian missile strikes on Pakistan]]: There seems to have been more than one missile strike"
+    },
+    {
+      "rev_id": 1289178285,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-06T23:26:23Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289178231,
+      "parent_text_differs": false,
+      "read_as_content_revert": false,
+      "summary": "Editor moved page [[2025 Indian missile strikes on Pakistan]] to [[2025 Indian strikes on Pakistan]]: Make shorter ([[WP:CONCISE]], [[WP:PRECISE]]): Similar format to Israeli-Iranian strikes on eachot"
+    },
+    {
+      "rev_id": 1289179989,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-06T23:42:42Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289179787,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289179933|1289179933]] by Editor (Editor) keep nationalities of planes"
+    },
+    {
+      "rev_id": 1289192190,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T01:31:21Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289191914,
+      "parent_text_differs": false,
+      "read_as_content_revert": false,
+      "summary": "Editor moved page [[2025 Indian strikes on Pakistan]] to [[2025 India\u2013Pakistan strikes]]: now that I've merged [[2025 Pakistani strikes in Kashmir]], the title needs changing"
+    },
+    {
+      "rev_id": 1289203860,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T03:07:23Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289203792,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "Editor +{{Duplicated citations|reason=Editor detected:<br> * https://www.bloomberg.com/news/live-blog/2025-05-06/india-strikes-pakistan-after-kashmir-attack?srnd=homepage-canada (refs: 2, 25)<br> * ht"
+    },
+    {
+      "rev_id": 1289204445,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T03:13:10Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289204006,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289204202|1289204202]] by Editor (Editor) Undiscussed redirect, please discuss at talk page"
+    },
+    {
+      "rev_id": 1289210989,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T04:33:16Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289210602,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289210611|1289210611]] by Editor (Editor) Reverted disruptive edit"
+    },
+    {
+      "rev_id": 1289218450,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T06:04:40Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289218265,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289218378|1289218378]] by Editor (Editor)"
+    },
+    {
+      "rev_id": 1289218692,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T06:07:06Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289218265,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289218596|1289218596]] by Editor (Editor)"
+    },
+    {
+      "rev_id": 1289230681,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T08:12:15Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289230487,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "Allusion to it's meaning is backgroun"
+    },
+    {
+      "rev_id": 1289237181,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T09:34:12Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289236510,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "What is PIB? Do not add casualties3 to casualties 2.."
+    },
+    {
+      "rev_id": 1289246883,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T11:25:48Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289246698,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289246784|1289246784]] by Editor (Editor) unexplained removal"
+    },
+    {
+      "rev_id": 1289248063,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T11:38:49Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289247474,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Reverted 2 edits by Editor (Editor): Not an improvement"
+    },
+    {
+      "rev_id": 1289265385,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T14:19:31Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289265082,
+      "parent_text_differs": false,
+      "read_as_content_revert": false,
+      "summary": "Editor moved page [[2025 India\u2013Pakistan strikes]] to [[2025 India\u2013Pakistan conflict]]: A more comprehensive title"
+    },
+    {
+      "rev_id": 1289270106,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T14:57:29Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289269994,
+      "parent_text_differs": false,
+      "read_as_content_revert": true,
+      "summary": "Editor moved page [[2025 India\u2013Pakistan conflict]] to [[2025 India\u2013Pakistan strikes]] over redirect: Revert undiscussed move ([[WP:RMUM]])"
+    },
+    {
+      "rev_id": 1289270538,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T15:01:07Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289269994,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "Citation is in the text, they targeted \"terrorist infrastructure\""
+    },
+    {
+      "rev_id": 1289275897,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T15:44:33Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289275872,
+      "parent_text_differs": false,
+      "read_as_content_revert": false,
+      "summary": "Changed protection settings for \"[[2025 India\u2013Pakistan strikes]]\": Increase move-protection to admin-only; too many good-faith but undiscussed moves; develop consensus before further page moves ([Edit"
+    },
+    {
+      "rev_id": 1289277500,
+      "article": "2025 Pahalgam attack",
+      "timestamp": "2025-05-07T15:57:02Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289263087,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Reverted 2 edits by Editor (Editor): Was there a source that said \"Fifteen days later\" or is it [[WP:OR]]?"
+    },
+    {
+      "rev_id": 1289280882,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T16:24:54Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289280768,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289280783|1289280783]] by Editor (Editor)not a minor edit"
+    },
+    {
+      "rev_id": 1289293957,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T18:11:33Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289292569,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "Two sources are in the article body"
+    },
+    {
+      "rev_id": 1289334179,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-07T23:35:32Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289333445,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289333572|1289333572]] by Editor (Editor) CNN reported that a French security official confirmed the loss of a Rafale jet, thjs has already been discussed in the talk pa"
+    },
+    {
+      "rev_id": 1289383311,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T07:31:04Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289381875,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289382854|1289382854]] by Editor (Editor) - This is a massive addition with [[WP:DUE]] concerns, please discuss in talk page"
+    },
+    {
+      "rev_id": 1289403688,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T11:43:58Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289403454,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Restored revision 1289403454 by Editor (Editor): Edit conflict"
+    },
+    {
+      "rev_id": 1289408979,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T12:36:33Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289408752,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289408859|1289408859]] by Editor (Editor)that made is less clear."
+    },
+    {
+      "rev_id": 1289411242,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T12:58:20Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289404812,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Restored revision 1289404812 by Editor (Editor): Restoring last good. please dont remove cited material. Aso no need for separate INDIAN attacks and PAKISTANI attacks. do simple chronological writing"
+    },
+    {
+      "rev_id": 1289411716,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T13:02:26Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289404812,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289411520|1289411520]] by Editor (Editor)becasue your grammer is attriucous,"
+    },
+    {
+      "rev_id": 1289413135,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T13:16:14Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289413039,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289413055|1289413055]] by Editor (Editor)"
+    },
+    {
+      "rev_id": 1289419098,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T14:10:54Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289418835,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "should be there as it is the base of claim"
+    },
+    {
+      "rev_id": 1289427914,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T15:24:53Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289427274,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289427674|1289427674]] by Editor (Editor) What does adding a citation needed tag have to do with infobox purpose?"
+    },
+    {
+      "rev_id": 1289429928,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T15:41:52Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289429739,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Reverted 1 edit by Editor (Editor)"
+    },
+    {
+      "rev_id": 1289434300,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T16:15:31Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289434243,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289434254|1289434254]] by Editor (Editor)"
+    },
+    {
+      "rev_id": 1289435029,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T16:21:32Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289434872,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289434885|1289434885]] by Editor (Editor)"
+    },
+    {
+      "rev_id": 1289436694,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T16:36:06Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289436529,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289436599|1289436599]] by Editor (Editor)"
+    },
+    {
+      "rev_id": 1289438376,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T16:50:47Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289438267,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289438293|1289438293]] by Editor (Editor)"
+    },
+    {
+      "rev_id": 1289438850,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T16:54:36Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289438642,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Undid revision [[Special:Diff/1289438753|1289438753]] by Editor (Editor) See talk page"
+    },
+    {
+      "rev_id": 1289444746,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T17:42:22Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289443579,
+      "parent_text_differs": true,
+      "read_as_content_revert": false,
+      "summary": "WP:RS"
+    },
+    {
+      "rev_id": 1289449140,
+      "article": "2025 India\u2013Pakistan conflict",
+      "timestamp": "2025-05-08T18:15:18Z",
+      "content_matches_earlier": true,
+      "earlier_revid": 1289446766,
+      "parent_text_differs": true,
+      "read_as_content_revert": true,
+      "summary": "Restored revision 1289446766 by Editor (Editor): But the statement being made was an assessment, not a factual statement, which is what we're referring to here."
+    }
+  ],
+  "sha1_without_revert_summary": 28
+}

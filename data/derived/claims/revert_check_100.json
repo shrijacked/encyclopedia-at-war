@@ -1,0 +1,733 @@
+{
+  "what_this_is": "Detector check of the 100 earliest SHA1 identity reverts on the English arena, 22 Apr\u201330 Jun 2025. sha1_confirmed means that revision's hash already appeared earlier in the same article. This is not a student hand-label and not an RQ1 finding.",
+  "window": "2025-04-22..2025-06-30",
+  "sample_size": 100,
+  "sha1_confirmed": 100,
+  "sample_also_summary": 58,
+  "per_article": [
+    {
+      "sample_size": 157,
+      "sha1_confirmed": 157,
+      "sample_also_summary": 95,
+      "identity_reverts_in_list": 157,
+      "summary_flags_in_list": 190,
+      "summary_flags_that_are_identity": 95,
+      "note": "Machine check that each sampled identity revert restores an earlier sha1. Not a student hand-label. Edit summaries are not copied, so usernames in comments are not written out.",
+      "article": "2025 India\u2013Pakistan conflict",
+      "revisions_in_window": 3340
+    },
+    {
+      "sample_size": 58,
+      "sha1_confirmed": 58,
+      "sample_also_summary": 35,
+      "identity_reverts_in_list": 58,
+      "summary_flags_in_list": 77,
+      "summary_flags_that_are_identity": 35,
+      "note": "Machine check that each sampled identity revert restores an earlier sha1. Not a student hand-label. Edit summaries are not copied, so usernames in comments are not written out.",
+      "article": "2025 Pahalgam attack",
+      "revisions_in_window": 1831
+    }
+  ],
+  "rows": [
+    {
+      "rev_id": 1286882707,
+      "timestamp": "2025-04-22T15:57:28Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286883436,
+      "timestamp": "2025-04-22T16:01:59Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286885170,
+      "timestamp": "2025-04-22T16:14:40Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286885886,
+      "timestamp": "2025-04-22T16:19:59Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286889545,
+      "timestamp": "2025-04-22T16:48:27Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286890837,
+      "timestamp": "2025-04-22T16:58:20Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286897906,
+      "timestamp": "2025-04-22T17:49:42Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286898919,
+      "timestamp": "2025-04-22T17:57:10Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286901128,
+      "timestamp": "2025-04-22T18:13:23Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286910067,
+      "timestamp": "2025-04-22T19:25:24Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286913248,
+      "timestamp": "2025-04-22T19:49:36Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286928857,
+      "timestamp": "2025-04-22T21:53:04Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286928965,
+      "timestamp": "2025-04-22T21:54:08Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286929220,
+      "timestamp": "2025-04-22T21:56:35Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286929885,
+      "timestamp": "2025-04-22T22:02:10Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286930103,
+      "timestamp": "2025-04-22T22:04:10Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286965527,
+      "timestamp": "2025-04-23T03:47:08Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286987096,
+      "timestamp": "2025-04-23T08:00:40Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286988925,
+      "timestamp": "2025-04-23T08:25:26Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286991560,
+      "timestamp": "2025-04-23T08:58:00Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1286997018,
+      "timestamp": "2025-04-23T10:04:36Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287005077,
+      "timestamp": "2025-04-23T11:37:19Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287006113,
+      "timestamp": "2025-04-23T11:49:52Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287006262,
+      "timestamp": "2025-04-23T11:51:41Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287008895,
+      "timestamp": "2025-04-23T12:19:33Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287011888,
+      "timestamp": "2025-04-23T12:48:36Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287017744,
+      "timestamp": "2025-04-23T13:33:57Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287018060,
+      "timestamp": "2025-04-23T13:37:07Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287018105,
+      "timestamp": "2025-04-23T13:37:30Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287018657,
+      "timestamp": "2025-04-23T13:41:59Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287019953,
+      "timestamp": "2025-04-23T13:51:49Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287020592,
+      "timestamp": "2025-04-23T13:56:41Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287027725,
+      "timestamp": "2025-04-23T14:53:30Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287027866,
+      "timestamp": "2025-04-23T14:54:28Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287082550,
+      "timestamp": "2025-04-23T21:56:51Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287167908,
+      "timestamp": "2025-04-24T13:06:47Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287168527,
+      "timestamp": "2025-04-24T13:12:37Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287231197,
+      "timestamp": "2025-04-24T21:21:24Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287327606,
+      "timestamp": "2025-04-25T14:14:54Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287476083,
+      "timestamp": "2025-04-26T14:22:54Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287512324,
+      "timestamp": "2025-04-26T18:55:21Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287514869,
+      "timestamp": "2025-04-26T19:14:26Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287523845,
+      "timestamp": "2025-04-26T20:18:15Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287523871,
+      "timestamp": "2025-04-26T20:18:31Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287588654,
+      "timestamp": "2025-04-27T06:19:12Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287588921,
+      "timestamp": "2025-04-27T06:22:46Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287659585,
+      "timestamp": "2025-04-27T17:16:12Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287820641,
+      "timestamp": "2025-04-28T17:32:25Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287981468,
+      "timestamp": "2025-04-29T17:08:40Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1287997758,
+      "timestamp": "2025-04-29T19:13:02Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1288113068,
+      "timestamp": "2025-04-30T14:43:45Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1288118481,
+      "timestamp": "2025-04-30T15:27:57Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1288119587,
+      "timestamp": "2025-04-30T15:36:27Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1288571017,
+      "timestamp": "2025-05-03T14:41:52Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1289150278,
+      "timestamp": "2025-05-06T19:51:38Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1289156798,
+      "timestamp": "2025-05-06T20:36:35Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289157948,
+      "timestamp": "2025-05-06T20:43:56Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289158947,
+      "timestamp": "2025-05-06T20:50:03Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289159243,
+      "timestamp": "2025-05-06T20:51:58Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289162173,
+      "timestamp": "2025-05-06T21:09:25Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289162304,
+      "timestamp": "2025-05-06T21:10:24Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289162356,
+      "timestamp": "2025-05-06T21:10:53Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289162896,
+      "timestamp": "2025-05-06T21:14:47Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289168301,
+      "timestamp": "2025-05-06T22:01:12Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289178285,
+      "timestamp": "2025-05-06T23:26:23Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289179989,
+      "timestamp": "2025-05-06T23:42:42Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289192190,
+      "timestamp": "2025-05-07T01:31:21Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289203860,
+      "timestamp": "2025-05-07T03:07:23Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289204445,
+      "timestamp": "2025-05-07T03:13:10Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289210989,
+      "timestamp": "2025-05-07T04:33:16Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289218450,
+      "timestamp": "2025-05-07T06:04:40Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289218692,
+      "timestamp": "2025-05-07T06:07:06Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289230681,
+      "timestamp": "2025-05-07T08:12:15Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289237181,
+      "timestamp": "2025-05-07T09:34:12Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289246883,
+      "timestamp": "2025-05-07T11:25:48Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289248063,
+      "timestamp": "2025-05-07T11:38:49Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289265385,
+      "timestamp": "2025-05-07T14:19:31Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289270106,
+      "timestamp": "2025-05-07T14:57:29Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289270538,
+      "timestamp": "2025-05-07T15:01:07Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289275897,
+      "timestamp": "2025-05-07T15:44:33Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289277500,
+      "timestamp": "2025-05-07T15:57:02Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 Pahalgam attack"
+    },
+    {
+      "rev_id": 1289280882,
+      "timestamp": "2025-05-07T16:24:54Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289293957,
+      "timestamp": "2025-05-07T18:11:33Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289334179,
+      "timestamp": "2025-05-07T23:35:32Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289383311,
+      "timestamp": "2025-05-08T07:31:04Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289403688,
+      "timestamp": "2025-05-08T11:43:58Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289408979,
+      "timestamp": "2025-05-08T12:36:33Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289411242,
+      "timestamp": "2025-05-08T12:58:20Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289411716,
+      "timestamp": "2025-05-08T13:02:26Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289413135,
+      "timestamp": "2025-05-08T13:16:14Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289419098,
+      "timestamp": "2025-05-08T14:10:54Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289427914,
+      "timestamp": "2025-05-08T15:24:53Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289429928,
+      "timestamp": "2025-05-08T15:41:52Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289434300,
+      "timestamp": "2025-05-08T16:15:31Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289435029,
+      "timestamp": "2025-05-08T16:21:32Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289436694,
+      "timestamp": "2025-05-08T16:36:06Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289438376,
+      "timestamp": "2025-05-08T16:50:47Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289438850,
+      "timestamp": "2025-05-08T16:54:36Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": true,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289444746,
+      "timestamp": "2025-05-08T17:42:22Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    },
+    {
+      "rev_id": 1289449140,
+      "timestamp": "2025-05-08T18:15:18Z",
+      "sha1_confirmed": true,
+      "summary_says_revert": false,
+      "article": "2025 India\u2013Pakistan conflict"
+    }
+  ]
+}

@@ -3,6 +3,7 @@ from src.preprocess import (
     is_revert_summary,
     looks_like_bot_name,
     sha1_identity_reverts,
+    summary_is_content_revert,
 )
 
 
@@ -17,6 +18,20 @@ def test_revert_summary_regex():
     assert is_revert_summary("undid revision 12") is True
     assert is_revert_summary("rv vandalism") is True
     assert is_revert_summary("added a citation") is False
+    assert is_revert_summary("[[Help:Reverting|Reverting]] unexplained content removal") is True
+
+
+def test_page_move_and_protection_are_not_content_reverts():
+    assert summary_is_content_revert("Reverting disruptive edits.") is True
+    assert summary_is_content_revert(
+        "GrabUp moved page [[2025 Pahalgam massacre]] to [[2025 Pahalgam attack]]: Revert undiscussed move"
+    ) is True
+    assert summary_is_content_revert(
+        "Someone moved page [[A]] to [[B]]: per notability"
+    ) is False
+    assert summary_is_content_revert('Protected "[[Page]]": vandalism') is False
+    assert summary_is_content_revert("") is False
+    assert summary_is_content_revert("Restored revision 12 by Editor: My bad") is True
 
 
 def test_editor_map_is_stable(tmp_path):

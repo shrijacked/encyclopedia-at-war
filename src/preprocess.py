@@ -33,6 +33,22 @@ def is_revert_summary(comment: str | None) -> bool:
     return bool(_REVERT_RE.search(comment))
 
 
+def summary_is_content_revert(comment: str | None) -> bool:
+    """A content revert, after reading the summary.
+
+    A page move or a protection is not one, unless the summary itself says revert.
+    """
+    if not comment or not comment.strip():
+        return False
+    if re.search(r"(?i)\bmoved page\b", comment) and not re.search(r"(?i)\brevert", comment):
+        return False
+    if re.search(r"(?i)\bProtected\b", comment) and not is_revert_summary(comment):
+        return False
+    if re.search(r"(?i)\b(restored revision|self[- ]revert)\b", comment):
+        return True
+    return is_revert_summary(comment)
+
+
 class EditorMap:
     """Stable Editor_001… assignment. Never write raw names into derived tables."""
 
@@ -91,3 +107,61 @@ def sha1_identity_reverts(revisions: list[dict]) -> list[dict]:
         else:
             seen[sha] = i
     return edges
+
+
+def confirm_identity_revert(revisions: list[dict], edge: dict) -> bool:
+    """True when this revision's sha1 already appeared earlier in the same list."""
+    target = None
+    for i, rev in enumerate(revisions):
+        if rev.get("revid") == edge.get("rev_id"):
+            target = i
+            break
+    if target is None:
+        return False
+    sha = revisions[target].get("sha1")
+    if not sha:
+        return False
+    return any(revisions[j].get("sha1") == sha for j in range(target))
+
+
+def audit_identity_reverts(revisions: list[dict], limit: int = 100) -> dict:
+    """Check SHA1 reverts against the revision list. Not a human hand-label.
+
+    The sample is the earliest `limit` identity reverts by timestamp.
+    """
+    edges = sorted(sha1_identity_reverts(revisions), key=lambda e: e.get("timestamp") or "")
+    sample = edges[:limit]
+    by_id = {rev.get("revid"): rev for rev in revisions}
+    rows = []
+    for edge in sample:
+        rev = by_id.get(edge.get("rev_id")) or {}
+        rows.append(
+            {
+                "rev_id": edge.get("rev_id"),
+                "timestamp": edge.get("timestamp"),
+                "sha1_confirmed": confirm_identity_revert(revisions, edge),
+                "summary_says_revert": is_revert_summary(rev.get("comment")),
+            }
+        )
+    summary_flags = sum(1 for rev in revisions if is_revert_summary(rev.get("comment")))
+    summary_also_sha = 0
+    sha_ids = {edge.get("rev_id") for edge in edges}
+    for rev in revisions:
+        if rev.get("revid") in sha_ids and is_revert_summary(rev.get("comment")):
+            summary_also_sha += 1
+    confirmed = sum(1 for row in rows if row["sha1_confirmed"])
+    both = sum(1 for row in rows if row["sha1_confirmed"] and row["summary_says_revert"])
+    return {
+        "sample_size": len(rows),
+        "sha1_confirmed": confirmed,
+        "sample_also_summary": both,
+        "identity_reverts_in_list": len(edges),
+        "summary_flags_in_list": summary_flags,
+        "summary_flags_that_are_identity": summary_also_sha,
+        "rows": rows,
+        "note": (
+            "Machine check that each sampled identity revert restores an earlier sha1. "
+            "Not a student hand-label. Edit summaries are not copied, so usernames in "
+            "comments are not written out."
+        ),
+    }
