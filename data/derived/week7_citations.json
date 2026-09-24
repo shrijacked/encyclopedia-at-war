@@ -1,0 +1,460 @@
+{
+  "pages": {
+    "en": 62,
+    "hi": 4,
+    "ur": 4
+  },
+  "hi_langlinks_recorded": 32,
+  "ur_langlinks_recorded": 43,
+  "hi_pages_with_text": 4,
+  "ur_pages_with_text": 4,
+  "window_counts": {
+    "en": {
+      "IN": 634,
+      "PK": 151,
+      "INTL": 560,
+      "UNK": 1962,
+      "unk_share": 0.5932869670396129
+    },
+    "hi": {
+      "IN": 41,
+      "PK": 8,
+      "INTL": 27,
+      "UNK": 69,
+      "unk_share": 0.47586206896551725
+    },
+    "ur": {
+      "IN": 29,
+      "PK": 9,
+      "INTL": 20,
+      "UNK": 56,
+      "unk_share": 0.49122807017543857
+    }
+  },
+  "weekly_series": [
+    {
+      "week": "2025-W17",
+      "en": {
+        "IN": 492,
+        "PK": 103,
+        "INTL": 381,
+        "UNK": 1386,
+        "unk_share": 0.5867908552074513,
+        "skew_index": 0.3985655737704918
+      },
+      "hi": {
+        "IN": 18,
+        "PK": 0,
+        "INTL": 8,
+        "UNK": 23,
+        "unk_share": 0.46938775510204084,
+        "skew_index": 0.6923076923076923
+      },
+      "ur": {
+        "IN": 6,
+        "PK": 0,
+        "INTL": 1,
+        "UNK": 0,
+        "unk_share": 0.0,
+        "skew_index": 0.8571428571428571
+      }
+    },
+    {
+      "week": "2025-W18",
+      "en": {
+        "IN": 487,
+        "PK": 92,
+        "INTL": 382,
+        "UNK": 1428,
+        "unk_share": 0.5977396400167434,
+        "skew_index": 0.41103017689906346
+      },
+      "hi": {
+        "IN": 18,
+        "PK": 0,
+        "INTL": 8,
+        "UNK": 23,
+        "unk_share": 0.46938775510204084,
+        "skew_index": 0.6923076923076923
+      }
+    },
+    {
+      "week": "2025-W19",
+      "en": {
+        "IN": 573,
+        "PK": 128,
+        "INTL": 508,
+        "UNK": 1744,
+        "unk_share": 0.590585844903488,
+        "skew_index": 0.3680727874276261
+      },
+      "hi": {
+        "IN": 18,
+        "PK": 0,
+        "INTL": 8,
+        "UNK": 23,
+        "unk_share": 0.46938775510204084,
+        "skew_index": 0.6923076923076923
+      },
+      "ur": {
+        "IN": 25,
+        "PK": 3,
+        "INTL": 17,
+        "UNK": 18,
+        "unk_share": 0.2857142857142857,
+        "skew_index": 0.4888888888888889
+      }
+    },
+    {
+      "week": "2025-W20",
+      "en": {
+        "IN": 509,
+        "PK": 123,
+        "INTL": 477,
+        "UNK": 1593,
+        "unk_share": 0.5895632864544782,
+        "skew_index": 0.3480613165013526
+      },
+      "hi": {
+        "IN": 40,
+        "PK": 8,
+        "INTL": 27,
+        "UNK": 59,
+        "unk_share": 0.44029850746268656,
+        "skew_index": 0.4266666666666667
+      },
+      "ur": {
+        "IN": 23,
+        "PK": 9,
+        "INTL": 19,
+        "UNK": 52,
+        "unk_share": 0.5048543689320388,
+        "skew_index": 0.27450980392156865
+      }
+    },
+    {
+      "week": "2025-W21",
+      "en": {
+        "IN": 489,
+        "PK": 128,
+        "INTL": 460,
+        "UNK": 1609,
+        "unk_share": 0.5990320178704394,
+        "skew_index": 0.33519034354688954
+      },
+      "hi": {
+        "IN": 18,
+        "PK": 0,
+        "INTL": 10,
+        "UNK": 14,
+        "unk_share": 0.3333333333333333,
+        "skew_index": 0.6428571428571429
+      },
+      "ur": {
+        "IN": 29,
+        "PK": 9,
+        "INTL": 20,
+        "UNK": 52,
+        "unk_share": 0.4727272727272727,
+        "skew_index": 0.3448275862068966
+      }
+    },
+    {
+      "week": "2025-W22",
+      "en": {
+        "IN": 446,
+        "PK": 119,
+        "INTL": 419,
+        "UNK": 1510,
+        "unk_share": 0.6054530874097834,
+        "skew_index": 0.3323170731707317
+      },
+      "ur": {
+        "IN": 6,
+        "PK": 0,
+        "INTL": 1,
+        "UNK": 0,
+        "unk_share": 0.0,
+        "skew_index": 0.8571428571428571
+      }
+    },
+    {
+      "week": "2025-W23",
+      "en": {
+        "IN": 444,
+        "PK": 112,
+        "INTL": 412,
+        "UNK": 1523,
+        "unk_share": 0.6114010437575271,
+        "skew_index": 0.34297520661157027
+      }
+    },
+    {
+      "week": "2025-W24",
+      "en": {
+        "IN": 444,
+        "PK": 96,
+        "INTL": 381,
+        "UNK": 1399,
+        "unk_share": 0.6030172413793103,
+        "skew_index": 0.3778501628664495
+      },
+      "hi": {
+        "IN": 22,
+        "PK": 8,
+        "INTL": 17,
+        "UNK": 45,
+        "unk_share": 0.4891304347826087,
+        "skew_index": 0.2978723404255319
+      },
+      "ur": {
+        "IN": 29,
+        "PK": 9,
+        "INTL": 20,
+        "UNK": 54,
+        "unk_share": 0.48214285714285715,
+        "skew_index": 0.3448275862068966
+      }
+    },
+    {
+      "week": "2025-W25",
+      "en": {
+        "IN": 450,
+        "PK": 107,
+        "INTL": 414,
+        "UNK": 1344,
+        "unk_share": 0.5805615550755939,
+        "skew_index": 0.3532440782698249
+      },
+      "hi": {
+        "IN": 22,
+        "PK": 8,
+        "INTL": 17,
+        "UNK": 45,
+        "unk_share": 0.4891304347826087,
+        "skew_index": 0.2978723404255319
+      },
+      "ur": {
+        "IN": 0,
+        "PK": 0,
+        "INTL": 0,
+        "UNK": 2,
+        "unk_share": 1.0,
+        "skew_index": null
+      }
+    },
+    {
+      "week": "2025-W26",
+      "en": {
+        "IN": 458,
+        "PK": 108,
+        "INTL": 430,
+        "UNK": 1357,
+        "unk_share": 0.5767105822354441,
+        "skew_index": 0.3514056224899598
+      }
+    },
+    {
+      "week": "2025-W27",
+      "en": {
+        "IN": 75,
+        "PK": 37,
+        "INTL": 104,
+        "UNK": 368,
+        "unk_share": 0.6301369863013698,
+        "skew_index": 0.17592592592592593
+      }
+    }
+  ],
+  "h3c": {
+    "published": false,
+    "reason": "Unlabeled domains are 20% or more of the citation snapshots, so the H3c matrix is not published.",
+    "unk_share": 0.5852495793606282,
+    "coverage": {
+      "en": {
+        "IN": 634,
+        "PK": 151,
+        "INTL": 560,
+        "UNK": 1962,
+        "unk_share": 0.5932869670396129
+      },
+      "hi": {
+        "IN": 41,
+        "PK": 8,
+        "INTL": 27,
+        "UNK": 69,
+        "unk_share": 0.47586206896551725
+      },
+      "ur": {
+        "IN": 29,
+        "PK": 9,
+        "INTL": 20,
+        "UNK": 56,
+        "unk_share": 0.49122807017543857
+      }
+    }
+  },
+  "top_unlabeled_domains": [
+    [
+      "web.archive.org",
+      58
+    ],
+    [
+      "books.google.com",
+      29
+    ],
+    [
+      "archive.today",
+      26
+    ],
+    [
+      "youtube.com",
+      22
+    ],
+    [
+      "archive.org",
+      13
+    ],
+    [
+      "ghostarchive.org",
+      9
+    ],
+    [
+      "news.abplive.com",
+      6
+    ],
+    [
+      "web.stanford.edu",
+      6
+    ],
+    [
+      "cnbc.com",
+      6
+    ],
+    [
+      "britannica.com",
+      6
+    ],
+    [
+      "deccanchronicle.com",
+      6
+    ],
+    [
+      "upi.com",
+      6
+    ],
+    [
+      "defenseindustrydaily.com",
+      6
+    ],
+    [
+      "msn.com",
+      6
+    ],
+    [
+      "jamestown.org",
+      6
+    ],
+    [
+      "brookings.edu",
+      6
+    ],
+    [
+      "greaterkashmir.com",
+      6
+    ],
+    [
+      "stimson.org",
+      5
+    ],
+    [
+      "arab.news",
+      5
+    ],
+    [
+      "news.un.org",
+      5
+    ],
+    [
+      "gulfnews.com",
+      5
+    ],
+    [
+      "cfr.org",
+      5
+    ],
+    [
+      "satp.org",
+      5
+    ],
+    [
+      "khaama.com",
+      5
+    ],
+    [
+      "scramble.nl",
+      5
+    ],
+    [
+      "aviationweek.com",
+      5
+    ],
+    [
+      "forbes.com",
+      5
+    ],
+    [
+      "latimes.com",
+      5
+    ],
+    [
+      "pbs.org",
+      5
+    ],
+    [
+      "nbcnews.com",
+      5
+    ],
+    [
+      "defencejournal.com",
+      5
+    ],
+    [
+      "paf.gov.pk",
+      5
+    ],
+    [
+      "haaretz.com",
+      4
+    ],
+    [
+      "aa.com.tr",
+      4
+    ],
+    [
+      "middleeasteye.net",
+      4
+    ],
+    [
+      "timesofisrael.com",
+      4
+    ],
+    [
+      "avweb.com",
+      4
+    ],
+    [
+      "en.defence-ua.com",
+      4
+    ],
+    [
+      "patrika.com",
+      4
+    ],
+    [
+      "ctvnews.ca",
+      4
+    ]
+  ],
+  "note": "Each number is a domain present on the last wikitext of that page in that week or slice. A domain is not counted again on earlier revisions."
+}

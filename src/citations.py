@@ -32,6 +32,86 @@ DOMAIN_COUNTRY = {
     "theguardian.com": "INTL",
     "nytimes.com": "INTL",
     "afp.com": "INTL",
+    # Expanded only for outlets whose country is public knowledge. Archives and platforms stay UNK.
+    "economictimes.indiatimes.com": "IN",
+    "theprint.in": "IN",
+    "tribuneindia.com": "IN",
+    "firstpost.com": "IN",
+    "deccanherald.com": "IN",
+    "financialexpress.com": "IN",
+    "news18.com": "IN",
+    "business-standard.com": "IN",
+    "livemint.com": "IN",
+    "thewire.in": "IN",
+    "businesstoday.in": "IN",
+    "dnaindia.com": "IN",
+    "rediff.com": "IN",
+    "timesnownews.com": "IN",
+    "indiatoday.intoday.in": "IN",
+    "theweek.in": "IN",
+    "indiatvnews.com": "IN",
+    "hindu.com": "IN",
+    "zeenews.india.com": "IN",
+    "outlookindia.com": "IN",
+    "aninews.in": "IN",
+    "thehindubusinessline.com": "IN",
+    "wionews.com": "IN",
+    "thestatesman.com": "IN",
+    "telegraphindia.com": "IN",
+    "thequint.com": "IN",
+    "orfonline.org": "IN",
+    "cnbctv18.com": "IN",
+    "thenewsminute.com": "IN",
+    "oneindia.com": "IN",
+    "ibnlive.in.com": "IN",
+    "pib.nic.in": "IN",
+    "scroll.in": "IN",
+    "bharat-rakshak.com": "IN",
+    "eurasiantimes.com": "IN",
+    "dailytimes.com.pk": "PK",
+    "nation.com.pk": "PK",
+    "brecorder.com": "PK",
+    "pakistantoday.com.pk": "PK",
+    "samaa.tv": "PK",
+    "en.dailypakistan.com.pk": "PK",
+    "washingtonpost.com": "INTL",
+    "cnn.com": "INTL",
+    "thediplomat.com": "INTL",
+    "telegraph.co.uk": "INTL",
+    "economist.com": "INTL",
+    "janes.com": "INTL",
+    "foreignpolicy.com": "INTL",
+    "dw.com": "INTL",
+    "independent.co.uk": "INTL",
+    "wsj.com": "INTL",
+    "defensenews.com": "INTL",
+    "bloomberg.com": "INTL",
+    "france24.com": "INTL",
+    "time.com": "INTL",
+    "flightglobal.com": "INTL",
+    "scmp.com": "INTL",
+    "ft.com": "INTL",
+    "nationalinterest.org": "INTL",
+    "newsweek.com": "INTL",
+    "ainonline.com": "INTL",
+    "lemonde.fr": "INTL",
+    "arabnews.com": "INTL",
+    "news.sky.com": "INTL",
+    "npr.org": "INTL",
+    "carnegieendowment.org": "INTL",
+    "foxnews.com": "INTL",
+    "hrw.org": "INTL",
+    "voanews.com": "INTL",
+    "airforce-technology.com": "INTL",
+    "cbc.ca": "INTL",
+    "csmonitor.com": "INTL",
+    "asiatimes.com": "INTL",
+    "moneycontrol.com": "IN",
+    "dunyanews.tv": "PK",
+    "twz.com": "INTL",
+    "globalsecurity.org": "INTL",
+    "fas.org": "INTL",
+    "defense-update.com": "INTL",
 }
 
 
@@ -56,6 +136,22 @@ def extract_urls(wikitext: str) -> list[str]:
             seen.add(d)
             out.append(d)
     return out
+
+
+def snapshot_counts(wikitext: str) -> dict:
+    """Each domain once. A citation present on every revision is not counted every time."""
+    countries: dict[str, int] = {}
+    domains = extract_urls(wikitext or "")
+    for domain in domains:
+        label = label_country(domain)
+        countries[label] = countries.get(label, 0) + 1
+    return {
+        "unique_domains": len(domains),
+        "in_count": countries.get("IN", 0),
+        "pk_count": countries.get("PK", 0),
+        "intl_count": countries.get("INTL", 0),
+        "unk_count": countries.get("UNK", 0),
+    }
 
 
 def label_country(domain: str) -> str:

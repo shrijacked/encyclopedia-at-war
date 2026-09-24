@@ -1,6 +1,6 @@
 # PROGRESS.md
 
-**Course week:** 6 gate met (RQ1 core results, 2026-09-24). Week 7 has not been started.  
+**Course week:** 7 gate met as a block (unlabeled citations 58.5%, 2026-09-24). Week 8 has not been started.  
 **Hard rule (student, 2026-09-22):** Do not start the next week until the current week's gate in PROJECT.md §8 is met.  
 **Updated:** 2026-09-24  
 **Mode this session:** WORK — Week 5 network figures
@@ -87,6 +87,7 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 1. Urdu labeled IN>PK citation counts — flagged, not a finding (UNK + per-revision inflation).
 2. Keyword survival times — flagged, not a finding.
 3. Camp labels — none issued.
+4. Week 7 labeled counts are higher for Indian outlets than Pakistani outlets on en, hi, and ur. Flagged, not a finding. The unlabeled share is 58.5%, so the H3c matrix is blocked. A benign reading is that the label table knows more English-language Indian outlets, and that English Wikipedia cites pages its editors can read. This is content dynamics, not a claim about national bias.
 
 ## Prof-feedback log
 
@@ -109,3 +110,4 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 - 2026-09-22 (survival inputs): 9 unverified hits copied to `survival_inputs.json`. 7 still marked alive, 2 removed inside 24h. Kaplan–Meier was not fit. Not a survival result.
 - 2026-09-24 (Week 5): English arena only (conflict + Pahalgam, 22 Apr–30 Jun 2025). Revert network 500 nodes, 139 edges, 405 components, largest 79. Co-edit network 500 nodes, 81,495 edges, 1 component — a shared-article clique, not a camp finding. Cumulative editors: 291 through 6 May, 422 through 10 May, 500 through 30 Jun. Active editors by phase: 291 buildup, 216 war, 152 after the ceasefire. Figures: `figures/week5_revert_degree.png`, `figures/week5_coedit_degree.png`, `figures/week5_growth.png`, `figures/week5_components.png`. Numbers: `data/derived/week5_networks.json` and `week5_note.md`. Bots dropped. Rafale, Indus Waters Treaty, and PL-15 excluded. Not an RQ1 finding. No camp labels.
 - 2026-09-24 (Week 6): RQ1 core on that same graph. 21 Louvain communities of size ≥2. Main k-core is k=3 with 16 editors. Top-10 betweenness brokers are older on average (3,261 vs 2,005 account-days) but the permutation p-value is 0.072, so tenure is not a significant broker marker. Editor–article bipartite graph: 84 editors on both articles, 416 on one. Public signals among 111 editors with a revert tie: 7 India, 1 Pakistan, 103 unknown. Zero communities have a national majority. Alignment p-value 1.0. H1 is refuted and still publishable: no national clustering. Editing hour cannot separate India and Pakistan. No person is labeled a nationalist. Pre-conflict edit counts are capped at 500 (62 of 103 hit the cap; median is the cap, not a true median). Files: `week6_rq1.json`, `week6_note.md`, `week6_tenure.json`, `figures/week6_*.png`.
+- 2026-09-24 (Week 7 block): Citation snapshots for the 62 English core pages plus the 4 Hindi and 4 Urdu langlink pages that already have text. 32 Hindi and 43 Urdu langlinks are recorded; the other pages were not downloaded. Each week uses the last wikitext that week, and each domain is counted once. After expanding the label table to outlets whose country is public knowledge, unlabeled domains are still 2,087 of 3,566 (58.5%). Archives, Google Books, and YouTube were left unlabeled on purpose. 1,016 unlabeled pairs are domains that appear on only one page, so they were not guessed. The H3c matrix is not published. Weekly unlabeled shares are in `week7_citations.json` and `figures/week7_unk_coverage.png`. H3b and H3d were not run. Week 8 was not started.
