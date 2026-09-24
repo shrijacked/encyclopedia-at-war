@@ -9,7 +9,7 @@ from pathlib import Path
 import pandas as pd
 
 from src.citations import extract_urls, label_country
-from src.config import CENSUS_AS_OF, DERIVED, EVENT_END, EVENT_START, RAW
+from src.config import CENSUS_AS_OF, EVENT_END, EVENT_START, PILOT_DIR, RAW
 from src.networks import build_en_revert_network, save_degree_figure
 from src.pageviews import fetch_pageviews, ratios
 from src.preprocess import EditorMap, looks_like_bot_name
@@ -55,7 +55,7 @@ def citation_tables(bundles: list[dict]) -> dict:
         )
     pd.DataFrame(
         [{k: v for k, v in r.items() if k != "top_domains"} | {"top_domains": str(r["top_domains"])} for r in rows]
-    ).to_csv(DERIVED / "pilot_citations.csv", index=False)
+    ).to_csv(PILOT_DIR / "pilot_citations.csv", index=False)
     return {"articles": rows}
 
 
@@ -101,14 +101,14 @@ def pageview_table(bundles: list[dict]) -> list[dict]:
             }
         )
     rows = ratios(rows)
-    pd.DataFrame(rows).to_csv(DERIVED / "pilot_pageview_edit.csv", index=False)
+    pd.DataFrame(rows).to_csv(PILOT_DIR / "pilot_pageview_edit.csv", index=False)
     return rows
 
 
 def run_analysis() -> dict:
     bundles = load_bundles()
     emap = EditorMap()
-    net = build_en_revert_network(bundles, emap, edge_csv=DERIVED / "pilot_en_revert_edges.csv")
+    net = build_en_revert_network(bundles, emap, edge_csv=PILOT_DIR / "pilot_en_revert_edges.csv")
     emap.save()
     fig = save_degree_figure(net["graph"])
     cites = citation_tables(bundles)
@@ -122,7 +122,7 @@ def run_analysis() -> dict:
         "rq5_pageview_edit": pv,
         "f3_daily_intensity_provisional": True,
     }
-    (DERIVED / "pilot_analysis_summary.json").write_text(
+    (PILOT_DIR / "pilot_analysis_summary.json").write_text(
         json.dumps(summary, indent=2, default=str)
     )
     return summary

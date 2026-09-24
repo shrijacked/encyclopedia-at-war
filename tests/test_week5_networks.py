@@ -5,7 +5,7 @@ from pathlib import Path
 
 from src.networks import build_en_revert_network, week5_report
 from src.preprocess import EditorMap
-from src.week5 import render_note, write_week5
+from src.runs.week5 import render_note, write_week5
 
 
 def _bundles():

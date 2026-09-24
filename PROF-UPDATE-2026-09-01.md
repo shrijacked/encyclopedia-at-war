@@ -9,21 +9,21 @@ The first-run feedback list (F1–F14) is now in the repo as working code plus a
 
 ## Results per RQ
 
-**RQ1.** An English revert network *can* be built (1,444 SHA1 identity reverts; 1,149 signed edges). The pooled graph has 3,565 editors because *Dassault Rafale* and other long-lived pages were included at full history. That is not the May 2025 arena. Figure: `figures/pilot_en_degree_hist.png`. Method: SHA1 identity reverts + edit-summary regex; editors pseudonymized. **Change:** event-window only, conflict-born articles only.
+**RQ1.** An English revert network *can* be built (1,444 SHA1 identity reverts; 1,149 signed edges). The pooled graph has 3,565 editors because *Dassault Rafale* and other long-lived pages were included at full history. That is not the May 2025 arena. Figure: `figures/pilot/pilot_en_degree_hist.png`. Method: SHA1 identity reverts + edit-summary regex; editors pseudonymized. **Change:** event-window only, conflict-born articles only.
 
-**RQ2.** The matcher stores insertion/contest/removal to the second and can mark first-24h and still-alive (`data/derived/pilot_claim_matches.csv`). It was pointed at **fact-check titles**, not coded claims, so the 17 “hits” are unverified and should be ignored as findings. Method: keyword AND over revision text. **Blocked on:** 10 real claim sentences from the student.
+**RQ2.** The matcher stores insertion/contest/removal to the second and can mark first-24h and still-alive (`data/derived/pilot/pilot_claim_matches.csv`). It was pointed at **fact-check titles**, not coded claims, so the 17 “hits” are unverified and should be ignored as findings. Method: keyword AND over revision text. **Blocked on:** 10 real claim sentences from the student.
 
-**RQ3.** Citations come out of wikitext (266 unique domains on the English conflict article; top current-looking sources include Reuters, AP, NYT, BBC). Country labels are too thin (UNK dominates) and were counted once per revision, which inflates stable refs. Table: `data/derived/pilot_citations.csv`. **Change:** unique snapshot + a larger domain table before H3c.
+**RQ3.** Citations come out of wikitext (266 unique domains on the English conflict article; top current-looking sources include Reuters, AP, NYT, BBC). Country labels are too thin (UNK dominates) and were counted once per revision, which inflates stable refs. Table: `data/derived/pilot/pilot_citations.csv`. **Change:** unique snapshot + a larger domain table before H3c.
 
 **RQ4.** Hindi and English conflict texts both exist (2,849 vs 3,407 tokens). Raw Jaccard is 0.215 and is **not** an H4 test. H4 needs machine-translated English.
 
-**RQ5.** Pageviews vs edits exist for all 13 pages (`data/derived/pilot_pageview_edit.csv`). Hindi main conflict article: 7,222 views / 27 edits vs English 1,082,150 / 3,923. Hindi IWT: 143,053 views / 81 edits. Urdu conflict article: 4,404 views / 298 edits (281 in the event window). Peak English conflict day: **7 May 2025, 692 edits** (F3 daily-intensity default). Age/urbanity was not tested (F14).
+**RQ5.** Pageviews vs edits exist for all 13 pages (`data/derived/pilot/pilot_pageview_edit.csv`). Hindi main conflict article: 7,222 views / 27 edits vs English 1,082,150 / 3,923. Hindi IWT: 143,053 views / 81 edits. Urdu conflict article: 4,404 views / 298 edits (281 in the event window). Peak English conflict day: **7 May 2025, 692 edits** (F3 daily-intensity default). Age/urbanity was not tested (F14).
 
 ## Verification
 
 | Item | Status |
 |---|---|
-| F10 resource re-verify | 12/12 pass (`data/derived/f10_resource_checks.json`). Live langlinks on the main article = **38** (not 33). XTools: 3,923 revisions / 361 editors. Operation Sindoor → conflict article. |
+| F10 resource re-verify | 12/12 pass (`data/derived/pilot/f10_resource_checks.json`). Live langlinks on the main article = **38** (not 33). XTools: 3,923 revisions / 361 editors. Operation Sindoor → conflict article. |
 | Unit tests | 18 passed |
 | Claim list | **Queued for you.** 12 fetched fact-check pages; 4 guessed text-encodable, 8 visual. Not a 100-claim census. |
 | Claim matches | **Queued.** All `UNVERIFIED`. |

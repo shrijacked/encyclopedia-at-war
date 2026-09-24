@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 
 import requests
 
-from src.config import DERIVED, USER_AGENT
+from src.config import PILOT_DIR, USER_AGENT
 from src.mediawiki import api_query, get_json
 
 
@@ -128,5 +128,5 @@ def run_f10() -> list[dict]:
             "en.wikipedia/all-access/user/2025_India–Pakistan_conflict/daily/20250422/20250630",
         )
     )
-    (DERIVED / "f10_resource_checks.json").write_text(json.dumps(rows, indent=2))
+    (PILOT_DIR / "f10_resource_checks.json").write_text(json.dumps(rows, indent=2))
     return rows

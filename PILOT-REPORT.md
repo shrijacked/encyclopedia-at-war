@@ -2,7 +2,7 @@
 
 **Date:** 1 September 2026  
 **Task:** T0 / F9 / F12  
-**Run:** `python -m src.run_pilot` → `data/derived/pilot_run.json` (3,547.5 s)  
+**Run:** `python -m src.runs.pilot` → `data/derived/pilot/pilot_run.json` (3,547.5 s)  
 **Tests:** 18 passed (`pytest -q`)
 
 RQs stay **provisional** until you and the instructor accept the lock/modify column below.
@@ -19,7 +19,7 @@ Editors were renamed at ingestion. Raw files stay in `data/raw/` (gitignored).
 
 | RQ | Feature required | Pilot check | Verdict |
 |---|---|---|---|
-| RQ1 | Enough English reverts; camp signals retrievable | SHA1 identity reverts = 1,444; summary-flagged = 1,469; signed edges = 1,149. Global-user home wiki resolved for **18/20** sampled editors (`data/derived/pilot_rq4_rq1_featurecheck.json`). | **Feature exists.** Network must be **event-windowed**. Pooled all-history graph is 3,565 nodes because Rafale/IWT/PL-15 are old articles. |
+| RQ1 | Enough English reverts; camp signals retrievable | SHA1 identity reverts = 1,444; summary-flagged = 1,469; signed edges = 1,149. Global-user home wiki resolved for **18/20** sampled editors (`data/derived/pilot/pilot_rq4_rq1_featurecheck.json`). | **Feature exists.** Network must be **event-windowed**. Pooled all-history graph is 3,565 nodes because Rafale/IWT/PL-15 are old articles. |
 | RQ2 | Claims findable in revision text; timestamps precise enough for 24h and still-alive | Matcher writes `inserted_at` / `contested_at` / `removed_at` to the second and computes `first24h_*` and `still_alive`. **10 title-derived patterns are not claims.** 17/130 rows had an insertion hit; all rows are `UNVERIFIED`. | **Pipeline exists. Claim list does not.** User must supply 10 real fact-check sentences. |
 | RQ3 | Citations extractable; outlet nationality mappable; sentences recoverable | Unique domains per English conflict article = 266. Country table covers only a short hand list; **UNK dominates**. Counts below are *per revision*, so they inflate stable citations. | **Extractable. Counting method must change** (unique current snapshot, not sum over history). |
 | RQ4 | hi/ur text + timestamps for overlap/lag | Latest English conflict text: 3,407 tokens. Hindi: 2,849 tokens, including 1,428 Latin tokens. Raw Jaccard = 0.215. Not an H4 test (needs machine-translated English). | **Texts exist.** H4 method still to be run. |
@@ -29,7 +29,7 @@ Editors were renamed at ingestion. Raw files stay in `data/raw/` (gitignored).
 
 ### RQ1 — English revert network
 
-Source: `data/derived/pilot_en_revert_edges.csv`, `figures/pilot_en_degree_hist.png`.
+Source: `data/derived/pilot/pilot_en_revert_edges.csv`, `figures/pilot/pilot_en_degree_hist.png`.
 
 - 3,565 non-bot editors, 1,149 signed revert edges, density ≈ 9×10⁻⁵, 2,594 weak components, max degree 177.
 - This is **not** the May 2025 arena. It mixes twenty years of *Dassault Rafale* with the war articles.
@@ -37,7 +37,7 @@ Source: `data/derived/pilot_en_revert_edges.csv`, `figures/pilot_en_degree_hist.
 
 ### RQ2 — survival pipeline (UNVERIFIED)
 
-Source: `data/derived/pilot_claim_matches.csv`.
+Source: `data/derived/pilot/pilot_claim_matches.csv`.
 
 Patterns were taken from fact-check **titles**, not from coded false-claim sentences (the user provides the claims). Hits such as `iran+missile+strike` or `jammu+airbase` are almost certainly false positives.
 
@@ -45,13 +45,13 @@ Among the 17 unverified hits: 8 coded `first24h_removed=True`, 5 coded `still_al
 
 ### RQ3 — citations
 
-Source: `data/derived/pilot_citations.csv`.
+Source: `data/derived/pilot/pilot_citations.csv`.
 
 On the **current-looking** English conflict article, international wires sit in the top domains (Reuters, AP, NYT, BBC, Al Jazeera) together with India Today. Hindi Pahalgam’s labeled domains are Indian + international, **0 labeled PK** in this short table. Urdu conflict’s labeled IN count (1,710) exceeds labeled PK (786). **F4: do not headline that.** UNK is an order of magnitude larger, and counts are per-revision.
 
 ### RQ5 — Hindi gap
 
-Source: `data/derived/pilot_pageview_edit.csv`. Event window = 22 Apr–30 Jun 2025.
+Source: `data/derived/pilot/pilot_pageview_edit.csv`. Event window = 22 Apr–30 Jun 2025.
 
 | Edition | Article | Views | Edits (all / event) | Peak event day (edits) | Views / edit |
 |---|---|---|---|---|---|
@@ -68,7 +68,7 @@ F3 daily intensity (PROVISIONAL): English conflict peak = **692 edits on 7 May 2
 
 ## F1 — catalogue scope (not the 100-claim census)
 
-Source: `data/derived/claim_catalogue_scope.json`. 13 URLs attempted, **12 HTTP 200**, all four outlets touched. PIB PDF returned 406.
+Source: `data/derived/pilot/claim_catalogue_scope.json`. 13 URLs attempted, **12 HTTP 200**, all four outlets touched. PIB PDF returned 406.
 
 Guess from titles only: **4** look text-encodable, **8** look visual (video/footage/deepfake). That supports the PROJECT.md risk: much of the storm may never enter article *text*. Week-4 still needs a full individual-article census for 22 Apr–30 Jun 2025. **100 vs census is not decided yet.** If the visual share holds, plan on the census fallback.
 
@@ -108,7 +108,7 @@ Benign alternatives already visible: attention spikes (7 May, 23 Apr), page size
 
 ## What you need to do
 
-1. Sign or replace the 10 claims in `data/derived/pilot_claims.json` with real false-claim **sentences** from BOOM/AltNews (and valence).
+1. Sign or replace the 10 claims in `data/derived/pilot/pilot_claims.json` with real false-claim **sentences** from BOOM/AltNews (and valence).
 2. Walk `claim_catalogue_scope.json` and mark keep/drop.
 3. Confirm the F3/F7/F8/F9/F14 defaults or get the professor’s answers.
 4. Tell the instructor: live langlinks on the main article are **38**, not 33.

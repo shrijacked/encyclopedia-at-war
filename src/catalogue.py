@@ -14,7 +14,7 @@ from html.parser import HTMLParser
 
 import requests
 
-from src.config import CENSUS_AS_OF, DERIVED, EVENT_END, EVENT_START, USER_AGENT
+from src.config import CENSUS_AS_OF, EVENT_END, EVENT_START, PILOT_DIR, USER_AGENT
 
 # URLs returned by live search on 2026-09-01. Do not add URLs that were not fetched.
 SEED_URLS = [
@@ -133,7 +133,7 @@ def scope_catalogue(extra_urls: list[str] | None = None) -> dict:
         ),
         "rows": rows,
     }
-    (DERIVED / "claim_catalogue_scope.json").write_text(
+    (PILOT_DIR / "claim_catalogue_scope.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2)
     )
     return summary

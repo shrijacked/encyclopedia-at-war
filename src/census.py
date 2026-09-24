@@ -15,7 +15,7 @@ from html import unescape
 import requests
 
 from src.catalogue import SEED_URLS, _outlet, guess_text_encodable
-from src.config import DERIVED, EVENT_END, EVENT_START, REQUEST_SLEEP_S, USER_AGENT
+from src.config import CLAIMS_DIR, EVENT_END, EVENT_START, REQUEST_SLEEP_S, USER_AGENT
 
 _ALT_SKIP = (
     "/author/",
@@ -264,7 +264,7 @@ def summarise(rows: list[dict], discovered: dict) -> dict:
 
 
 def write_census(summary: dict) -> None:
-    (DERIVED / "claim_census.json").write_text(
+    (CLAIMS_DIR / "claim_census.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2)
     )
 
@@ -319,6 +319,42 @@ def article_opening(html: str, limit: int = 2) -> list[str]:
         if len(paras) >= limit:
             break
     return paras
+
+
+_CLAIMISH = re.compile(
+    r"\b(claimed|reported that|published articles claiming|said on air)\b",
+    re.I,
+)
+
+
+def body_claim_lines(html: str) -> list[str]:
+    """Quoted claim lines from one fact-check page.
+
+    BOOM's ClaimReview line is the claim. A roundup contributes each
+    paragraph that states what was claimed. Otherwise the opening paragraph.
+    """
+    review = boom_claim_review(html).get("claim_text") or ""
+    if review:
+        return [review]
+    match = re.search(r'class="article-body"(.*)', html, re.S)
+    chunk = match.group(1) if match else ""
+    stop = re.search(r'class="related-articles"', chunk)
+    if stop:
+        chunk = chunk[: stop.start()]
+    claims = []
+    for raw in re.findall(r"<p[^>]*>(.*?)</p>", chunk, re.S | re.I):
+        text = _clean_html(raw)
+        if len(text) < 80 or text.lower().startswith("also read"):
+            continue
+        if _CLAIMISH.search(text):
+            claims.append(text)
+    if len(claims) >= 2:
+        return claims
+    opening = article_opening(html, limit=1)
+    if opening:
+        return opening
+    desc = og_description(html)
+    return [desc] if desc else []
 
 
 def og_description(html: str) -> str:

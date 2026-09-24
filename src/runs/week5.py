@@ -9,11 +9,11 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.config import ARENA_TITLES, DERIVED, FIGURES, PHASES, RAW
+from src.config import ARENA_TITLES, FIG_WEEK5, PHASES, RAW, WEEK5_DIR
 from src.networks import arena_bundles, build_coedit_network, build_en_revert_network, week5_report
 from src.preprocess import EditorMap
 
@@ -186,11 +186,11 @@ def main() -> None:
     emap = EditorMap()
     arena = arena_bundles(bundles)
     report = week5_report(bundles, emap)
-    build_en_revert_network(arena, emap, edge_csv=DERIVED / "week5_revert_edges.csv")
-    build_coedit_network(arena, emap, edge_csv=DERIVED / "week5_coedit_edges.csv")
+    build_en_revert_network(arena, emap, edge_csv=WEEK5_DIR / "week5_revert_edges.csv")
+    build_coedit_network(arena, emap, edge_csv=WEEK5_DIR / "week5_coedit_edges.csv")
     emap.save()
     report.pop("graphs", None)
-    written = write_week5(report, DERIVED, FIGURES)
+    written = write_week5(report, WEEK5_DIR, FIG_WEEK5)
     print(
         f"revert_nodes={report['revert']['nodes']} revert_edges={report['revert']['edges']} "
         f"coedit_nodes={report['coedit']['nodes']} coedit_edges={report['coedit']['edges']}",

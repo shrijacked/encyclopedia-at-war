@@ -10,7 +10,7 @@ import json
 import re
 from pathlib import Path
 
-from src.config import CENSUS_AS_OF, DERIVED
+from src.config import CENSUS_AS_OF, PILOT_DIR
 from src.preprocess import is_revert_summary
 from src.survival import event_row
 
@@ -203,7 +203,7 @@ def load_pilot_claims() -> list[dict]:
 
     The user must verify this list. Matching does not invent new claims.
     """
-    path = DERIVED / "pilot_claims.json"
+    path = PILOT_DIR / "pilot_claims.json"
     if not path.exists():
         return []
     return json.loads(path.read_text())
@@ -241,7 +241,7 @@ def write_pilot_claims_from_scope(scope: dict, n: int = 10) -> list[dict]:
         )
         if len(claims) >= n:
             break
-    (DERIVED / "pilot_claims.json").write_text(json.dumps(claims, ensure_ascii=False, indent=2))
+    (PILOT_DIR / "pilot_claims.json").write_text(json.dumps(claims, ensure_ascii=False, indent=2))
     return claims
 
 
@@ -252,9 +252,9 @@ def match_all(claims: list[dict], bundles: list[dict]) -> list[dict]:
             if bundle.get("missing"):
                 continue
             rows.append(match_claim_on_bundle(claim, bundle))
-    path = DERIVED / "pilot_claim_matches.csv"
+    path = PILOT_DIR / "pilot_claim_matches.csv"
     import pandas as pd
 
     pd.DataFrame(rows).to_csv(path, index=False)
-    (DERIVED / "pilot_claim_matches.json").write_text(json.dumps(rows, ensure_ascii=False, indent=2))
+    (PILOT_DIR / "pilot_claim_matches.json").write_text(json.dumps(rows, ensure_ascii=False, indent=2))
     return rows

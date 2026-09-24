@@ -7,7 +7,7 @@ from collections import Counter
 import networkx as nx
 import pandas as pd
 
-from src.config import ARENA_TITLES, DERIVED, EVENT_END, EVENT_START, FIGURES, PHASES
+from src.config import ARENA_TITLES, EVENT_END, EVENT_START, FIG_PILOT, PHASES
 from src.preprocess import (
     EditorMap,
     is_revert_summary,
@@ -251,7 +251,7 @@ def week5_report(bundles: list[dict], editor_map: EditorMap) -> dict:
 def save_degree_figure(G: nx.DiGraph, path=None, title=None) -> str:
     import matplotlib.pyplot as plt
 
-    path = path or (FIGURES / "pilot_en_degree_hist.png")
+    path = path or (FIG_PILOT / "pilot_en_degree_hist.png")
     degrees = [d for _, d in G.degree()]
     fig, ax = plt.subplots(figsize=(6, 4))
     if degrees:

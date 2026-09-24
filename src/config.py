@@ -11,8 +11,23 @@ CACHE = DATA / "cache"
 RAW = DATA / "raw"
 DERIVED = DATA / "derived"
 FIGURES = ROOT / "figures"
+# Stage folders. editor_map.json stays in DERIVED and is gitignored.
+PILOT_DIR = DERIVED / "pilot"
+CORPUS_DIR = DERIVED / "corpus"
+CLAIMS_DIR = DERIVED / "claims"
+WEEK5_DIR = DERIVED / "week5"
+WEEK6_DIR = DERIVED / "week6"
+WEEK7_DIR = DERIVED / "week7"
+FIG_PILOT = FIGURES / "pilot"
+FIG_WEEK5 = FIGURES / "week5"
+FIG_WEEK6 = FIGURES / "week6"
+FIG_WEEK7 = FIGURES / "week7"
 
-for _p in (CACHE, RAW, DERIVED, FIGURES):
+for _p in (
+    CACHE, RAW, DERIVED, FIGURES,
+    PILOT_DIR, CORPUS_DIR, CLAIMS_DIR, WEEK5_DIR, WEEK6_DIR, WEEK7_DIR,
+    FIG_PILOT, FIG_WEEK5, FIG_WEEK6, FIG_WEEK7,
+):
     _p.mkdir(parents=True, exist_ok=True)
 
 # Locked 2026-09-22. Student reports the professor agreed in person the same day.

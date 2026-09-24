@@ -13,11 +13,11 @@ from datetime import datetime
 from pathlib import Path
 from statistics import median
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.config import ARENA_TITLES, DERIVED, EVENT_START, FIGURES, RAW
+from src.config import ARENA_TITLES, EVENT_START, FIG_WEEK6, RAW, WEEK6_DIR
 from src.mediawiki import api_query
 from src.networks import arena_bundles, week5_report
 from src.preprocess import EditorMap, looks_like_bot_name
@@ -160,7 +160,7 @@ def _figures(groups, core, bipartite) -> None:
     matplotlib.use("Agg", force=False)
     import matplotlib.pyplot as plt
 
-    FIGURES.mkdir(parents=True, exist_ok=True)
+    FIG_WEEK6.mkdir(parents=True, exist_ok=True)
     fig, ax = plt.subplots(figsize=(7.2, 4.2))
     sizes = [len(g) for g in groups] or [0]
     ax.bar(range(1, len(sizes) + 1), sizes, color="#1B3A5F")
@@ -168,7 +168,7 @@ def _figures(groups, core, bipartite) -> None:
     ax.set_ylabel("Editors")
     ax.set_title("Revert-network communities, English arena, 22 Apr–30 Jun 2025")
     fig.tight_layout()
-    fig.savefig(FIGURES / "week6_communities.png", dpi=140)
+    fig.savefig(FIG_WEEK6 / "week6_communities.png", dpi=140)
     plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(6.4, 4.2))
@@ -180,7 +180,7 @@ def _figures(groups, core, bipartite) -> None:
     ax.set_ylabel("Editors")
     ax.set_title("Editor–article bipartite graph, English arena")
     fig.tight_layout()
-    fig.savefig(FIGURES / "week6_bipartite.png", dpi=140)
+    fig.savefig(FIG_WEEK6 / "week6_bipartite.png", dpi=140)
     plt.close(fig)
 
     fig, ax = plt.subplots(figsize=(6.4, 4.2))
@@ -188,7 +188,7 @@ def _figures(groups, core, bipartite) -> None:
     ax.set_ylabel("Editors")
     ax.set_title(f"Main k-core of the revert graph (k = {core['max_k']})")
     fig.tight_layout()
-    fig.savefig(FIGURES / "week6_kcore.png", dpi=140)
+    fig.savefig(FIG_WEEK6 / "week6_kcore.png", dpi=140)
     plt.close(fig)
 
 
@@ -260,10 +260,10 @@ def main() -> None:
         }
         for editor, row in signals.items()
     }
-    DERIVED.mkdir(parents=True, exist_ok=True)
-    (DERIVED / "week6_rq1.json").write_text(json.dumps(payload, indent=2))
-    (DERIVED / "week6_tenure.json").write_text(json.dumps(tenure_rows, indent=2))
-    (DERIVED / "week6_bipartite_edges.csv").write_text(
+    WEEK6_DIR.mkdir(parents=True, exist_ok=True)
+    (WEEK6_DIR / "week6_rq1.json").write_text(json.dumps(payload, indent=2))
+    (WEEK6_DIR / "week6_tenure.json").write_text(json.dumps(tenure_rows, indent=2))
+    (WEEK6_DIR / "week6_bipartite_edges.csv").write_text(
         "editor,article\n" + "\n".join(f"{row['editor']},{row['article']}" for row in bipartite["edges"]) + "\n"
     )
     _figures(groups, core, bipartite)
@@ -284,7 +284,7 @@ def main() -> None:
         verdict["reason"],
         "",
     ]
-    (DERIVED / "week6_note.md").write_text("\n".join(note))
+    (WEEK6_DIR / "week6_note.md").write_text("\n".join(note))
     print(verdict["h1"], alignment, tenure["status"], flush=True)
 
 

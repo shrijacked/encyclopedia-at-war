@@ -7,13 +7,13 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.insert(0, str(ROOT))
 
 from src.analyze import load_bundles, run_analysis
 from src.catalogue import scope_catalogue
 from src.collect import collect_pilot
-from src.config import DERIVED
+from src.config import PILOT_DIR
 from src.match import load_pilot_claims, match_all, write_pilot_claims_from_scope
 from src.verify_resources import run_f10
 
@@ -60,13 +60,13 @@ def main() -> None:
         "f10_pass": sum(1 for c in checks if c["status"] == "pass"),
         "f10_fail": sum(1 for c in checks if c["status"] == "fail"),
         "collection": collection,
-        "analysis_path": str(DERIVED / "pilot_analysis_summary.json"),
-        "scope_path": str(DERIVED / "claim_catalogue_scope.json"),
-        "matches_path": str(DERIVED / "pilot_claim_matches.csv"),
+        "analysis_path": str(PILOT_DIR / "pilot_analysis_summary.json"),
+        "scope_path": str(PILOT_DIR / "claim_catalogue_scope.json"),
+        "matches_path": str(PILOT_DIR / "pilot_claim_matches.csv"),
         "n_claims": len(claims),
         "n_match_hits": hits,
     }
-    (DERIVED / "pilot_run.json").write_text(json.dumps(run, indent=2, default=str))
+    (PILOT_DIR / "pilot_run.json").write_text(json.dumps(run, indent=2, default=str))
     print(f"Done in {elapsed:.1f}s", flush=True)
 
 

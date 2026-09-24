@@ -10,12 +10,12 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parent.parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from src.citations import extract_urls, label_country
-from src.config import DERIVED, FIGURES, PHASES, RAW
+from src.config import CORPUS_DIR, FIG_WEEK7, PHASES, RAW, WEEK7_DIR
 from src.week7 import (
     empty_counts,
     h3c_decision,
@@ -36,7 +36,7 @@ def _page_record(edition: str, title: str, revisions: list[dict]) -> dict:
 
 
 def _load_core_titles() -> list[str]:
-    payload = json.loads((DERIVED / "article_core.json").read_text())
+    payload = json.loads((CORPUS_DIR / "article_core.json").read_text())
     return list(payload["titles"])
 
 
@@ -158,7 +158,7 @@ def _figure(summary: dict) -> None:
     matplotlib.use("Agg", force=False)
     import matplotlib.pyplot as plt
 
-    FIGURES.mkdir(parents=True, exist_ok=True)
+    FIG_WEEK7.mkdir(parents=True, exist_ok=True)
     weeks = [row["week"] for row in summary["weekly_series"]]
     fig, ax = plt.subplots(figsize=(8.2, 4.4))
     for edition, color in (("en", "#1B3A5F"), ("hi", "#9B2D3B"), ("ur", "#5A6570")):
@@ -176,19 +176,19 @@ def _figure(summary: dict) -> None:
     ax.set_ylim(0, 1)
     ax.legend()
     fig.tight_layout()
-    fig.savefig(FIGURES / "week7_unk_coverage.png", dpi=140)
+    fig.savefig(FIG_WEEK7 / "week7_unk_coverage.png", dpi=140)
     plt.close(fig)
 
 
 def main() -> None:
-    extracted_path = DERIVED / "week7_page_domains.json"
+    extracted_path = WEEK7_DIR / "week7_page_domains.json"
     if extracted_path.exists() and "--reextract" not in sys.argv:
         extracted = json.loads(extracted_path.read_text())
     else:
         extracted = extract_pages()
         extracted_path.write_text(json.dumps(extracted))
     summary = summarize(extracted)
-    (DERIVED / "week7_citations.json").write_text(json.dumps(summary, indent=2))
+    (WEEK7_DIR / "week7_citations.json").write_text(json.dumps(summary, indent=2))
     published = summary["h3c"]["published"]
     lines = [
         "# Week 7 citation note",
@@ -206,7 +206,7 @@ def main() -> None:
         summary["h3c"]["reason"] if not published else "H3c matrix is in week7_citations.json under h3c.matrix.",
         "",
     ]
-    (DERIVED / "week7_note.md").write_text("\n".join(lines))
+    (WEEK7_DIR / "week7_note.md").write_text("\n".join(lines))
     _figure(summary)
     print("published", published, "unk", summary["h3c"].get("unk_share"), flush=True)
     print("top", summary["top_unlabeled_domains"][:15], flush=True)
