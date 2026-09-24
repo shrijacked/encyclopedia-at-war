@@ -1,0 +1,147 @@
+{
+  "note": "Distinct false-claim sentences from text_claim_quotes.json that are not already pilot_01–pilot_10. pattern_groups are search phrases, not a reading of Wikipedia. valence stays uncoded. user_verified stays false. Hits from the matcher are UNVERIFIED.",
+  "claims": [
+    {
+      "claim_id": "census_01",
+      "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+      "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+      "outlet": "AltNews",
+      "match": true,
+      "pattern_groups": [["trump", "u-turn"], ["changed his tune"]],
+      "valence": "uncoded",
+      "user_verified": false,
+      "note": "Opening paragraph of the AltNews page. Not one of the original 10."
+    },
+    {
+      "claim_id": "census_02",
+      "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+      "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+      "outlet": "AltNews",
+      "match": true,
+      "pattern_groups": [["asim munir", "parade"]],
+      "valence": "uncoded",
+      "user_verified": false,
+      "note": "Requires both the name and parade, so ordinary Munir coverage does not count."
+    },
+    {
+      "claim_id": "census_03",
+      "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+      "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+      "outlet": "AltNews",
+      "match": true,
+      "pattern_groups": [["kamu duyurusu"], ["department of tourism", "cancel"]],
+      "valence": "uncoded",
+      "user_verified": false,
+      "note": "The page's name for the letter is Kamu Duyurusu."
+    },
+    {
+      "claim_id": "census_04",
+      "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+      "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+      "also_urls": ["https://www.boomlive.in/fact-check/fake-news-pakistan-india-nuclear-leak-letter-28550"],
+      "outlet": "AltNews",
+      "match": true,
+      "pattern_groups": [["radiation leak"]],
+      "valence": "uncoded",
+      "user_verified": false,
+      "note": "AltNews and BOOM checked the same letter. One claim, two outlets."
+    },
+    {
+      "claim_id": "census_05",
+      "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+      "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+      "also_urls": ["https://www.boomlive.in/fact-check/operation-sindoor-india-pakistan-military-damage-graphic-cnn-fact-check-28538"],
+      "outlet": "AltNews",
+      "match": true,
+      "pattern_groups": [["cnn", "infographic"]],
+      "valence": "uncoded",
+      "user_verified": false,
+      "note": "AltNews and BOOM checked the same graphic. One claim, two outlets."
+    },
+    {
+      "claim_id": "census_06",
+      "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+      "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+      "outlet": "DFRAC",
+      "match": true,
+      "pattern_groups": [["nasr"]],
+      "valence": "uncoded",
+      "user_verified": false,
+      "note": "The page says the clip is a 2019 Nasr test. The word nasr can also name the real missile, so a hit is not proof of the video."
+    },
+    {
+      "claim_id": "census_07",
+      "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+      "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+      "outlet": "BOOM",
+      "match": true,
+      "pattern_groups": [["dance of the hillary"], ["ransomware"]],
+      "valence": "uncoded",
+      "user_verified": false,
+      "note": "WhatsApp forward during the conflict. Not a battlefield claim."
+    },
+    {
+      "claim_id": "census_08",
+      "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+      "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+      "outlet": "BOOM",
+      "match": true,
+      "pattern_groups": [["telegraph", "china"]],
+      "valence": "uncoded",
+      "user_verified": false,
+      "note": "Both words must sit within 500 characters. A Telegraph cite about something else does not count."
+    },
+    {
+      "claim_id": "census_09",
+      "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+      "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+      "outlet": "BOOM",
+      "match": true,
+      "pattern_groups": [["kiran bedi"], ["pahalgam", "resolution"]],
+      "valence": "uncoded",
+      "user_verified": false,
+      "note": "BOOM names Kiran Bedi among the people who posted it."
+    },
+    {
+      "claim_id": "census_10",
+      "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+      "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+      "outlet": "BOOM",
+      "match": true,
+      "pattern_groups": [["ishaq dar"], ["undisputed king"]],
+      "valence": "uncoded",
+      "user_verified": false,
+      "note": "Two phrases, either one. Ishaq Dar is specific. Undisputed king is the article's phrase."
+    },
+    {
+      "claim_id": "census_skip_toll",
+      "claim_text": "Two-wheelers will have to pay toll from 15 July 2025.",
+      "source_url": "https://www.altnews.in/media-misreport-fact-check-toll-tax-on-scooter-bike-two-wheeler-from-july-15/",
+      "match": false,
+      "reason": "In the Operation Sindoor search results, but the claim is a toll-tax misreport, not this conflict.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "census_skip_vyomika",
+      "claim_text": "Viral Accounts of Wing Commander Vyomika Singh, Col Qureshi Are Parody",
+      "source_url": "https://www.boomlive.in/fact-check/wing-commander-vyomika-singh-colonel-sofia-qureshi-india-pakistan-operation-sindoor-ceasefire-28522",
+      "match": false,
+      "reason": "The page HTML had no ClaimReview sentence. Matching her name would hit real coverage of the officer.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "census_skip_qari",
+      "source_url": "https://www.altnews.in/his-name-was-qari-mohammad-iqbal-he-was-not-a-terrorist/",
+      "match": false,
+      "reason": "Already coded as pilot_04.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "census_skip_shivangi",
+      "source_url": "https://www.boomlive.in/fact-check/fake-news-indian-airforce-pilot-shivangi-singh-rafale-captured-pakistan-india-conflict-factcheck-28526",
+      "match": false,
+      "reason": "Already coded as pilot_05.",
+      "user_verified": false
+    }
+  ]
+}

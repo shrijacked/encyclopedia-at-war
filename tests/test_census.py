@@ -3,6 +3,7 @@
 from src.census import (
     altnews_article_urls,
     article_opening,
+    body_claim_lines,
     boom_article_urls,
     boom_claim_review,
     dfrac_article_urls,
@@ -72,6 +73,28 @@ def test_article_opening_stops_before_related_stories():
     paras = article_opening(html, limit=2)
     assert len(paras) == 1
     assert paras[0].startswith("On the morning of May 7")
+
+
+def test_body_claim_lines_prefers_the_claim_review():
+    html = """
+    <div class="article-body"><h2>Not the claim</h2><p>A long enough opening paragraph that should not be used when a claim review exists here.</p></div>
+    <div itemtype="https://schema.org/ClaimReview"><span itemprop="reviewBody" class="value">Visuals show a false event</span></div></article>
+    """
+    assert body_claim_lines(html) == ["Visuals show a false event"]
+
+
+def test_body_claim_lines_keeps_each_claimed_paragraph_on_a_roundup():
+    html = """
+    <div class="article-body">
+      <p>On May 9, several mainstream Indian news channels dramatically reported that the Indian Navy had destroyed Karachi port and aired it as breaking news.</p>
+      <p>Zee News, News18 and others all claimed that Islamabad was under siege during the same night of fighting.</p>
+      <div class="related-articles"><p>A later page claimed that an unrelated politician said something entirely different in another year.</p></div>
+    </div>
+    """
+    lines = body_claim_lines(html)
+    assert len(lines) == 2
+    assert lines[0].startswith("On May 9")
+    assert "Islamabad" in lines[1]
 
 
 def test_published_date_and_window():

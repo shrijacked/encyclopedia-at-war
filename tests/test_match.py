@@ -25,6 +25,22 @@ def test_removal_timestamp_is_first_absent_revision():
     assert within_first_24h(last["timestamp"], gone["timestamp"]) is True
 
 
+def test_radiation_leak_is_the_phrase_not_the_word_radiation():
+    revs = [
+        {
+            "revid": 1,
+            "timestamp": "2025-05-13T08:00:00Z",
+            "content": "The article discusses radiation from a reactor.",
+        },
+        {
+            "revid": 2,
+            "timestamp": "2025-05-13T09:00:00Z",
+            "content": "A memo claimed a radiation leak in northern Pakistan.",
+        },
+    ]
+    assert first_hit(revs, [["radiation leak"]])["revid"] == 2
+
+
 def test_coup_does_not_match_inside_couple():
     revs = [
         {

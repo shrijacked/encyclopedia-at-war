@@ -1,0 +1,3785 @@
+[
+  {
+    "claim_id": "census_01",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 India–Pakistan conflict",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 3923,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 India–Pakistan conflict",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 3923,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 India–Pakistan conflict",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 3923,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "en",
+    "inserted_at": "2025-05-15T13:50:21Z",
+    "contested_at": "2025-05-16T12:20:32Z",
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": true,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 India–Pakistan conflict",
+    "insert_revid": 1290550406,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 3923,
+    "mention_frame": "mentioned_as_false",
+    "match_snippet": "e=Business Today |language=en}}</ref> The [[International Atomic Energy Agency]] also affirmed after investigations that there had been no radiation leak or release from any nuclear facility in Pakistan.<ref>{{Cite web |date=2025-05-15 |title=No radiation leak from Pakistan’s nuclear facility after India standoff: UN watchdog |url=",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "en",
+    "inserted_at": "2025-05-25T02:16:03Z",
+    "contested_at": "2025-05-25T10:51:37Z",
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": true,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 India–Pakistan conflict",
+    "insert_revid": 1292074385,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 3923,
+    "mention_frame": "mentioned_as_false",
+    "match_snippet": "ion-in-praising-air-force-based-on-fake-daily-telegraph-clipping/ |access-date=2025-05-24 |website=[[Alt News]] |language=en-GB}}</ref> A [[CNN]] infographic purportedly verifying Pakistan's official claims of gains and losses in the conflict was similarly found to have been fabricated.<ref name=\":0\" /><ref>{{Cite web |last=Pujara |fir",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 India–Pakistan conflict",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 3923,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 India–Pakistan conflict",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 3923,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "en",
+    "inserted_at": "2025-05-28T15:50:42Z",
+    "contested_at": "2025-05-29T03:43:34Z",
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": true,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 India–Pakistan conflict",
+    "insert_revid": 1292745801,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 3923,
+    "mention_frame": "stated_as_fact",
+    "match_snippet": "th the confrontation taking place at distances exceeding 100 kilometres in some instances.<ref>{{cite web|last1=Barker|first1=Memphis|title=China helped Pakistan shoot down Indian planes, report says|url=https://www.yahoo.com/news/china-helped-pakistan-shoot-down-142036091.html|website=[[Yahoo News]]|publisher=[[The Telegraph]]|date=8 May 2025|access-date=28 May 2025}}</ref> {| class=\"wikitable sortable\" style=\"font-size:85%; margin:0 0 0.5em 1em; float:right;\" |+Targets of the maiden missile strikes",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 India–Pakistan conflict",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 3923,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "en",
+    "inserted_at": "2025-05-08T16:09:49Z",
+    "contested_at": "2025-05-08T16:15:31Z",
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": true,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 India–Pakistan conflict",
+    "insert_revid": 1289433553,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 3923,
+    "mention_frame": "stated_as_fact",
+    "match_snippet": "ef> in May 7 Sharif said that \"we will avenge each drop of the blood of these martyrs.\" While deputy prime minister and foreign minister, [[Ishaq Dar]] said in an interview with ''[[The Guardian]]'' that the country would go to \"any extent\" to defend its dignity.<ref>{{Cite news |last=Ellis-Petersen |first=Hannah |last2=Baloch",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_01",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 Pahalgam attack",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 2161,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 Pahalgam attack",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 2161,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 Pahalgam attack",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 2161,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 Pahalgam attack",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 2161,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 Pahalgam attack",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 2161,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 Pahalgam attack",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 2161,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 Pahalgam attack",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 2161,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 Pahalgam attack",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 2161,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 Pahalgam attack",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 2161,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "en",
+    "inserted_at": "2025-07-26T15:04:41Z",
+    "contested_at": "2025-07-28T18:23:56Z",
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 Pahalgam attack",
+    "insert_revid": 1302620401,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 2161,
+    "mention_frame": "stated_as_fact",
+    "match_snippet": "icials later said that the attackers belong to a TRF unit known as the \"Falcon Squad\".<ref name=\":0\" /> The foreign minister of Pakistan [[Ishaq Dar]] stated in the Parliament of Pakistan, \"We don't consider TRF illegal. Show us proof they carried out the Pahalgam attack. Show ownership by TRF. We won't accept the allegation.\"",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_01",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Dassault Rafale",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 832,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Dassault Rafale",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 832,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Dassault Rafale",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 832,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Dassault Rafale",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 832,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Dassault Rafale",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 832,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "en",
+    "inserted_at": "2025-04-29T13:29:32Z",
+    "contested_at": "2025-04-29T17:16:48Z",
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": true,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Dassault Rafale",
+    "insert_revid": 1287953777,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 832,
+    "mention_frame": "stated_as_fact",
+    "match_snippet": "year under a [[Strategic partnership|Strategic Partnership]] (SP) model. The Navy was finalising its specific Naval Air Staff Requirements (NASR). INS Vikrant was scheduled to be commissioned by 2020.<ref>{{Cite web |last=Livefist |first=Team |date=2018-01-08 |title=NAVY DOGFIGHT BEGINS: India Opens Talks With Boeing & Das",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Dassault Rafale",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 832,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "en",
+    "inserted_at": "2025-05-21T06:53:18Z",
+    "contested_at": "2025-05-21T10:58:11Z",
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": true,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Dassault Rafale",
+    "insert_revid": 1291436859,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 832,
+    "mention_frame": "stated_as_fact",
+    "match_snippet": "rning Post|date=12 May 2025 |language=en|first=Liu |last=Zhen }}</ref><ref>{{Cite web|url=https://www.hindustantimes.com/india-news/what-is-china-made-pl-15-missile-which-is-used-by-paf-5-facts-101747028732470-amp.html|title=What is China-made PL-15 missile which is used by PAF? 5 facts {{!}} Latest News India - Hindustan Times|website=Hindustan Times|date=12 May 2025 |language=en|first= |last= }}</ref><ref>{{Cite news |last=Lateef |first=Samaan |date=13 May 2025 |title=India confirms Chinese missiles used by Pakistan in strikes |url=https://www.telegraph.co.uk/world-news/2025/05/13/india-says-chinese-missiles-used-by-pakistan-in-strikes/ |access-date=21 May 2025 |work=[[The Daily Telegraph]] |language=en-GB |issn=0307-1235}}</ref>",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Dassault Rafale",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 832,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "en",
+    "inserted_at": "2025-05-25T01:20:44Z",
+    "contested_at": "2025-05-25T01:22:54Z",
+    "removed_at": "2025-05-25T01:29:08Z",
+    "hours_to_remove": 0.14,
+    "first24h_contested": true,
+    "first24h_removed": true,
+    "still_alive": false,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Dassault Rafale",
+    "insert_revid": 1292068299,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 832,
+    "mention_frame": "stated_as_fact",
+    "match_snippet": "F. Reported Mechanism of the Shootdowns 1. Aircraft and Weaponry Used: • J-10C Fighters: Pakistani officials, including Foreign Minister Ishaq Dar and Defense Minister Khawaja Muhammad Asif, stated that the PAF used Chinese-made J-10C jets, equipped with PL-15 beyond-visual-range (BVR) air-to-air missiles. The J-10C is a 4.5",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_01",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Indus Waters Treaty",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 1509,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Indus Waters Treaty",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 1509,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Indus Waters Treaty",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 1509,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Indus Waters Treaty",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 1509,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Indus Waters Treaty",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 1509,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Indus Waters Treaty",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 1509,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Indus Waters Treaty",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 1509,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Indus Waters Treaty",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 1509,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Indus Waters Treaty",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 1509,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "Indus Waters Treaty",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 1509,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_01",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "PL-15",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 504,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "PL-15",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 504,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "PL-15",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 504,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "PL-15",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 504,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "PL-15",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 504,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "PL-15",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 504,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "PL-15",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 504,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "PL-15",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 504,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "PL-15",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 504,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "en",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "PL-15",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 504,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_01",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 भारत-पाकिस्तान संघर्ष",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 27,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 भारत-पाकिस्तान संघर्ष",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 27,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 भारत-पाकिस्तान संघर्ष",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 27,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 भारत-पाकिस्तान संघर्ष",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 27,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 भारत-पाकिस्तान संघर्ष",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 27,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 भारत-पाकिस्तान संघर्ष",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 27,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 भारत-पाकिस्तान संघर्ष",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 27,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 भारत-पाकिस्तान संघर्ष",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 27,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 भारत-पाकिस्तान संघर्ष",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 27,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "hi",
+    "inserted_at": "2025-05-12T11:40:51Z",
+    "contested_at": null,
+    "removed_at": "2025-05-12T15:28:52Z",
+    "hours_to_remove": 3.8002777777777776,
+    "first24h_contested": false,
+    "first24h_removed": true,
+    "still_alive": false,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "2025 भारत-पाकिस्तान संघर्ष",
+    "insert_revid": 6413846,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 27,
+    "mention_frame": "stated_as_fact",
+    "match_snippet": "f> == Ceasefire == === Agreement === On 10 May 2025, the Foreign Secretary of India [[Vikram Misri]] and the Pakistani Foreign Minister [[Ishaq Dar]]<ref name=\"TheHindu_IN_PK_agree_ceasefire\" /><ref name=\"Dawn_IN_PK_welcome_ceasefire\" /> stated that both militaries agreed to a full ceasefire and that hostilities would end as",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_01",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "डसॉल्ट राफेल",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 59,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "डसॉल्ट राफेल",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 59,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "डसॉल्ट राफेल",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 59,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "डसॉल्ट राफेल",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 59,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "डसॉल्ट राफेल",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 59,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "डसॉल्ट राफेल",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 59,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "डसॉल्ट राफेल",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 59,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "डसॉल्ट राफेल",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 59,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "डसॉल्ट राफेल",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 59,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "डसॉल्ट राफेल",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 59,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_01",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "पहलगाम हमला 2025",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 93,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "पहलगाम हमला 2025",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 93,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "पहलगाम हमला 2025",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 93,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "पहलगाम हमला 2025",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 93,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "पहलगाम हमला 2025",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 93,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "पहलगाम हमला 2025",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 93,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "पहलगाम हमला 2025",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 93,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "पहलगाम हमला 2025",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 93,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "पहलगाम हमला 2025",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 93,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "पहलगाम हमला 2025",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 93,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_01",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "सिंधु जल समझौता",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 81,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "सिंधु जल समझौता",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 81,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "सिंधु जल समझौता",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 81,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "सिंधु जल समझौता",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 81,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "सिंधु जल समझौता",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 81,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "सिंधु जल समझौता",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 81,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "सिंधु जल समझौता",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 81,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "सिंधु जल समझौता",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 81,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "सिंधु जल समझौता",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 81,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "hi",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "सिंधु जल समझौता",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 81,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_01",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "داسو رافال",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 37,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "داسو رافال",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 37,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "داسو رافال",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 37,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "داسو رافال",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 37,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "داسو رافال",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 37,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "داسو رافال",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 37,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "داسو رافال",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 37,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "داسو رافال",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 37,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "داسو رافال",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 37,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "داسو رافال",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 37,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_01",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "سندھ طاس معاہدہ",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 46,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "سندھ طاس معاہدہ",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 46,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "سندھ طاس معاہدہ",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 46,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "سندھ طاس معاہدہ",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 46,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "سندھ طاس معاہدہ",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 46,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "سندھ طاس معاہدہ",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 46,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "سندھ طاس معاہدہ",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 46,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "سندھ طاس معاہدہ",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 46,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "سندھ طاس معاہدہ",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 46,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "سندھ طاس معاہدہ",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 46,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_01",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پاک بھارت تنازع 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 298,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پاک بھارت تنازع 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 298,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پاک بھارت تنازع 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 298,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پاک بھارت تنازع 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 298,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پاک بھارت تنازع 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 298,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پاک بھارت تنازع 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 298,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پاک بھارت تنازع 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 298,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پاک بھارت تنازع 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 298,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پاک بھارت تنازع 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 298,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پاک بھارت تنازع 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 298,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_01",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پہلگام حملہ 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "trump",
+        "u-turn"
+      ],
+      [
+        "changed his tune"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/did-trump-make-a-u-turn-on-his-role-in-the-india%e2%80%91pakistan-ceasefire-as-news-outlets-claimed/",
+    "claim_text": "US President Donald Trump did a u-turn on his earlier claims that he stopped the India-Pakistan conflict, and gave Narendra Modi credit for the ceasefire.",
+    "content_revisions_scanned": 17,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_02",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پہلگام حملہ 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "asim munir",
+        "parade"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/news18-toi-india-today-among-others-misreport-that-pak-army-chief-asim-munir-was-invited-for-us-army-parade/",
+    "claim_text": "Pakistan's army chief Asim Munir was invited to the US Army's 250th anniversary parade.",
+    "content_revisions_scanned": 17,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_03",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پہلگام حملہ 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kamu duyurusu"
+      ],
+      [
+        "department of tourism",
+        "cancel"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/exclusive-turkey-tourism-ministry-denies-issuing-viral-letter-urging-indians-not-to-cancel-travel-plans/",
+    "claim_text": "Turkey's department of tourism issued a public announcement urging Indians not to cancel trips.",
+    "content_revisions_scanned": 17,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_04",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پہلگام حملہ 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "radiation leak"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/viral-memo-confirming-radiation-leak-in-pakistan-is-fake/",
+    "claim_text": "A Pakistan government memorandum confirmed a radiation leak in northern Pakistan.",
+    "content_revisions_scanned": 17,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_05",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پہلگام حملہ 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "cnn",
+        "infographic"
+      ]
+    ],
+    "source_url": "https://www.altnews.in/india-pakistan-conflict-cnn-denies-it-made-viral-infographic-showing-indian-side-suffered-more-losses/",
+    "claim_text": "A CNN graphic showed India suffered higher military losses than Pakistan.",
+    "content_revisions_scanned": 17,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_06",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پہلگام حملہ 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "nasr"
+      ]
+    ],
+    "source_url": "https://dfrac.org/en/2025/05/07/old-nasr-missile-test-falsely-shared-as-a-pakistan-strike-on-india/",
+    "claim_text": "A viral video shows a missile launch from the Pakistan Army on India.",
+    "content_revisions_scanned": 17,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_07",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پہلگام حملہ 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "dance of the hillary"
+      ],
+      [
+        "ransomware"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fake-news-atms-closed-3-days-india-pakistan-hillary-dancing-operation-sindoor-whatsapp-forward-factcheck-28520",
+    "claim_text": "ATMs across India will remain shut because of a Pakistan ransomware attack spreading a virus named Dance of the Hillary.",
+    "content_revisions_scanned": 17,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_08",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پہلگام حملہ 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "telegraph",
+        "china"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/fact-check-the-telegraph-china-pakistan-india-fighter-jets-operation-sindoor-28549",
+    "claim_text": "A Telegraph UK journalist wrote that China helped Pakistan shoot down India's fighter jets.",
+    "content_revisions_scanned": 17,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_09",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پہلگام حملہ 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "kiran bedi"
+      ],
+      [
+        "pahalgam",
+        "resolution"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/india-pakistan-pahalgam-attack-united-nations-kiran-bedi-28744",
+    "claim_text": "Pakistan influenced a United Nations resolution to deny that the Pahalgam attackers targeted victims based on religion.",
+    "content_revisions_scanned": 17,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  },
+  {
+    "claim_id": "census_10",
+    "edition": "ur",
+    "inserted_at": null,
+    "contested_at": null,
+    "removed_at": null,
+    "hours_to_remove": null,
+    "first24h_contested": false,
+    "first24h_removed": false,
+    "still_alive": true,
+    "census_at": "2026-09-01",
+    "verification": "UNVERIFIED",
+    "article": "پہلگام حملہ 2025ء",
+    "insert_revid": null,
+    "patterns": [
+      [
+        "ishaq dar"
+      ],
+      [
+        "undisputed king"
+      ]
+    ],
+    "source_url": "https://www.boomlive.in/fact-check/pakistan-deputy-prime-foreign-minister-ishaq-dar-telegraph-report-undisputed-king-air-force-fact-check-28589",
+    "claim_text": "Pakistan's Deputy Prime Minister Ishaq Dar said The Daily Telegraph declared the Pakistan Air Force the undisputed king of the skies.",
+    "content_revisions_scanned": 17,
+    "mention_frame": "",
+    "match_snippet": "",
+    "match_basis": "census_claim_patterns",
+    "valence": "uncoded"
+  }
+]
