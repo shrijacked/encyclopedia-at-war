@@ -1,8 +1,9 @@
 # PROGRESS.md
 
-**Course week:** 3 (student-locked F3/F7/F8/F9/F14/F1 on 2026-09-22)  
-**Updated:** 2026-09-22  
-**Mode this session:** WORK — quoted the 25 text-titled fact-check pages
+**Course week:** 5 gate met (English arena revert and co-edit networks, 2026-09-24). Week 6 has not been started.  
+**Hard rule (student, 2026-09-22):** Do not start the next week until the current week's gate in PROJECT.md §8 is met.  
+**Updated:** 2026-09-24  
+**Mode this session:** WORK — Week 5 network figures
 
 ## Status this session
 
@@ -35,19 +36,19 @@ Prior session: Stage-0 pilot **ran to completion** (`src/run_pilot.py`, 3,547.5 
 
 | Q | Decision | Marker |
 |---|---|---|
-| F3 | first-24h survival primary; daily intensity is the covariate; half-life comes from the survival curve | **student-locked 2026-09-22** |
-| F7 | 6 case studies, floor 5 if the sixth is visual-only | **student-locked 2026-09-22** |
-| F8 | metadata-wide, full text on ~60; not 300–400 full histories | **student-locked 2026-09-22** |
-| F9 | Stage-0 pilot is the micro-analysis | **student-locked 2026-09-22** |
-| F14 | discussion only; testable piece is en-vs-hi editing, not age/city | **student-locked 2026-09-22** |
-| F1 if <100 text-encodable | full census + penetration rate; do not pad with video | **student-locked 2026-09-22** |
+| F3 | first-24h survival primary; daily intensity is the covariate; half-life comes from the survival curve | **professor agreed in person, as reported 2026-09-22** |
+| F7 | 6 case studies, floor 5 if the sixth is visual-only | **professor agreed in person, as reported 2026-09-22** |
+| F8 | metadata-wide, full text on ~60; not 300–400 full histories | **professor agreed in person, as reported 2026-09-22** |
+| F9 | Stage-0 pilot is the micro-analysis | **professor agreed in person, as reported 2026-09-22** |
+| F14 | discussion only; testable piece is en-vs-hi editing, not age/city | **professor agreed in person, as reported 2026-09-22** |
+| F1 if <100 text-encodable | full census + penetration rate; do not pad with video | **professor agreed in person, as reported 2026-09-22** |
 
 ## Human-verification queue
 
 - [x] Replace `data/derived/pilot_claims.json` with 10 real false-claim sentences + valence — DONE 2026-09-01 via web recheck: claim wording extracted from the actual AltNews roundup + BOOM May-2025 report pages (source URLs in file). 7 pro-India / 3 pro-Pakistan valence (imbalance noted; rebalance at Week-4 census). **Student eyeball pass still owed** (`user_verified` stays false until then)
 - [x] Keep/drop rows in `claim_catalogue_scope.json` — DONE 2026-09-01: 7 keep / 6 drop with reasons; "drop" rows retained for the visual-share (filter-at-the-door) statistic; PIB PDF (406) needs an alternate URL at census time. **Student eyeball pass still owed**
 - [ ] Do not treat `pilot_claim_matches.csv` hits as findings. Rematch 2026-09-22 after the matcher fix: 12 insertion hits, frames attached, all UNVERIFIED. `stated_as_fact` means no denial cue beside the keywords.
-- [ ] T4: 100 hand-checked reverts
+- [ ] T4: 100 hand-checked reverts. Machine audit of 100 identity reverts is in `revert_check_100.json` (100/100 sha1 confirmed). A student read of those rows is still open.
 - [ ] Hindi reading; Urdu spot-checks
 
 ## Week-2 gate — maintainer review (2026-09-01)
@@ -76,6 +77,7 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 - RQ2 coded-claim matcher (fixed 2026-09-22): 10 claims, 130 rows, 12 UNVERIFIED insertion hits with mention_frame — `pilot_claim_matches.csv`
 - Fact-check page census (2026-09-22): 138 pages, 91 in the publication window, 25 text-guess / 66 visual-guess — `claim_census.json`. Not a claim coding and not a survival result.
 - Text-page quotes (2026-09-22): 25 pages read. 16 false-claim quotes, 4 roundups, 5 pages that are not a single false claim — `text_claim_quotes.json`. `user_verified` stays false.
+- Census-claim match (2026-09-22): 10 new claims, 130 rows, 9 UNVERIFIED insertion hits — `census_claim_matches.csv`. Not survival findings. Five claims had no hit. `census_06` hit is the acronym NASR on the Rafale page. `census_10` hits are the name Ishaq Dar, not the Telegraph slogan.
 - RQ5 pageviews/edits: `pilot_pageview_edit.csv`
 - RQ4 feature check: texts exist; Jaccard 0.215 (not H4)
 - Global-user home: 18/20 resolved (17 enwiki, 1 bnwiki)
@@ -98,3 +100,11 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 - 2026-09-22 (later): matcher fix. OR phrases, whole words, proximity, removal only if the phrase stays gone, mention_frame on each hit. Rematch written to `pilot_claim_matches.csv`. Not survival findings.
 - 2026-09-22 (census): pooled AltNews, BOOM, and DFRAC pages for the publication window. 25 text-guess pages, so the under-100 fallback is the working plan. PIB not counted.
 - 2026-09-22 (quotes): copied ClaimReview lines and opening paragraphs from those 25 pages into `text_claim_quotes.json`. 16 are false-claim quotes. Not matched to Wikipedia yet.
+- 2026-09-22 (census match): `census_01`–`census_10` scanned on the 13 pilot pages. 9 UNVERIFIED hits. No survival times. Next plan step is the ~60-article freeze, not another match.
+- 2026-09-22 (F8 freeze): 62 English titles in `article_core.json`. Rule: linked from the conflict article and linking back, plus the article itself. 438 outgoing links, 858 backlinks in the metadata pool.
+- 2026-09-22 (Week 3 corpus): all 62 core titles have revision text in `data/raw`. Pages over 2,500 revisions store text from 2025-04-01 and keep the full revision count. Wide pool metadata is `wide_pool_metadata.json` (858 pages, no full text). 32 titles have a Hindi langlink, 43 have Urdu. Talk counts and move logs are on each file. 17 pages have a move log; the stored history is already on the current title. The Pakistan Super League move was a draftify in August 2024, before that page's first stored revision.
+- 2026-09-22 (Week 4): `claim_catalogue.json` has 113 sentences copied from the 91 in-window pages (35 BOOM ClaimReview lines, 75 AltNews, 3 DFRAC). Count is over 100, so the under-100 fallback does not trigger. PIB’s May 2025 PDF downloaded but had no extractable text. Revert check: 100/100 stored wikitext matches the earlier revision; 72/100 summaries read as content reverts. `revert_agreement_100.json`. Usernames removed. `user_verified` stays false. Week 5 not started.
+- 2026-09-22 (revert check): 100 earliest event-window identity reverts on the English arena, 100/100 sha1 confirmed, 58/100 also say revert in the summary — `revert_check_100.json`. Not a hand-label.
+- 2026-09-22 (citation snapshot): one revision per downloaded page, each domain counted once — `citation_snapshot.csv`. English conflict snapshot: 165 domains, 9 labeled IN, 7 PK, 7 INTL, 142 unlabeled. Not the 62-article core, and not an H3c result.
+- 2026-09-22 (survival inputs): 9 unverified hits copied to `survival_inputs.json`. 7 still marked alive, 2 removed inside 24h. Kaplan–Meier was not fit. Not a survival result.
+- 2026-09-24 (Week 5): English arena only (conflict + Pahalgam, 22 Apr–30 Jun 2025). Revert network 500 nodes, 139 edges, 405 components, largest 79. Co-edit network 500 nodes, 81,495 edges, 1 component — a shared-article clique, not a camp finding. Cumulative editors: 291 through 6 May, 422 through 10 May, 500 through 30 Jun. Active editors by phase: 291 buildup, 216 war, 152 after the ceasefire. Figures: `figures/week5_revert_degree.png`, `figures/week5_coedit_degree.png`, `figures/week5_growth.png`, `figures/week5_components.png`. Numbers: `data/derived/week5_networks.json` and `week5_note.md`. Bots dropped. Rafale, Indus Waters Treaty, and PL-15 excluded. Not an RQ1 finding. No camp labels.

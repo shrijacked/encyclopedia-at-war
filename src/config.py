@@ -15,7 +15,7 @@ FIGURES = ROOT / "figures"
 for _p in (CACHE, RAW, DERIVED, FIGURES):
     _p.mkdir(parents=True, exist_ok=True)
 
-# Student-locked 2026-09-22. Professor has not countersigned.
+# Locked 2026-09-22. Student reports the professor agreed in person the same day.
 # F3: first-24h survival is primary; daily intensity is the attention covariate.
 # Half-life is a Kaplan–Meier output, not a third study.
 F3_MODE = "both_24h_and_daily_intensity"
@@ -54,6 +54,12 @@ REQUEST_SLEEP_S = 1.25
 
 EVENT_START = "2025-04-22"
 EVENT_END = "2025-06-30"
+# Week 5 slices. Inclusive dates. War is 7–10 May; ceasefire slice starts 11 May.
+PHASES = (
+    ("buildup", "2025-04-22", "2025-05-06"),
+    ("war", "2025-05-07", "2025-05-10"),
+    ("after_ceasefire", "2025-05-11", "2025-06-30"),
+)
 CONTENT_FROM = "2025-04-01"  # full text only from here on large articles
 CENSUS_AS_OF = "2026-09-01"  # still-alive census date (~16 months)
 
@@ -75,5 +81,5 @@ PILOT_SEEDS = [
 
 BOT_NAME_MARKERS = ("bot", "Bot")
 REVERT_SUMMARY_RE = (
-    r"(?i)\b(rv|revert|reverted|undid|undo|rollback|rolled\s+back)\b"
+    r"(?i)\b(rv|revert\w*|undid|undo|rollback|rolled\s+back)\b"
 )

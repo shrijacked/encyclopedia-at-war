@@ -108,7 +108,7 @@ def pageview_table(bundles: list[dict]) -> list[dict]:
 def run_analysis() -> dict:
     bundles = load_bundles()
     emap = EditorMap()
-    net = build_en_revert_network(bundles, emap)
+    net = build_en_revert_network(bundles, emap, edge_csv=DERIVED / "pilot_en_revert_edges.csv")
     emap.save()
     fig = save_degree_figure(net["graph"])
     cites = citation_tables(bundles)

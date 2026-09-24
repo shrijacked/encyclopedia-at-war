@@ -7,7 +7,7 @@ from collections import Counter
 import networkx as nx
 import pandas as pd
 
-from src.config import ARENA_TITLES, DERIVED, EVENT_END, EVENT_START, FIGURES
+from src.config import ARENA_TITLES, DERIVED, EVENT_END, EVENT_START, FIGURES, PHASES
 from src.preprocess import (
     EditorMap,
     is_revert_summary,
@@ -97,7 +97,8 @@ def build_en_revert_network(
         {"source": a, "target": b, "weight": w, "sign": -1}
         for (a, b), w in counts.items()
     ]
-    pd.DataFrame(edge_rows).to_csv(edge_csv or (DERIVED / "pilot_en_revert_edges.csv"), index=False)
+    if edge_csv is not None:
+        pd.DataFrame(edge_rows).to_csv(edge_csv, index=False)
 
     stats = {
         "editors_nonbot": len(nodes_users),
@@ -112,6 +113,139 @@ def build_en_revert_network(
         "top_betweenness": [{"editor": e, "betweenness": b} for e, b in top_brokers],
     }
     return {"graph": G, "stats": stats}
+
+
+def revisions_between(revisions: list[dict], start: str, end: str) -> list[dict]:
+    """Inclusive UTC dates. Empty timestamps are dropped."""
+    kept = []
+    for rev in revisions:
+        day = (rev.get("timestamp") or "")[:10]
+        if len(day) == 10 and start <= day <= end:
+            kept.append(rev)
+    return kept
+
+
+def bundles_between(bundles: list[dict], start: str, end: str) -> list[dict]:
+    out = []
+    for bundle in bundles:
+        sliced = dict(bundle)
+        sliced["revisions"] = revisions_between(bundle.get("revisions") or [], start, end)
+        out.append(sliced)
+    return out
+
+
+def graph_descriptives(G: nx.Graph) -> dict:
+    """Degree histogram, components, and isolates. Directed graphs use weak components."""
+    degrees = [d for _, d in G.degree()]
+    hist = Counter(degrees)
+    n_nodes = G.number_of_nodes()
+    if n_nodes == 0:
+        components = 0
+        largest = 0
+    elif G.is_directed():
+        parts = list(nx.weakly_connected_components(G))
+        components = len(parts)
+        largest = max(len(c) for c in parts)
+    else:
+        parts = list(nx.connected_components(G))
+        components = len(parts)
+        largest = max(len(c) for c in parts)
+    return {
+        "nodes": n_nodes,
+        "edges": G.number_of_edges(),
+        "components": components,
+        "largest_component": largest,
+        "isolates": sum(1 for d in degrees if d == 0),
+        "mean_degree": (sum(degrees) / len(degrees)) if degrees else 0,
+        "max_degree": max(degrees) if degrees else 0,
+        "degree_histogram": {str(k): hist[k] for k in sorted(hist)},
+    }
+
+
+def build_coedit_network(bundles: list[dict], editor_map: EditorMap, edge_csv=None) -> dict:
+    """Undirected positive ties: two editors who both edited the same article.
+
+    Weight is the number of shared articles. A single article is a clique.
+    Bots are dropped. Nodes are Editor_ ids.
+    """
+    article_editors: dict[str, set[str]] = {}
+    for bundle in bundles:
+        if bundle.get("edition") not in (None, "en") or bundle.get("missing"):
+            continue
+        editors = set()
+        for rev in bundle.get("revisions") or []:
+            user = rev.get("user")
+            if not user or looks_like_bot_name(user):
+                continue
+            editors.add(editor_map.get(user))
+        if editors:
+            article_editors[bundle.get("title") or ""] = editors
+
+    counts: Counter = Counter()
+    nodes: set[str] = set()
+    for editors in article_editors.values():
+        nodes |= editors
+        ordered = sorted(editors)
+        for i, a in enumerate(ordered):
+            for b in ordered[i + 1 :]:
+                counts[(a, b)] += 1
+
+    G = nx.Graph()
+    G.add_nodes_from(nodes)
+    for (a, b), w in counts.items():
+        G.add_edge(a, b, weight=w, sign=1)
+
+    if edge_csv is not None:
+        pd.DataFrame(
+            [{"source": a, "target": b, "weight": w, "sign": 1} for (a, b), w in counts.items()]
+        ).to_csv(edge_csv, index=False)
+
+    stats = graph_descriptives(G)
+    stats["articles"] = sorted(article_editors)
+    stats["definition"] = "shared_article_clique"
+    return {"graph": G, "stats": stats}
+
+
+def week5_report(bundles: list[dict], editor_map: EditorMap) -> dict:
+    """Arena-only English networks for the full window, each phase, and cumulative growth.
+
+    Rafale, Indus Waters Treaty, and PL-15 never enter, even if they are in `bundles`.
+    """
+    arena = arena_bundles(bundles)
+    full_revert = build_en_revert_network(arena, editor_map, edge_csv=None)
+    full_coedit = build_coedit_network(arena, editor_map, edge_csv=None)
+
+    phases = {}
+    for name, start, end in PHASES:
+        sliced = bundles_between(arena, start, end)
+        phases[name] = {
+            "start": start,
+            "end": end,
+            "revert": graph_descriptives(build_en_revert_network(sliced, editor_map, edge_csv=None)["graph"]),
+            "coedit": build_coedit_network(sliced, editor_map, edge_csv=None)["stats"],
+        }
+
+    growth = {}
+    for name, _start, end in PHASES:
+        sliced = bundles_between(arena, EVENT_START, end)
+        growth[name] = {
+            "through": end,
+            "revert": graph_descriptives(build_en_revert_network(sliced, editor_map, edge_csv=None)["graph"]),
+            "coedit": build_coedit_network(sliced, editor_map, edge_csv=None)["stats"],
+        }
+
+    return {
+        "window": f"{EVENT_START}..{EVENT_END}",
+        "articles": [b.get("title") for b in arena],
+        "excluded": ["Dassault Rafale", "Indus Waters Treaty", "PL-15"],
+        "nodes_are": "Editor_ ids",
+        "bots": "usernames containing 'bot' are dropped",
+        "revert": graph_descriptives(full_revert["graph"]),
+        "coedit": full_coedit["stats"],
+        "phases": phases,
+        "growth": growth,
+        "graphs": {"revert": full_revert["graph"], "coedit": full_coedit["graph"]},
+    }
 
 
 def save_degree_figure(G: nx.DiGraph, path=None, title=None) -> str:

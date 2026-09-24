@@ -1,0 +1,310 @@
+{
+  "window": "2025-04-22..2025-06-30",
+  "articles": [
+    "2025 India\u2013Pakistan conflict",
+    "2025 Pahalgam attack"
+  ],
+  "excluded": [
+    "Dassault Rafale",
+    "Indus Waters Treaty",
+    "PL-15"
+  ],
+  "nodes_are": "Editor_ ids",
+  "bots": "usernames containing 'bot' are dropped",
+  "revert": {
+    "nodes": 500,
+    "edges": 139,
+    "components": 405,
+    "largest_component": 79,
+    "isolates": 389,
+    "mean_degree": 0.556,
+    "max_degree": 13,
+    "degree_histogram": {
+      "0": 389,
+      "1": 64,
+      "2": 17,
+      "3": 7,
+      "4": 5,
+      "5": 5,
+      "6": 4,
+      "7": 2,
+      "8": 1,
+      "9": 2,
+      "12": 2,
+      "13": 2
+    }
+  },
+  "coedit": {
+    "nodes": 500,
+    "edges": 81495,
+    "components": 1,
+    "largest_component": 500,
+    "isolates": 0,
+    "mean_degree": 325.98,
+    "max_degree": 499,
+    "degree_histogram": {
+      "288": 205,
+      "294": 211,
+      "499": 84
+    },
+    "articles": [
+      "2025 India\u2013Pakistan conflict",
+      "2025 Pahalgam attack"
+    ],
+    "definition": "shared_article_clique"
+  },
+  "phases": {
+    "buildup": {
+      "start": "2025-04-22",
+      "end": "2025-05-06",
+      "revert": {
+        "nodes": 291,
+        "edges": 41,
+        "components": 253,
+        "largest_component": 18,
+        "isolates": 240,
+        "mean_degree": 0.281786941580756,
+        "max_degree": 5,
+        "degree_histogram": {
+          "0": 240,
+          "1": 36,
+          "2": 6,
+          "3": 4,
+          "4": 3,
+          "5": 2
+        }
+      },
+      "coedit": {
+        "nodes": 291,
+        "edges": 34163,
+        "components": 1,
+        "largest_component": 291,
+        "isolates": 0,
+        "mean_degree": 234.79725085910653,
+        "max_degree": 290,
+        "degree_histogram": {
+          "39": 32,
+          "258": 251,
+          "290": 8
+        },
+        "articles": [
+          "2025 India\u2013Pakistan conflict",
+          "2025 Pahalgam attack"
+        ],
+        "definition": "shared_article_clique"
+      }
+    },
+    "war": {
+      "start": "2025-05-07",
+      "end": "2025-05-10",
+      "revert": {
+        "nodes": 216,
+        "edges": 34,
+        "components": 186,
+        "largest_component": 23,
+        "isolates": 178,
+        "mean_degree": 0.3148148148148148,
+        "max_degree": 6,
+        "degree_histogram": {
+          "0": 178,
+          "1": 28,
+          "2": 2,
+          "3": 1,
+          "4": 4,
+          "5": 1,
+          "6": 2
+        }
+      },
+      "coedit": {
+        "nodes": 216,
+        "edges": 19926,
+        "components": 1,
+        "largest_component": 216,
+        "isolates": 0,
+        "mean_degree": 184.5,
+        "max_degree": 215,
+        "degree_histogram": {
+          "32": 18,
+          "197": 183,
+          "215": 15
+        },
+        "articles": [
+          "2025 India\u2013Pakistan conflict",
+          "2025 Pahalgam attack"
+        ],
+        "definition": "shared_article_clique"
+      }
+    },
+    "after_ceasefire": {
+      "start": "2025-05-11",
+      "end": "2025-06-30",
+      "revert": {
+        "nodes": 152,
+        "edges": 67,
+        "components": 115,
+        "largest_component": 32,
+        "isolates": 109,
+        "mean_degree": 0.881578947368421,
+        "max_degree": 13,
+        "degree_histogram": {
+          "0": 109,
+          "1": 19,
+          "2": 7,
+          "3": 3,
+          "4": 2,
+          "5": 4,
+          "6": 2,
+          "7": 2,
+          "8": 2,
+          "9": 1,
+          "13": 1
+        }
+      },
+      "coedit": {
+        "nodes": 152,
+        "edges": 9215,
+        "components": 1,
+        "largest_component": 152,
+        "isolates": 0,
+        "mean_degree": 121.25,
+        "max_degree": 151,
+        "degree_histogram": {
+          "32": 19,
+          "132": 119,
+          "151": 14
+        },
+        "articles": [
+          "2025 India\u2013Pakistan conflict",
+          "2025 Pahalgam attack"
+        ],
+        "definition": "shared_article_clique"
+      }
+    }
+  },
+  "growth": {
+    "buildup": {
+      "through": "2025-05-06",
+      "revert": {
+        "nodes": 291,
+        "edges": 41,
+        "components": 253,
+        "largest_component": 18,
+        "isolates": 240,
+        "mean_degree": 0.281786941580756,
+        "max_degree": 5,
+        "degree_histogram": {
+          "0": 240,
+          "1": 36,
+          "2": 6,
+          "3": 4,
+          "4": 3,
+          "5": 2
+        }
+      },
+      "coedit": {
+        "nodes": 291,
+        "edges": 34163,
+        "components": 1,
+        "largest_component": 291,
+        "isolates": 0,
+        "mean_degree": 234.79725085910653,
+        "max_degree": 290,
+        "degree_histogram": {
+          "39": 32,
+          "258": 251,
+          "290": 8
+        },
+        "articles": [
+          "2025 India\u2013Pakistan conflict",
+          "2025 Pahalgam attack"
+        ],
+        "definition": "shared_article_clique"
+      }
+    },
+    "war": {
+      "through": "2025-05-10",
+      "revert": {
+        "nodes": 422,
+        "edges": 75,
+        "components": 355,
+        "largest_component": 51,
+        "isolates": 339,
+        "mean_degree": 0.35545023696682465,
+        "max_degree": 6,
+        "degree_histogram": {
+          "0": 339,
+          "1": 57,
+          "2": 8,
+          "3": 6,
+          "4": 4,
+          "5": 5,
+          "6": 3
+        }
+      },
+      "coedit": {
+        "nodes": 422,
+        "edges": 58491,
+        "components": 1,
+        "largest_component": 422,
+        "isolates": 0,
+        "mean_degree": 277.2085308056872,
+        "max_degree": 421,
+        "degree_histogram": {
+          "216": 148,
+          "273": 205,
+          "421": 69
+        },
+        "articles": [
+          "2025 India\u2013Pakistan conflict",
+          "2025 Pahalgam attack"
+        ],
+        "definition": "shared_article_clique"
+      }
+    },
+    "after_ceasefire": {
+      "through": "2025-06-30",
+      "revert": {
+        "nodes": 500,
+        "edges": 139,
+        "components": 405,
+        "largest_component": 79,
+        "isolates": 389,
+        "mean_degree": 0.556,
+        "max_degree": 13,
+        "degree_histogram": {
+          "0": 389,
+          "1": 64,
+          "2": 17,
+          "3": 7,
+          "4": 5,
+          "5": 5,
+          "6": 4,
+          "7": 2,
+          "8": 1,
+          "9": 2,
+          "12": 2,
+          "13": 2
+        }
+      },
+      "coedit": {
+        "nodes": 500,
+        "edges": 81495,
+        "components": 1,
+        "largest_component": 500,
+        "isolates": 0,
+        "mean_degree": 325.98,
+        "max_degree": 499,
+        "degree_histogram": {
+          "288": 205,
+          "294": 211,
+          "499": 84
+        },
+        "articles": [
+          "2025 India\u2013Pakistan conflict",
+          "2025 Pahalgam attack"
+        ],
+        "definition": "shared_article_clique"
+      }
+    }
+  }
+}

@@ -1,0 +1,112 @@
+"""Week 5 arena networks: slices, co-edit ties, bots, and the long-lived seeds."""
+
+import json
+from pathlib import Path
+
+from src.networks import build_en_revert_network, week5_report
+from src.preprocess import EditorMap
+from src.week5 import render_note, write_week5
+
+
+def _bundles():
+    return [
+        {
+            "edition": "en",
+            "title": "Dassault Rafale",
+            "revisions": [
+                {"timestamp": "2025-05-07T00:00:00Z", "user": "RafaleOnly", "sha1": "r1"},
+            ],
+        },
+        {
+            "edition": "en",
+            "title": "2025 India–Pakistan conflict",
+            "revisions": [
+                {"timestamp": "2025-04-22T00:00:00Z", "user": "Ada", "sha1": "a"},
+                {"timestamp": "2025-04-23T00:00:00Z", "user": "Bea", "sha1": "b"},
+                {"timestamp": "2025-04-24T00:00:00Z", "user": "Ada", "sha1": "a"},
+                {"timestamp": "2025-05-08T00:00:00Z", "user": "Cy", "sha1": "c"},
+                {"timestamp": "2025-05-12T00:00:00Z", "user": "ConflictBot", "sha1": "d"},
+                {"timestamp": "2025-07-01T00:00:00Z", "user": "Late", "sha1": "e"},
+            ],
+        },
+        {
+            "edition": "en",
+            "title": "2025 Pahalgam attack",
+            "revisions": [
+                {"timestamp": "2025-05-06T00:00:00Z", "user": "Ada", "sha1": "p"},
+            ],
+        },
+    ]
+
+
+def test_week5_drops_bots_rafale_and_july():
+    report = week5_report(_bundles(), EditorMap(path=Path("/tmp/eaw-week5-map-absent.json")))
+    ids = set(report["graphs"]["revert"].nodes) | set(report["graphs"]["coedit"].nodes)
+    assert ids
+    assert all(n.startswith("Editor_") for n in ids)
+    # RafaleOnly, ConflictBot, and the July editor never become nodes.
+    assert report["revert"]["nodes"] == 3
+    assert "Dassault Rafale" not in report["articles"]
+    assert report["articles"] == ["2025 India–Pakistan conflict", "2025 Pahalgam attack"]
+
+
+def test_slices_and_cumulative_growth():
+    report = week5_report(_bundles(), EditorMap(path=Path("/tmp/eaw-week5-map-absent-2.json")))
+    buildup = report["phases"]["buildup"]["coedit"]
+    war = report["phases"]["war"]["coedit"]
+    after = report["phases"]["after_ceasefire"]["coedit"]
+    assert buildup["nodes"] == 2  # Ada, Bea. May 6 Pahalgam is still buildup.
+    assert war["nodes"] == 1  # Cy
+    assert after["nodes"] == 0  # only the bot
+    growth_nodes = [report["growth"][name]["revert"]["nodes"] for name, _, _ in (
+        ("buildup", None, None),
+    )]
+    # cumulative editors never shrink
+    seq = [report["growth"][name]["coedit"]["nodes"] for name in ("buildup", "war", "after_ceasefire")]
+    assert seq == sorted(seq)
+    assert seq[-1] == 3
+    assert growth_nodes[0] == 2
+
+
+def test_coedit_is_shared_article_and_revert_is_identity():
+    report = week5_report(_bundles(), EditorMap(path=Path("/tmp/eaw-week5-map-absent-3.json")))
+    co = report["graphs"]["coedit"]
+    # Ada, Bea, and Cy all edited the conflict article, so the full window is a triangle.
+    assert co.number_of_edges() == 3
+    weights = {co.edges[a, b]["weight"] for a, b in co.edges}
+    signs = {co.edges[a, b]["sign"] for a, b in co.edges}
+    assert weights == {1}
+    assert signs == {1}
+    rev = report["graphs"]["revert"]
+    assert rev.number_of_edges() == 1
+    src, dst = next(iter(rev.edges))
+    assert rev.edges[src, dst]["sign"] == -1
+
+
+def test_revert_builder_does_not_write_a_csv_unless_asked(tmp_path):
+    target = tmp_path / "nope.csv"
+    build_en_revert_network(_bundles()[1:2], EditorMap(path=tmp_path / "map.json"), edge_csv=None)
+    assert not target.exists()
+    asked = tmp_path / "edges.csv"
+    build_en_revert_network(_bundles()[1:2], EditorMap(path=tmp_path / "map.json"), edge_csv=asked)
+    assert asked.exists()
+
+
+def test_note_points_every_headline_number_at_the_json(tmp_path):
+    report = week5_report(_bundles(), EditorMap(path=tmp_path / "map.json"))
+    report.pop("graphs")
+    note = render_note(report)
+    nodes = report["revert"]["nodes"]
+    assert f"{nodes} (`week5_networks.json` → `revert.nodes`)" in note
+    written = write_week5(report, tmp_path, tmp_path)
+    payload = json.loads((tmp_path / "week5_networks.json").read_text())
+    assert "graphs" not in payload
+    assert payload["revert"]["nodes"] == nodes
+    for name in (
+        "week5_revert_degree.png",
+        "week5_coedit_degree.png",
+        "week5_growth.png",
+        "week5_components.png",
+    ):
+        assert (tmp_path / name).exists()
+    assert written["note"].endswith("week5_note.md")
