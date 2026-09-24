@@ -1,0 +1,103 @@
+{
+  "status": "not_a_finding",
+  "kaplan_meier_fit": false,
+  "n_rows": 130,
+  "n_insertion_hits": 9,
+  "n_still_alive": 7,
+  "n_first24h_removed": 2,
+  "verification": "UNVERIFIED",
+  "hits": [
+    {
+      "claim_id": "census_04",
+      "edition": "en",
+      "article": "2025 India\u2013Pakistan conflict",
+      "inserted_at": "2025-05-15T13:50:21Z",
+      "removed_at": "",
+      "still_alive": "True",
+      "first24h_removed": "False",
+      "mention_frame": "mentioned_as_false"
+    },
+    {
+      "claim_id": "census_05",
+      "edition": "en",
+      "article": "2025 India\u2013Pakistan conflict",
+      "inserted_at": "2025-05-25T02:16:03Z",
+      "removed_at": "",
+      "still_alive": "True",
+      "first24h_removed": "False",
+      "mention_frame": "mentioned_as_false"
+    },
+    {
+      "claim_id": "census_08",
+      "edition": "en",
+      "article": "2025 India\u2013Pakistan conflict",
+      "inserted_at": "2025-05-28T15:50:42Z",
+      "removed_at": "",
+      "still_alive": "True",
+      "first24h_removed": "False",
+      "mention_frame": "stated_as_fact"
+    },
+    {
+      "claim_id": "census_10",
+      "edition": "en",
+      "article": "2025 India\u2013Pakistan conflict",
+      "inserted_at": "2025-05-08T16:09:49Z",
+      "removed_at": "",
+      "still_alive": "True",
+      "first24h_removed": "False",
+      "mention_frame": "stated_as_fact"
+    },
+    {
+      "claim_id": "census_10",
+      "edition": "en",
+      "article": "2025 Pahalgam attack",
+      "inserted_at": "2025-07-26T15:04:41Z",
+      "removed_at": "",
+      "still_alive": "True",
+      "first24h_removed": "False",
+      "mention_frame": "stated_as_fact"
+    },
+    {
+      "claim_id": "census_06",
+      "edition": "en",
+      "article": "Dassault Rafale",
+      "inserted_at": "2025-04-29T13:29:32Z",
+      "removed_at": "",
+      "still_alive": "True",
+      "first24h_removed": "False",
+      "mention_frame": "stated_as_fact"
+    },
+    {
+      "claim_id": "census_08",
+      "edition": "en",
+      "article": "Dassault Rafale",
+      "inserted_at": "2025-05-21T06:53:18Z",
+      "removed_at": "",
+      "still_alive": "True",
+      "first24h_removed": "False",
+      "mention_frame": "stated_as_fact"
+    },
+    {
+      "claim_id": "census_10",
+      "edition": "en",
+      "article": "Dassault Rafale",
+      "inserted_at": "2025-05-25T01:20:44Z",
+      "removed_at": "2025-05-25T01:29:08Z",
+      "still_alive": "False",
+      "first24h_removed": "True",
+      "mention_frame": "stated_as_fact"
+    },
+    {
+      "claim_id": "census_10",
+      "edition": "hi",
+      "article": "2025 \u092d\u093e\u0930\u0924-\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0938\u0902\u0918\u0930\u094d\u0937",
+      "inserted_at": "2025-05-12T11:40:51Z",
+      "removed_at": "2025-05-12T15:28:52Z",
+      "still_alive": "False",
+      "first24h_removed": "True",
+      "mention_frame": "stated_as_fact"
+    }
+  ],
+  "source": "census_claim_matches.csv",
+  "note": "Checkpoint fields copied from unverified keyword hits. Kaplan\u2013Meier was not fit. census_06 is the NASR acronym on the Rafale page. census_10 matches the name Ishaq Dar, not the Telegraph slogan. user_verified was not set."
+}

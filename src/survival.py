@@ -51,6 +51,38 @@ def daily_intensity(edit_timestamps: list[str], day: str) -> int:
     return sum(1 for ts in edit_timestamps if parse_ts(ts).date() == target)
 
 
+def survival_input_summary(rows: list[dict]) -> dict:
+    """Checkpoint fields for rows that have an insertion time.
+
+    This is the input list for a later Kaplan–Meier fit. It is not that fit.
+    """
+    hits = [row for row in rows if row.get("inserted_at")]
+    return {
+        "status": "not_a_finding",
+        "kaplan_meier_fit": False,
+        "n_rows": len(rows),
+        "n_insertion_hits": len(hits),
+        "n_still_alive": sum(1 for row in hits if str(row.get("still_alive")).lower() == "true" or row.get("still_alive") is True),
+        "n_first24h_removed": sum(
+            1 for row in hits if str(row.get("first24h_removed")).lower() == "true" or row.get("first24h_removed") is True
+        ),
+        "verification": "UNVERIFIED",
+        "hits": [
+            {
+                "claim_id": row.get("claim_id"),
+                "edition": row.get("edition"),
+                "article": row.get("article"),
+                "inserted_at": row.get("inserted_at"),
+                "removed_at": row.get("removed_at"),
+                "still_alive": row.get("still_alive"),
+                "first24h_removed": row.get("first24h_removed"),
+                "mention_frame": row.get("mention_frame"),
+            }
+            for row in hits
+        ],
+    }
+
+
 def event_row(
     claim_id: str,
     edition: str,

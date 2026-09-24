@@ -5,6 +5,7 @@ from src.survival import (
     event_row,
     hours_between,
     still_alive,
+    survival_input_summary,
     within_first_24h,
 )
 
@@ -57,3 +58,17 @@ def test_daily_intensity_counts_one_utc_day():
     ]
     assert daily_intensity(stamps, "2025-05-07") == 2
     assert daily_intensity(stamps, "2025-05-08") == 1
+
+
+def test_survival_summary_keeps_hits_unverified_and_does_not_fit_a_curve():
+    summary = survival_input_summary(
+        [
+            {"claim_id": "a", "inserted_at": None, "still_alive": False, "first24h_removed": False},
+            {"claim_id": "b", "inserted_at": "2025-05-07T00:00:00Z", "still_alive": True, "first24h_removed": False},
+        ]
+    )
+    assert summary["status"] == "not_a_finding"
+    assert summary["kaplan_meier_fit"] is False
+    assert summary["verification"] == "UNVERIFIED"
+    assert summary["n_insertion_hits"] == 1
+    assert summary["n_still_alive"] == 1
