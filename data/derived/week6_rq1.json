@@ -1,0 +1,283 @@
+{
+  "window": "2025-04-22..2025-06-30",
+  "articles": [
+    "2025 India\u2013Pakistan conflict",
+    "2025 Pahalgam attack"
+  ],
+  "revert_nodes": 500,
+  "revert_edges": 139,
+  "communities": [
+    {
+      "community": 1,
+      "size": 19,
+      "india_share": 0.15789473684210525,
+      "pakistan_share": 0.05263157894736842,
+      "unknown_share": 0.7894736842105263,
+      "median_edit_hour_utc": 15.0
+    },
+    {
+      "community": 2,
+      "size": 14,
+      "india_share": 0.07142857142857142,
+      "pakistan_share": 0.0,
+      "unknown_share": 0.9285714285714286,
+      "median_edit_hour_utc": 14.0
+    },
+    {
+      "community": 3,
+      "size": 14,
+      "india_share": 0.07142857142857142,
+      "pakistan_share": 0.0,
+      "unknown_share": 0.9285714285714286,
+      "median_edit_hour_utc": 14.0
+    },
+    {
+      "community": 4,
+      "size": 11,
+      "india_share": 0.09090909090909091,
+      "pakistan_share": 0.0,
+      "unknown_share": 0.9090909090909091,
+      "median_edit_hour_utc": 12.0
+    },
+    {
+      "community": 5,
+      "size": 11,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 13.0
+    },
+    {
+      "community": 6,
+      "size": 10,
+      "india_share": 0.1,
+      "pakistan_share": 0.0,
+      "unknown_share": 0.9,
+      "median_edit_hour_utc": 20.0
+    },
+    {
+      "community": 7,
+      "size": 3,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 18.0
+    },
+    {
+      "community": 8,
+      "size": 3,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 8.0
+    },
+    {
+      "community": 9,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 21.0
+    },
+    {
+      "community": 10,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 18.5
+    },
+    {
+      "community": 11,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 11.0
+    },
+    {
+      "community": 12,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 19.0
+    },
+    {
+      "community": 13,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 3.25
+    },
+    {
+      "community": 14,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 17.5
+    },
+    {
+      "community": 15,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 15.0
+    },
+    {
+      "community": 16,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 3.0
+    },
+    {
+      "community": 17,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 15.25
+    },
+    {
+      "community": 18,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 20.0
+    },
+    {
+      "community": 19,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 16.5
+    },
+    {
+      "community": 20,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 13.5
+    },
+    {
+      "community": 21,
+      "size": 2,
+      "india_share": 0.0,
+      "pakistan_share": 0.0,
+      "unknown_share": 1.0,
+      "median_edit_hour_utc": 5.5
+    }
+  ],
+  "community_count_size_at_least_2": 21,
+  "k_core": {
+    "max_k": 3,
+    "core_nodes": 16,
+    "editors": [
+      "Editor_013",
+      "Editor_016",
+      "Editor_017",
+      "Editor_023",
+      "Editor_024",
+      "Editor_026",
+      "Editor_032",
+      "Editor_036",
+      "Editor_038",
+      "Editor_047",
+      "Editor_049",
+      "Editor_052",
+      "Editor_054",
+      "Editor_055",
+      "Editor_058",
+      "Editor_063"
+    ]
+  },
+  "brokers": [
+    {
+      "editor": "Editor_047",
+      "betweenness": 0.002243126528444152
+    },
+    {
+      "editor": "Editor_052",
+      "betweenness": 0.001953323361199354
+    },
+    {
+      "editor": "Editor_032",
+      "betweenness": 0.0017025732474702706
+    },
+    {
+      "editor": "Editor_023",
+      "betweenness": 0.0017008965339361073
+    },
+    {
+      "editor": "Editor_054",
+      "betweenness": 0.0016088114266398544
+    },
+    {
+      "editor": "Editor_058",
+      "betweenness": 0.001569202662352818
+    },
+    {
+      "editor": "Editor_013",
+      "betweenness": 0.0014109592296085763
+    },
+    {
+      "editor": "Editor_038",
+      "betweenness": 0.001267097208377359
+    },
+    {
+      "editor": "Editor_049",
+      "betweenness": 0.0012542966981965464
+    },
+    {
+      "editor": "Editor_016",
+      "betweenness": 0.001179802711178716
+    }
+  ],
+  "broker_tenure": {
+    "status": "tested",
+    "broker_mean_days": 3261.1,
+    "other_mean_days": 2004.741935483871,
+    "brokers_older": true,
+    "pvalue": 0.072,
+    "n_brokers_with_age": 10,
+    "n_others_with_age": 93
+  },
+  "preconflict_edit_count": {
+    "editors_measured": 103,
+    "median": 500.0,
+    "capped_at_500": 62,
+    "note": "Edits on English Wikipedia before 22 Apr 2025, capped at 500."
+  },
+  "alignment": {
+    "observed_aligned_communities": 0,
+    "concentration": 0.0,
+    "pvalue": 1.0,
+    "n_perm": 499
+  },
+  "h1": {
+    "h1": "refuted_publishable",
+    "reason": "No national clustering of that kind. The revert graph is a small core plus many editors who revert nobody. That is still a result.",
+    "cluster_level_only": true,
+    "persons_labeled_nationalist": 0
+  },
+  "editing_hour_note": "India (UTC+5:30) and Pakistan (UTC+5) cannot be separated by editing hour. Hour is reported, not used as a national label.",
+  "signal_counts": {
+    "unknown": 103,
+    "india": 7,
+    "pakistan": 1
+  },
+  "bipartite": {
+    "editors_on_one_article": 416,
+    "editors_on_both_articles": 84,
+    "edges": 584
+  },
+  "persons_labeled_nationalist": 0
+}

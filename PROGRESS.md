@@ -1,6 +1,6 @@
 # PROGRESS.md
 
-**Course week:** 5 gate met (English arena revert and co-edit networks, 2026-09-24). Week 6 has not been started.  
+**Course week:** 6 gate met (RQ1 core results, 2026-09-24). Week 7 has not been started.  
 **Hard rule (student, 2026-09-22):** Do not start the next week until the current week's gate in PROJECT.md §8 is met.  
 **Updated:** 2026-09-24  
 **Mode this session:** WORK — Week 5 network figures
@@ -108,3 +108,4 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 - 2026-09-22 (citation snapshot): one revision per downloaded page, each domain counted once — `citation_snapshot.csv`. English conflict snapshot: 165 domains, 9 labeled IN, 7 PK, 7 INTL, 142 unlabeled. Not the 62-article core, and not an H3c result.
 - 2026-09-22 (survival inputs): 9 unverified hits copied to `survival_inputs.json`. 7 still marked alive, 2 removed inside 24h. Kaplan–Meier was not fit. Not a survival result.
 - 2026-09-24 (Week 5): English arena only (conflict + Pahalgam, 22 Apr–30 Jun 2025). Revert network 500 nodes, 139 edges, 405 components, largest 79. Co-edit network 500 nodes, 81,495 edges, 1 component — a shared-article clique, not a camp finding. Cumulative editors: 291 through 6 May, 422 through 10 May, 500 through 30 Jun. Active editors by phase: 291 buildup, 216 war, 152 after the ceasefire. Figures: `figures/week5_revert_degree.png`, `figures/week5_coedit_degree.png`, `figures/week5_growth.png`, `figures/week5_components.png`. Numbers: `data/derived/week5_networks.json` and `week5_note.md`. Bots dropped. Rafale, Indus Waters Treaty, and PL-15 excluded. Not an RQ1 finding. No camp labels.
+- 2026-09-24 (Week 6): RQ1 core on that same graph. 21 Louvain communities of size ≥2. Main k-core is k=3 with 16 editors. Top-10 betweenness brokers are older on average (3,261 vs 2,005 account-days) but the permutation p-value is 0.072, so tenure is not a significant broker marker. Editor–article bipartite graph: 84 editors on both articles, 416 on one. Public signals among 111 editors with a revert tie: 7 India, 1 Pakistan, 103 unknown. Zero communities have a national majority. Alignment p-value 1.0. H1 is refuted and still publishable: no national clustering. Editing hour cannot separate India and Pakistan. No person is labeled a nationalist. Pre-conflict edit counts are capped at 500 (62 of 103 hit the cap; median is the cap, not a true median). Files: `week6_rq1.json`, `week6_note.md`, `week6_tenure.json`, `figures/week6_*.png`.
