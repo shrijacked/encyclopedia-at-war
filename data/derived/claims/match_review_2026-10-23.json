@@ -1,0 +1,206 @@
+{
+  "what_this_is": "Delegated re-read of the 21 keyword hits, 23 October 2026. Checked against stored article text where the evidence line says so. user_verified is false. One hit is a false claim stated as fact.",
+  "n_hits": 21,
+  "n_changed": 1,
+  "verdict_counts": {
+    "asserted_then_removed": 1,
+    "denied": 7,
+    "asserted_disputed": 1,
+    "true_underlying": 2,
+    "false_positive": 8,
+    "attributed": 2
+  },
+  "only_assertion_of_a_false_statement": "pilot_01, English conflict article, Karachi Port heavy damage, 2025-05-09T07:28:56Z to 2025-05-09T07:29:35Z (39 seconds).",
+  "what_this_means_for_rq2": "Keyword presence is not survival. Denials, citation titles, acronyms, and disputed aircraft losses account for the other hits. RQ2 has to search for a claim stated as fact. That search is not built yet. With the current hits, the duration result is one 39-second assertion, plus pages that mention a claim in order to say it is false.",
+  "hits": [
+    {
+      "claim_id": "pilot_01",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "verdict": "asserted_then_removed",
+      "changed": false,
+      "evidence": "Raw text, one revision only: 2025-05-09T07:28:56Z says Pakistani authorities officially admitted Karachi Port sustained heavy damage. The next save is 2025-05-09T07:29:35Z, 39 seconds later, and the sentence is gone. From 2025-05-21 the port is named only inside a list of stories that 'have since been discredited.'",
+      "user_verified": false
+    },
+    {
+      "claim_id": "pilot_03",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "verdict": "denied",
+      "changed": false,
+      "evidence": "From 2025-05-21T05:34:05Z the page lists 'Asim Munir was deposed in a coup' among stories that have since been discredited. The false claim is not stated as fact.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "pilot_04",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "verdict": "denied",
+      "changed": false,
+      "evidence": "The page cites The Week fact-check asking whether Qari Mohammad Iqbal was an LeT terrorist. That is the article reporting the check, not asserting the claim.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "pilot_05",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "verdict": "denied",
+      "changed": false,
+      "evidence": "From 2025-05-26T13:25:51Z the page says 'False reports of Pakistan capturing Indian pilot Shivangi Singh were also widely circulated.' The claim is named as false.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "pilot_06",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "verdict": "asserted_disputed",
+      "changed": false,
+      "evidence": "The matcher hit the casualties line '1 Dassault Rafale shot down', sourced to a CNN item about a French official. The stored snippet shows that. Aircraft losses are coded disputed, not as a clean false statement. A later citation title, 7 July 2025, says 'No Rafale shot down in combat.'",
+      "user_verified": false
+    },
+    {
+      "claim_id": "pilot_07",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "verdict": "true_underlying",
+      "changed": false,
+      "evidence": "From 2025-05-10T04:56:23Z Nur Khan is listed as an airbase reportedly targeted. The fact-check debunked a Sudan video of damage, not the fact that India named the base as a target.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "pilot_06",
+      "edition": "en",
+      "article": "Dassault Rafale",
+      "verdict": "false_positive",
+      "changed": false,
+      "evidence": "'spy balloon' is in the file from the first stored revision, 2025-04-01T05:24:47Z. That is a training incident, and the date is left-censored. It is not the wartime shoot-down claim.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "pilot_06",
+      "edition": "en",
+      "article": "PL-15",
+      "verdict": "attributed",
+      "changed": false,
+      "evidence": "Three revisions from 2025-05-22T16:03:12Z carry the citation title 'Indian Rafale Shot Down by Pakistan'. That is a reference title, not the article stating the loss as fact.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "pilot_04",
+      "edition": "hi",
+      "article": "2025 भारत-पाकिस्तान संघर्ष",
+      "verdict": "denied",
+      "changed": false,
+      "evidence": "The Week fact-check citation is present from the page's first revision, 2025-05-12T11:40:51Z, the bulk paste. English residue in the translation, and it is a fact-check cite.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "pilot_07",
+      "edition": "hi",
+      "article": "2025 भारत-पाकिस्तान संघर्ष",
+      "verdict": "true_underlying",
+      "changed": false,
+      "evidence": "Nur Khan is in the Hindi page from that same first revision. This is the English article pasted across, not a Hindi editor asserting the viral damage video during the war.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "pilot_04",
+      "edition": "ur",
+      "article": "پاک بھارت تنازع 2025ء",
+      "verdict": "denied",
+      "changed": false,
+      "evidence": "The Week citation is in the Urdu page from 2025-05-11T02:03:57Z. Same fact-check cite as English.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "pilot_07",
+      "edition": "ur",
+      "article": "پاک بھارت تنازع 2025ء",
+      "verdict": "attributed",
+      "changed": true,
+      "evidence": "Changed from true_underlying. The stored Urdu file does not contain the sentence 'no evidence has yet been presented.' What it does contain is a CNN quote: India hit Nur Khan and the Pakistani spokesperson said the strikes were intercepted. That is a quoted claim, not the article asserting the viral damage video.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "census_04",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "verdict": "denied",
+      "changed": false,
+      "evidence": "From 2025-05-15T13:50:21Z the page says the IAEA affirmed there had been no radiation leak. The false memo is not asserted.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "census_05",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "verdict": "denied",
+      "changed": false,
+      "evidence": "From 2025-05-25T02:16:03Z: 'A CNN infographic purportedly verifying Pakistan's official claims ... was similarly found to have been fabricated.' The keyword match is the denial, and the denial stays in later revisions.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "census_08",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "verdict": "false_positive",
+      "changed": false,
+      "evidence": "The stored snippet is a real report citation, 'China helped Pakistan shoot down Indian planes, report says.' The debunked item was a different viral post with a fake Telegraph byline. The words matched the wrong text.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "census_10",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "verdict": "false_positive",
+      "changed": false,
+      "evidence": "The logged hit is Ishaq Dar's Guardian interview, a name match. Separately, one revision on 2025-05-18T02:43:00Z, gone by the next save at 03:00:24Z, says Dar cited an AI-generated Telegraph front page calling the PAF the undisputed king of the skies, and that Pakistani media confirmed it was fabricated. That sentence is a denial lasting about 17 minutes. It is not the logged hit, and it is not the claim stated as fact.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "census_10",
+      "edition": "en",
+      "article": "2025 Pahalgam attack",
+      "verdict": "false_positive",
+      "changed": false,
+      "evidence": "Name match on Dar's statement about TRF. The stored insertion time is 2025-07-26, after the 30 June window.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "census_06",
+      "edition": "en",
+      "article": "Dassault Rafale",
+      "verdict": "false_positive",
+      "changed": false,
+      "evidence": "'Naval Air Staff Requirements (NASR)' is in the Rafale article from 2025-04-29T13:29:32Z. The pattern matched the acronym, not a missile launch.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "census_08",
+      "edition": "en",
+      "article": "Dassault Rafale",
+      "verdict": "false_positive",
+      "changed": false,
+      "evidence": "Accepted from the stored snippet: a Hindustan Times explainer on the PL-15, not the fake Telegraph post. Not re-opened in the raw file beyond that snippet.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "census_10",
+      "edition": "en",
+      "article": "Dassault Rafale",
+      "verdict": "false_positive",
+      "changed": false,
+      "evidence": "Ishaq Dar appears in two revisions starting 2025-05-25T01:20:44Z. The stored snippet is Dar on J-10C jets, not the Telegraph slogan. The block is gone within minutes.",
+      "user_verified": false
+    },
+    {
+      "claim_id": "census_10",
+      "edition": "hi",
+      "article": "2025 भारत-पाकिस्तान संघर्ष",
+      "verdict": "false_positive",
+      "changed": false,
+      "evidence": "The stored snippet is Misri and Dar announcing the ceasefire, in English, on the page created 2025-05-12T11:40:51Z. Name match inside the paste. The matcher marked it left-censored.",
+      "user_verified": false
+    }
+  ]
+}

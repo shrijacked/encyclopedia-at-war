@@ -1,0 +1,1460 @@
+{
+  "what_this_is": "Hand-check of a random 100-revert sample from the arena (2026-09-29). Sample = all 19 detector disagreements + 81 random agreed reverts (seed 20260929). NOT the student's hand-label: user_verified is false. Revision ids and summaries are in the gitignored revert_handcheck_100_local.json.",
+  "labels_legend": {
+    "content_dispute": "disagreement over content or sourcing",
+    "terminology_dispute": "wording/label dispute (e.g. militant vs terrorist)",
+    "policy_maintenance": "copyvio, NOTMEMORIAL, AI-content policy",
+    "antivandal_or_unexplained": "patrol revert of vandalism or unexplained removal",
+    "accidental_or_self": "accidental or self-revert (not an interpersonal tie)"
+  },
+  "summary": {
+    "labels": {
+      "antivandal_or_unexplained": 6,
+      "content_dispute": 71,
+      "terminology_dispute": 12,
+      "policy_maintenance": 8,
+      "accidental_or_self": 3
+    },
+    "precision_real_interpersonal_revert": 0.97,
+    "by_detector_real_vs_not": {
+      "both": {
+        "real": 78,
+        "not": 3
+      },
+      "tag_only": {
+        "real": 9,
+        "not": 0
+      },
+      "sha1_only": {
+        "real": 10,
+        "not": 0
+      }
+    },
+    "disputes_on_national_axis": "66/83",
+    "antivandal_share": 0.06
+  },
+  "reverts": [
+    {
+      "sample_id": "R001",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 4,
+      "ai_label": "antivandal_or_unexplained",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Reverts an unexplained change to the casualty sentence.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R002",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -126,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Analysis of who won (Al Jazeera); undo of an undo, sent to talk.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R003",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-manual-revert",
+        "mw-reverted"
+      ],
+      "bytes_delta": -1676,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Removes an analyst's 'clear-cut Indian victory' quote as not neutral/third-party.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R004",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": 403,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Restores Atlantic Council analysis of Pakistani gains; edit war with R084.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R005",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-manual-revert"
+      ],
+      "bytes_delta": -742,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Indian military claim about intercepting Pakistani jets; sourcing (WP:RS).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R006",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-manual-revert"
+      ],
+      "bytes_delta": -420,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Removes an unsourced 'PAF pilot captured near Jaisalmer' claim (a false claim in the catalogue family).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R007",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -1956,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Whether TRF is described as a Pakistan-based offshoot; edit war with R042.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R008",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 332,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Restores '3 Indian jets crashed' after its removal.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R009",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": 263,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Restores a sourced IAF casualty at Udhampur.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R010",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -658,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Le Monde on IAF weaknesses; source-reliability warning.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R011",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-manual-revert"
+      ],
+      "bytes_delta": -10,
+      "ai_label": "terminology_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "'militants' vs 'Islamist terrorists'.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R012",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-manual-revert"
+      ],
+      "bytes_delta": -1209,
+      "ai_label": "policy_maintenance",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Copyright violation removal.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R013",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 532,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Whether India's strike-site images get a dubious tag.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R014",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": 894,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Restores before/after satellite table; asks for talk.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R015",
+      "article": "pahalgam",
+      "detector": "tag_only",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": 1085,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Restores Al Jazeera-sourced text on post-attack Islamophobia.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R016",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-rollback"
+      ],
+      "bytes_delta": -3,
+      "ai_label": "terminology_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Rollback of an IP changing 'gunmen' to 'terrorist'.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R017",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -263,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Factual rank of a casualty ('soldier', not 'officer').",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R018",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -3439,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Image placement/relevance.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R019",
+      "article": "pahalgam",
+      "detector": "tag_only",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -12147,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Removes/restores the international reactions section (structure).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R020",
+      "article": "conflict",
+      "detector": "sha1_only",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -325,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Removes over-detailed Pakistani school/exam closures.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R021",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -129,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Unsourced change to the religious-targeting sentence.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R022",
+      "article": "conflict",
+      "detector": "tag_only",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": -1017,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Removes Indian domestic controversy over Trump ceasefire; no consensus.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R023",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -262,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Image of the two briefing officers; sent to talk.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R024",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -441,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Wording of Pakistan's five-jets claim and CNN report.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R025",
+      "article": "conflict",
+      "detector": "tag_only",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": -1393,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "RUSI analysis that India 'largely achieved' its objectives; opinion sourcing.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R026",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -97,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Chronology/sourcing of the 7-8 May Pakistani attacks.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R027",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 175,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Restores the Responsibility section citing the attackers' stated motive.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R028",
+      "article": "conflict",
+      "detector": "sha1_only",
+      "tags": [],
+      "bytes_delta": -555,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Restores removed analysis and removes a 'pro-Indian website'.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R029",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -840,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Removes a Foreign Affairs opinion piece (too many opinions).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R030",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 560,
+      "ai_label": "antivandal_or_unexplained",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Reverts unexplained infobox removal.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R031",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": 12,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Citation-needed tag on JeM/LeT listed as belligerents.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R032",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -554,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "BBC Verify wreckage videos: removed as not verifiable.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R033",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -1119,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Daniel Pearl link to the Bahawalpur target judged undue.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R034",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-rollback"
+      ],
+      "bytes_delta": -9,
+      "ai_label": "antivandal_or_unexplained",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Rollback of an IP edit summarised 'Factsss'.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R035",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": -219,
+      "ai_label": "terminology_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "MOS:TERRORIST on quoting \"terrorist attack\".",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R036",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -4219,
+      "ai_label": "policy_maintenance",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "WP:NOTMEMORIAL victims list; edit war with R038/R091.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R037",
+      "article": "conflict",
+      "detector": "tag_only",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": 1393,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "RUSI analysis restored while source discussion is open; edit war with R025.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R038",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": -4219,
+      "ai_label": "policy_maintenance",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "WP:NOTMEMORIAL victims list.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R039",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -1639,
+      "ai_label": "accidental_or_self",
+      "ai_real_interpersonal_revert": false,
+      "ai_national_axis": false,
+      "ai_reason": "Reverter says 'my bad' - self-correction.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R040",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -4,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "UNGA link; asks for talk first.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R041",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 762,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Infobox 'Per Pakistan' Indian aircraft losses.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R042",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": 1956,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "TRF as Pakistan-based offshoot; POV accusation.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R043",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": 441,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Wording of Pakistan jet-loss claim and French intelligence report.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R044",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -57,
+      "ai_label": "terminology_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Short description 'Islamist terror attack' vs 'attack'.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R045",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 1906,
+      "ai_label": "policy_maintenance",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Close-paraphrasing removal undone; content is the Pakistani jet claim.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R046",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 1921,
+      "ai_label": "antivandal_or_unexplained",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Restores 'JF-17 shot down' after unexplained removal.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R047",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 241,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Restores 'according to India' strike framing after unexplained reverts.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R048",
+      "article": "conflict",
+      "detector": "tag_only",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -612,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Pakistani accusation of Indian missiles on Adampur/Amritsar.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R049",
+      "article": "conflict",
+      "detector": "sha1_only",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 44,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "See-also/portal links restored.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R050",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 151,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Lead redundancy with the Responsibility section.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R051",
+      "article": "conflict",
+      "detector": "sha1_only",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -234,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Pakistani civilian casualty figure (Geo TV).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R052",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": -535,
+      "ai_label": "accidental_or_self",
+      "ai_real_interpersonal_revert": false,
+      "ai_national_axis": false,
+      "ai_reason": "Summary says 'self revert'.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R053",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": -1766,
+      "ai_label": "accidental_or_self",
+      "ai_real_interpersonal_revert": false,
+      "ai_national_axis": false,
+      "ai_reason": "Summary says 'undid accidentally'; undone again in R073.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R054",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 494,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Perpetrators TRF/LeT in infobox; sourcing.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R055",
+      "article": "conflict",
+      "detector": "tag_only",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -777,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Karachi Bakery renaming protests; inclusion.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R056",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-manual-revert"
+      ],
+      "bytes_delta": -774,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "ANI source (WP:RSPANI) and due weight of a quote box.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R057",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -291,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "TRF designated-terrorist background restored.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R058",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-manual-revert"
+      ],
+      "bytes_delta": 4523,
+      "ai_label": "antivandal_or_unexplained",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "'rv IP' on a large lead/infobox change.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R059",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 604,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Section on Pakistani claimed strikes on Indian bases.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R060",
+      "article": "conflict",
+      "detector": "sha1_only",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -36,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Tweet used as a source; neutrality.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R061",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -1039,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Removal of India-framing content undone; discussed on talk.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R062",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 213,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Keeps nationalities on aircraft-loss lines.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R063",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-rollback"
+      ],
+      "bytes_delta": -50,
+      "ai_label": "antivandal_or_unexplained",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Rollback of a wording change.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R064",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -1012,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Undue addition; talk first.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R065",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -1516,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Indian military statements without third-party sources.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R066",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": -1,
+      "ai_label": "terminology_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "'Loitering munition' vs drone (technical term).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R067",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": -300,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Pakistan denial of initiating hostilities; balance requested.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R068",
+      "article": "pahalgam",
+      "detector": "sha1_only",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 137,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "International reactions list edits; go to talk.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R069",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 425,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Removes a claim that fact-checkers confirmed Pakistan downing Indian jets.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R070",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 20,
+      "ai_label": "terminology_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Restores 'Hindu tourists'/'Islamic terrorism' after removal as propaganda.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R071",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 10,
+      "ai_label": "terminology_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "MOS:TERRORIST value-laden label.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R072",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 1510,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Infobox casualties 'Per Pakistan' Rafales vs none.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R073",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": 1766,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Restores Reuters/expert analysis after the accidental R053.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R074",
+      "article": "conflict",
+      "detector": "tag_only",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": -210,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Al Jazeera 'no upper hand' (WP:RHETORIC).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R075",
+      "article": "conflict",
+      "detector": "sha1_only",
+      "tags": [
+        "mw-reverted"
+      ],
+      "bytes_delta": -4560,
+      "ai_label": "policy_maintenance",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Removal of AI-generated content.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R076",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -14,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Pakistani National Assembly celebration session; consensus first.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R077",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 1168,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "10 May missile attack claims; undiscussed contentious change.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R078",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": 567,
+      "ai_label": "terminology_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "'alleged terrorist training camps' wording; consensus.'",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R079",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 9,
+      "ai_label": "terminology_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "'terrorists' vs 'unidentified gunmen'.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R080",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-manual-revert"
+      ],
+      "bytes_delta": 348,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Lead reordering; no improvement.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R081",
+      "article": "pahalgam",
+      "detector": "sha1_only",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -30,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Unsourced casualty wording.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R082",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -1255,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Indian official descriptions of the strikes; not needed.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R083",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 423,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Details of Pakistani missile attacks on Punjab air bases.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R084",
+      "article": "conflict",
+      "detector": "tag_only",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": -403,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Atlantic Council analysis; edit-warring warning (pair with R004).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R085",
+      "article": "conflict",
+      "detector": "sha1_only",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -2670,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Indian judiciary commentary judged gossip/OR.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R086",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -82,
+      "ai_label": "terminology_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Short description 'Islamist' (pair with R044).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R087",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -567,
+      "ai_label": "terminology_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "'alleged terrorist camps' wording (pair with R078).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R088",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -3,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Victim nationality table corrected per source.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R089",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-manual-revert"
+      ],
+      "bytes_delta": 1446,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "J&K insurgency background: source removals and OR.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R090",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": 466,
+      "ai_label": "policy_maintenance",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "NYT analysis restored after a copyvio removal (pair with R092).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R091",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-manual-revert",
+        "mw-reverted"
+      ],
+      "bytes_delta": 3530,
+      "ai_label": "policy_maintenance",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "WP:NOTMEMORIAL victims list.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R092",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -466,
+      "ai_label": "policy_maintenance",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Copyvio removal defended (pair with R090).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R093",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -587,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Washington Post satellite damage to Pakistani airfields.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R094",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": 49,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "Lead refinement undone.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R095",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-manual-revert"
+      ],
+      "bytes_delta": 444,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Restores 'Per India: 1 JF-17 shot down' after its removal as India TV false news.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R096",
+      "article": "pahalgam",
+      "detector": "sha1_only",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -703,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "TRF wording; reciprocal revert with the same summary (edit war).",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R097",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -11,
+      "ai_label": "terminology_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "'Islamist terrorists' vs 'militants'.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R098",
+      "article": "conflict",
+      "detector": "both",
+      "tags": [
+        "mw-undo",
+        "mw-reverted"
+      ],
+      "bytes_delta": -906,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Pakistani \"Youm-e-Marka-e-Haq\" celebration day.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R099",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -434,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": true,
+      "ai_reason": "Unsourced religious-separation claim removed.",
+      "user_verified": false
+    },
+    {
+      "sample_id": "R100",
+      "article": "pahalgam",
+      "detector": "both",
+      "tags": [
+        "mw-undo"
+      ],
+      "bytes_delta": -36,
+      "ai_label": "content_dispute",
+      "ai_real_interpersonal_revert": true,
+      "ai_national_axis": false,
+      "ai_reason": "'Fifteen days later' judged original research.",
+      "user_verified": false
+    }
+  ]
+}

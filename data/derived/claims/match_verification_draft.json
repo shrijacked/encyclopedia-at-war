@@ -1,0 +1,196 @@
+{
+  "what_this_is": "Read of every keyword hit (2026-09-29). NOT human-verified: confirm each verdict before any survival analysis.",
+  "verdicts_legend": {
+    "asserted_then_removed": "false claim stated as fact in prose, later removed",
+    "asserted_disputed": "a contested claim stated with a credible source",
+    "attributed": "reported as someone's claim",
+    "denied": "the article reports the claim as false",
+    "true_underlying": "the matched content is true",
+    "false_positive": "the pattern matched unrelated text"
+  },
+  "summary": {
+    "denied": 7,
+    "false_positive": 8,
+    "asserted_then_removed": 1,
+    "asserted_disputed": 1,
+    "true_underlying": 3,
+    "attributed": 1
+  },
+  "key_findings": [
+    "Only 1 of 21 hits is a genuine insertion of a false claim as fact: the Karachi-port 'Pakistani authorities admitted heavy damage' sentence, which survived 39 seconds.",
+    "Keyword survival is invalid as built: the phrase persists inside debunk sentences, so 'still alive' flags claims that Wikipedia is actually refuting. Survival must be measured on asserted framing in article prose, excluding citation titles.",
+    "pilot_06 (Rafale) and pilot_07 (Nur Khan) should not be used as false claims: one is disputed with credible sourcing, the other is true.",
+    "Hindi hits come from English residue (citations/untranslated text), not Hindi prose."
+  ],
+  "user_verified": false,
+  "hits": [
+    {
+      "source_file": "census_claim_matches_v2",
+      "claim_id": "census_04",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "ai_verdict": "denied",
+      "ai_note": "Pattern hit the IAEA sentence saying there was no radiation leak; the article reports the truth."
+    },
+    {
+      "source_file": "census_claim_matches_v2",
+      "claim_id": "census_05",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "ai_verdict": "denied",
+      "ai_note": "'A CNN infographic ... was found to have been fabricated' - the debunk is reported."
+    },
+    {
+      "source_file": "census_claim_matches_v2",
+      "claim_id": "census_08",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "ai_verdict": "false_positive",
+      "ai_note": "Cites a genuine Telegraph news report ('China helped Pakistan shoot down Indian planes, report says', 8 May 2025). The debunked item was a different viral post falsely attributed to a Telegraph journalist."
+    },
+    {
+      "source_file": "census_claim_matches_v2",
+      "claim_id": "census_10",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "ai_verdict": "false_positive",
+      "ai_note": "Name match only: Ishaq Dar's Guardian interview."
+    },
+    {
+      "source_file": "census_claim_matches_v2",
+      "claim_id": "census_10",
+      "edition": "en",
+      "article": "2025 Pahalgam attack",
+      "ai_verdict": "false_positive",
+      "ai_note": "Name match only: Dar's statement on TRF in parliament."
+    },
+    {
+      "source_file": "census_claim_matches_v2",
+      "claim_id": "census_06",
+      "edition": "en",
+      "article": "Dassault Rafale",
+      "ai_verdict": "false_positive",
+      "ai_note": "'NASR' = Naval Air Staff Requirements; bad pattern."
+    },
+    {
+      "source_file": "census_claim_matches_v2",
+      "claim_id": "census_08",
+      "edition": "en",
+      "article": "Dassault Rafale",
+      "ai_verdict": "false_positive",
+      "ai_note": "Citations on Chinese PL-15 use (true content), not the fake Telegraph post."
+    },
+    {
+      "source_file": "census_claim_matches_v2",
+      "claim_id": "census_10",
+      "edition": "en",
+      "article": "Dassault Rafale",
+      "ai_verdict": "false_positive",
+      "ai_note": "Dar named as stating the PAF used J-10C/PL-15; not the Telegraph quote. The pasted block was removed after ~6 minutes."
+    },
+    {
+      "source_file": "census_claim_matches_v2",
+      "claim_id": "census_10",
+      "edition": "hi",
+      "article": "2025 भारत-पाकिस्तान संघर्ष",
+      "ai_verdict": "false_positive",
+      "ai_note": "Name match only: Misri and Dar announcing the ceasefire (English residue in the Hindi page)."
+    },
+    {
+      "source_file": "pilot_claim_matches",
+      "claim_id": "pilot_01",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "ai_verdict": "asserted_then_removed",
+      "ai_note": "The matcher's hit (8 May 18:53) is a citation title. Traced in prose: 'On 9 May, Pakistani authorities officially admitted that Karachi Port sustained heavy damage due to India's strikes' was inserted 2025-05-09T07:28:56Z and removed 2025-05-09T07:29:35Z (39 s). From 21 May the phrase appears only inside a debunk (NYT on unverified Indian media reports). Matcher's 'still alive' is wrong."
+    },
+    {
+      "source_file": "pilot_claim_matches",
+      "claim_id": "pilot_03",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "ai_verdict": "denied",
+      "ai_note": "'Asim Munir was deposed in a coup ... which have since been discredited.'"
+    },
+    {
+      "source_file": "pilot_claim_matches",
+      "claim_id": "pilot_04",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "ai_verdict": "denied",
+      "ai_note": "Cites The Week fact-check that Qari Iqbal was not an LeT terrorist."
+    },
+    {
+      "source_file": "pilot_claim_matches",
+      "claim_id": "pilot_05",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "ai_verdict": "denied",
+      "ai_note": "'False reports of Pakistan capturing Indian pilot Shivangi Singh were widely circulated.'"
+    },
+    {
+      "source_file": "pilot_claim_matches",
+      "claim_id": "pilot_06",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "ai_verdict": "asserted_disputed",
+      "ai_note": "Infobox: '1 Dassault Rafale shot down', sourced to a French official via CNN. Disputed claim with a credible source, not misinformation."
+    },
+    {
+      "source_file": "pilot_claim_matches",
+      "claim_id": "pilot_07",
+      "edition": "en",
+      "article": "2025 India–Pakistan conflict",
+      "ai_verdict": "true_underlying",
+      "ai_note": "India did target Nur Khan airbase. The fact-check only debunked a Sudan video, so this is true content."
+    },
+    {
+      "source_file": "pilot_claim_matches",
+      "claim_id": "pilot_06",
+      "edition": "en",
+      "article": "Dassault Rafale",
+      "ai_verdict": "false_positive",
+      "ai_note": "'Rafale shot down a spy balloon' (training). Also left-censored: hit is the first stored revision (2025-04-01)."
+    },
+    {
+      "source_file": "pilot_claim_matches",
+      "claim_id": "pilot_06",
+      "edition": "en",
+      "article": "PL-15",
+      "ai_verdict": "attributed",
+      "ai_note": "Reference title ''Indian Rafale Shot Down by Pakistan' French Intelligence Source Tells CNN'; removed ~12 h later."
+    },
+    {
+      "source_file": "pilot_claim_matches",
+      "claim_id": "pilot_04",
+      "edition": "hi",
+      "article": "2025 भारत-पाकिस्तान संघर्ष",
+      "ai_verdict": "denied",
+      "ai_note": "Same The Week fact-check citation (English residue)."
+    },
+    {
+      "source_file": "pilot_claim_matches",
+      "claim_id": "pilot_07",
+      "edition": "hi",
+      "article": "2025 भारत-पाकिस्तान संघर्ष",
+      "ai_verdict": "true_underlying",
+      "ai_note": "Nur Khan among Indian targets, 'which Pakistan claimed to intercept'."
+    },
+    {
+      "source_file": "pilot_claim_matches",
+      "claim_id": "pilot_04",
+      "edition": "ur",
+      "article": "پاک بھارت تنازع 2025ء",
+      "ai_verdict": "denied",
+      "ai_note": "Same The Week fact-check citation."
+    },
+    {
+      "source_file": "pilot_claim_matches",
+      "claim_id": "pilot_07",
+      "edition": "ur",
+      "article": "پاک بھارت تنازع 2025ء",
+      "ai_verdict": "true_underlying",
+      "ai_note": "Nur Khan strike, followed by 'However, no evidence has yet been presented for the Indian claims' - the Urdu page frames the true strike as unproven."
+    }
+  ]
+}
