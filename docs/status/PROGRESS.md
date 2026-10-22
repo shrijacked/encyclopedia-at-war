@@ -126,6 +126,7 @@ All lock/modify recommendations in `docs/status/PILOT-REPORT.md` are **endorsed 
 ## Prof-feedback log
 
 - 2026-10-23: meeting on pitch, question weight, and the network. Decisions in `docs/updates/PROF-MEETING-2026-10-23.md`. Student delegated claim coding, match reading, and revert reading, with a note required on every judgment.
+- 2026-10-23 (assertion scan): of the 25 conflict false statements, 2 were stated as fact on the English conflict article and both were gone within 24 hours (Karachi Port, 39 seconds; the JF-17 loss, removed three times within minutes). None were still asserted in the last stored revision. Note: `data/derived/claims/ASSERTION-SCAN-NOTE-2026-10-23.md`. Not a survival chart.
 - Late Aug 2026: F1–F14 in FEEDBACK-REVISION.md
 - 2026-09-01: first WORK execution; PROF-UPDATE-2026-09-01.md written from repo outputs
 - 2026-09-01 (later): WORK presentation update — `proposal/build_slides.py` → 11-slide `research_proposal_slides.pptx` + matching `speaker_script.md`. Numbers taken from PILOT-REPORT / PROF-UPDATE / PROGRESS / derived JSON-CSV / `figures/pilot/pilot_en_degree_hist.png` only. Slide 9 labeled “pilot sample, not a finding”; F4 items only as flagged. Git was not initialized before this session; first commit includes the deck.

@@ -1,5 +1,6 @@
 from src.match import (
     assertion_code,
+    assertion_episodes,
     claim_local_contest,
     edition_patterns,
     first_content_revid,
@@ -44,6 +45,97 @@ def test_left_censor_flag_on_first_stored_revision():
     row = match_claim_on_bundle({"claim_id": "c", "patterns": [["rafale shot down"]]}, bundle)
     assert row["left_censored"] is True
     assert first_content_revid(bundle["revisions"]) == 10
+
+
+def test_assertion_episode_closes_before_a_later_debunk():
+    """The Karachi shape: stated as fact, removed, then only mentioned as discredited."""
+    patterns = [["karachi port", "heavy damage"]]
+    revs = [
+        {
+            "revid": 1,
+            "timestamp": "2025-05-09T07:28:56Z",
+            "content": (
+                "On 9 May, Pakistani authorities officially admitted that "
+                "Karachi Port sustained heavy damage due to India's strikes."
+            ),
+        },
+        {
+            "revid": 2,
+            "timestamp": "2025-05-09T07:29:35Z",
+            "content": "The port sentence is gone.",
+        },
+        {
+            "revid": 3,
+            "timestamp": "2025-05-21T05:34:05Z",
+            "content": (
+                "Indian media had circulated stories such as the Indian Navy "
+                "attacking Karachi Port, which have since been discredited."
+            ),
+        },
+    ]
+    episodes = assertion_episodes(revs, patterns)
+    assert len(episodes) == 1
+    assert episodes[0]["within_24h"] is True
+    assert episodes[0]["still_asserted"] is False
+    assert episodes[0]["removed_at"] == "2025-05-09T07:29:35Z"
+
+
+def test_attribution_and_denial_do_not_open_an_episode():
+    patterns = [["karachi port"]]
+    revs = [
+        {
+            "revid": 1,
+            "timestamp": "2025-05-08T19:00:00Z",
+            "content": "A television channel claimed the navy destroyed Karachi Port.",
+        },
+        {
+            "revid": 2,
+            "timestamp": "2025-05-08T20:00:00Z",
+            "content": "The Karachi Port story was later debunked as a false report.",
+        },
+    ]
+    assert assertion_episodes(revs, patterns) == []
+
+
+def test_following_sentence_does_not_reclassify_the_claim():
+    text = (
+        "On 9 May, Pakistani authorities officially admitted that Karachi Port "
+        "sustained heavy damage due to India's strikes. "
+        "They stated that recovery work was underway."
+    )
+    assert assertion_code(text, [["karachi port", "heavy damage"]]) == "asserted"
+
+
+def test_a_different_kataria_is_not_the_pilot_claim():
+    text = (
+        "The accused has been identified as Mohammad Yousuf Kataria. "
+        "Police said he gave support to terrorists killed in the operation."
+    )
+    assert assertion_code(text, [["rohit kataria", "killed"]]) == ""
+    commander = "Group Captain Rohit Kataria took command of the squadron."
+    assert assertion_code(commander, [["rohit kataria", "killed"]]) == ""
+
+
+def test_negation_and_fake_news_title_are_not_assertions():
+    assert assertion_code(
+        "The agency affirmed that there had been no radiation leak in Pakistan.",
+        [["radiation leak"]],
+    ) == "denied"
+    assert assertion_code(
+        "Fake news of a radiation leak at the depot was shared online.",
+        [["radiation leak"]],
+    ) == "denied"
+
+
+def test_next_section_does_not_reclassify_the_sentence():
+    text = (
+        "=== 9 May ===\n"
+        "On 9 May, Pakistani authorities officially admitted that Karachi Port "
+        "sustained heavy damage due to India's strikes.\n"
+        "== Casualties ==\n"
+        "According to Pakistan, the Indian missile attacks killed 31 people."
+    )
+    assert assertion_code(text, [["karachi port", "heavy damage"]]) == "asserted"
 
 
 def test_assertion_code_three_way():

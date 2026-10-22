@@ -1,0 +1,262 @@
+{
+  "what_this_is": "Assertion episodes for the 25 conflict false statements. A sentence that calls the claim false, or attributes it to someone, is not an episode. user_verified is false. English search patterns only.",
+  "n_statements": 25,
+  "pages_scanned": 86,
+  "pages_skipped_no_anchor": 52,
+  "n_episodes": 4,
+  "statements_ever_asserted": 2,
+  "episodes_removed_within_24h": 4,
+  "episodes_still_asserted": 0,
+  "by_edition": {
+    "en": {
+      "episodes": 4,
+      "within_24h": 4,
+      "still_asserted": 0
+    },
+    "hi": {
+      "episodes": 0,
+      "within_24h": 0,
+      "still_asserted": 0
+    },
+    "ur": {
+      "episodes": 0,
+      "within_24h": 0,
+      "still_asserted": 0
+    }
+  },
+  "lines_ever_asserted": [
+    "L020",
+    "L038"
+  ],
+  "by_line": {
+    "L017": {
+      "proposition": "Services on the Delhi-Mumbai air route were temporarily closed.",
+      "valence": "neutral",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L018": {
+      "proposition": "Explosions were heard at Jaipur airport.",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L019": {
+      "proposition": "Jaishankar said Chinese satellites helped Pakistan.",
+      "valence": "neutral",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L020": {
+      "proposition": "The Indian Navy attacked and destroyed Karachi port.",
+      "valence": "pro_india",
+      "episodes": [
+        {
+          "line_id": "L020",
+          "valence": "pro_india",
+          "proposition": "The Indian Navy attacked and destroyed Karachi port.",
+          "edition": "en",
+          "article": "2025 India–Pakistan conflict",
+          "inserted_at": "2025-05-09T07:28:56Z",
+          "snippet": "|access-date=2025-05-08 |website=The Tribune |language=en}}</ref> === 9 May === On 9 May, Pakistani authorities officially admitted that [[Karachi Port]] sustained heavy damage due to India's strikes. They stated that recovery work was underway. == Casualties == According to Pakistan, the Indian missile attacks killed 31 people, and injured at least 46",
+          "left_censored": false,
+          "removed_at": "2025-05-09T07:29:35Z",
+          "still_asserted": false,
+          "within_24h": true
+        }
+      ],
+      "revision_states": {
+        "asserted": 1,
+        "attributed": 1
+      }
+    },
+    "L022": {
+      "proposition": "Indian forces attacked Islamabad and PM Shehbaz Sharif surrendered.",
+      "valence": "pro_india",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L023": {
+      "proposition": "LeT commander Qari Mohammad Iqbal was killed in the Operation Sindoor strike on Kotli.",
+      "valence": "pro_india",
+      "episodes": [],
+      "revision_states": {
+        "denied": 2708
+      }
+    },
+    "L024": {
+      "proposition": "Asim Munir resigned and was replaced by Gen. Sahir Shamshad Mirza.",
+      "valence": "pro_india",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L033": {
+      "proposition": "Trump made a U-turn and credited Modi for the ceasefire.",
+      "valence": "pro_india",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L036": {
+      "proposition": "Asim Munir was invited to the US Army's 250th anniversary parade.",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L038": {
+      "proposition": "DG ISPR Ahmed Sharif Chaudhry admitted Pakistan lost two JF-17s.",
+      "valence": "pro_india",
+      "episodes": [
+        {
+          "line_id": "L038",
+          "valence": "pro_india",
+          "proposition": "DG ISPR Ahmed Sharif Chaudhry admitted Pakistan lost two JF-17s.",
+          "edition": "en",
+          "article": "2025 India–Pakistan conflict",
+          "inserted_at": "2025-05-08T16:27:06Z",
+          "snippet": "|date=8 May 2025}}</ref> The Indian government denies that any of its aircraft had been shot.<ref name=\"CNBC\" /> Pakistan's [[DG ISPR]] admitted the loss of two [[CAC/PAC JF-17 Thunder]] aircraft later.<ref name=\":0\">{{Cite web |date=2025-05-08 |title=Operation Sindoor LIVE Updates: Pakistan admits India shot down 2 JF-17 jets |url=https://timesofindia.i",
+          "left_censored": false,
+          "removed_at": "2025-05-08T16:30:34Z",
+          "still_asserted": false,
+          "within_24h": true
+        },
+        {
+          "line_id": "L038",
+          "valence": "pro_india",
+          "proposition": "DG ISPR Ahmed Sharif Chaudhry admitted Pakistan lost two JF-17s.",
+          "edition": "en",
+          "article": "2025 India–Pakistan conflict",
+          "inserted_at": "2025-05-08T16:34:17Z",
+          "snippet": "|date=8 May 2025}}</ref> The Indian government denies that any of its aircraft had been shot.<ref name=\"CNBC\" /> Pakistan's [[DG ISPR]] admitted the loss of two [[CAC/PAC JF-17 Thunder]] aircraft later.<ref name=\":0\">{{Cite web |date=2025-05-08 |title=Operation Sindoor LIVE Updates: Pakistan admits India shot down 2 JF-17 jets |url=https://timesofindia.i",
+          "left_censored": false,
+          "removed_at": "2025-05-08T16:35:10Z",
+          "still_asserted": false,
+          "within_24h": true
+        },
+        {
+          "line_id": "L038",
+          "valence": "pro_india",
+          "proposition": "DG ISPR Ahmed Sharif Chaudhry admitted Pakistan lost two JF-17s.",
+          "edition": "en",
+          "article": "2025 India–Pakistan conflict",
+          "inserted_at": "2025-05-08T16:36:06Z",
+          "snippet": "|date=8 May 2025}}</ref> The Indian government denies that any of its aircraft had been shot.<ref name=\"CNBC\" /> Pakistan's [[DG ISPR]] admitted the loss of two [[CAC/PAC JF-17 Thunder]] aircraft later.<ref name=\":0\">{{Cite web |date=2025-05-08 |title=Operation Sindoor LIVE Updates: Pakistan admits India shot down 2 JF-17 jets |url=https://timesofindia.i",
+          "left_censored": false,
+          "removed_at": "2025-05-08T16:36:54Z",
+          "still_asserted": false,
+          "within_24h": true
+        }
+      ],
+      "revision_states": {
+        "asserted": 9
+      }
+    },
+    "L039": {
+      "proposition": "Trump mocked Indian Air Force pilots over Rafale losses.",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {
+        "attributed": 5
+      }
+    },
+    "L041": {
+      "proposition": "Pakistani missiles destroyed the Adani-owned Hazira port.",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L061": {
+      "proposition": "A CNN infographic showed India suffered higher military losses than Pakistan.",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {
+        "denied": 1247
+      }
+    },
+    "L077": {
+      "proposition": "IAF Rafale pilot Sqn Ldr Rohit Kataria was killed on 7 May 2025.",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {
+        "asserted": 193
+      }
+    },
+    "L084": {
+      "proposition": "Indian forces and media admitted Pakistan hit only military sites and no civilians.",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L089": {
+      "proposition": "Pakistani PM Shehbaz Sharif admitted defeat.",
+      "valence": "pro_india",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L097": {
+      "proposition": "A Pakistan government letter confirmed a radiation leak in northern Pakistan.",
+      "valence": "pro_india",
+      "episodes": [],
+      "revision_states": {
+        "denied": 1705
+      }
+    },
+    "L098": {
+      "proposition": "IAF pilot Shivangi Singh was captured by Pakistan.",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {
+        "denied": 1175
+      }
+    },
+    "L099": {
+      "proposition": "Modi, Amit Shah and Jaishankar apologised and admitted defeat to Pakistan.",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {
+        "denied": 1
+      }
+    },
+    "L103": {
+      "proposition": "ATMs across India will shut due to a Pakistani ransomware attack ('Dance of the Hillary').",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L105": {
+      "proposition": "A Telegraph (UK) journalist wrote that China helped Pakistan shoot down Indian jets.",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L108": {
+      "proposition": "Pakistan's ISI hacked the Indian Army's video-conference link.",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {}
+    },
+    "L109": {
+      "proposition": "Pakistan influenced a UN resolution to deny the Pahalgam attackers targeted victims by religion.",
+      "valence": "pro_india",
+      "episodes": [],
+      "revision_states": {
+        "attributed": 65
+      }
+    },
+    "L111": {
+      "proposition": "The Daily Telegraph declared the PAF 'undisputed king of the skies'.",
+      "valence": "pro_pakistan",
+      "episodes": [],
+      "revision_states": {
+        "denied": 1
+      }
+    },
+    "L113": {
+      "proposition": "US DoE officials were at Kirana Hills after an Indian strike caused nuclear fallout.",
+      "valence": "pro_india",
+      "episodes": [],
+      "revision_states": {}
+    }
+  },
+  "user_verified": false,
+  "namesake_rejected": "L077 matched Mohammad Yousuf Kataria next to the word killed. The pilot claim requires the name Rohit Kataria. No stored page contains that name."
+}

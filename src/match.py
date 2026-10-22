@@ -20,7 +20,7 @@ def _normalize(text: str) -> str:
 
 
 _DENIAL = re.compile(
-    r"discredited|false reports?|unverified|misinformation|fact[- ]check|"
+    r"discredited|false reports?|unverified|misinformation|fact[- ]check|fake news|"
     r"debunk(?:ed)?|rumou?rs?|circulated stories|widely circulated|fog of war",
     re.I,
 )
@@ -232,12 +232,65 @@ def assertion_code(text: str, patterns: list) -> str:
     if cluster is None:
         return ""
     start, end = cluster
-    window = blob[max(0, start - 300): end + 300]
-    if _DENIAL.search(window):
+    # The sentence that holds the phrase. The next sentence's "stated that"
+    # or "according to" must not reclassify this one.
+    prev_stops = [blob.rfind(mark, 0, start) for mark in (". ", "? ", "! ", "==")]
+    win_start = max(prev_stops)
+    if win_start == -1:
+        win_start = max(0, start - 160)
+    next_stops = [blob.find(mark, end) for mark in (". ", "? ", "! ", "==")]
+    next_stops = [pos for pos in next_stops if pos != -1]
+    win_end = min(next_stops) if next_stops else min(len(blob), end + 160)
+    window = blob[win_start:win_end]
+    if _DENIAL.search(window) or re.search(r"\bno\b", blob[win_start:start]):
         return "denied"
     if _ATTRIB_RE.search(window):
         return "attributed"
     return "asserted"
+
+
+def assertion_episodes(revisions: list[dict], patterns: list) -> list[dict]:
+    """Episodes where the page states the claim as fact.
+
+    A keyword inside a denial or an attribution does not open an episode and
+    does not keep an earlier episode alive. Removal is the next stored
+    revision that is no longer an assertion. `within_24h` is true only when
+    that removal falls inside 24 hours. An episode still open on the last
+    stored revision is `still_asserted`.
+    """
+    from src.survival import within_first_24h
+
+    episodes: list[dict] = []
+    open_ep: dict | None = None
+    first_revid = first_content_revid(revisions)
+    for rev in revisions:
+        text = rev.get("content")
+        if not text:
+            continue
+        state = assertion_code(text, patterns)
+        if state == "asserted":
+            if open_ep is None:
+                _frame, snippet = frame_and_snippet(text, patterns)
+                open_ep = {
+                    "inserted_at": rev.get("timestamp"),
+                    "snippet": snippet,
+                    "left_censored": rev.get("revid") == first_revid,
+                }
+            continue
+        if open_ep is not None:
+            open_ep["removed_at"] = rev.get("timestamp")
+            open_ep["still_asserted"] = False
+            open_ep["within_24h"] = within_first_24h(
+                open_ep["inserted_at"], open_ep["removed_at"]
+            )
+            episodes.append(open_ep)
+            open_ep = None
+    if open_ep is not None:
+        open_ep["removed_at"] = None
+        open_ep["still_asserted"] = True
+        open_ep["within_24h"] = False
+        episodes.append(open_ep)
+    return episodes
 
 
 def edition_patterns(claim: dict, edition: str | None) -> list:
