@@ -1,0 +1,145 @@
+{
+  "title": "2025 India–Pakistan conflict",
+  "events": [
+    {
+      "params": {
+        "description": "‎[edit=extendedconfirmed] (indefinite)‎[move=sysop] (indefinite)",
+        "cascade": false,
+        "details": [
+          {
+            "type": "edit",
+            "level": "extendedconfirmed",
+            "expiry": "infinite",
+            "cascade": false
+          },
+          {
+            "type": "move",
+            "level": "sysop",
+            "expiry": "infinite",
+            "cascade": false
+          }
+        ]
+      },
+      "type": "protect",
+      "action": "modify",
+      "timestamp": "2025-08-21T07:24:06Z",
+      "comment": "fix move access"
+    },
+    {
+      "params": {
+        "description": "‎[edit=extendedconfirmed] (indefinite)‎[move=extendedconfirmed] (indefinite)",
+        "cascade": false,
+        "details": [
+          {
+            "type": "edit",
+            "level": "extendedconfirmed",
+            "expiry": "infinite",
+            "cascade": false
+          },
+          {
+            "type": "move",
+            "level": "extendedconfirmed",
+            "expiry": "infinite",
+            "cascade": false
+          }
+        ]
+      },
+      "type": "protect",
+      "action": "modify",
+      "timestamp": "2025-08-21T07:21:54Z",
+      "comment": "Back to ECR as I will be away later today"
+    },
+    {
+      "params": {
+        "description": "‎[edit=sysop] (expires 18:26, 21 August 2025 (UTC))‎[move=sysop] (expires 18:26, 21 August 2025 (UTC))",
+        "cascade": false,
+        "details": [
+          {
+            "type": "edit",
+            "level": "sysop",
+            "expiry": "2025-08-21T18:26:38Z",
+            "cascade": false
+          },
+          {
+            "type": "move",
+            "level": "sysop",
+            "expiry": "2025-08-21T18:26:38Z",
+            "cascade": false
+          }
+        ]
+      },
+      "type": "protect",
+      "action": "modify",
+      "timestamp": "2025-08-11T18:26:43Z",
+      "comment": "[[WP:PP#Content disputes|Edit warring / content dispute]]: Well, dropping back to ECR didn't go well, did it?  10 days to discuss and actually agree this time."
+    },
+    {
+      "params": {
+        "description": "‎[edit=extendedconfirmed] (expires 19:57, 4 February 2026 (UTC))‎[move=extendedconfirmed] (expires 19:57, 4 February 2026 (UTC))",
+        "cascade": false,
+        "details": [
+          {
+            "type": "edit",
+            "level": "extendedconfirmed",
+            "expiry": "2026-02-04T19:57:51Z",
+            "cascade": false
+          },
+          {
+            "type": "move",
+            "level": "extendedconfirmed",
+            "expiry": "2026-02-04T19:57:51Z",
+            "cascade": false
+          }
+        ]
+      },
+      "type": "protect",
+      "action": "modify",
+      "timestamp": "2025-08-04T19:57:55Z",
+      "comment": "switch back"
+    },
+    {
+      "params": {
+        "description": "‎[edit=sysop] (expires 13:35, 6 August 2025 (UTC))‎[move=sysop] (expires 21:14, 6 November 2025 (UTC))",
+        "cascade": false,
+        "details": [
+          {
+            "type": "edit",
+            "level": "sysop",
+            "expiry": "2025-08-06T13:35:57Z",
+            "cascade": false
+          },
+          {
+            "type": "move",
+            "level": "sysop",
+            "expiry": "2025-11-06T21:14:47Z",
+            "cascade": false
+          }
+        ]
+      },
+      "type": "protect",
+      "action": "modify",
+      "timestamp": "2025-07-30T13:36:02Z",
+      "comment": "[[WP:PP#Content disputes|Edit warring / content dispute]]: Enough; discuss instead of edit-warring"
+    },
+    {
+      "params": {
+        "oldtitle_ns": 0,
+        "oldtitle_title": "2025 India–Pakistan strikes"
+      },
+      "type": "protect",
+      "action": "move_prot",
+      "timestamp": "2025-05-10T13:52:41Z",
+      "comment": "[[2025 India–Pakistan strikes]] moved to [[2025 India–Pakistan conflict]]: Perform requested move, see talk page"
+    },
+    {
+      "params": {
+        "oldtitle_ns": 0,
+        "oldtitle_title": "2025 India–Pakistan strikes"
+      },
+      "type": "protect",
+      "action": "move_prot",
+      "timestamp": "2025-05-07T14:19:32Z",
+      "comment": "[[2025 India–Pakistan strikes]] moved to [[2025 India–Pakistan conflict]]: A more comprehensive title"
+    }
+  ]
+}

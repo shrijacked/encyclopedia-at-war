@@ -1,0 +1,1110 @@
+{
+  "written_at": "2026-09-28T20:26:46Z",
+  "what_this_is": "Fetch manifest for corpus v2. One row per collected page with the last revision id observed, so a later run can detect drift. Raw bundles stay in gitignored data/raw/.",
+  "entries": [
+    {
+      "file": "en__2025 Afghanistan–Pakistan conflict.json",
+      "edition": "en",
+      "title": "2025 Afghanistan–Pakistan conflict",
+      "pageid": 81304780,
+      "revision_count": 614,
+      "last_revid": 1370425152
+    },
+    {
+      "file": "en__2025 India–Pakistan conflict.json",
+      "edition": "en",
+      "title": "2025 India–Pakistan conflict",
+      "pageid": 79896622,
+      "revision_count": 3923,
+      "last_revid": 1372456923
+    },
+    {
+      "file": "en__2025 India–Pakistan crisis.json",
+      "edition": "en",
+      "title": "2025 India–Pakistan crisis",
+      "pageid": 79796621,
+      "revision_count": 808,
+      "last_revid": 1374630175
+    },
+    {
+      "file": "en__2025 Pahalgam attack.json",
+      "edition": "en",
+      "title": "2025 Pahalgam attack",
+      "pageid": 79778862,
+      "revision_count": 2161,
+      "last_revid": 1371610397
+    },
+    {
+      "file": "en__2025 Pakistan Super League.json",
+      "edition": "en",
+      "title": "2025 Pakistan Super League",
+      "pageid": 78382663,
+      "revision_count": 1099,
+      "last_revid": 1375648180
+    },
+    {
+      "file": "en__Akashteer.json",
+      "edition": "en",
+      "title": "Akashteer",
+      "pageid": 76760030,
+      "revision_count": 96,
+      "last_revid": 1376049088
+    },
+    {
+      "file": "en__Asim Munir.json",
+      "edition": "en",
+      "title": "Asim Munir",
+      "pageid": 58712552,
+      "revision_count": 1805,
+      "last_revid": 1376023061
+    },
+    {
+      "file": "en__Bahawalpur.json",
+      "edition": "en",
+      "title": "Bahawalpur",
+      "pageid": 219619,
+      "revision_count": 2213,
+      "last_revid": 1375842837
+    },
+    {
+      "file": "en__Border Security Force.json",
+      "edition": "en",
+      "title": "Border Security Force",
+      "pageid": 446834,
+      "revision_count": 2085,
+      "last_revid": 1368376761
+    },
+    {
+      "file": "en__BrahMos.json",
+      "edition": "en",
+      "title": "BrahMos",
+      "pageid": 1814876,
+      "revision_count": 2657,
+      "last_revid": 1374185063
+    },
+    {
+      "file": "en__Chengdu J-10.json",
+      "edition": "en",
+      "title": "Chengdu J-10",
+      "pageid": 1300422,
+      "revision_count": 4552,
+      "last_revid": 1376020199
+    },
+    {
+      "file": "en__Chief of Defence Staff (India).json",
+      "edition": "en",
+      "title": "Chief of Defence Staff (India)",
+      "pageid": 61519323,
+      "revision_count": 957,
+      "last_revid": 1374179133
+    },
+    {
+      "file": "en__Chunian.json",
+      "edition": "en",
+      "title": "Chunian",
+      "pageid": 2476408,
+      "revision_count": 494,
+      "last_revid": 1375642595
+    },
+    {
+      "file": "en__Dassault Mirage 2000.json",
+      "edition": "en",
+      "title": "Dassault Mirage 2000",
+      "pageid": 381535,
+      "revision_count": 2898,
+      "last_revid": 1375623542
+    },
+    {
+      "file": "en__Dassault Rafale.json",
+      "edition": "en",
+      "title": "Dassault Rafale",
+      "pageid": 33731380,
+      "revision_count": 7611,
+      "last_revid": 1371232332
+    },
+    {
+      "file": "en__Drone warfare.json",
+      "edition": "en",
+      "title": "Drone warfare",
+      "pageid": 38212231,
+      "revision_count": 757,
+      "last_revid": 1375209239
+    },
+    {
+      "file": "en__Eastern Command (India).json",
+      "edition": "en",
+      "title": "Eastern Command (India)",
+      "pageid": 36244727,
+      "revision_count": 391,
+      "last_revid": 1373931479
+    },
+    {
+      "file": "en__Erieye.json",
+      "edition": "en",
+      "title": "Erieye",
+      "pageid": 2910276,
+      "revision_count": 358,
+      "last_revid": 1373019688
+    },
+    {
+      "file": "en__Field marshal (Pakistan).json",
+      "edition": "en",
+      "title": "Field marshal (Pakistan)",
+      "pageid": 63543132,
+      "revision_count": 279,
+      "last_revid": 1374539325
+    },
+    {
+      "file": "en__Global Times.json",
+      "edition": "en",
+      "title": "Global Times",
+      "pageid": 22740506,
+      "revision_count": 826,
+      "last_revid": 1374374517
+    },
+    {
+      "file": "en__HQ-16.json",
+      "edition": "en",
+      "title": "HQ-16",
+      "pageid": 1473266,
+      "revision_count": 204,
+      "last_revid": 1373553898
+    },
+    {
+      "file": "en__HQ-9.json",
+      "edition": "en",
+      "title": "HQ-9",
+      "pageid": 5341441,
+      "revision_count": 1131,
+      "last_revid": 1375018415
+    },
+    {
+      "file": "en__Hizbul Mujahideen.json",
+      "edition": "en",
+      "title": "Hizbul Mujahideen",
+      "pageid": 1889563,
+      "revision_count": 1621,
+      "last_revid": 1373340655
+    },
+    {
+      "file": "en__IAI Harop.json",
+      "edition": "en",
+      "title": "IAI Harop",
+      "pageid": 21512281,
+      "revision_count": 372,
+      "last_revid": 1366616920
+    },
+    {
+      "file": "en__Indian Air Force.json",
+      "edition": "en",
+      "title": "Indian Air Force",
+      "pageid": 403355,
+      "revision_count": 7530,
+      "last_revid": 1375344152
+    },
+    {
+      "file": "en__India–Pakistan border.json",
+      "edition": "en",
+      "title": "India–Pakistan border",
+      "pageid": 5167241,
+      "revision_count": 603,
+      "last_revid": 1375573644
+    },
+    {
+      "file": "en__India–Pakistan relations.json",
+      "edition": "en",
+      "title": "India–Pakistan relations",
+      "pageid": 4500730,
+      "revision_count": 1585,
+      "last_revid": 1374316621
+    },
+    {
+      "file": "en__Indus Waters Treaty.json",
+      "edition": "en",
+      "title": "Indus Waters Treaty",
+      "pageid": 3603967,
+      "revision_count": 1515,
+      "last_revid": 1369392037
+    },
+    {
+      "file": "en__Insurgency in Jammu and Kashmir.json",
+      "edition": "en",
+      "title": "Insurgency in Jammu and Kashmir",
+      "pageid": 1915235,
+      "revision_count": 2907,
+      "last_revid": 1370623723
+    },
+    {
+      "file": "en__Ishaq Dar.json",
+      "edition": "en",
+      "title": "Ishaq Dar",
+      "pageid": 988764,
+      "revision_count": 2105,
+      "last_revid": 1372440479
+    },
+    {
+      "file": "en__Islamabad–New Delhi hotline.json",
+      "edition": "en",
+      "title": "Islamabad–New Delhi hotline",
+      "pageid": 39682014,
+      "revision_count": 68,
+      "last_revid": 1358361668
+    },
+    {
+      "file": "en__JD Vance.json",
+      "edition": "en",
+      "title": "JD Vance",
+      "pageid": 53396477,
+      "revision_count": 4651,
+      "last_revid": 1375989563
+    },
+    {
+      "file": "en__Jaish-e-Mohammed.json",
+      "edition": "en",
+      "title": "Jaish-e-Mohammed",
+      "pageid": 1625335,
+      "revision_count": 1602,
+      "last_revid": 1370246225
+    },
+    {
+      "file": "en__Jammu Airport.json",
+      "edition": "en",
+      "title": "Jammu Airport",
+      "pageid": 9536327,
+      "revision_count": 519,
+      "last_revid": 1373322847
+    },
+    {
+      "file": "en__Kashmir conflict.json",
+      "edition": "en",
+      "title": "Kashmir conflict",
+      "pageid": 3030955,
+      "revision_count": 6171,
+      "last_revid": 1374133428
+    },
+    {
+      "file": "en__Kirana Hills Site.json",
+      "edition": "en",
+      "title": "Kirana Hills Site",
+      "pageid": 5102481,
+      "revision_count": 377,
+      "last_revid": 1370375201
+    },
+    {
+      "file": "en__Lashkar-e-Taiba.json",
+      "edition": "en",
+      "title": "Lashkar-e-Taiba",
+      "pageid": 649718,
+      "revision_count": 3749,
+      "last_revid": 1371526032
+    },
+    {
+      "file": "en__Line of Control.json",
+      "edition": "en",
+      "title": "Line of Control",
+      "pageid": 285059,
+      "revision_count": 577,
+      "last_revid": 1370441154
+    },
+    {
+      "file": "en__Narendra Modi.json",
+      "edition": "en",
+      "title": "Narendra Modi",
+      "pageid": 444222,
+      "revision_count": 12555,
+      "last_revid": 1375068783
+    },
+    {
+      "file": "en__Neelum–Jhelum Hydropower Plant.json",
+      "edition": "en",
+      "title": "Neelum–Jhelum Hydropower Plant",
+      "pageid": 34127295,
+      "revision_count": 349,
+      "last_revid": 1365662769
+    },
+    {
+      "file": "en__No. 15 Squadron PAF.json",
+      "edition": "en",
+      "title": "No. 15 Squadron PAF",
+      "pageid": 69528848,
+      "revision_count": 110,
+      "last_revid": 1360685071
+    },
+    {
+      "file": "en__No. 17 Squadron IAF.json",
+      "edition": "en",
+      "title": "No. 17 Squadron IAF",
+      "pageid": 47026194,
+      "revision_count": 157,
+      "last_revid": 1375360649
+    },
+    {
+      "file": "en__PAF Base Bholari.json",
+      "edition": "en",
+      "title": "PAF Base Bholari",
+      "pageid": 56993038,
+      "revision_count": 136,
+      "last_revid": 1374530346
+    },
+    {
+      "file": "en__PAF Base Murid.json",
+      "edition": "en",
+      "title": "PAF Base Murid",
+      "pageid": 6171477,
+      "revision_count": 108,
+      "last_revid": 1365034279
+    },
+    {
+      "file": "en__PAF Base Mushaf.json",
+      "edition": "en",
+      "title": "PAF Base Mushaf",
+      "pageid": 6171488,
+      "revision_count": 208,
+      "last_revid": 1367821400
+    },
+    {
+      "file": "en__PAF Base Nur Khan.json",
+      "edition": "en",
+      "title": "PAF Base Nur Khan",
+      "pageid": 4297235,
+      "revision_count": 574,
+      "last_revid": 1375738343
+    },
+    {
+      "file": "en__PAF Base Qadri.json",
+      "edition": "en",
+      "title": "PAF Base Qadri",
+      "pageid": 77750941,
+      "revision_count": 46,
+      "last_revid": 1364988081
+    },
+    {
+      "file": "en__PAF Base Shahbaz.json",
+      "edition": "en",
+      "title": "PAF Base Shahbaz",
+      "pageid": 6171454,
+      "revision_count": 181,
+      "last_revid": 1371082065
+    },
+    {
+      "file": "en__PL-15.json",
+      "edition": "en",
+      "title": "PL-15",
+      "pageid": 59016233,
+      "revision_count": 506,
+      "last_revid": 1372170557
+    },
+    {
+      "file": "en__Pakistan Air Force.json",
+      "edition": "en",
+      "title": "Pakistan Air Force",
+      "pageid": 377433,
+      "revision_count": 6982,
+      "last_revid": 1376081087
+    },
+    {
+      "file": "en__Pakistan and state-sponsored terrorism.json",
+      "edition": "en",
+      "title": "Pakistan and state-sponsored terrorism",
+      "pageid": 21133456,
+      "revision_count": 1110,
+      "last_revid": 1375342850
+    },
+    {
+      "file": "en__Pakistan and weapons of mass destruction.json",
+      "edition": "en",
+      "title": "Pakistan and weapons of mass destruction",
+      "pageid": 872930,
+      "revision_count": 3287,
+      "last_revid": 1374917113
+    },
+    {
+      "file": "en__Poonch (town).json",
+      "edition": "en",
+      "title": "Poonch (town)",
+      "pageid": 7801633,
+      "revision_count": 466,
+      "last_revid": 1374547297
+    },
+    {
+      "file": "en__Rajiv Ghai.json",
+      "edition": "en",
+      "title": "Rajiv Ghai",
+      "pageid": 79946819,
+      "revision_count": 89,
+      "last_revid": 1371768592
+    },
+    {
+      "file": "en__Rajnath Singh.json",
+      "edition": "en",
+      "title": "Rajnath Singh",
+      "pageid": 8610251,
+      "revision_count": 1834,
+      "last_revid": 1375420876
+    },
+    {
+      "file": "en__S-400 missile system.json",
+      "edition": "en",
+      "title": "S-400 missile system",
+      "pageid": 1931092,
+      "revision_count": 3133,
+      "last_revid": 1375455418
+    },
+    {
+      "file": "en__Saab 2000.json",
+      "edition": "en",
+      "title": "Saab 2000",
+      "pageid": 446641,
+      "revision_count": 1064,
+      "last_revid": 1368851546
+    },
+    {
+      "file": "en__Shehbaz Sharif.json",
+      "edition": "en",
+      "title": "Shehbaz Sharif",
+      "pageid": 6502561,
+      "revision_count": 3177,
+      "last_revid": 1376053328
+    },
+    {
+      "file": "en__Sofiya Qureshi.json",
+      "edition": "en",
+      "title": "Sofiya Qureshi",
+      "pageid": 79903890,
+      "revision_count": 169,
+      "last_revid": 1373227400
+    },
+    {
+      "file": "en__Sukhoi Su-30MKI.json",
+      "edition": "en",
+      "title": "Sukhoi Su-30MKI",
+      "pageid": 3793034,
+      "revision_count": 4524,
+      "last_revid": 1372832198
+    },
+    {
+      "file": "en__TRT World.json",
+      "edition": "en",
+      "title": "TRT World",
+      "pageid": 48878476,
+      "revision_count": 688,
+      "last_revid": 1371837271
+    },
+    {
+      "file": "en__Udhampur Air Force Station.json",
+      "edition": "en",
+      "title": "Udhampur Air Force Station",
+      "pageid": 48734626,
+      "revision_count": 51,
+      "last_revid": 1365997472
+    },
+    {
+      "file": "en__Xinhua News Agency.json",
+      "edition": "en",
+      "title": "Xinhua News Agency",
+      "pageid": 263168,
+      "revision_count": 1221,
+      "last_revid": 1375773356
+    },
+    {
+      "file": "hi__2025 भारत-पाकिस्तान गतिरोध.json",
+      "edition": "hi",
+      "title": "2025 भारत-पाकिस्तान गतिरोध",
+      "pageid": 1589229,
+      "revision_count": 13,
+      "last_revid": 6562859
+    },
+    {
+      "file": "hi__2025 भारत-पाकिस्तान संघर्ष.json",
+      "edition": "hi",
+      "title": "2025 भारत-पाकिस्तान संघर्ष",
+      "pageid": 1589192,
+      "revision_count": 27,
+      "last_revid": 6562860
+    },
+    {
+      "file": "hi__एस-400 मिसाइल प्रणाली.json",
+      "edition": "hi",
+      "title": "एस-400 मिसाइल प्रणाली",
+      "pageid": 778616,
+      "revision_count": 20,
+      "last_revid": 5756790
+    },
+    {
+      "file": "hi__कश्मीर विवाद.json",
+      "edition": "hi",
+      "title": "कश्मीर विवाद",
+      "pageid": 552729,
+      "revision_count": 124,
+      "last_revid": 6514332
+    },
+    {
+      "file": "hi__चेंगदू जे-10.json",
+      "edition": "hi",
+      "title": "चेंगदू जे-10",
+      "pageid": 908945,
+      "revision_count": 19,
+      "last_revid": 6402827
+    },
+    {
+      "file": "hi__जम्मू और कश्मीर में विद्रोह.json",
+      "edition": "hi",
+      "title": "जम्मू और कश्मीर में विद्रोह",
+      "pageid": 363833,
+      "revision_count": 87,
+      "last_revid": 6413091
+    },
+    {
+      "file": "hi__जम्मू विमानक्षेत्र.json",
+      "edition": "hi",
+      "title": "जम्मू विमानक्षेत्र",
+      "pageid": 64952,
+      "revision_count": 21,
+      "last_revid": 6617403
+    },
+    {
+      "file": "hi__जेडी वेंस.json",
+      "edition": "hi",
+      "title": "जेडी वेंस",
+      "pageid": 1560959,
+      "revision_count": 10,
+      "last_revid": 6542377
+    },
+    {
+      "file": "hi__जैश-ए-मोहम्मद.json",
+      "edition": "hi",
+      "title": "जैश-ए-मोहम्मद",
+      "pageid": 30002,
+      "revision_count": 66,
+      "last_revid": 6231153
+    },
+    {
+      "file": "hi__डसॉल्ट मिराज 2000.json",
+      "edition": "hi",
+      "title": "डसॉल्ट मिराज 2000",
+      "pageid": 461722,
+      "revision_count": 23,
+      "last_revid": 5620512
+    },
+    {
+      "file": "hi__डसॉल्ट राफेल.json",
+      "edition": "hi",
+      "title": "डसॉल्ट राफेल",
+      "pageid": 957097,
+      "revision_count": 59,
+      "last_revid": 6603867
+    },
+    {
+      "file": "hi__नरेन्द्र मोदी.json",
+      "edition": "hi",
+      "title": "नरेन्द्र मोदी",
+      "pageid": 26262,
+      "revision_count": 1011,
+      "last_revid": 6616121
+    },
+    {
+      "file": "hi__नियंत्रण रेखा.json",
+      "edition": "hi",
+      "title": "नियंत्रण रेखा",
+      "pageid": 194015,
+      "revision_count": 41,
+      "last_revid": 5955483
+    },
+    {
+      "file": "hi__पहलगाम हमला 2025.json",
+      "edition": "hi",
+      "title": "पहलगाम हमला 2025",
+      "pageid": 1586905,
+      "revision_count": 93,
+      "last_revid": 6581512
+    },
+    {
+      "file": "hi__पाकिस्तान द्वारा प्रायोजित आतंक.json",
+      "edition": "hi",
+      "title": "पाकिस्तान द्वारा प्रायोजित आतंक",
+      "pageid": 427068,
+      "revision_count": 23,
+      "last_revid": 6410854
+    },
+    {
+      "file": "hi__पाकिस्तान वायुसेना.json",
+      "edition": "hi",
+      "title": "पाकिस्तान वायुसेना",
+      "pageid": 1123008,
+      "revision_count": 9,
+      "last_revid": 6301067
+    },
+    {
+      "file": "hi__पुंछ.json",
+      "edition": "hi",
+      "title": "पुंछ",
+      "pageid": 12769,
+      "revision_count": 31,
+      "last_revid": 5311296
+    },
+    {
+      "file": "hi__पूर्वी कमान (भारत).json",
+      "edition": "hi",
+      "title": "पूर्वी कमान (भारत)",
+      "pageid": 1603254,
+      "revision_count": 1,
+      "last_revid": 6484211
+    },
+    {
+      "file": "hi__बहावलपुर.json",
+      "edition": "hi",
+      "title": "बहावलपुर",
+      "pageid": 13156,
+      "revision_count": 39,
+      "last_revid": 6430178
+    },
+    {
+      "file": "hi__ब्रह्मोस प्रक्षेपास्त्र.json",
+      "edition": "hi",
+      "title": "ब्रह्मोस प्रक्षेपास्त्र",
+      "pageid": 69921,
+      "revision_count": 83,
+      "last_revid": 5516652
+    },
+    {
+      "file": "hi__भारत-पाकिस्तान सम्बन्ध.json",
+      "edition": "hi",
+      "title": "भारत-पाकिस्तान सम्बन्ध",
+      "pageid": 477596,
+      "revision_count": 66,
+      "last_revid": 6411704
+    },
+    {
+      "file": "hi__भारत-पाकिस्तान सीमा.json",
+      "edition": "hi",
+      "title": "भारत-पाकिस्तान सीमा",
+      "pageid": 839319,
+      "revision_count": 31,
+      "last_revid": 6520112
+    },
+    {
+      "file": "hi__भारतीय वायुसेना.json",
+      "edition": "hi",
+      "title": "भारतीय वायुसेना",
+      "pageid": 33729,
+      "revision_count": 240,
+      "last_revid": 6617841
+    },
+    {
+      "file": "hi__रक्षा प्रमुख (भारत).json",
+      "edition": "hi",
+      "title": "रक्षा प्रमुख (भारत)",
+      "pageid": 1122716,
+      "revision_count": 81,
+      "last_revid": 6560685
+    },
+    {
+      "file": "hi__राजनाथ सिंह.json",
+      "edition": "hi",
+      "title": "राजनाथ सिंह",
+      "pageid": 20960,
+      "revision_count": 195,
+      "last_revid": 6502631
+    },
+    {
+      "file": "hi__लश्कर-ए-तैयबा.json",
+      "edition": "hi",
+      "title": "लश्कर-ए-तैयबा",
+      "pageid": 40347,
+      "revision_count": 69,
+      "last_revid": 6412440
+    },
+    {
+      "file": "hi__शहबाज़ शरीफ़.json",
+      "edition": "hi",
+      "title": "शहबाज़ शरीफ़",
+      "pageid": 710640,
+      "revision_count": 42,
+      "last_revid": 6616671
+    },
+    {
+      "file": "hi__सिंधु जल समझौता.json",
+      "edition": "hi",
+      "title": "सिंधु जल समझौता",
+      "pageid": 744825,
+      "revision_count": 81,
+      "last_revid": 6510419
+    },
+    {
+      "file": "hi__सीमा सुरक्षा बल.json",
+      "edition": "hi",
+      "title": "सीमा सुरक्षा बल",
+      "pageid": 51132,
+      "revision_count": 127,
+      "last_revid": 6515370
+    },
+    {
+      "file": "hi__सुखोई एसयू-३० एमकेआई.json",
+      "edition": "hi",
+      "title": "सुखोई एसयू-३० एमकेआई",
+      "pageid": 162875,
+      "revision_count": 66,
+      "last_revid": 5955588
+    },
+    {
+      "file": "hi__सोफिया क़ुरैशी.json",
+      "edition": "hi",
+      "title": "सोफिया क़ुरैशी",
+      "pageid": 1588760,
+      "revision_count": 30,
+      "last_revid": 6581455
+    },
+    {
+      "file": "hi__हिज़बुल मुजाहिद्दीन.json",
+      "edition": "hi",
+      "title": "हिज़बुल मुजाहिद्दीन",
+      "pageid": 751477,
+      "revision_count": 26,
+      "last_revid": 6472719
+    },
+    {
+      "file": "ur__اسحاق ڈار.json",
+      "edition": "ur",
+      "title": "اسحاق ڈار",
+      "pageid": 315613,
+      "revision_count": 50,
+      "last_revid": 9440453
+    },
+    {
+      "file": "ur__اسلام آباد-نئی دہلی ہاٹ لائن.json",
+      "edition": "ur",
+      "title": "اسلام آباد-نئی دہلی ہاٹ لائن",
+      "pageid": 3097499,
+      "revision_count": 8,
+      "last_revid": 11850959
+    },
+    {
+      "file": "ur__افغان پاک تنازع 2025ء.json",
+      "edition": "ur",
+      "title": "افغان پاک تنازع 2025ء",
+      "pageid": 2356334,
+      "revision_count": 40,
+      "last_revid": 9431842
+    },
+    {
+      "file": "ur__ایچ کیو-9.json",
+      "edition": "ur",
+      "title": "ایچ کیو-9",
+      "pageid": 1178079,
+      "revision_count": 18,
+      "last_revid": 11791943
+    },
+    {
+      "file": "ur__براہموس میزائل.json",
+      "edition": "ur",
+      "title": "براہموس میزائل",
+      "pageid": 13603,
+      "revision_count": 61,
+      "last_revid": 6822882
+    },
+    {
+      "file": "ur__بھارت پاکستان سرحد.json",
+      "edition": "ur",
+      "title": "بھارت پاکستان سرحد",
+      "pageid": 322789,
+      "revision_count": 30,
+      "last_revid": 10320326
+    },
+    {
+      "file": "ur__بھارتی فضائیہ.json",
+      "edition": "ur",
+      "title": "بھارتی فضائیہ",
+      "pageid": 64656,
+      "revision_count": 28,
+      "last_revid": 12006533
+    },
+    {
+      "file": "ur__بھولاری ائیر بیس.json",
+      "edition": "ur",
+      "title": "بھولاری ائیر بیس",
+      "pageid": 2263281,
+      "revision_count": 9,
+      "last_revid": 8766654
+    },
+    {
+      "file": "ur__بہاولپور.json",
+      "edition": "ur",
+      "title": "بہاولپور",
+      "pageid": 10484,
+      "revision_count": 227,
+      "last_revid": 9372113
+    },
+    {
+      "file": "ur__جموں و کشمیر میں بغاوت.json",
+      "edition": "ur",
+      "title": "جموں و کشمیر میں بغاوت",
+      "pageid": 2509603,
+      "revision_count": 5,
+      "last_revid": 9692316
+    },
+    {
+      "file": "ur__جیش محمد.json",
+      "edition": "ur",
+      "title": "جیش محمد",
+      "pageid": 36876,
+      "revision_count": 40,
+      "last_revid": 10777753
+    },
+    {
+      "file": "ur__جے ڈی وانس.json",
+      "edition": "ur",
+      "title": "جے ڈی وانس",
+      "pageid": 1175267,
+      "revision_count": 24,
+      "last_revid": 9966190
+    },
+    {
+      "file": "ur__حزب المجاہدین.json",
+      "edition": "ur",
+      "title": "حزب المجاہدین",
+      "pageid": 36867,
+      "revision_count": 27,
+      "last_revid": 9222423
+    },
+    {
+      "file": "ur__داسو رافال.json",
+      "edition": "ur",
+      "title": "داسو رافال",
+      "pageid": 69311,
+      "revision_count": 37,
+      "last_revid": 8852221
+    },
+    {
+      "file": "ur__داسو میراج 2000.json",
+      "edition": "ur",
+      "title": "داسو میراج 2000",
+      "pageid": 69314,
+      "revision_count": 21,
+      "last_revid": 8932064
+    },
+    {
+      "file": "ur__راج ناتھ سنگھ.json",
+      "edition": "ur",
+      "title": "راج ناتھ سنگھ",
+      "pageid": 414388,
+      "revision_count": 49,
+      "last_revid": 9441487
+    },
+    {
+      "file": "ur__سربراہ عسکریہ بھارت.json",
+      "edition": "ur",
+      "title": "سربراہ عسکریہ بھارت",
+      "pageid": 922822,
+      "revision_count": 23,
+      "last_revid": 6915721
+    },
+    {
+      "file": "ur__سرگودھا ائیر بیس.json",
+      "edition": "ur",
+      "title": "سرگودھا ائیر بیس",
+      "pageid": 14026,
+      "revision_count": 19,
+      "last_revid": 10251096
+    },
+    {
+      "file": "ur__سندھ طاس معاہدہ.json",
+      "edition": "ur",
+      "title": "سندھ طاس معاہدہ",
+      "pageid": 105871,
+      "revision_count": 46,
+      "last_revid": 11578662
+    },
+    {
+      "file": "ur__شنہوا نیوز ایجنسی.json",
+      "edition": "ur",
+      "title": "شنہوا نیوز ایجنسی",
+      "pageid": 813126,
+      "revision_count": 12,
+      "last_revid": 8873260
+    },
+    {
+      "file": "ur__شہباز شریف.json",
+      "edition": "ur",
+      "title": "شہباز شریف",
+      "pageid": 20336,
+      "revision_count": 226,
+      "last_revid": 11015529
+    },
+    {
+      "file": "ur__عاصم منیر.json",
+      "edition": "ur",
+      "title": "عاصم منیر",
+      "pageid": 803150,
+      "revision_count": 133,
+      "last_revid": 11850036
+    },
+    {
+      "file": "ur__فیلڈ مارشل (پاکستان).json",
+      "edition": "ur",
+      "title": "فیلڈ مارشل (پاکستان)",
+      "pageid": 2266290,
+      "revision_count": 26,
+      "last_revid": 11735439
+    },
+    {
+      "file": "ur__لائن آف کنٹرول.json",
+      "edition": "ur",
+      "title": "لائن آف کنٹرول",
+      "pageid": 361580,
+      "revision_count": 17,
+      "last_revid": 11850821
+    },
+    {
+      "file": "ur__لشکر طیبہ.json",
+      "edition": "ur",
+      "title": "لشکر طیبہ",
+      "pageid": 36742,
+      "revision_count": 77,
+      "last_revid": 10777743
+    },
+    {
+      "file": "ur__مسئلہ کشمیر.json",
+      "edition": "ur",
+      "title": "مسئلہ کشمیر",
+      "pageid": 114357,
+      "revision_count": 115,
+      "last_revid": 11701613
+    },
+    {
+      "file": "ur__نریندر مودی.json",
+      "edition": "ur",
+      "title": "نریندر مودی",
+      "pageid": 38260,
+      "revision_count": 149,
+      "last_revid": 8829056
+    },
+    {
+      "file": "ur__نمبر 15 سکواڈرن (پاک فضائیہ).json",
+      "edition": "ur",
+      "title": "نمبر 15 سکواڈرن (پاک فضائیہ)",
+      "pageid": 1001660,
+      "revision_count": 5,
+      "last_revid": 5013522
+    },
+    {
+      "file": "ur__نیلم جہلم ہائیڈروپاور پلانٹ.json",
+      "edition": "ur",
+      "title": "نیلم جہلم ہائیڈروپاور پلانٹ",
+      "pageid": 868403,
+      "revision_count": 10,
+      "last_revid": 6998705
+    },
+    {
+      "file": "ur__پاک بھارت تعلقات.json",
+      "edition": "ur",
+      "title": "پاک بھارت تعلقات",
+      "pageid": 118442,
+      "revision_count": 73,
+      "last_revid": 12049525
+    },
+    {
+      "file": "ur__پاک بھارت تنازع 2025ء.json",
+      "edition": "ur",
+      "title": "پاک بھارت تنازع 2025ء",
+      "pageid": 2262731,
+      "revision_count": 298,
+      "last_revid": 10618427
+    },
+    {
+      "file": "ur__پاک فضائیہ.json",
+      "edition": "ur",
+      "title": "پاک فضائیہ",
+      "pageid": 14129,
+      "revision_count": 119,
+      "last_revid": 12049548
+    },
+    {
+      "file": "ur__پاکستان اور بڑے پیمانے پر تباہی پھیلانے والے ہتھیار.json",
+      "edition": "ur",
+      "title": "پاکستان اور بڑے پیمانے پر تباہی پھیلانے والے ہتھیار",
+      "pageid": 1071087,
+      "revision_count": 11,
+      "last_revid": 11401131
+    },
+    {
+      "file": "ur__پاکستان سپر لیگ 2025ء.json",
+      "edition": "ur",
+      "title": "پاکستان سپر لیگ 2025ء",
+      "pageid": 1180050,
+      "revision_count": 61,
+      "last_revid": 11965740
+    },
+    {
+      "file": "ur__پونچھ، بھارت.json",
+      "edition": "ur",
+      "title": "پونچھ، بھارت",
+      "pageid": 618183,
+      "revision_count": 15,
+      "last_revid": 8667360
+    },
+    {
+      "file": "ur__پہلگام حملہ 2025ء.json",
+      "edition": "ur",
+      "title": "پہلگام حملہ 2025ء",
+      "pageid": 2131934,
+      "revision_count": 17,
+      "last_revid": 9422218
+    },
+    {
+      "file": "ur__پی اے ایف بیس شہباز.json",
+      "edition": "ur",
+      "title": "پی اے ایف بیس شہباز",
+      "pageid": 604315,
+      "revision_count": 19,
+      "last_revid": 12053843
+    },
+    {
+      "file": "ur__پی اے ایف بیس قادری.json",
+      "edition": "ur",
+      "title": "پی اے ایف بیس قادری",
+      "pageid": 2263463,
+      "revision_count": 8,
+      "last_revid": 9363114
+    },
+    {
+      "file": "ur__پی اے ایف بیس مرید.json",
+      "edition": "ur",
+      "title": "پی اے ایف بیس مرید",
+      "pageid": 745772,
+      "revision_count": 24,
+      "last_revid": 10251095
+    },
+    {
+      "file": "ur__پی اے ایف بیس نور خان.json",
+      "edition": "ur",
+      "title": "پی اے ایف بیس نور خان",
+      "pageid": 745770,
+      "revision_count": 15,
+      "last_revid": 10251097
+    },
+    {
+      "file": "ur__چونیاں.json",
+      "edition": "ur",
+      "title": "چونیاں",
+      "pageid": 401221,
+      "revision_count": 38,
+      "last_revid": 12056247
+    },
+    {
+      "file": "ur__چینگدو جے-10.json",
+      "edition": "ur",
+      "title": "چینگدو جے-10",
+      "pageid": 840235,
+      "revision_count": 39,
+      "last_revid": 12056353
+    },
+    {
+      "file": "ur__کرانہ بار.json",
+      "edition": "ur",
+      "title": "کرانہ بار",
+      "pageid": 91142,
+      "revision_count": 25,
+      "last_revid": 11916081
+    }
+  ]
+}

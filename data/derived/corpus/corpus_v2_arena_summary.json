@@ -1,0 +1,29 @@
+{
+  "2025 India\u2013Pakistan conflict": {
+    "n_tagged_revisions": 3943,
+    "n_protection_events": 7,
+    "n_talk_revisions": 7177,
+    "detector_agreement": {
+      "tag_reverts": 124,
+      "sha1_reverts": 124,
+      "in_both": 117,
+      "tag_only": 7,
+      "sha1_only": 7,
+      "note": "Detector overlap on reverting revision ids. Hand-label a random sample to get precision/recall."
+    }
+  },
+  "2025 Pahalgam attack": {
+    "n_tagged_revisions": 2165,
+    "n_protection_events": 5,
+    "n_talk_revisions": 1437,
+    "detector_agreement": {
+      "tag_reverts": 45,
+      "sha1_reverts": 46,
+      "in_both": 43,
+      "tag_only": 2,
+      "sha1_only": 3,
+      "note": "Detector overlap on reverting revision ids. Hand-label a random sample to get precision/recall."
+    }
+  },
+  "user_groups_editors": 473
+}

@@ -1,0 +1,2641 @@
+{
+  "what_this_is": "Advanced permissions per Editor_ id (audit L11/\u00a77.1) as a better 'veteran' signal than betweenness. No usernames.",
+  "editors": {
+    "Editor_2554": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_107": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1826": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller",
+        "reviewer"
+      ]
+    },
+    "Editor_1302": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_062": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2549": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_053": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1868": {
+      "groups": [
+        "extendedconfirmed",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_121": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1750": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1968": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3433": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2562": {
+      "groups": [
+        "autoreviewer",
+        "sysop"
+      ]
+    },
+    "Editor_2807": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3214": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller",
+        "reviewer",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_064": {
+      "groups": [
+        "extendedconfirmed",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_3513": {
+      "groups": [
+        "extendedconfirmed",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_3330": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3215": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2628": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1976": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2395": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "extendedmover",
+        "patroller",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_2078": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_005": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2892": {
+      "groups": [
+        "extendedconfirmed",
+        "ipblock-exempt"
+      ]
+    },
+    "Editor_2602": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_087": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1981": {
+      "groups": []
+    },
+    "Editor_122": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2382": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_036": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_030": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2836": {
+      "groups": []
+    },
+    "Editor_033": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2743": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3096": {
+      "groups": []
+    },
+    "Editor_3235": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3180": {
+      "groups": []
+    },
+    "Editor_2145": {
+      "groups": [
+        "autoreviewer",
+        "eventcoordinator",
+        "extendedconfirmed",
+        "extendedmover",
+        "filemover",
+        "massmessage-sender",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_2551": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2424": {
+      "groups": []
+    },
+    "Editor_2330": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_2232": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_015": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_020": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_085": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "extendedmover",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_2746": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_006": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller"
+      ]
+    },
+    "Editor_2217": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_013": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_049": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1729": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_034": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3198": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2379": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2309": {
+      "groups": [
+        "extendedconfirmed",
+        "filemover",
+        "patroller",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_1766": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2599": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1276": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_068": {
+      "groups": [
+        "sysop"
+      ]
+    },
+    "Editor_2328": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_007": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3331": {
+      "groups": []
+    },
+    "Editor_097": {
+      "groups": []
+    },
+    "Editor_1754": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3036": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_2723": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_2063": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3379": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_1664": {
+      "groups": [
+        "extendedconfirmed",
+        "extendedmover",
+        "ipblock-exempt",
+        "patroller",
+        "reviewer",
+        "rollbacker",
+        "templateeditor"
+      ]
+    },
+    "Editor_2458": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1376": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2923": {
+      "groups": [
+        "extendedconfirmed",
+        "extendedmover",
+        "patroller",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_3109": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3520": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3079": {
+      "groups": [
+        "abusefilter-helper",
+        "extendedconfirmed",
+        "extendedmover",
+        "reviewer"
+      ]
+    },
+    "Editor_072": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_040": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_024": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1150": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_104": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_026": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1469": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2514": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_043": {
+      "groups": [
+        "autoreviewer",
+        "interface-admin",
+        "sysop"
+      ]
+    },
+    "Editor_2567": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3013": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2052": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1221": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller"
+      ]
+    },
+    "Editor_2220": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_1467": {
+      "groups": [
+        "extendedconfirmed",
+        "rollbacker"
+      ]
+    },
+    "Editor_1149": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_1277": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "patroller",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_3232": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1572": {
+      "groups": [
+        "extendedconfirmed",
+        "rollbacker"
+      ]
+    },
+    "Editor_2289": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_695": {
+      "groups": [
+        "bot",
+        "templateeditor"
+      ]
+    },
+    "Editor_3419": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1615": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1850": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3066": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3501": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3075": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1787": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_1907": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3279": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2227": {
+      "groups": [
+        "extendedconfirmed",
+        "extendedmover",
+        "reviewer",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_2611": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2522": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "ipblock-exempt"
+      ]
+    },
+    "Editor_1203": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2189": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2134": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1560": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1456": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2623": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3045": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2387": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1369": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2060": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2904": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2640": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_041": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3349": {
+      "groups": []
+    },
+    "Editor_2906": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_115": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1910": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3245": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_3125": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1629": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2785": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_096": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_108": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2240": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2054": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3424": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_118": {
+      "groups": [
+        "extendedconfirmed",
+        "ipblock-exempt",
+        "patroller",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_016": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2010": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_070": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2477": {
+      "groups": [
+        "extendedconfirmed",
+        "extendedmover",
+        "patroller",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_009": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2897": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_099": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1445": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3258": {
+      "groups": [
+        "abusefilter",
+        "autoreviewer",
+        "checkuser",
+        "suppress",
+        "sysop"
+      ]
+    },
+    "Editor_1880": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2320": {
+      "groups": [
+        "autoreviewer",
+        "sysop"
+      ]
+    },
+    "Editor_031": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_1125": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1457": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1852": {
+      "groups": [
+        "extendedconfirmed",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_103": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2961": {
+      "groups": [
+        "extendedconfirmed",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_2939": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller",
+        "reviewer"
+      ]
+    },
+    "Editor_2216": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1741": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_052": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2484": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "extendedmover",
+        "patroller",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_1523": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_793": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1757": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1384": {
+      "groups": [
+        "abusefilter",
+        "ipblock-exempt",
+        "sysop"
+      ]
+    },
+    "Editor_074": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_3533": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1181": {
+      "groups": [
+        "autoreviewer",
+        "electionclerk",
+        "sysop"
+      ]
+    },
+    "Editor_112": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3457": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2849": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2854": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1147": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2626": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_063": {
+      "groups": [
+        "extendedconfirmed",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_109": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "patroller",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_1355": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2190": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3194": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1379": {
+      "groups": []
+    },
+    "Editor_038": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_3167": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1734": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1952": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3028": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3179": {
+      "groups": [
+        "extendedconfirmed",
+        "rollbacker"
+      ]
+    },
+    "Editor_042": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_2840": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_3391": {
+      "groups": []
+    },
+    "Editor_2332": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2619": {
+      "groups": []
+    },
+    "Editor_1455": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1993": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_113": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_008": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller",
+        "reviewer"
+      ]
+    },
+    "Editor_3526": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2482": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_050": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1936": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1954": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller",
+        "reviewer"
+      ]
+    },
+    "Editor_1130": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_278": {
+      "groups": [
+        "extendedconfirmed",
+        "rollbacker"
+      ]
+    },
+    "Editor_094": {
+      "groups": [
+        "sysop"
+      ]
+    },
+    "Editor_1414": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2734": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "patroller",
+        "rollbacker"
+      ]
+    },
+    "Editor_1650": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "filemover",
+        "patroller",
+        "reviewer",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_2406": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_102": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3469": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "filemover",
+        "reviewer"
+      ]
+    },
+    "Editor_1569": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1519": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_047": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_1600": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_2120": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller"
+      ]
+    },
+    "Editor_032": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1562": {
+      "groups": [
+        "extendedconfirmed",
+        "rollbacker"
+      ]
+    },
+    "Editor_2266": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3098": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2993": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "extendedmover",
+        "reviewer",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_2012": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1736": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1673": {
+      "groups": [
+        "extendedconfirmed",
+        "ipblock-exempt"
+      ]
+    },
+    "Editor_2862": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1760": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2992": {
+      "groups": []
+    },
+    "Editor_2050": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2880": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_001": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_110": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1508": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1903": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1686": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_010": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1489": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3365": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_117": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3197": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1480": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_2686": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3382": {
+      "groups": [
+        "extendedconfirmed",
+        "ipblock-exempt",
+        "reviewer"
+      ]
+    },
+    "Editor_3560": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3057": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_111": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_3129": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_2702": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1580": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller",
+        "reviewer"
+      ]
+    },
+    "Editor_066": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_1215": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1315": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2175": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2630": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3142": {
+      "groups": [
+        "extendedconfirmed",
+        "extendedmover"
+      ]
+    },
+    "Editor_3153": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3375": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_061": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_022": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2249": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "extendedmover",
+        "patroller",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_3271": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_045": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3067": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1974": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2989": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2110": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_869": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2692": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1938": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1646": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3185": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1771": {
+      "groups": [
+        "autoreviewer",
+        "checkuser",
+        "suppress",
+        "sysop"
+      ]
+    },
+    "Editor_2446": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3099": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_1143": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3492": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1135": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2893": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_101": {
+      "groups": []
+    },
+    "Editor_2317": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1208": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2436": {
+      "groups": [
+        "extendedconfirmed",
+        "ipblock-exempt",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_1680": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "patroller",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_3395": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2290": {
+      "groups": []
+    },
+    "Editor_2128": {
+      "groups": [
+        "abusefilter",
+        "electionclerk",
+        "interface-admin",
+        "sysop"
+      ]
+    },
+    "Editor_3277": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3415": {
+      "groups": [
+        "autoreviewer",
+        "sysop"
+      ]
+    },
+    "Editor_2233": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1529": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_2428": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2340": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_054": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3529": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2258": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_106": {
+      "groups": [
+        "extendedconfirmed",
+        "rollbacker"
+      ]
+    },
+    "Editor_2115": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3295": {
+      "groups": []
+    },
+    "Editor_2907": {
+      "groups": [
+        "sysop"
+      ]
+    },
+    "Editor_3490": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_852": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "extendedmover",
+        "patroller",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_2666": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3089": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1602": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_1173": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_025": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2828": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2960": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_1438": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2497": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2650": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3044": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_3259": {
+      "groups": []
+    },
+    "Editor_2350": {
+      "groups": [
+        "extendedconfirmed",
+        "rollbacker"
+      ]
+    },
+    "Editor_3487": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_059": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3116": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2111": {
+      "groups": []
+    },
+    "Editor_3121": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1377": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2047": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2172": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1700": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2315": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_012": {
+      "groups": [
+        "extendedconfirmed",
+        "ipblock-exempt",
+        "reviewer",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_100": {
+      "groups": []
+    },
+    "Editor_1856": {
+      "groups": []
+    },
+    "Editor_3458": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1509": {
+      "groups": []
+    },
+    "Editor_1350": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1689": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3001": {
+      "groups": []
+    },
+    "Editor_028": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2680": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2185": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2439": {
+      "groups": []
+    },
+    "Editor_3378": {
+      "groups": [
+        "autoreviewer",
+        "sysop"
+      ]
+    },
+    "Editor_2867": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1748": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1490": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1984": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_123": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2563": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1737": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3117": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2618": {
+      "groups": []
+    },
+    "Editor_069": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2727": {
+      "groups": [
+        "autoreviewer",
+        "eventcoordinator",
+        "extendedconfirmed",
+        "patroller",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_073": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1859": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2988": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2843": {
+      "groups": []
+    },
+    "Editor_3462": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_3168": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1955": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1596": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_1421": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2831": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1593": {
+      "groups": [
+        "autoreviewer",
+        "sysop"
+      ]
+    },
+    "Editor_3052": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_2492": {
+      "groups": [
+        "sysop"
+      ]
+    },
+    "Editor_3148": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_2982": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2633": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_039": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_065": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1811": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2938": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2304": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_058": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_2284": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_2171": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1367": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2509": {
+      "groups": [
+        "extendedconfirmed",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_3186": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_057": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2096": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_067": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_004": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_023": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller",
+        "reviewer"
+      ]
+    },
+    "Editor_3421": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2180": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3187": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3372": {
+      "groups": []
+    },
+    "Editor_095": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3189": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_029": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_014": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_046": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_060": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_3127": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2606": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2205": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2847": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "extendedmover",
+        "filemover",
+        "patroller",
+        "reviewer",
+        "rollbacker",
+        "templateeditor",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_1894": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2461": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2288": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2760": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_037": {
+      "groups": [
+        "sysop"
+      ]
+    },
+    "Editor_019": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2659": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller",
+        "reviewer"
+      ]
+    },
+    "Editor_1137": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2408": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2541": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3370": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_1810": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_647": {
+      "groups": [
+        "autoreviewer",
+        "sysop"
+      ]
+    },
+    "Editor_114": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1362": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_2004": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_3020": {
+      "groups": []
+    },
+    "Editor_018": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3095": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "patroller"
+      ]
+    },
+    "Editor_098": {
+      "groups": []
+    },
+    "Editor_124": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1930": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_071": {
+      "groups": [
+        "checkuser",
+        "sysop"
+      ]
+    },
+    "Editor_2861": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_821": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_2077": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1676": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2386": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2638": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1378": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1239": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1279": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_1758": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2087": {
+      "groups": [
+        "autoreviewer",
+        "sysop"
+      ]
+    },
+    "Editor_3466": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_126": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2027": {
+      "groups": [
+        "extendedconfirmed",
+        "extendedmover",
+        "patroller",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_3146": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2714": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_056": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_048": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1895": {
+      "groups": [
+        "autoreviewer",
+        "checkuser",
+        "suppress",
+        "sysop"
+      ]
+    },
+    "Editor_2437": {
+      "groups": []
+    },
+    "Editor_2612": {
+      "groups": [
+        "extendedconfirmed",
+        "extendedmover",
+        "patroller",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_3512": {
+      "groups": [
+        "extendedconfirmed",
+        "rollbacker"
+      ]
+    },
+    "Editor_051": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2486": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_021": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2404": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_884": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_027": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3442": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1354": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_055": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1217": {
+      "groups": [
+        "extendedconfirmed",
+        "extendedmover",
+        "ipblock-exempt",
+        "patroller",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_1735": {
+      "groups": [
+        "autoreviewer",
+        "sysop"
+      ]
+    },
+    "Editor_2672": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1288": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_035": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "extendedmover",
+        "patroller",
+        "reviewer",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_044": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2441": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3204": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3091": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1310": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_3217": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_116": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_091": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker"
+      ]
+    },
+    "Editor_089": {
+      "groups": [
+        "extendedconfirmed",
+        "patroller",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_2682": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2195": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_3242": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1934": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_011": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2131": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_2971": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1473": {
+      "groups": [
+        "autoreviewer",
+        "sysop"
+      ]
+    },
+    "Editor_2418": {
+      "groups": [
+        "extendedconfirmed",
+        "reviewer"
+      ]
+    },
+    "Editor_3476": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1738": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_1085": {
+      "groups": [
+        "autoreviewer",
+        "extendedconfirmed",
+        "reviewer",
+        "rollbacker",
+        "temporary-account-viewer"
+      ]
+    },
+    "Editor_3353": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_081": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_105": {
+      "groups": []
+    },
+    "Editor_2868": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    },
+    "Editor_017": {
+      "groups": [
+        "extendedconfirmed"
+      ]
+    }
+  }
+}
