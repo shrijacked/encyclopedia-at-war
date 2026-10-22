@@ -229,28 +229,236 @@ def parse_home_wiki(payload: dict) -> str | None:
 
 
 def h1_verdict(alignment: dict, tenure: dict) -> dict:
-    """RQ-DATA-MAP H1. Refuted is still a result."""
-    aligned = alignment.get("observed_aligned_communities") or 0
-    align_p = alignment.get("pvalue")
-    older = bool(tenure.get("brokers_older"))
-    tenure_p = tenure.get("pvalue")
-    supported = (
-        aligned >= 2
-        and align_p is not None
-        and align_p < 0.05
-        and older
-        and tenure_p is not None
-        and tenure_p < 0.05
-    )
-    if supported:
-        verdict = "supported"
-        reason = "At least two communities match a public India or Pakistan signal beyond the permutation null, and the broker set is older."
+    """DEPRECATED (audit L1). Kept only so old records can be re-read.
+
+    This verdict called H1 "refuted" whenever national signals were sparse, which
+    is exactly the flaw the audit found: absence of a *detectable* signal was
+    reported as absence of the *phenomenon*. Do not use for new results. Use
+    `h1_verdict_v2`, which returns `inconclusive` when the test has no power.
+    """
+    return {
+        "h1": "deprecated",
+        "reason": "Superseded by h1_verdict_v2 (between-group test + power). See audit L1.",
+        "cluster_level_only": True,
+        "persons_labeled_nationalist": 0,
+    }
+
+
+# --- Audit L1 rebuild: between-group test, null model, power, inconclusive verdict ---
+
+def _undirected_labeled_edges(G, labels: dict[str, str]) -> list[tuple[str, str]]:
+    """Undirected revert pairs where BOTH endpoints carry a national label."""
+    out = []
+    seen = set()
+    for a, b in G.edges():
+        if a == b:
+            continue
+        la, lb = labels.get(a, "unknown"), labels.get(b, "unknown")
+        if la in ("india", "pakistan") and lb in ("india", "pakistan"):
+            key = tuple(sorted((a, b)))
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append(key)
+    return out
+
+
+def cross_label_revert_share(G, labels: dict[str, str]) -> tuple[int, float | None]:
+    """Among labelled-labelled revert pairs, the share that cross India<->Pakistan.
+
+    Two antagonistic camps predict this share is HIGH relative to a label-shuffled
+    null (reverts concentrate between camps). Returns (n_pairs, share)."""
+    pairs = _undirected_labeled_edges(G, labels)
+    if not pairs:
+        return 0, None
+    cross = sum(1 for a, b in pairs if labels[a] != labels[b])
+    return len(pairs), cross / len(pairs)
+
+
+def between_group_test(G, labels: dict[str, str], n_perm: int = 999, seed: int = 0) -> dict:
+    """Permutation test on the cross-camp revert share.
+
+    Null: shuffle the india/pakistan labels among labelled nodes. Two-sided.
+    `n_labeled_pairs` is reported so the reader can see whether the test had any
+    material to work with (this is the number the old design silently lacked).
+    """
+    n_pairs, observed = cross_label_revert_share(G, labels)
+    labeled_nodes = [n for n in G.nodes if labels.get(n) in ("india", "pakistan")]
+    result = {
+        "statistic": "cross_camp_revert_share",
+        "n_labeled_nodes": len(labeled_nodes),
+        "n_labeled_pairs": n_pairs,
+        "observed": observed,
+        "expected_under_null": None,
+        "pvalue": None,
+        "n_perm": n_perm,
+    }
+    if n_pairs == 0 or len(labeled_nodes) < 2:
+        result["note"] = "No labelled-labelled revert pairs; test has no material."
+        return result
+    label_vals = [labels[n] for n in labeled_nodes]
+    rng = random.Random(seed)
+    ge = le = 0
+    null_shares = []
+    for _ in range(n_perm):
+        shuffled = label_vals[:]
+        rng.shuffle(shuffled)
+        perm = dict(zip(labeled_nodes, shuffled))
+        _n, share = cross_label_revert_share(G, {**labels, **perm})
+        if share is None:
+            continue
+        null_shares.append(share)
+        ge += share >= observed
+        le += share <= observed
+    if null_shares:
+        result["expected_under_null"] = sum(null_shares) / len(null_shares)
+        two_sided = 2 * min(ge + 1, le + 1) / (n_perm + 1)
+        result["pvalue"] = min(1.0, two_sided)
+    return result
+
+
+def configuration_model_modularity(G, n_null: int = 50, seed: int = 0) -> dict:
+    """Observed Louvain modularity vs degree-preserving random graphs.
+
+    A sparse graph produces many 'communities' by itself. This reports whether the
+    observed modularity is beyond what the degree sequence alone yields (z-score)."""
+    U = undirected_revert(G)
+    if U.number_of_edges() == 0:
+        return {"status": "no_edges"}
+    obs_parts = nx.community.louvain_communities(U, weight="weight", seed=seed)
+    q_obs = nx.community.modularity(U, obs_parts, weight="weight")
+    degs = [d for _, d in U.degree()]
+    rng = random.Random(seed)
+    qs = []
+    for i in range(n_null):
+        R = nx.configuration_model(degs, seed=rng.randint(0, 10**9))
+        R = nx.Graph(R)
+        R.remove_edges_from(nx.selfloop_edges(R))
+        if R.number_of_edges() == 0:
+            continue
+        qs.append(nx.community.modularity(R, nx.community.louvain_communities(R, seed=seed)))
+    if not qs:
+        return {"status": "no_null", "modularity_observed": q_obs}
+    mean = sum(qs) / len(qs)
+    var = sum((q - mean) ** 2 for q in qs) / len(qs)
+    std = var ** 0.5
+    return {
+        "status": "ok",
+        "modularity_observed": q_obs,
+        "null_mean": mean,
+        "null_std": std,
+        "z_score": (q_obs - mean) / std if std > 0 else None,
+        "n_null": len(qs),
+        "note": "z near 0 means the community count is what the degree sequence alone produces.",
+    }
+
+
+def _simulate_camp_graph(n_nodes, n_edges, frac_labeled, cross_prob, rng):
+    """Two planted camps. `cross_prob` = P(a revert edge is cross-camp).
+
+    cross_prob < 0.5 => antagonistic camps revert across the divide less/more than
+    chance depending on direction; we model antagonism as cross_prob > 0.5."""
+    half = n_nodes // 2
+    camp = {i: ("india" if i < half else "pakistan") for i in range(n_nodes)}
+    G = nx.Graph()
+    G.add_nodes_from(range(n_nodes))
+    for _ in range(n_edges):
+        a = rng.randrange(n_nodes)
+        if rng.random() < cross_prob:
+            b = rng.randrange(half, n_nodes) if a < half else rng.randrange(0, half)
+        else:
+            b = rng.randrange(0, half) if a < half else rng.randrange(half, n_nodes)
+        if a != b:
+            G.add_edge(a, b)
+    labeled = rng.sample(range(n_nodes), max(2, int(round(frac_labeled * n_nodes))))
+    labels = {n: camp[n] for n in labeled}
+    return G, labels
+
+
+def camp_power_simulation(
+    n_nodes: int,
+    n_edges: int,
+    frac_labeled: float,
+    cross_prob: float = 0.8,
+    n_sims: int = 100,
+    n_perm: int = 199,
+    alpha: float = 0.05,
+    seed: int = 0,
+) -> dict:
+    """Detection rate of `between_group_test` at the study's real size/coverage.
+
+    If detection rate is low at the observed label coverage, a non-significant
+    real result is uninformative -> the verdict must be `inconclusive`, not
+    `refuted`. This is the check the Week-6 design never ran."""
+    rng = random.Random(seed)
+    detected = 0
+    for _ in range(n_sims):
+        G, labels = _simulate_camp_graph(n_nodes, n_edges, frac_labeled, cross_prob, rng)
+        res = between_group_test(G, labels, n_perm=n_perm, seed=rng.randint(0, 10**9))
+        p = res.get("pvalue")
+        if p is not None and p < alpha:
+            detected += 1
+    return {
+        "n_nodes": n_nodes,
+        "n_edges": n_edges,
+        "frac_labeled": frac_labeled,
+        "cross_prob_assumed": cross_prob,
+        "n_sims": n_sims,
+        "detection_rate": detected / n_sims,
+        "alpha": alpha,
+        "note": "Share of planted-camp graphs at this size/coverage where the test reached significance.",
+    }
+
+
+def h1_verdict_v2(between: dict, power: dict, null_model: dict, tenure: dict,
+                  power_floor: float = 0.5) -> dict:
+    """supported / refuted / inconclusive for H1 (audit L1).
+
+    - inconclusive if the test had no power at the real label coverage, or no
+      labelled revert pairs existed. Absence of a detectable signal is NOT
+      evidence of absence.
+    - supported if the between-camp test is significant AND the community
+      structure exceeds the degree-preserving null.
+    - refuted only when the test HAD power and still found nothing.
+    """
+    detection = (power or {}).get("detection_rate")
+    n_pairs = (between or {}).get("n_labeled_pairs") or 0
+    p = (between or {}).get("pvalue")
+    z = (null_model or {}).get("z_score")
+
+    if n_pairs < 3 or detection is None or detection < power_floor:
+        return {
+            "h1": "inconclusive",
+            "reason": (
+                f"Test underpowered at the real label coverage "
+                f"(labelled revert pairs={n_pairs}, detection_rate={detection}). "
+                "No conclusion about camps can be drawn — this is NOT 'refuted'."
+            ),
+            "cluster_level_only": True,
+            "persons_labeled_nationalist": 0,
+        }
+    structure_ok = z is not None and z > 2
+    signal_ok = p is not None and p < 0.05
+    if signal_ok and structure_ok:
+        verdict, reason = "supported", (
+            "Cross-camp reverts depart from the label-shuffled null and community "
+            "structure exceeds the degree-preserving null."
+        )
+    elif not signal_ok:
+        verdict, reason = "refuted", (
+            "Test had adequate power, yet cross-camp reverts do not depart from the "
+            "null. No two-camp antagonism at the cluster level."
+        )
     else:
-        verdict = "refuted_publishable"
-        reason = "No national clustering of that kind. The revert graph is a small core plus many editors who revert nobody. That is still a result."
+        verdict, reason = "inconclusive", (
+            "Mixed: a signal without community structure beyond the degree null, or "
+            "vice versa. Report descriptively, do not headline."
+        )
     return {
         "h1": verdict,
         "reason": reason,
         "cluster_level_only": True,
         "persons_labeled_nationalist": 0,
+        "tenure_context": {"brokers_older": bool(tenure.get("brokers_older")),
+                            "pvalue": tenure.get("pvalue")},
     }

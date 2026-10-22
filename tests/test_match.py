@@ -1,5 +1,61 @@
-from src.match import first_hit, last_presence_then_gone, mention_frame
+from src.match import (
+    assertion_code,
+    claim_local_contest,
+    edition_patterns,
+    first_content_revid,
+    first_hit,
+    last_presence_then_gone,
+    match_claim_on_bundle,
+    mention_frame,
+)
 from src.survival import event_row, within_first_24h
+
+
+def test_claim_local_contest_ignores_unrelated_cn_and_reverts():
+    """Audit L10: a {{cn}} or revert elsewhere on the page is not a contest."""
+    revs = [
+        {"revid": 1, "timestamp": "2025-05-08T10:00:00Z", "content": "karachi port attack happened"},
+        # unrelated cn far from the claim + a revert of something else: NOT a contest
+        {"revid": 2, "timestamp": "2025-05-08T11:00:00Z",
+         "content": "karachi port attack happened. " + ("x " * 300) + "the weather {{citation needed}}",
+         "comment": "rv unrelated vandalism"},
+    ]
+    assert claim_local_contest(revs, 1, ["karachi port"]) is None
+
+
+def test_claim_local_contest_flags_cn_next_to_claim():
+    revs = [
+        {"revid": 1, "timestamp": "2025-05-08T10:00:00Z", "content": "karachi port attack happened"},
+        {"revid": 2, "timestamp": "2025-05-08T11:00:00Z",
+         "content": "karachi port attack happened {{citation needed}}", "comment": "tag"},
+    ]
+    hit = claim_local_contest(revs, 1, ["karachi port"])
+    assert hit and hit["kind"] == "citation_needed_near_claim"
+
+
+def test_left_censor_flag_on_first_stored_revision():
+    bundle = {
+        "edition": "en", "title": "Dassault Rafale",
+        "revisions": [
+            {"revid": 10, "timestamp": "2025-04-01T00:00:00Z", "content": "rafale shot down earlier"},
+            {"revid": 11, "timestamp": "2025-04-02T00:00:00Z", "content": "rafale shot down earlier still"},
+        ],
+    }
+    row = match_claim_on_bundle({"claim_id": "c", "patterns": [["rafale shot down"]]}, bundle)
+    assert row["left_censored"] is True
+    assert first_content_revid(bundle["revisions"]) == 10
+
+
+def test_assertion_code_three_way():
+    assert assertion_code("Pakistan claimed it shot down a rafale jet", [["rafale"]]) == "attributed"
+    assert assertion_code("the rafale story was later debunked as false reports", [["rafale"]]) == "denied"
+    assert assertion_code("a rafale was destroyed in the strike", [["rafale"]]) == "asserted"
+
+
+def test_edition_patterns_fall_back_and_override():
+    claim = {"patterns": [["rafale"]], "patterns_by_edition": {"hi": [["राफेल"]]}}
+    assert edition_patterns(claim, "en") == [["rafale"]]
+    assert edition_patterns(claim, "hi") == [["राफेल"]]
 
 
 def test_first_hit_requires_all_patterns():

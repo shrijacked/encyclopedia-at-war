@@ -70,10 +70,28 @@ REQUEST_SLEEP_S = 1.25
 EVENT_START = "2025-04-22"
 EVENT_END = "2025-06-30"
 # Week 5 slices. Inclusive dates. War is 7–10 May; ceasefire slice starts 11 May.
+# NOTE (audit L9): these UTC *date* cuts confound the phases — the conflict article
+# was created 2025-05-06T20:28Z (≈02:00 IST 7 May, just after the strikes), so its
+# first ~204 edits fall in "buildup". RQ1 v2 uses the instant-based bounds below.
 PHASES = (
     ("buildup", "2025-04-22", "2025-05-06"),
     ("war", "2025-05-07", "2025-05-10"),
     ("after_ceasefire", "2025-05-11", "2025-06-30"),
+)
+
+# RQ1 v2 phase boundaries as UTC instants converted from IST event times.
+# Operation Sindoor strikes began ~01:05 IST 7 May 2025 = 2025-05-06T19:35:00Z.
+# Ceasefire announced ~17:00 IST 10 May 2025 = 2025-05-10T11:30:00Z.
+# These are adjustable parameters, not settled facts; documented so a reviewer can
+# change them and re-run.
+EVENT_START_TS = "2025-04-22T00:00:00Z"
+STRIKES_UTC = "2025-05-06T19:35:00Z"
+CEASEFIRE_UTC = "2025-05-10T11:30:00Z"
+EVENT_END_TS = "2025-06-30T23:59:59Z"
+PHASES_INSTANT = (
+    ("buildup", EVENT_START_TS, STRIKES_UTC),
+    ("war", STRIKES_UTC, CEASEFIRE_UTC),
+    ("after_ceasefire", CEASEFIRE_UTC, EVENT_END_TS),
 )
 CONTENT_FROM = "2025-04-01"  # full text only from here on large articles
 CENSUS_AS_OF = "2026-09-01"  # still-alive census date (~16 months)
@@ -85,7 +103,7 @@ API_ROOTS = {
     "ur": "https://ur.wikipedia.org/w/api.php",
 }
 
-# exactly these two + 3 from PROJECT.md §5 seed.
+# Pilot seeds: the two conflict articles plus 3 from docs/design/PROJECT.md §5.
 PILOT_SEEDS = [
     "2025 India–Pakistan conflict",
     "2025 Pahalgam attack",

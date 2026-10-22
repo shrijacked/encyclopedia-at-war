@@ -109,6 +109,97 @@ def sha1_identity_reverts(revisions: list[dict]) -> list[dict]:
     return edges
 
 
+def sha1_identity_reverts_multi(revisions: list[dict]) -> list[dict]:
+    """Like `sha1_identity_reverts`, but credits EVERY reverted editor (audit L4).
+
+    The old detector credited only the single last editor before the restored hash,
+    so a revert that undid several editors lost all but one tie (48 of 211 arena
+    reverts). This emits one edge per distinct reverted editor.
+    """
+    seen: dict[str, int] = {}
+    edges = []
+    for i, rev in enumerate(revisions):
+        sha = rev.get("sha1")
+        if not sha:
+            continue
+        if sha in seen:
+            restored_idx = seen[sha]
+            reverted_users = []
+            for j in range(i - 1, restored_idx, -1):
+                if revisions[j].get("sha1") != sha:
+                    u = revisions[j].get("user")
+                    if u and u not in reverted_users:
+                        reverted_users.append(u)
+            for u in reverted_users:
+                if u != rev.get("user"):
+                    edges.append(
+                        {
+                            "reverter": rev.get("user"),
+                            "reverted": u,
+                            "rev_id": rev.get("revid"),
+                            "timestamp": rev.get("timestamp"),
+                            "method": "sha1_identity_multi",
+                        }
+                    )
+        else:
+            seen[sha] = i
+    return edges
+
+
+REVERTING_TAGS = {"mw-undo", "mw-rollback", "mw-manual-revert"}
+
+
+def tag_based_reverts(revisions: list[dict], tags_by_revid: dict[int, list[str]]) -> list[dict]:
+    """MediaWiki-tag revert detector (audit L4, primary detector).
+
+    A revision carrying mw-undo / mw-rollback / mw-manual-revert reverts the run of
+    immediately-preceding revisions the platform marked `mw-reverted`. This catches
+    partial and manual reverts that the SHA1-identity rule misses. Credits every
+    distinct reverted editor.
+    """
+    edges = []
+    for i, rev in enumerate(revisions):
+        tags = set(tags_by_revid.get(rev.get("revid"), []) or [])
+        if not (tags & REVERTING_TAGS):
+            continue
+        reverted_users = []
+        j = i - 1
+        while j >= 0 and "mw-reverted" in set(tags_by_revid.get(revisions[j].get("revid"), []) or []):
+            u = revisions[j].get("user")
+            if u and u not in reverted_users:
+                reverted_users.append(u)
+            j -= 1
+        for u in reverted_users:
+            if u != rev.get("user"):
+                edges.append(
+                    {
+                        "reverter": rev.get("user"),
+                        "reverted": u,
+                        "rev_id": rev.get("revid"),
+                        "timestamp": rev.get("timestamp"),
+                        "method": "tag",
+                    }
+                )
+    return edges
+
+
+def detector_agreement(revisions: list[dict], tags_by_revid: dict[int, list[str]]) -> dict:
+    """Compare tag-based vs SHA1-identity revert sets on the reverting revision ids.
+
+    Reports overlap and each detector's unique reverts so precision/recall against a
+    later hand-label can be computed. Not a hand-label itself."""
+    tag_ids = {e["rev_id"] for e in tag_based_reverts(revisions, tags_by_revid)}
+    sha_ids = {e["rev_id"] for e in sha1_identity_reverts_multi(revisions)}
+    return {
+        "tag_reverts": len(tag_ids),
+        "sha1_reverts": len(sha_ids),
+        "in_both": len(tag_ids & sha_ids),
+        "tag_only": len(tag_ids - sha_ids),
+        "sha1_only": len(sha_ids - tag_ids),
+        "note": "Detector overlap on reverting revision ids. Hand-label a random sample to get precision/recall.",
+    }
+
+
 def confirm_identity_revert(revisions: list[dict], edge: dict) -> bool:
     """True when this revision's sha1 already appeared earlier in the same list."""
     target = None

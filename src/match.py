@@ -147,6 +147,9 @@ def frame_and_snippet(text: str, patterns: list) -> tuple[str, str]:
 
 
 def first_contest(revisions: list[dict], inserted_revid: int) -> dict | None:
+    """DEPRECATED (audit L10). Flagged any {{cn}} or revert ANYWHERE on the page as a
+    contest, so 15 of 16 English hits looked 'contested within 24h'. Use
+    `claim_local_contest`, which requires the contest to touch the claim's own text."""
     seen = False
     for rev in revisions:
         if rev.get("revid") == inserted_revid:
@@ -161,23 +164,118 @@ def first_contest(revisions: list[dict], inserted_revid: int) -> dict | None:
     return None
 
 
+# Audit L10: claim-local contest, left-censoring, per-edition patterns, assertion code.
+
+_CN_RE = re.compile(
+    r"\{\{\s*(citation needed|cn|fact|dubious|unreliable source\??|verify source|"
+    r"disputed|better source needed|failed verification)\b",
+    re.I,
+)
+_ATTRIB_RE = re.compile(
+    r"claim(?:ed|s)?|alleged|according to|said (?:that|on)|asserted|reported that|"
+    r"purported|stated that|as per",
+    re.I,
+)
+
+
+def claim_local_contest(revisions: list[dict], inserted_revid: int, patterns: list) -> dict | None:
+    """First later revision that contests the CLAIM specifically:
+
+    (a) a citation-needed/dubious template within 200 chars of the claim cluster, or
+    (b) a revert-summary revision that toggled whether the claim is present.
+
+    A {{cn}} elsewhere on the page, or a revert of an unrelated edit, is not a contest.
+    """
+    compiled = _compiled_groups(patterns)
+    seen = False
+    prev_present = True  # present at insertion by definition
+    for rev in revisions:
+        if rev.get("revid") == inserted_revid:
+            seen = True
+            continue
+        if not seen:
+            continue
+        text = rev.get("content")
+        if text is None:
+            continue
+        blob = _normalize(text)
+        cluster = _matching_cluster(blob, compiled)
+        present = cluster is not None
+        if present:
+            start, end = cluster
+            window = blob[max(0, start - 200): end + 200]
+            if _CN_RE.search(window):
+                return {"revid": rev.get("revid"), "timestamp": rev.get("timestamp"),
+                        "kind": "citation_needed_near_claim"}
+        if is_revert_summary(rev.get("comment")) and present != prev_present:
+            return {"revid": rev.get("revid"), "timestamp": rev.get("timestamp"),
+                    "kind": "revert_toggled_claim_presence"}
+        prev_present = present
+    return None
+
+
+def first_content_revid(revisions: list[dict]) -> int | None:
+    for rev in revisions:
+        if rev.get("content") is not None:
+            return rev.get("revid")
+    return None
+
+
+def assertion_code(text: str, patterns: list) -> str:
+    """Heuristic 3-way frame near the claim: denied / attributed / asserted.
+
+    A PRIOR for the human coder, never a verified reading. Empty when no match.
+    """
+    compiled = _compiled_groups(patterns)
+    blob = _normalize(text or "")
+    cluster = _matching_cluster(blob, compiled)
+    if cluster is None:
+        return ""
+    start, end = cluster
+    window = blob[max(0, start - 300): end + 300]
+    if _DENIAL.search(window):
+        return "denied"
+    if _ATTRIB_RE.search(window):
+        return "attributed"
+    return "asserted"
+
+
+def edition_patterns(claim: dict, edition: str | None) -> list:
+    """Per-edition patterns if the (human) coder supplied them, else the default.
+
+    `patterns_by_edition` lets the student add Hindi/Urdu wording so hi/ur matching
+    is not English-only. Matching never invents non-English patterns."""
+    by_ed = claim.get("patterns_by_edition") or {}
+    if edition and edition in by_ed:
+        return by_ed[edition]
+    return claim.get("pattern_groups") or claim["patterns"]
+
+
 def match_claim_on_bundle(claim: dict, bundle: dict) -> dict:
-    patterns = claim.get("pattern_groups") or claim["patterns"]
+    edition = bundle.get("edition")
+    patterns = edition_patterns(claim, edition)
     revs = bundle.get("revisions") or []
     insert = first_hit(revs, patterns)
     last_present, gone = last_presence_then_gone(revs, patterns)
-    contest = first_contest(revs, insert["revid"]) if insert else None
+    # Audit L10: contest must touch the claim, not just the page.
+    contest = claim_local_contest(revs, insert["revid"], patterns) if insert else None
     removed_at = None
     if insert and gone and last_present:
         removed_at = gone["timestamp"]
     frame = ""
     snippet = ""
+    code = ""
+    left_censored = False
     if insert:
         inserted = next(r for r in revs if r.get("revid") == insert["revid"])
         frame, snippet = frame_and_snippet(inserted.get("content") or "", patterns)
+        code = assertion_code(inserted.get("content") or "", patterns)
+        # Audit L10: on pages stored from CONTENT_FROM, a claim present in the first
+        # stored revision has an unreliable insertion time (it may predate storage).
+        left_censored = insert["revid"] == first_content_revid(revs)
     row = event_row(
         claim_id=claim["claim_id"],
-        edition=bundle.get("edition"),
+        edition=edition,
         inserted_at=insert["timestamp"] if insert else None,
         contested_at=contest["timestamp"] if contest else None,
         removed_at=removed_at,
@@ -192,6 +290,9 @@ def match_claim_on_bundle(claim: dict, bundle: dict) -> dict:
             "claim_text": claim.get("claim_text"),
             "content_revisions_scanned": sum(1 for r in revs if r.get("content") is not None),
             "mention_frame": frame,
+            "assertion_code_heuristic": code,
+            "contest_kind": contest.get("kind") if contest else None,
+            "left_censored": left_censored,
             "match_snippet": snippet,
         }
     )

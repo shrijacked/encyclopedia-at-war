@@ -248,6 +248,118 @@ def week5_report(bundles: list[dict], editor_map: EditorMap) -> dict:
     }
 
 
+# --- Audit L9 rebuild: full-core networks, instant-based phases, time-window co-edit ---
+
+def revisions_in_window_ts(revisions: list[dict], start_ts: str, end_ts: str) -> list[dict]:
+    """Keep revisions whose full UTC timestamp is in [start_ts, end_ts). Instant-precise."""
+    kept = []
+    for rev in revisions:
+        ts = rev.get("timestamp") or ""
+        if len(ts) >= 20 and start_ts <= ts < end_ts:
+            kept.append(rev)
+    return kept
+
+
+def core_event_bundles(bundles: list[dict], start_ts: str, end_ts: str) -> list[dict]:
+    """Every English bundle sliced to the event window by instant. All core pages,
+    not just the two arena articles (audit L9)."""
+    out = []
+    for bundle in bundles:
+        if bundle.get("edition") != "en" or bundle.get("missing"):
+            continue
+        sliced = dict(bundle)
+        sliced["revisions"] = revisions_in_window_ts(bundle.get("revisions") or [], start_ts, end_ts)
+        out.append(sliced)
+    return out
+
+
+def build_timewindow_coedit_network(
+    bundles: list[dict],
+    editor_map: EditorMap,
+    window_hours: float = 24.0,
+    edge_csv=None,
+) -> dict:
+    """Positive ties: two editors who edited the SAME article within `window_hours`
+    of each other (audit L10/§7.1). This is not a whole-article clique — an editor
+    active in April and one active in June on the same page are not tied unless their
+    edits are close in time. Weight = number of such close co-edit events."""
+    from datetime import datetime, timezone
+
+    def _ts(rev):
+        t = rev.get("timestamp") or ""
+        try:
+            return datetime.strptime(t, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        except ValueError:
+            return None
+
+    counts: Counter = Counter()
+    nodes: set[str] = set()
+    window = window_hours * 3600
+    for bundle in bundles:
+        if bundle.get("edition") != "en" or bundle.get("missing"):
+            continue
+        events = []
+        for rev in bundle.get("revisions") or []:
+            user = rev.get("user")
+            if not user or looks_like_bot_name(user):
+                continue
+            t = _ts(rev)
+            if t is None:
+                continue
+            events.append((t, editor_map.get(user)))
+            nodes.add(editor_map.get(user))
+        events.sort(key=lambda e: e[0])
+        # sliding window over time-ordered edits on this article
+        for i in range(len(events)):
+            ti, ei = events[i]
+            for j in range(i + 1, len(events)):
+                tj, ej = events[j]
+                if (tj - ti).total_seconds() > window:
+                    break
+                if ei != ej:
+                    counts[tuple(sorted((ei, ej)))] += 1
+    G = nx.Graph()
+    G.add_nodes_from(nodes)
+    for (a, b), w in counts.items():
+        G.add_edge(a, b, weight=w, sign=1)
+    if edge_csv is not None:
+        pd.DataFrame(
+            [{"source": a, "target": b, "weight": w, "sign": 1} for (a, b), w in counts.items()]
+        ).to_csv(edge_csv, index=False)
+    stats = graph_descriptives(G)
+    stats["definition"] = f"co-edit within {window_hours}h on the same article"
+    stats["window_hours"] = window_hours
+    return {"graph": G, "stats": stats}
+
+
+def phase_rates(bundles: list[dict], phases_instant) -> dict:
+    """Edits and per-day edit rate in each instant-bounded phase, pooled over bundles."""
+    from datetime import datetime, timezone
+
+    def _dt(ts):
+        return datetime.strptime(ts, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+
+    out = {}
+    for name, start, end in phases_instant:
+        n = 0
+        for bundle in bundles:
+            if bundle.get("edition") != "en":
+                continue
+            for rev in bundle.get("revisions") or []:
+                ts = rev.get("timestamp") or ""
+                if len(ts) >= 20 and start <= ts < end and not looks_like_bot_name(rev.get("user")):
+                    n += 1
+        days = max((_dt(end) - _dt(start)).total_seconds() / 86400.0, 1e-9)
+        out[name] = {
+            "start": start,
+            "end": end,
+            "duration_days": round(days, 3),
+            "edits": n,
+            "edits_per_day": round(n / days, 2),
+        }
+    return out
+
+
 def save_degree_figure(G: nx.DiGraph, path=None, title=None) -> str:
     import matplotlib.pyplot as plt
 

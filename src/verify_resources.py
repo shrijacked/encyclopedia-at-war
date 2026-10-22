@@ -1,4 +1,4 @@
-"""F10: re-verify every PROJECT.md §5 resource on first touch."""
+"""F10: re-verify every docs/design/PROJECT.md §5 resource on first touch."""
 
 from __future__ import annotations
 
