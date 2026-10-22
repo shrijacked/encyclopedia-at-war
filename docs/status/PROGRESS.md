@@ -1,9 +1,29 @@
 # PROGRESS.md
 
-**Course week:** 7 gate met as a block (unlabeled citations 58.5%, 2026-09-24). Week 8 has not been started.  
-**Hard rule (student, 2026-09-22):** Do not start the next week until the current week's gate in PROJECT.md §8 is met.  
-**Updated:** 2026-09-24  
-**Mode this session:** WORK — Week 5 network figures
+**Course week:** 7. See the audit correction below — several Week 3–7 gates are NOT met.  
+**Hard rule (student, 2026-09-22):** Do not start the next week until the current week's gate in `docs/design/PROJECT.md` §8 is met.  
+**Updated:** 2026-10-23 (meeting decisions; delegated claim coding in progress)  
+**Mode this session:** WORK — apply the 23 Oct meeting, then the delegated claim, match, and revert reads
+
+## Meeting (2026-10-23)
+
+Record: `docs/updates/PROF-MEETING-2026-10-23.md`. Pitch is now the two sides during Operation Sindoor, then Wikipedia as a platform treated as neutral. RQ2 stays its own question. RQ1 is read with RQ3, RQ2 with RQ4, RQ5 is an observation. The camp hypothesis is now "more links across sides than inside them," and the labelled graph still cannot test it (8 pairs, power 0). The September yes/no list is still open except that "no camps" stays withdrawn.
+
+Delegated reads, all `user_verified: false`:
+
+- Claims: `data/derived/claims/claim_coding_2026-10-23.json`. 113 lines, 6 code changes, **25** conflict false statements (10 pro-India, 13 pro-Pakistan, 2 neutral). Under 100, so the census fallback stands. Note: `CLAIM-CODING-NOTE-2026-10-23.md`.
+- Matches: `data/derived/claims/match_review_2026-10-23.json`. 21 hits. One false statement asserted as fact: Karachi Port, 39 seconds on 9 May, checked in the raw text. The other hits are denials, wrong phrases, citations, or the disputed Rafale line.
+- Reverts: `data/derived/claims/revert_review_2026-10-23.json`. 100 summaries reread. 97 interpersonal. One label changed (R001, Mumbai/Kashmir wording, from vandalism to a content correction). 66 of 84 content or wording rows are about the war. Not a camp result.
+
+## Audit correction (2026-09-29)
+
+Two independent audit passes (`docs/audits/2026-09-29-week7-audit-1.md`, `docs/audits/2026-09-29-week7-audit-2.md`) revised the Week 1–7 status. Corrected gate status, replacing the over-optimistic lines below:
+
+- **Week 6 / RQ1 / H1:** the earlier "H1 refuted (publishable)" claim is **withdrawn**. The camp-alignment test could not detect camps even in principle: only 8 of 111 revert-tied editors had a national signal, Louvain on negative (revert) ties groups antagonists *together*, no null model was run, and the 21 communities are not distinguishable from a degree-preserving random graph (modularity 0.665 vs null mean ~0.695). **H1 is UNTESTED**, not refuted. RQ1 is being rebuilt (see roadmap).
+- **Week 7 / RQ3a + H3c:** the H3c block (58.5% unlabeled) was the *correct* behaviour of the gate, but the Week 7 **deliverable was not produced**. RQ3a + H3c are **NOT MET**. The citation measure also mostly reflects article topic, not wartime sourcing (see audit issue L5).
+- **Week 4 / revert validation:** the "100/100 sha1 confirmed" check is circular (it verifies the detector's own rule) and was never hand-labelled. Week-4 revert validation is **NOT MET**.
+- **Week 3 / corpus:** Hindi/Urdu corpus is incomplete (4 of 32 hi, 4 of 43 ur pages); no revision tags, protection logs, or talk metadata; core selected from the Sep-2026 link graph. **Partially met.**
+- **Weeks 1–2 / pilot:** met.
 
 ## Status this session
 
@@ -15,22 +35,28 @@ Those 25 text-titled pages are quoted in `data/derived/claims/text_claim_quotes.
 
 Prior this day: student locked F3/F7/F8/F9/F14/F1. Event-window RQ1 graph is unchanged (500 nodes, 139 edges).
 
-Prior session: Stage-0 pilot **ran to completion** (`src/runs/pilot.py`, 3,547.5 s). Outputs: `PILOT-REPORT.md`, `PROF-UPDATE-2026-09-01.md`, `data/derived/*`, `figures/pilot/pilot_en_degree_hist.png`. Gate is **open**: RQs are recommended lock/modify in the pilot report, not locked by the student/professor.
+Prior session: Stage-0 pilot **ran to completion** (`src/runs/pilot.py`, 3,547.5 s). Outputs: `docs/status/PILOT-REPORT.md`, `docs/updates/PROF-UPDATE-2026-09-01.md`, `data/derived/*`, `figures/pilot/pilot_en_degree_hist.png`. Gate is **open**: RQs are recommended lock/modify in the pilot report, not locked by the student/professor.
 
 ## Tasks T0–T14
 
 | Task | Status | Notes |
 |---|---|---|
-| T0 Stage-0 pilot + §7.5 checklist | **ran; gate open** | See PILOT-REPORT.md |
-| T1 Article set 300–400 + ethics memo | ethics memo drafted; F8 recommend **not** 300–400 full text | `ethics-memo.md` |
-| T2 Full corpus | not started | |
-| T3 ~100-claim catalogue | **scoped only** (12 pages, not a census) | user verifies |
-| T4–T14 | not started | |
+| T0 Stage-0 pilot + §7.5 checklist | **ran; gate open** | See `docs/status/PILOT-REPORT.md` |
+| T1 Article set 300–400 + ethics memo | ethics memo drafted; F8 recommend **not** 300–400 full text | `docs/design/ethics-memo.md` |
+| T2 Full corpus | **partial** — 62 en full-text; hi/ur incomplete; no tags/logs/talk | audit L2; corpus v2 in progress |
+| T3 ~100-claim catalogue | **uncoded text only** (113 quoted lines, 74 from visual pages, no valence/falsity) | audit L3; coding scaffold owed to student |
+| T4 Revert detection + validation | **detector runs; validation NOT met** (circular check, no hand-label) | audit L4 |
+| T5 Revert/co-edit networks | **built on 2 of 62 pages; being rebuilt** | audit L9 |
+| T6 Communities/camps/brokers | **H1 withdrawn — UNTESTED, not refuted** | audit L1 |
+| T7 Citation extraction + H3c | **NOT MET** — measure invalid, H3c blocked | audit L5 |
+| T8–T14 | not started | |
 
 ## Gate outcomes
 
 - Week-2 Stage-0: **pilot computed; lock not signed**
-- Week-4 catalogue: page census done 2026-09-22 (91 in-window pages, 25 text-guess / 66 visual-guess). Coded claim sentences not written yet. Fallback applies.
+- Week-4 catalogue: page census done 2026-09-22 (91 in-window pages, 25 text-guess / 66 visual-guess). Coded claim sentences not written yet. **F1 fallback decision is UNDECIDED** — the 113 quoted lines are not coded claims (74 come from pages tagged visual), so neither "count_meets_100" nor "fallback applies" is supported until the student codes the lines. The `fallback` field in `claim_catalogue.json` is not authoritative.
+- Week-4 revert validation: **NOT MET** (machine check only; no hand-label).
+- Week-7 RQ3a + H3c: **NOT MET** (deliverable not produced; H3c correctly blocked at 58.5% unlabeled).
 
 ## Provisional decisions
 
@@ -45,6 +71,13 @@ Prior session: Stage-0 pilot **ran to completion** (`src/runs/pilot.py`, 3,547.5
 
 ## Human-verification queue
 
+**Drafts ready for student review (2026-09-29, all `user_verified: false`):**
+- [ ] Claim coding — `data/derived/claims/claim_coding_draft.json`. First blind-code the 30 lines in `blind_sample_for_agreement` in the empty `claim_coding_template.json`, then compare. Draft result: 25 F1-eligible claims → census fallback.
+- [ ] Match verdicts — `data/derived/claims/match_verification_draft.json` (21 hits; 1 genuine assertion: Karachi port, 39 s).
+- [ ] Revert hand-check — `data/derived/claims/revert_handcheck_100_draft.json` (revision ids in the gitignored `revert_handcheck_100_local.json`).
+- [ ] Hindi provenance spot-check — a check confirms the split: hi conflict = 12 May bulk translation; hi Pahalgam = grew live from 24 Apr.
+- [ ] Professor sign-off on the five decisions in `docs/updates/PROF-UPDATE-2026-09-29.md`.
+
 - [x] Replace `data/derived/pilot/pilot_claims.json` with 10 real false-claim sentences + valence — DONE 2026-09-01 via web recheck: claim wording extracted from the actual AltNews roundup + BOOM May-2025 report pages (source URLs in file). 7 pro-India / 3 pro-Pakistan valence (imbalance noted; rebalance at Week-4 census). **Student eyeball pass still owed** (`user_verified` stays false until then)
 - [x] Keep/drop rows in `claim_catalogue_scope.json` — DONE 2026-09-01: 7 keep / 6 drop with reasons; "drop" rows retained for the visual-share (filter-at-the-door) statistic; PIB PDF (406) needs an alternate URL at census time. **Student eyeball pass still owed**
 - [ ] Do not treat `pilot_claim_matches.csv` hits as findings. Rematch 2026-09-22 after the matcher fix: 12 insertion hits, frames attached, all UNVERIFIED. `stated_as_fact` means no denial cue beside the keywords.
@@ -53,7 +86,7 @@ Prior session: Stage-0 pilot **ran to completion** (`src/runs/pilot.py`, 3,547.5
 
 ## Week-2 gate — maintainer review (2026-09-01)
 
-All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent with PROJECT.md and the F1–F14 feedback**: RQ1 event-windowing (22 Apr–30 Jun) with long-lived seeds excluded from the arena graph; RQ2 real-claims-only matching; RQ3 current-snapshot unique citations + expanded domain-nationality table before any H3c matrix; RQ4 secondary; RQ5 locked; F8 metadata-wide/full-text-on-core. Langlinks discrepancy resolved: direct API count = **38** (the direct count was right; the earlier "33" was a summarization error, planning docs corrected). **Gate formally locks when the student accepts and the professor sees PROF-UPDATE-2026-09-01.md** — carry the F3/F7/F8/F9/F14 defaults there as PROVISIONAL. Next session: re-run claim matcher on the 10 real claims, then event-windowed RQ1 rebuild.
+All lock/modify recommendations in `docs/status/PILOT-REPORT.md` are **endorsed as consistent with `docs/design/PROJECT.md` and the F1–F14 feedback**: RQ1 event-windowing (22 Apr–30 Jun) with long-lived seeds excluded from the arena graph; RQ2 real-claims-only matching; RQ3 current-snapshot unique citations + expanded domain-nationality table before any H3c matrix; RQ4 secondary; RQ5 locked; F8 metadata-wide/full-text-on-core. Langlinks discrepancy resolved: direct API count = **38** (the direct count was right; the earlier "33" was a summarization error, planning docs corrected). **Gate formally locks when the student accepts and the professor sees `docs/updates/PROF-UPDATE-2026-09-01.md`** — carry the F3/F7/F8/F9/F14 defaults there as PROVISIONAL. Next session: re-run claim matcher on the 10 real claims, then event-windowed RQ1 rebuild.
 
 ## F10 resource log (live, 2026-08-31T21:17Z)
 
@@ -87,10 +120,12 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 1. Urdu labeled IN>PK citation counts — flagged, not a finding (UNK + per-revision inflation).
 2. Keyword survival times — flagged, not a finding.
 3. Camp labels — none issued.
-4. Week 7 labeled counts are higher for Indian outlets than Pakistani outlets on en, hi, and ur. Flagged, not a finding. The unlabeled share is 58.5%, so the H3c matrix is blocked. A benign reading is that the label table knows more English-language Indian outlets, and that English Wikipedia cites pages its editors can read. This is content dynamics, not a claim about national bias.
+4. Week 7 labeled counts are higher for Indian outlets than Pakistani outlets on en, hi, and ur. Flagged, not a finding. The unlabeled share is 58.5%, so the H3c matrix is blocked. A benign reading is that the label table knows more English-language Indian outlets, and that English Wikipedia cites pages its editors can read. This is content dynamics, not a claim about national bias. **Audit note (2026-09-29):** this pattern is partly an artefact — the label table is itself skewed (44 IN / 12 PK / 44 INTL) and counts whole-page snapshots dominated by non-conflict pages (Narendra Modi, IAF, BrahMos). Not reportable until the citation measure is rebuilt (audit L5).
+5. **(2026-09-29) "H1 refuted."** Withdrawn. Marked as controversial *because it was being reported as a result at all*: the test cannot detect camps in principle (see audit correction at top). H1 is UNTESTED. No camp label was ever issued on any editor.
 
 ## Prof-feedback log
 
+- 2026-10-23: meeting on pitch, question weight, and the network. Decisions in `docs/updates/PROF-MEETING-2026-10-23.md`. Student delegated claim coding, match reading, and revert reading, with a note required on every judgment.
 - Late Aug 2026: F1–F14 in FEEDBACK-REVISION.md
 - 2026-09-01: first WORK execution; PROF-UPDATE-2026-09-01.md written from repo outputs
 - 2026-09-01 (later): WORK presentation update — `proposal/build_slides.py` → 11-slide `research_proposal_slides.pptx` + matching `speaker_script.md`. Numbers taken from PILOT-REPORT / PROF-UPDATE / PROGRESS / derived JSON-CSV / `figures/pilot/pilot_en_degree_hist.png` only. Slide 9 labeled “pilot sample, not a finding”; F4 items only as flagged. Git was not initialized before this session; first commit includes the deck.
@@ -104,10 +139,11 @@ All lock/modify recommendations in PILOT-REPORT.md are **endorsed as consistent 
 - 2026-09-22 (census match): `census_01`–`census_10` scanned on the 13 pilot pages. 9 UNVERIFIED hits. No survival times. Next plan step is the ~60-article freeze, not another match.
 - 2026-09-22 (F8 freeze): 62 English titles in `article_core.json`. Rule: linked from the conflict article and linking back, plus the article itself. 438 outgoing links, 858 backlinks in the metadata pool.
 - 2026-09-22 (Week 3 corpus): all 62 core titles have revision text in `data/raw`. Pages over 2,500 revisions store text from 2025-04-01 and keep the full revision count. Wide pool metadata is `wide_pool_metadata.json` (858 pages, no full text). 32 titles have a Hindi langlink, 43 have Urdu. Talk counts and move logs are on each file. 17 pages have a move log; the stored history is already on the current title. The Pakistan Super League move was a draftify in August 2024, before that page's first stored revision.
-- 2026-09-22 (Week 4): `claim_catalogue.json` has 113 sentences copied from the 91 in-window pages (35 BOOM ClaimReview lines, 75 AltNews, 3 DFRAC). Count is over 100, so the under-100 fallback does not trigger. PIB’s May 2025 PDF downloaded but had no extractable text. Revert check: 100/100 stored wikitext matches the earlier revision; 72/100 summaries read as content reverts. `revert_agreement_100.json`. Usernames removed. `user_verified` stays false. Week 5 not started.
+- 2026-09-22 (Week 4): `claim_catalogue.json` has 113 sentences copied from the 91 in-window pages (35 BOOM ClaimReview lines, 75 AltNews, 3 DFRAC). ~~Count is over 100, so the under-100 fallback does not trigger.~~ **CORRECTED 2026-09-29 (audit L3): these are quoted lines, not coded claims — 74 come from pages tagged visual, some are not claims at all. The "over 100" / fallback conclusion is not supported until the student codes each line (is-claim / valence / statement-vs-artifact falsity / dedup).** PIB’s May 2025 PDF downloaded but had no extractable text. Revert check: 100/100 stored wikitext matches the earlier revision; 72/100 summaries read as content reverts. `revert_agreement_100.json`. Usernames removed. `user_verified` stays false. Week 5 not started.
 - 2026-09-22 (revert check): 100 earliest event-window identity reverts on the English arena, 100/100 sha1 confirmed, 58/100 also say revert in the summary — `revert_check_100.json`. Not a hand-label.
 - 2026-09-22 (citation snapshot): one revision per downloaded page, each domain counted once — `citation_snapshot.csv`. English conflict snapshot: 165 domains, 9 labeled IN, 7 PK, 7 INTL, 142 unlabeled. Not the 62-article core, and not an H3c result.
 - 2026-09-22 (survival inputs): 9 unverified hits copied to `survival_inputs.json`. 7 still marked alive, 2 removed inside 24h. Kaplan–Meier was not fit. Not a survival result.
 - 2026-09-24 (Week 5): English arena only (conflict + Pahalgam, 22 Apr–30 Jun 2025). Revert network 500 nodes, 139 edges, 405 components, largest 79. Co-edit network 500 nodes, 81,495 edges, 1 component — a shared-article clique, not a camp finding. Cumulative editors: 291 through 6 May, 422 through 10 May, 500 through 30 Jun. Active editors by phase: 291 buildup, 216 war, 152 after the ceasefire. Figures: `figures/week5/week5_revert_degree.png`, `figures/week5/week5_coedit_degree.png`, `figures/week5/week5_growth.png`, `figures/week5/week5_components.png`. Numbers: `data/derived/week5/week5_networks.json` and `week5_note.md`. Bots dropped. Rafale, Indus Waters Treaty, and PL-15 excluded. Not an RQ1 finding. No camp labels.
-- 2026-09-24 (Week 6): RQ1 core on that same graph. 21 Louvain communities of size ≥2. Main k-core is k=3 with 16 editors. Top-10 betweenness brokers are older on average (3,261 vs 2,005 account-days) but the permutation p-value is 0.072, so tenure is not a significant broker marker. Editor–article bipartite graph: 84 editors on both articles, 416 on one. Public signals among 111 editors with a revert tie: 7 India, 1 Pakistan, 103 unknown. Zero communities have a national majority. Alignment p-value 1.0. H1 is refuted and still publishable: no national clustering. Editing hour cannot separate India and Pakistan. No person is labeled a nationalist. Pre-conflict edit counts are capped at 500 (62 of 103 hit the cap; median is the cap, not a true median). Files: `week6_rq1.json`, `week6_note.md`, `week6_tenure.json`, `figures/week6/week6_*.png`.
+- 2026-09-24 (Week 6): RQ1 core on that same graph. 21 Louvain communities of size ≥2. Main k-core is k=3 with 16 editors. Top-10 betweenness brokers are older on average (3,261 vs 2,005 account-days) but the permutation p-value is 0.072, so tenure is not a significant broker marker. Editor–article bipartite graph: 84 editors on both articles, 416 on one. Public signals among 111 editors with a revert tie: 7 India, 1 Pakistan, 103 unknown. Zero communities have a national majority. Alignment p-value 1.0. ~~H1 is refuted and still publishable: no national clustering.~~ **WITHDRAWN 2026-09-29 (audit L1): H1 is UNTESTED, not refuted — the test cannot detect camps with 8/111 labels and Louvain on revert ties; no null model was run.** Editing hour cannot separate India and Pakistan. No person is labeled a nationalist. Pre-conflict edit counts are capped at 500 (62 of 103 hit the cap; median is the cap, not a true median). Files: `week6_rq1.json`, `week6_note.md`, `week6_tenure.json`, `figures/week6/week6_*.png`.
 - 2026-09-24 (Week 7 block): Citation snapshots for the 62 English core pages plus the 4 Hindi and 4 Urdu langlink pages that already have text. 32 Hindi and 43 Urdu langlinks are recorded; the other pages were not downloaded. Each week uses the last wikitext that week, and each domain is counted once. After expanding the label table to outlets whose country is public knowledge, unlabeled domains are still 2,087 of 3,566 (58.5%). Archives, Google Books, and YouTube were left unlabeled on purpose. 1,016 unlabeled pairs are domains that appear on only one page, so they were not guessed. The H3c matrix is not published. Weekly unlabeled shares are in `week7_citations.json` and `figures/week7/week7_unk_coverage.png`. H3b and H3d were not run. Week 8 was not started.
+- 2026-10-12: removed the superseded deck builder (`proposal/build_slides.py`), its speaker script, the August beamer sources, the compiled RQ-map handout, and the simulated `figures/projections/` images. Current deck is `proposal/build_progress_deck.py` → `proposal/research_proposal_slides.pptx`.
