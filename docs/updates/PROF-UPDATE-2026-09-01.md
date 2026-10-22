@@ -5,7 +5,7 @@
 
 ## Status
 
-The first-run feedback list (F1–F14) is now in the repo as working code plus a filled §7.5 checklist (`PILOT-REPORT.md`). Five English seeds were mapped to Hindi/Urdu and run through collection, revert detection, a mini English revert network, citation extraction, pageviews, and a timestamped claim-matcher. **RQs are not locked.** The pilot says several must be modified before scale-up.
+The first-run feedback list (F1–F14) is now in the repo as working code plus a filled §7.5 checklist (`docs/status/PILOT-REPORT.md`). Five English seeds were mapped to Hindi/Urdu and run through collection, revert detection, a mini English revert network, citation extraction, pageviews, and a timestamped claim-matcher. **RQs are not locked.** The pilot says several must be modified before scale-up.
 
 ## Results per RQ
 
@@ -45,7 +45,7 @@ Defaults in use, marked PROVISIONAL:
 5. **F14** — demographics stay discussion-only. OK?
 6. **F1** — if the full 22 Apr–30 Jun census is well under 100 **text-encodable** claims, accept the census + “filter at the door”?
 
-## Next two weeks (PROJECT.md §8)
+## Next two weeks (`docs/design/PROJECT.md` §8)
 
 Week 2: you verify claims; we rebuild RQ1 on the event window; finish the §7.5 lock with you. Week 3: freeze a core article set (not 300–400 full text unless you override) and start the real catalogue.
 

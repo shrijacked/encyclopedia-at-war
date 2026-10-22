@@ -39,7 +39,7 @@ Source: `data/derived/pilot/pilot_en_revert_edges.csv`, `figures/pilot/pilot_en_
 
 Source: `data/derived/pilot/pilot_claim_matches.csv`.
 
-Patterns were taken from fact-check **titles**, not from coded false-claim sentences (the user provides the claims). Hits such as `iran+missile+strike` or `jammu+airbase` are almost certainly false positives.
+Patterns were taken from fact-check **titles**, not from coded false-claim sentences. Hits such as `iran+missile+strike` or `jammu+airbase` are almost certainly false positives.
 
 Among the 17 unverified hits: 8 coded `first24h_removed=True`, 5 coded `still_alive=True`. **Do not treat these as findings.** They only show the timestamp fields work.
 
