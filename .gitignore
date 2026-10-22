@@ -11,3 +11,13 @@ data/derived/editor_map.json
 data/derived/editor_map.jsonl
 *.log
 .mplconfig/
+
+# Re-identifying detail (revision ids, exact editor tenure). Kept locally only. See data/derived/REDACTION-NOTE.md
+data/derived/week6/week6_tenure.json
+data/derived/claims/revert_check_100.json
+data/derived/claims/revert_agreement_100.json
+data/derived/claims/census_claim_matches.json
+data/derived/claims/census_claim_matches.csv
+data/derived/claims/census_claim_matches_v2.json
+data/derived/claims/census_claim_matches_v2.csv
+data/derived/claims/revert_handcheck_100_local.json
