@@ -127,6 +127,7 @@ All lock/modify recommendations in `docs/status/PILOT-REPORT.md` are **endorsed 
 
 - 2026-10-23: meeting on pitch, question weight, and the network. Decisions in `docs/updates/PROF-MEETING-2026-10-23.md`. Student delegated claim coding, match reading, and revert reading, with a note required on every judgment.
 - 2026-10-23 (assertion scan): of the 25 conflict false statements, 2 were stated as fact on the English conflict article and both were gone within 24 hours (Karachi Port, 39 seconds; the JF-17 loss, removed three times within minutes). None were still asserted in the last stored revision. Note: `data/derived/claims/ASSERTION-SCAN-NOTE-2026-10-23.md`. Not a survival chart.
+- 2026-10-27 (deck): `proposal/build_progress_deck.py` rewrites `proposal/research_proposal_slides.pptx` in plain sentences. Title, revert figure, 2-of-25 result, Hindi/Urdu page difference, and the citation stop are on the slides.
 - 2026-10-27: paper title set to Tales of Two Sides. Neutrality sentence cites the NPOV rule and Rogers and Sendijarević 2012. Revert-tie figure is `figures/tales/revert_ties.png`. Hindi and Urdu do not carry those two English assertion sentences. Fact-checker pool is not enough for a both-sides conclusion. Citation matrix stays unpublished. Record: `docs/updates/TALES-OF-TWO-SIDES-2026-10-27.md`.
 - Late Aug 2026: F1–F14 in FEEDBACK-REVISION.md
 - 2026-09-01: first WORK execution; PROF-UPDATE-2026-09-01.md written from repo outputs

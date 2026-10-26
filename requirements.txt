@@ -8,3 +8,4 @@ lifelines>=0.30
 matplotlib>=3.8
 requests>=2.31
 pytest>=8.0
+python-pptx>=1.0.2
