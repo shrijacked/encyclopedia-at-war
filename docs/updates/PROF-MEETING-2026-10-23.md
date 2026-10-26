@@ -6,7 +6,7 @@ The five yes/no questions in [PROF-UPDATE-2026-09-29.md](PROF-UPDATE-2026-09-29.
 
 ## What the instructor framed
 
-The paper opens on the incident, not on Wikipedia. Two sides, India and Pakistan, circulated reports during Operation Sindoor that were false or misleading. The use case is how those two sides used that material, and how the two narratives can be told apart. Working title sense: a tale of two sides.
+The paper opens on the incident, not on Wikipedia. Two sides, India and Pakistan, circulated reports during Operation Sindoor that were false or misleading. The use case is how those two sides used that material, and how the two narratives can be told apart. The instructor's title for the paper is **Tales of Two Sides**.
 
 Wikipedia enters second. It is the source because it is treated as neutral and because many people moderate a page, unlike a single newsroom. The study looks at English, Hindi, and Urdu. The draft needs a citation before it calls Wikipedia neutral. Two different claims have to stay separate:
 

@@ -1,6 +1,8 @@
-# Encyclopedia at War
+# Tales of Two Sides
 
-### Editor Conflict Networks, National Sourcing, and the Survival of Fact-Checked Misinformation on Wikipedia during the May 2025 India–Pakistan Conflict
+Paper title, from the instructor on 23 October 2026. The repository name stays Encyclopedia at War.
+
+### Editor conflict on Wikipedia during the May 2025 India–Pakistan conflict
 
 **Course:** Social Computing (5th sem, Plaksha University, Monsoon 2026) · **Weight:** Project 80%
 **Companion document:** [RATIONALE.md](RATIONALE.md) — how and why this idea was selected.
@@ -9,7 +11,7 @@
 
 ## 1. One-paragraph pitch
 
-**Current pitch (23 October 2026).** Operation Sindoor began with a specific incident, the 22 April 2025 Pahalgam attack, and became a short war between two sides. Both sides circulated reports that fact-checkers later called false or misleading. This project follows those two narratives onto Wikipedia: a platform that is widely treated as neutral, and whose own rules require a neutral point of view, with pages moderated by many editors rather than by one newsroom. The first arena is English Wikipedia. Hindi and Urdu are in the study because a language split is a possible form of the same divide — Urdu more common in Pakistan, Hindi more common in India — and because a Hindi or Urdu page may be a translation rather than a second draft of the war. The people under study are the editors, not the crowd on Reddit or X. The paper has to cite both Wikipedia's neutrality rule and a source for the public perception of neutrality before that sentence is used as a claim. Full meeting record: [PROF-MEETING-2026-10-23.md](../updates/PROF-MEETING-2026-10-23.md).
+**Current pitch (23 October 2026). Paper title: Tales of Two Sides.** Operation Sindoor began with a specific incident, the 22 April 2025 Pahalgam attack, and became a short war between two sides. Both sides circulated reports that fact-checkers later called false or misleading. This project follows those two narratives onto Wikipedia. Wikipedia's own rule requires a neutral point of view ([Wikipedia:Neutral point of view](https://en.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view)). Whether a language edition actually stays neutral is the question Rogers and Sendijarević asked of the Srebrenica articles (Wikipedia Academy 2012), already on the reading list in §4. Pages are moderated by many editors, not by one newsroom. The first arena is English Wikipedia. Hindi and Urdu are in the study because a language split is a possible form of the same divide — Urdu more common in Pakistan, Hindi more common in India — and because a Hindi or Urdu page may be a translation rather than a second draft of the war. The people under study are the editors, not the crowd on Reddit or X. Full meeting record: [PROF-MEETING-2026-10-23.md](../updates/PROF-MEETING-2026-10-23.md). What that meeting left open, and what is now closed, is [TALES-OF-TWO-SIDES-2026-10-27.md](../updates/TALES-OF-TWO-SIDES-2026-10-27.md).
 
 The earlier pitch (English as a high-attention arena, Hindi and Urdu as low-attention editions, ground truth from BOOM, Alt News, DFRAC, and PIB) still describes the data. It is no longer the opening.
 
@@ -28,6 +30,8 @@ The earlier pitch (English as a high-attention arena, Hindi and Urdu as low-atte
 **If few claims ever enter the text,** the result is the share that did: the filter at the door. That is a count, not a guarantee that every branch produces a positive finding.
 
 **How the questions connect (23 October 2026).** RQ1 and RQ3 are one pair: who undoes whose edit, and whose news the page cites. RQ2 and RQ4 are the other pair: how long a false claim stayed asserted, which depends on whether that language's page was written during the war or pasted afterwards. RQ5 is an observation beside those four, not a fifth test. The instructor described the questions as light and said results may suggest new ones. A branch with no signal is reported as no signal.
+
+**This is a social network.** A node is an editor, a person. An edge is a social act: one editor undid another editor's save. The instructor's question is the usual social-network question about echo chambers. Do those ties stay inside a side, or do they cross between sides? He expects more ties across than inside. A second network is bipartite: pages on one side, news outlets on the other. That is RQ3. A stance color on an editor is not used, because a public side label exists for too few editors to draw one. The figure is `figures/tales/revert_ties.png`.
 
 > **Status.** Week-2 readings F3, F7, F8, F9, F14, and the F1 fallback were agreed in conversation on 22 September 2026. The 23 October meeting reset the pitch, kept RQ2, paired the questions as above, and replaced the camp hypothesis. Record: [PROF-MEETING-2026-10-23.md](../updates/PROF-MEETING-2026-10-23.md). Earlier traceability: [FEEDBACK-REVISION.md](FEEDBACK-REVISION.md).
 

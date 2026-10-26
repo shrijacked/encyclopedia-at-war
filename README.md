@@ -1,10 +1,10 @@
-# Encyclopedia at War
+# Tales of Two Sides
 
-Stage-0 pilot for a Social Computing project (Plaksha, Monsoon 2026): Wikipedia editor conflict, national sourcing, and survival of fact-checked misinformation during the May 2025 India–Pakistan conflict.
+Paper title for the Social Computing project (Plaksha, Monsoon 2026). Repository name: **encyclopedia-at-war**. Local folder may still be `social_computing`.
 
-Repository name: **encyclopedia-at-war**. Local folder may still be `social_computing`.
+The study follows the two sides of the May 2025 India–Pakistan conflict onto Wikipedia: who undid whose edit, and how long a fact-checked false statement stayed on the page.
 
-**Spec:** [PROJECT.md](PROJECT.md) · **Feedback map:** [FEEDBACK-REVISION.md](FEEDBACK-REVISION.md) · **State:** [PROGRESS.md](PROGRESS.md)
+**Spec:** [docs/design/PROJECT.md](docs/design/PROJECT.md) · **State:** [docs/status/PROGRESS.md](docs/status/PROGRESS.md)
 
 ## Setup
 
@@ -34,7 +34,7 @@ Raw revisions stay in `data/raw/` (gitignored, contains usernames). The editor m
 
 ## Layout
 
-Course files stay at the repo root (`PROJECT.md`, `PROGRESS.md`, `FEEDBACK-REVISION.md`). Code and outputs are grouped by stage:
+Design and status notes are under `docs/`. Code and outputs are grouped by stage:
 
 | Path | What it holds |
 |---|---|
@@ -44,15 +44,15 @@ Course files stay at the repo root (`PROJECT.md`, `PROGRESS.md`, `FEEDBACK-REVIS
 | `data/derived/corpus/` | Frozen article list |
 | `data/derived/claims/` | Fact-check census and catalogue |
 | `data/derived/week5/` `week6/` `week7/` | That week's tables |
-| `figures/pilot/` `week5/` `week6/` `week7/` | That week's figures |
-| `figures/real/` `figures/projections/` | Deck figures. Projections are simulated |
+| `figures/pilot/` `week5/` `week6/` `week7/` `tales/` | That week's figures, and the Tales of Two Sides revert figure |
+| `figures/real/` | Pilot figures kept as real measurements |
 | `proposal/` | Slides |
 
 ## Hard rules
 
 - Public data only. Editors become `Editor_001` at ingestion.
 - Do not invent fact-check claims. The user verifies the catalogue and every match.
-- Controversial findings follow PROJECT.md §10 before they appear in any slide.
+- Controversial findings follow `docs/design/PROJECT.md` §10 before they appear in any slide.
 
 ## Tests
 
