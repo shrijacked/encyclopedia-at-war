@@ -250,13 +250,13 @@ SLIDES = [
         "body": (
             "Wikipedia is a public encyclopedia. Anyone can change a page. Other people can change it back.\n\n"
             "Its own rules say a page should not take a side. That rule is called Neutral point of view.\n\n"
-            "Researchers have also asked whether each language really stays neutral. One study compared pages about the same war, written in several languages, and asked: is the page neutral, or does it take a national side?\n\n"
+            "Other people have asked this before us. In 2012, two researchers compared Wikipedia pages about one war, written in several languages, and asked: is the page neutral, or does it take a national side? That was their study. This project is ours.\n\n"
             "We are not studying posts on Reddit or X. We are studying the people who write the encyclopedia, in English, Hindi, and Urdu."
         ),
         "notes": (
             "Neutral point of view is Wikipedia's own rule. "
-            "The study is Rogers and Sendijarević, 2012, on the Srebrenica pages. "
-            "I am studying the editors, not the crowd on social media."
+            "The 2012 study is Rogers and Sendijarević, on the Srebrenica pages. That is not us. "
+            "I am studying the editors of this war, not the crowd on social media."
         ),
     },
     {
