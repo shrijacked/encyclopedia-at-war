@@ -523,17 +523,29 @@ Each dot is one person who edited the English Wikipedia pages about this war. Th
 
 Say clearly: we did not color the dots by country on this slide. For almost everyone, Wikipedia does not tell us a country.
 
-Then point at the chart on the right, but do not explain the numbers yet. Say: that chart is about the few lines where both people have a public country sign. The next slide reads that chart in plain words. Stay here only long enough to show the picture."""
+Then point at the sentence on the slide: only 8 lines join two people with a public country sign, 23 point to India, 1 to Pakistan. Say: the next slide says what that sentence means. It does not mean 23 Indians and 1 Pakistani. Stay here only long enough to show the picture."""
 
-NOTES_UNCOLORED = """This slide explains the uncolored picture. Do not talk about the colored dots here. Those are the next slide. Read this straight through.
+NOTES_SIGN = """Read this straight through. This slide answers the sentence on the previous slide.
 
-The picture you just showed has 487 people and 445 lines. A line means one person undid the other's edit. Those dots were not colored by country.
+Say: twenty-three point toward India, and one toward Pakistan, does not mean twenty-three people are Indian and one person is Pakistani. We do not know anyone's nationality. We do not know where they live.
 
-A country mark is not a home address. We do not know where someone lives. The only mark we have is public. For example, the person also edits Hindi Wikipedia, or also edits Urdu Wikipedia.
+Wikipedia does not list a country for an editor. The only mark we can see is public. It is which other language editions they also edit. We count a sign only after at least five edits. One stray edit does not count.
 
-That sign exists for 24 people. Twenty-three of those signs point toward India. One sign points toward Pakistan. The other 463 people have no sign at all.
+The sign points toward India when the person has those five edits on an Indian-language Wikipedia. Read the list slowly: Hindi, Bengali, Tamil, Telugu, Marathi, Malayalam, Kannada, Gujarati, Odia, Sanskrit, Nepali, or Assamese. And they do not also have five edits on a Pakistani-language Wikipedia.
 
-Now the chart on the previous slide. It does not count every line. It counts a line only when both people have a sign. If either person has no sign, that line is left out. Only 8 lines pass that test. Two of those 8 connect an India sign to the Pakistan sign. The other 6 connect two India signs. That is the whole of the "only 8 lines" sentence.
+The sign points toward Pakistan when the person has those five edits on Urdu, Punjabi, Sindhi, or Pashto Wikipedia, and they do not also have five edits on an Indian-language Wikipedia.
+
+Then the count. Twenty-four people have one of these signs. Twenty-three fall on the India side of this rule. One falls on the Pakistan side. The other 463 people have no sign. If someone edits both sides enough, the two signs cancel, and that person also stays unlabelled.
+
+Stop. The next slide uses this sign to explain the eight lines. Do not explain p or power here."""
+
+NOTES_UNCOLORED = """The previous slide already said what the signs mean. Do not read the language list again. This slide is the chart.
+
+The picture had 487 people and 445 lines. A line means one person undid the other's edit.
+
+Using the sign from the previous slide: it exists for 24 people. Twenty-three point toward India. One points toward Pakistan. The other 463 people have no sign.
+
+Now the chart beside the uncolored picture. It does not count every line. It counts a line only when both people have a sign. If either person has no sign, that line is left out. Only 8 lines pass that test. Two of those 8 connect an India sign to the Pakistan sign. The other 6 connect two India signs. That is the whole of the "only 8 lines" sentence.
 
 Then the grey bar. That bar is the random guess. Because 23 of the 24 signs say India, if you paired the signs at random you would get a cross only about 1 time in 12. We saw 2 crosses in 8. That is a bit higher than the random guess.
 
@@ -543,17 +555,17 @@ Then read power slowly. Power equals 0 means the test is too weak to answer eith
 
 Stop. The next slide only adds color."""
 
-NOTES_COLORED = """This slide is only the colored picture. Do not repeat p or power. Those were the previous slide.
+NOTES_COLORED = """This slide is only the colored picture. Do not repeat p or power. Those belong to the chart slide.
 
 Say: this is the same 487 people. The only change is color.
 
 Grey means no country sign. There are 463 grey dots. Most of the picture stays grey. Say that twice if you need to.
 
-Dark blue means the public sign points toward India. There are 23 blue dots. They are scattered through the picture. They do not sit together as one side.
+Dark blue is the India editing sign from the earlier slide: at least five edits on an Indian-language Wikipedia, and not five edits on a Pakistani-language one. There are 23 blue dots. They are scattered. They do not sit together as one side. Blue is not a nationality.
 
-The one rust dot means the public sign points toward Pakistan. One person.
+The one rust dot is the Pakistan editing sign: at least five edits on Urdu, Punjabi, Sindhi, or Pashto Wikipedia, and not five on an Indian-language Wikipedia. One person.
 
-Then the conclusion, slowly. Coloring the dots by country does not reveal two camps. It shows that we cannot see a country for almost anyone. A color is not a home address. It is not a claim that the person is Indian or Pakistani. It is only that public sign, such as editing Hindi Wikipedia or Urdu Wikipedia.
+Then the conclusion, slowly. Coloring the dots does not reveal two camps. It shows that we cannot see a country for almost anyone. A color is not a home address, and it is not a claim that the person is Indian or Pakistani.
 
 Stop there."""
 
@@ -581,7 +593,7 @@ def fix_chart_slides(path: Path = OUT) -> Path:
                 shape,
                 [
                     "The previous picture has 487 people and 445 lines. A line means one person undid the other's edit. Those dots are not colored by country.",
-                    "A country mark is not a home address. It is a public sign, such as also editing Hindi Wikipedia or Urdu Wikipedia. That sign exists for 24 people. 23 signs point toward India. 1 points toward Pakistan. The other 463 people have no sign.",
+                    "That sign is the editing rule on the previous slide. It is not a nationality. It exists for 24 people. 23 signs point toward India. 1 points toward Pakistan. The other 463 people have no sign.",
                     "The chart counts a line only when both people have a sign. A line with no sign on either end is left out. Only 8 lines pass. 2 of those 8 connect an India sign to the Pakistan sign. The other 6 connect two India signs.",
                     "The grey bar is the random guess. Because 23 of the 24 signs say India, chance would draw a cross on only about 1 line in 12. We saw 2 crosses in 8.",
                     "p = 0.326 means this: if there were no real pattern, a gap this size would still show up about one time in three. We do not call that a discovery.",
@@ -604,18 +616,22 @@ def fix_chart_slides(path: Path = OUT) -> Path:
         text = shape.text_frame.text
         if text.startswith("What p ="):
             _replace_run_text(shape, "What changes if we color the dots by country.")
-        elif text.startswith("The grey bar") or text.startswith("A country color"):
+        elif (
+            text.startswith("The grey bar")
+            or text.startswith("A country color")
+            or text.startswith("This is the same picture")
+        ):
             shape.width = Inches(6.2)
             _fill_frame(
                 shape,
                 [
-                    "This is the same picture as the one before. The only change is the color.",
-                    "Grey means no country sign. There are 463 grey dots.",
-                    "Dark blue means the public sign points toward India. There are 23 of those.",
-                    "The one rust dot means the public sign points toward Pakistan.",
-                    "Coloring does not reveal two camps. Almost every dot stays grey. The blue dots are scattered through the picture. They do not form a side of their own.",
+                    "This is the same picture. The only change is the color.",
+                    "Grey means no country sign. There are 463 grey dots. Editing both sides enough also stays grey.",
+                    "Dark blue is the India editing sign: at least 5 edits on an Indian-language Wikipedia, and not on a Pakistani-language one. 23 dots. Blue is not a nationality.",
+                    "The one rust dot is the Pakistan editing sign: at least 5 edits on Urdu, Punjabi, Sindhi, or Pashto Wikipedia.",
+                    "Coloring does not reveal two camps. Almost every dot stays grey. The blue dots are scattered. They do not form a side of their own.",
                 ],
-                16,
+                15,
                 space_after=8,
             )
     _notes(slide8, NOTES_COLORED, donor=deck.slides[5])
@@ -624,6 +640,45 @@ def fix_chart_slides(path: Path = OUT) -> Path:
         _notes(deck.slides[picture], NOTES_PICTURE)
     deck.save(path)
     return path
+
+
+SIGN_TITLE = "What points toward India means."
+
+
+def explain_country_sign(path: Path = OUT) -> Path:
+    """Put the 23-and-1 rule on its own slide, just after the sentence that uses it."""
+    deck = Presentation(path)
+    if _slide_has(deck, SIGN_TITLE) is None:
+        before = _slide_has(deck, "What those 8 lines are")
+        if before is None:
+            raise SystemExit("Could not find the slide that counts the 8 lines.")
+        slide = deck.slides.add_slide(deck.slide_layouts[6])
+        _chrome(slide, before + 1, len(deck.slides), "THE COUNTRY SIGN")
+        _title(slide, SIGN_TITLE, height=Inches(0.85), size=30)
+        copy = _box(slide, Inches(0.62), Inches(1.7), Inches(12.05), Inches(5.15))
+        _write(
+            copy,
+            [
+                "This does not mean 23 people are Indian and 1 person is Pakistani. We do not know anyone's nationality, or where they live.",
+                "Wikipedia does not list a country for an editor. The only mark we can see is which other language editions they also edit. A sign counts only after at least 5 edits. One stray edit does not count.",
+                "It points toward India when those 5 edits are on an Indian-language Wikipedia: Hindi, Bengali, Tamil, Telugu, Marathi, Malayalam, Kannada, Gujarati, Odia, Sanskrit, Nepali, or Assamese. And the person does not also have 5 edits on a Pakistani-language Wikipedia.",
+                "It points toward Pakistan when those 5 edits are on Urdu, Punjabi, Sindhi, or Pashto Wikipedia, and the person does not also have 5 edits on an Indian-language Wikipedia.",
+                "24 people have one of these signs. 23 fall on the India side. 1 falls on the Pakistan side. The other 463 have no sign. Someone who edits both sides enough also stays unlabelled, because the two signs cancel.",
+            ],
+            18,
+            INK,
+            space_after=10,
+            spacing=1.02,
+        )
+        _append_and_move(deck, before)
+        _renumber(deck)
+    picture = _slide_has(deck, "Each dot is a person.")
+    sign = _slide_has(deck, SIGN_TITLE)
+    donor = deck.slides[picture] if picture is not None else deck.slides[0]
+    if sign is not None:
+        _notes(deck.slides[sign], NOTES_SIGN, donor=donor)
+    deck.save(path)
+    return fix_chart_slides(path)
 
 
 def add_country_slide(path: Path = OUT) -> Path:
@@ -696,7 +751,9 @@ def add_country_slide(path: Path = OUT) -> Path:
 
 if __name__ == "__main__":
     import sys
-    if "--fix-chart-slides" in sys.argv:
+    if "--explain-sign" in sys.argv:
+        print(explain_country_sign())
+    elif "--fix-chart-slides" in sys.argv:
         print(fix_chart_slides())
     elif "--add-country-slide" in sys.argv:
         print(add_country_slide())
