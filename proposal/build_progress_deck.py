@@ -461,46 +461,92 @@ def _renumber(deck):
                         run.text = f"{index:02d}{label.group(2)}{label.group(3)}"
 
 
-def add_country_slide(path: Path = OUT) -> Path:
-    """Insert one slide after 'Each dot is a person.' Do not rewrite other slides."""
-    deck = Presentation(path)
-    for slide in deck.slides:
+def _slide_has(deck, needle: str) -> int | None:
+    for index, slide in enumerate(deck.slides):
         for shape in slide.shapes:
-            if shape.has_text_frame and "Coloring the dots by country" in shape.text_frame.text:
-                return path
-    blank = deck.slide_layouts[6]
-    slide = deck.slides.add_slide(blank)
-    total = len(deck.slides)
-    _chrome(slide, 7, total, "IF WE COLORED THEM")
-    _title(slide, "Coloring the dots by country barely changes the picture.", height=Inches(0.95), size=26)
-    copy = _box(slide, Inches(0.62), Inches(1.75), Inches(6.35), Inches(5.15))
-    _write(
-        copy,
-        [
-            "A country color is not a home address. We only have a public sign, such as the person also editing Hindi Wikipedia or Urdu Wikipedia.",
-            "That sign exists for 24 of the 487 people. 23 signs point toward India. 1 sign points toward Pakistan. The other 463 people stay grey.",
-            "The chart on the previous slide counts a line only when both people have a sign. There are 8 such lines. 2 of them connect an India sign to the Pakistan sign. The other 6 connect two India signs.",
-            "The grey bar is the random guess: about 1 cross line in 12, because almost every sign says India. We saw 2 cross lines in 8. With only 8 lines, a gap like that still happens about one time in three when there is no real pattern. That is what p = 0.326 means. It is not a discovery.",
-            "Power = 0 means the test is too weak to answer. Even if two real sides existed, this test would almost never notice them, because 463 people have no sign.",
-        ],
-        13,
-        INK,
-        space_after=7,
-        spacing=1.02,
-    )
-    slide.shapes.add_picture(str(COUNTRY_FIGURE), Inches(7.05), Inches(1.85), height=Inches(4.9))
-    _notes(
-        slide,
-        "I explain the 8 lines first: both ends have a public country sign. "
-        "2 of those 8 cross. 6 stay inside the India signs. "
-        "p = 0.326 means a gap this size shows up about one time in three by luck. "
-        "Power 0 means we could not have detected camps even if they were there. "
-        "The colored picture stays mostly grey."
-    )
+            if shape.has_text_frame and needle in shape.text_frame.text:
+                return index
+    return None
+
+
+def _append_and_move(deck, index: int):
     listing = deck.slides._sldIdLst
     element = listing[-1]
     listing.remove(element)
-    listing.insert(6, element)
+    listing.insert(index, element)
+
+
+def _replace_run_text(shape, new_text: str) -> None:
+    for paragraph in shape.text_frame.paragraphs:
+        for run in paragraph.runs:
+            if (run.text or "").strip():
+                run.text = new_text
+                return
+
+
+def add_country_slide(path: Path = OUT) -> Path:
+    """Put the plain-language explanation on its own slides. Do not rewrite other slides."""
+    deck = Presentation(path)
+    if _slide_has(deck, "What those 8 lines are") is not None:
+        deck.save(path)
+        return path
+    old = _slide_has(deck, "Coloring the dots by country")
+    if old is None:
+        raise SystemExit("Could not find the country slide to expand.")
+    slide = deck.slides[old]
+    for shape in list(slide.shapes):
+        if not shape.has_text_frame:
+            shape._element.getparent().remove(shape._element)
+            continue
+        text = shape.text_frame.text
+        if "IF WE COLORED" in text:
+            _replace_run_text(shape, "07    THE 8 LINES")
+        elif text.startswith("Coloring the dots"):
+            _replace_run_text(shape, "What those 8 lines are.")
+        elif text.startswith("A country color"):
+            shape.width = Inches(12.05)
+            shape.text_frame.clear()
+            shape.text_frame.word_wrap = True
+            _write(
+                shape.text_frame,
+                [
+                    "The previous picture has 487 people and 445 lines. A line means one person undid the other's edit.",
+                    "A country color is not a home address. The only country mark we have is a public sign, such as the person also editing Hindi Wikipedia or Urdu Wikipedia.",
+                    "That sign exists for 24 people. 23 signs point toward India. 1 sign points toward Pakistan. The other 463 people have no sign.",
+                    "The chart counts a line only when both people have a sign. Lines with a grey end are left out. Only 8 lines pass. 2 of those 8 connect an India sign to the Pakistan sign. The other 6 connect two India signs.",
+                ],
+                20,
+                INK,
+                space_after=14,
+                spacing=1.05,
+            )
+    _notes(slide, "I read the four sentences. The 8 lines are the only lines where both people have a public country sign.")
+
+    blank = deck.slide_layouts[6]
+    slide = deck.slides.add_slide(blank)
+    _chrome(slide, 8, len(deck.slides), "WHAT THE NUMBERS MEAN")
+    _title(slide, "What p = 0.326 and power = 0 mean.", height=Inches(0.85), size=28)
+    copy = _box(slide, Inches(0.62), Inches(1.7), Inches(6.5), Inches(5.1))
+    _write(
+        copy,
+        [
+            "The grey bar is the random guess. Because 23 of the 24 signs say India, chance would draw a cross on only about 1 line in 12. We saw 2 crosses in 8.",
+            "p = 0.326 means this: if there were no real pattern, a gap this size would still show up about one time in three. We do not call that a discovery.",
+            "Power = 0 means the test is too weak to answer either way. Even if two real sides existed, this test would almost never notice them, because 463 people have no sign.",
+            "The picture on the right is what coloring by country actually does. Almost every dot stays grey. It does not become two camps.",
+        ],
+        15,
+        INK,
+        space_after=8,
+        spacing=1.02,
+    )
+    slide.shapes.add_picture(str(COUNTRY_FIGURE), Inches(7.15), Inches(1.75), height=Inches(4.85))
+    _notes(
+        slide,
+        "p is the chance of seeing a gap this large by luck: about one time in three. "
+        "Power 0 means we could not have detected two sides even if they were real."
+    )
+    _append_and_move(deck, 7)
     _renumber(deck)
     deck.save(path)
     return path
