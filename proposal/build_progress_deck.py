@@ -1,9 +1,9 @@
-"""Build the Tales of Two Sides progress deck.
+"""Build the Tales of Two Sides deck.
 
-Every number on a slide comes from a file already in the repo.
-The words on the slide are the explanation. A reader who has never
-opened Wikipedia should still be able to follow them.
+The words stay plain. The slides are designed: a cover, a paper page,
+cards, numbered questions, and the network figure.
 
+Writes proposal/tales_of_two_sides.pptx.
 Run: .venv/bin/python proposal/build_progress_deck.py
 """
 
@@ -13,213 +13,29 @@ from pathlib import Path
 
 from pptx import Presentation
 from pptx.dml.color import RGBColor
+from pptx.enum.shapes import MSO_SHAPE
 from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
+from pptx.oxml.ns import qn
 from pptx.util import Emu, Inches, Pt
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "proposal" / "research_proposal_slides.pptx"
+OUT = ROOT / "proposal" / "tales_of_two_sides.pptx"
 FIGURE = ROOT / "figures" / "tales" / "revert_ties.png"
 
 NAVY = RGBColor(0x1B, 0x3A, 0x5F)
-INK = RGBColor(0x1A, 0x1A, 0x1A)
-MUTED = RGBColor(0x5C, 0x63, 0x70)
+INK = RGBColor(0x1C, 0x19, 0x17)
+MUTED = RGBColor(0x5E, 0x58, 0x50)
+RUST = RGBColor(0x8E, 0x3B, 0x2E)
+PAPER = RGBColor(0xF6, 0xF1, 0xE7)
+CREAM = RGBColor(0xFB, 0xF7, 0xF0)
 WHITE = RGBColor(0xFF, 0xFF, 0xFF)
+RULE = RGBColor(0xD9, 0xD0, 0xC3)
 
 W = Inches(13.333)
 H = Inches(7.5)
 
 
-SLIDES = [
-    {
-        "kicker": "Social Computing  ·  Plaksha  ·  27 October 2026",
-        "title": "Tales of Two Sides",
-        "body": (
-            "In May 2025, India and Pakistan were fighting.\n\n"
-            "Both sides put out reports. Newsrooms that check viral reports later said many of those reports were false or misleading.\n\n"
-            "This project asks what happened when those reports had to be written down on Wikipedia."
-        ),
-        "notes": (
-            "The title, Tales of Two Sides, is the one we settled on. "
-            "I start with the fighting, not with Wikipedia. "
-            "The question is what happened to false reports once they had to be written into the encyclopedia."
-        ),
-    },
-    {
-        "title": "First, the fighting.",
-        "body": (
-            "On 22 April 2025, gunmen attacked tourists in Pahalgam, a town in Kashmir. Twenty-six people were killed.\n\n"
-            "On the night of 6 May, India struck targets in Pakistan. The fighting lasted about four days. On 10 May the two sides agreed to stop.\n\n"
-            "During those weeks, television, social media, and government accounts on both sides spread claims about ports destroyed, jets shot down, and leaders surrendering.\n\n"
-            "Some of those claims were later shown to be false. Some were only a mislabeled video. Some are still disputed."
-        ),
-        "notes": (
-            "I walk through the dates so nobody has to already know the war. "
-            "Pahalgam is the attack. The strikes start on 6 May. The stop comes on 10 May. "
-            "Then I say the reports came from both sides, and not every report is the same kind of false."
-        ),
-    },
-    {
-        "title": "Then, the encyclopedia.",
-        "body": (
-            "Wikipedia is a public encyclopedia. Anyone can change a page. Other people can change it back.\n\n"
-            "Its own rules say a page should not take a side. That rule is called Neutral point of view.\n\n"
-            "Researchers have also asked whether each language really stays neutral. One study compared pages about the same war, written in several languages, and asked: is the page neutral, or does it take a national side?\n\n"
-            "We are not studying posts on Reddit or X. We are studying the people who write the encyclopedia, in English, Hindi, and Urdu."
-        ),
-        "notes": (
-            "I say what Wikipedia is before I use it. "
-            "Neutral point of view is Wikipedia's own rule. "
-            "The Srebrenica study is Rogers and Sendijarević, 2012. "
-            "I am not studying the crowd on social media. I am studying the editors."
-        ),
-    },
-    {
-        "title": "Four words, before any result.",
-        "body": (
-            "Editor. A person who changes a Wikipedia page. In our files the real name is replaced with a code, Editor 1, Editor 2, and so on. We never say the real name.\n\n"
-            "Revert. One person undoes another person's change, so the page goes back to the older words. We draw a line between those two people. The line only means: this person undid that person's edit.\n\n"
-            "Claim. One sentence that a fact-checker says is false. A fact-checker is a newsroom whose job is to look at a viral report and say whether it is true. A video, a headline, or a quote from a grieving relative is not yet a claim.\n\n"
-            "Edition. The same encyclopedia in one language. We use three: English, Hindi, and Urdu."
-        ),
-        "notes": (
-            "I read the four words slowly. "
-            "A revert is not a friendship and it is not a national side. "
-            "A claim is one false sentence, not a whole article and not a video."
-        ),
-    },
-    {
-        "title": "What we are asking.",
-        "body": (
-            "1. On the English pages, when one person undoes another's edit, do those fights stay inside one country, or do they cross between India and Pakistan?\n\n"
-            "2. After a fact-checker said a sentence was false, how long did the page keep stating that sentence as if it were true?\n\n"
-            "3. Which country's news sites does each language cite?\n\n"
-            "4. Are the Hindi and Urdu pages their own writing, or a translation of the English page?\n\n"
-            "Question 1 is read together with question 3. Question 2 is read together with question 4. A fifth idea, that Hindi pages are opened a lot and edited very little, is only something we noticed. It is not one of the tests."
-        ),
-        "notes": (
-            "Four questions, in ordinary words. "
-            "The first goes with the third, because both ask which side shows up on the page. "
-            "The second goes with the fourth, because a sentence on a pasted translation is not the same as a sentence written during the war. "
-            "The Hindi readers-and-editors gap stays an observation."
-        ),
-    },
-    {
-        "title": "Each dot is a person. A line means one person undid the other's edit.",
-        "body": (
-            "We do not color the dots by country. Wikipedia does not tell us a country for almost anyone. "
-            "Only 8 lines join two people who both have a public country sign: 23 signs point to India and 1 points to Pakistan. "
-            "That is too few to decide. We do not say the editors split into two camps, and we do not say they did not."
-        ),
-        "image": FIGURE,
-        "notes": (
-            "I point at the picture. Each dot is an editor. Each line is a revert. "
-            "The right-hand chart compares the few labelled lines with what chance would produce. "
-            "I say the numbers: 487 people, 445 lines, 8 labelled pairs, 23 India signs and 1 Pakistan sign. "
-            "Then I stop. We cannot decide."
-        ),
-    },
-    {
-        "title": "A false sentence counts only if the page states it as fact.",
-        "body": (
-            "We copied lines from fact-check pages and searched the Wikipedia history for them.\n\n"
-            "If the page says the report is false, the words are there, but Wikipedia is correcting the report. That does not count as the false sentence surviving.\n\n"
-            "If the page says \"Pakistan claimed this,\" it is quoting someone. That does not count either.\n\n"
-            "It counts only when the page itself says the false thing as though it were true. We then record the minute it was added, and the minute it was taken out."
-        ),
-        "notes": (
-            "This is the rule that keeps us from calling a correction a survival. "
-            "I give the two cases that do not count: the page debunking a claim, and the page quoting a claim. "
-            "Then the one case that does count: the page stating it as fact."
-        ),
-    },
-    {
-        "title": "We started with 113 copied lines. Twenty-five of them are false sentences.",
-        "body": (
-            "The 113 lines came off fact-check pages. Some are a relative's quote. Some are about a recycled video, not a false sentence. Some are the same claim printed by two outlets.\n\n"
-            "After reading each line, 25 are false sentences that could actually appear in an encyclopedia article. Ten of them make India look right. Thirteen make Pakistan look right. Two flatter neither side.\n\n"
-            "The newsrooms are Alt News, BOOM, and DFRAC. All three are Indian. PIB, an Indian government site, is a fourth source, but many of its checks are short videos and we have not watched them. No Pakistani fact-checker is in the list.\n\n"
-            "So this list can tell us what these outlets debunked. It cannot, by itself, tell us the full story of what each side claimed."
-        ),
-        "notes": (
-            "I separate copied lines from real claims. 113 is not the number of claims. 25 is. "
-            "Then I say the source limit out loud: Indian fact-checkers, government videos we did not watch, and no Pakistani fact-checker. "
-            "I will not pretend this list speaks for both sides equally."
-        ),
-    },
-    {
-        "title": "Two of those 25 sentences were stated as fact. Both were gone within a day.",
-        "body": (
-            "On the English page about the war, on 9 May, just before 1 in the afternoon India time, the page said Pakistani authorities had admitted that the port in Karachi was badly damaged. The next save, 39 seconds later, took that sentence out. After 21 May the port is mentioned only in a list of stories the page calls false.\n\n"
-            "On 8 May the same page said Pakistan's army spokesperson had admitted losing two JF-17 fighter jets. That sentence was removed within a few minutes, put back twice in the same hour, and removed again each time.\n\n"
-            "None of the 25 sentences is still written as fact in the last saved version of the page.\n\n"
-            "Both of the sentences we did find make India look right. We did not find a sentence that makes Pakistan look right stated as fact. Given who our fact-checkers are, we report that as a count. We do not turn it into a conclusion about the two countries."
-        ),
-        "notes": (
-            "Two cases, told as stories, with the clock. "
-            "Karachi port, 39 seconds. "
-            "Two jets, removed three times inside an hour. "
-            "Then the limit: both flatter India, and our fact-checkers are Indian, so this is a count, not a verdict on the countries."
-        ),
-    },
-    {
-        "title": "The Hindi page and the Urdu page are not the same kind of page.",
-        "body": (
-            "The Hindi page about the war was created on 12 May, two days after the fighting stopped. The first save was already a long page, because someone translated the English page and pasted it in. Only 27 edits came after that. The 39-second Karachi sentence was already gone before this page existed.\n\n"
-            "The Urdu page was created on 7 May, while the fighting was still going on. It started as a short page and grew as people wrote it.\n\n"
-            "Where Hindi or Urdu mentions Karachi, the sentence says Pakistan claimed that drones were sent toward the city. That is a different sentence. It is not the admission about the port.\n\n"
-            "The Urdu page also has a line saying one JF-17 was shot down. That is not the sentence about the spokesperson admitting two losses."
-        ),
-        "notes": (
-            "I contrast the two pages by when they were born. "
-            "Hindi arrives after the ceasefire, as a paste. "
-            "Urdu is being written during the war. "
-            "Then I check the two English sentences against those pages, and they are not the same sentences."
-        ),
-    },
-    {
-        "title": "We listed the news sites. We do not yet know most of their countries.",
-        "body": (
-            "Each Wikipedia page names the websites it used as sources.\n\n"
-            "We tried to mark each site Indian, Pakistani, international, or not yet known.\n\n"
-            "On the count we already ran, more than half the sites had no country. Many of the Indian-looking counts came from ordinary pages, such as the page about the prime minister, not from links added during the war.\n\n"
-            "We stopped. We will not guess a country. We will not say that Hindi avoids Pakistani newspapers, or that Urdu avoids Indian ones."
-        ),
-        "notes": (
-            "This slide is a stop sign. "
-            "I say we have the list of sites, and we do not have the countries. "
-            "Guessing would produce a result we cannot stand behind."
-        ),
-    },
-    {
-        "title": "What we will not say.",
-        "body": (
-            "We will not say the editors split into an Indian side and a Pakistani side. We do not have the evidence.\n\n"
-            "We will not say there were no sides. Missing evidence is not a finding that the sides were absent.\n\n"
-            "We will not name a Wikipedia account. We will not call any person a nationalist.\n\n"
-            "Wikipedia does not tell us an editor's age or city. We do not guess them."
-        ),
-        "notes": (
-            "Four refusals. I read them as boundaries, not as modesty. "
-            "The one I slow down on is the second: we also do not claim that camps were absent."
-        ),
-    },
-    {
-        "title": "Where the paper stands.",
-        "body": (
-            "The title is Tales of Two Sides.\n\n"
-            "The opening is the fighting. Wikipedia is the place where the two stories had to be written down, under rules anyone can read, in three languages.\n\n"
-            "What we can say today: on the English pages, people were undoing each other's edits. Two false sentences were stated as fact, and both were gone within a day.\n\n"
-            "What we cannot say yet: whose news is cited, and how the Hindi and Urdu pages treat the full list of 25 sentences once those sentences are searched in Hindi and Urdu words, not only in English words."
-        ),
-        "notes": (
-            "I close on the title, then one sentence of what we can say, then one sentence of what we cannot. "
-            "I do not add a new question on this slide."
-        ),
-    },
-]
-
-
-def _set_run(paragraph, text, size, bold, color, font="Calibri"):
+def _run(paragraph, text, size, bold, color, font="Calibri"):
     run = paragraph.add_run()
     run.text = text
     run.font.size = Pt(size)
@@ -236,31 +52,373 @@ def _box(slide, left, top, width, height):
     frame.auto_size = None
     frame.margin_left = Emu(0)
     frame.margin_right = Emu(0)
+    frame.margin_top = Emu(0)
+    frame.margin_bottom = Emu(0)
     return frame
 
 
-def _write(frame, blocks, size, color, bold=False, space_after=10, align=PP_ALIGN.LEFT):
+def _fill(shape, color):
+    shape.fill.solid()
+    shape.fill.fore_color.rgb = color
+    shape.line.fill.background()
+    # PowerPoint otherwise draws a default shadow on some themes.
+    effect = shape._element.find(qn("a:effectLst"))
+    if effect is not None:
+        shape._element.remove(effect)
+
+
+def _rect(slide, left, top, width, height, color):
+    shape = slide.shapes.add_shape(MSO_SHAPE.RECTANGLE, left, top, width, height)
+    _fill(shape, color)
+    return shape
+
+
+def _write(frame, blocks, size, color, bold=False, space_after=8, align=PP_ALIGN.LEFT, spacing=1.05):
     frame.clear()
     for index, block in enumerate(blocks):
         paragraph = frame.paragraphs[0] if index == 0 else frame.add_paragraph()
         paragraph.alignment = align
         paragraph.space_after = Pt(space_after)
-        paragraph.line_spacing = 1.08
-        _set_run(paragraph, block, size, bold, color)
-    frame.paragraphs[0].space_before = Pt(0)
-
-
-def _footer(slide, number, total):
-    frame = _box(slide, Inches(0.55), Inches(7.12), Inches(12.2), Inches(0.28))
-    frame.clear()
-    paragraph = frame.paragraphs[0]
-    paragraph.alignment = PP_ALIGN.LEFT
-    _set_run(paragraph, f"Tales of Two Sides   ·   {number} / {total}", 12, False, MUTED)
+        paragraph.line_spacing = spacing
+        _run(paragraph, block, size, bold, color)
 
 
 def _notes(slide, text):
-    notes = slide.notes_slide.notes_text_frame
-    notes.text = text
+    slide.notes_slide.notes_text_frame.text = text
+
+
+def _chrome(slide, number, total, label):
+    _rect(slide, 0, 0, W, H, PAPER)
+    _rect(slide, 0, 0, Inches(0.16), H, NAVY)
+    mark = _box(slide, Inches(0.62), Inches(0.32), Inches(8), Inches(0.28))
+    _write(mark, [f"{number:02d}    {label}"], 13, RUST, bold=True, space_after=0)
+    foot = _box(slide, Inches(0.62), Inches(7.12), Inches(8), Inches(0.26))
+    _write(foot, ["Tales of Two Sides"], 12, MUTED, space_after=0)
+    num = _box(slide, Inches(11.2), Inches(7.12), Inches(1.5), Inches(0.26))
+    _write(num, [f"{number}  /  {total}"], 12, MUTED, space_after=0, align=PP_ALIGN.RIGHT)
+
+
+def _title(slide, text, top=Inches(0.68), height=Inches(1.15), size=32):
+    frame = _box(slide, Inches(0.62), top, Inches(12.0), height)
+    _write(frame, [text], size, NAVY, bold=True, space_after=0, spacing=0.95)
+    return top + height
+
+
+def _rule(slide, top):
+    _rect(slide, Inches(0.64), top, Inches(1.35), Inches(0.045), RUST)
+
+
+def cover(slide, spec, number, total):
+    _rect(slide, 0, 0, W, H, NAVY)
+    _rect(slide, 0, 0, Inches(0.18), H, RUST)
+    kick = _box(slide, Inches(0.85), Inches(1.35), Inches(11), Inches(0.32))
+    _write(kick, [spec["kicker"]], 15, RGBColor(0xE7, 0xD7, 0xC3), bold=True, space_after=0)
+    title = _box(slide, Inches(0.82), Inches(2.05), Inches(11.5), Inches(1.35))
+    _write(title, [spec["title"]], 60, WHITE, bold=True, space_after=0, spacing=0.92)
+    _rect(slide, Inches(0.88), Inches(3.6), Inches(2.15), Inches(0.055), RUST)
+    body = _box(slide, Inches(0.85), Inches(3.95), Inches(10.6), Inches(2.2))
+    _write(body, spec["body"].split("\n\n"), 22, CREAM, space_after=12, spacing=1.05)
+    foot = _box(slide, Inches(0.85), Inches(6.85), Inches(10), Inches(0.28))
+    _write(foot, ["Plaksha  ·  Social Computing  ·  27 October 2026"], 14, RGBColor(0xC8, 0xB6, 0xA0), space_after=0)
+    _notes(slide, spec["notes"])
+
+
+def prose(slide, spec, number, total):
+    _chrome(slide, number, total, spec["label"])
+    bottom = _title(slide, spec["title"], height=Inches(1.25) if len(spec["title"]) > 42 else Inches(0.85))
+    _rule(slide, bottom + Inches(0.08))
+    body = _box(slide, Inches(0.62), bottom + Inches(0.32), Inches(12.0), Inches(5.3))
+    _write(body, spec["body"].split("\n\n"), spec.get("size", 20), INK, space_after=12, spacing=1.08)
+    _notes(slide, spec["notes"])
+
+
+def cards(slide, spec, number, total):
+    _chrome(slide, number, total, spec["label"])
+    bottom = _title(slide, spec["title"], height=Inches(0.7))
+    _rule(slide, bottom + Inches(0.02))
+    gap = Inches(0.18)
+    left0 = Inches(0.62)
+    top0 = bottom + Inches(0.28)
+    card_w = Inches(5.95)
+    card_h = Inches(2.28)
+    for index, card in enumerate(spec["cards"]):
+        col = index % 2
+        row = index // 2
+        left = left0 + col * (card_w + gap)
+        top = top0 + row * (card_h + gap)
+        shape = _rect(slide, left, top, card_w, card_h, CREAM)
+        shape.shadow.inherit = False
+        word = _box(slide, left + Inches(0.28), top + Inches(0.22), card_w - Inches(0.5), Inches(0.42))
+        _write(word, [card["word"]], 26, NAVY, bold=True, space_after=0)
+        copy = _box(slide, left + Inches(0.28), top + Inches(0.72), card_w - Inches(0.5), Inches(1.4))
+        _write(copy, [card["text"]], 15, INK, space_after=0, spacing=1.05)
+    _notes(slide, spec["notes"])
+
+
+def questions(slide, spec, number, total):
+    _chrome(slide, number, total, spec["label"])
+    bottom = _title(slide, spec["title"], height=Inches(0.55))
+    top = bottom + Inches(0.12)
+    for index, item in enumerate(spec["items"]):
+        y = top + Inches(index * 1.05)
+        numeral = _box(slide, Inches(0.62), y, Inches(0.7), Inches(0.5))
+        _write(numeral, [f"{index + 1}"], 28, RUST, bold=True, space_after=0)
+        text = _box(slide, Inches(1.4), y + Inches(0.04), Inches(11.1), Inches(1.0))
+        _write(text, [item], 18, INK, space_after=0, spacing=1.02)
+    band = _rect(slide, Inches(0.62), Inches(6.22), Inches(12.05), Inches(0.78), CREAM)
+    band.shadow.inherit = False
+    note = _box(slide, Inches(0.82), Inches(6.32), Inches(11.65), Inches(0.58))
+    _write(note, [spec["footer"]], 14, NAVY, space_after=0)
+    _notes(slide, spec["notes"])
+
+
+def figure(slide, spec, number, total):
+    _chrome(slide, number, total, spec["label"])
+    _title(slide, spec["title"], height=Inches(0.95), size=26)
+    caption = _box(slide, Inches(0.62), Inches(1.7), Inches(12.05), Inches(0.55))
+    _write(caption, [spec["body"]], 15, INK, space_after=0, spacing=1.02)
+    slide.shapes.add_picture(str(FIGURE), Inches(1.05), Inches(2.32), height=Inches(4.55))
+    _notes(slide, spec["notes"])
+
+
+def findings(slide, spec, number, total):
+    _chrome(slide, number, total, spec["label"])
+    _title(slide, spec["title"], height=Inches(0.85), size=28)
+    gap = Inches(0.2)
+    card_w = Inches(5.95)
+    card_h = Inches(3.55)
+    top = Inches(1.85)
+    for index, card in enumerate(spec["cards"]):
+        left = Inches(0.62) + index * (card_w + gap)
+        shape = _rect(slide, left, top, card_w, card_h, CREAM)
+        shape.shadow.inherit = False
+        _rect(slide, left, top, card_w, Inches(0.08), RUST if index == 0 else NAVY)
+        big = _box(slide, left + Inches(0.28), top + Inches(0.28), card_w - Inches(0.5), Inches(0.7))
+        _write(big, [card["big"]], 32, NAVY, bold=True, space_after=0)
+        copy = _box(slide, left + Inches(0.28), top + Inches(1.1), card_w - Inches(0.5), Inches(2.2))
+        _write(copy, [card["text"]], 15, INK, space_after=0, spacing=1.05)
+    foot = _box(slide, Inches(0.62), Inches(5.55), Inches(12.05), Inches(1.35))
+    _write(foot, spec["after"].split("\n\n"), 16, INK, space_after=8, spacing=1.05)
+    _notes(slide, spec["notes"])
+
+
+BUILDERS = {
+    "cover": cover,
+    "prose": prose,
+    "cards": cards,
+    "questions": questions,
+    "figure": figure,
+    "findings": findings,
+}
+
+
+SLIDES = [
+    {
+        "layout": "cover",
+        "kicker": "A PROGRESS TALK",
+        "title": "Tales of Two Sides",
+        "body": (
+            "In May 2025, India and Pakistan were fighting.\n\n"
+            "Both sides put out reports. Newsrooms that check viral reports later said many of those reports were false or misleading.\n\n"
+            "This project asks what happened when those reports had to be written down on Wikipedia."
+        ),
+        "notes": (
+            "The title, Tales of Two Sides, is the one we settled on. "
+            "I start with the fighting, not with Wikipedia. "
+            "The question is what happened to false reports once they had to be written into the encyclopedia."
+        ),
+    },
+    {
+        "layout": "prose",
+        "label": "THE FIGHTING",
+        "title": "First, the fighting.",
+        "body": (
+            "On 22 April 2025, gunmen attacked tourists in Pahalgam, a town in Kashmir. Twenty-six people were killed.\n\n"
+            "On the night of 6 May, India struck targets in Pakistan. The fighting lasted about four days. On 10 May the two sides agreed to stop.\n\n"
+            "During those weeks, television, social media, and government accounts on both sides spread claims about ports destroyed, jets shot down, and leaders surrendering.\n\n"
+            "Some of those claims were later shown to be false. Some were only a mislabeled video. Some are still disputed."
+        ),
+        "notes": (
+            "I walk through the dates so nobody has to already know the war. "
+            "Pahalgam is the attack. The strikes start on 6 May. The stop comes on 10 May."
+        ),
+    },
+    {
+        "layout": "prose",
+        "label": "THE PLACE",
+        "title": "Then, the encyclopedia.",
+        "body": (
+            "Wikipedia is a public encyclopedia. Anyone can change a page. Other people can change it back.\n\n"
+            "Its own rules say a page should not take a side. That rule is called Neutral point of view.\n\n"
+            "Researchers have also asked whether each language really stays neutral. One study compared pages about the same war, written in several languages, and asked: is the page neutral, or does it take a national side?\n\n"
+            "We are not studying posts on Reddit or X. We are studying the people who write the encyclopedia, in English, Hindi, and Urdu."
+        ),
+        "notes": (
+            "Neutral point of view is Wikipedia's own rule. "
+            "The study is Rogers and Sendijarević, 2012, on the Srebrenica pages. "
+            "I am studying the editors, not the crowd on social media."
+        ),
+    },
+    {
+        "layout": "cards",
+        "label": "THE WORDS",
+        "title": "Four words, before any result.",
+        "cards": [
+            {
+                "word": "Editor",
+                "text": "A person who changes a Wikipedia page. In our files the real name becomes a code, Editor 1, Editor 2, and so on. We never say the real name.",
+            },
+            {
+                "word": "Revert",
+                "text": "One person undoes another person's change, so the page goes back to the older words. A line between two people only means: this person undid that person's edit.",
+            },
+            {
+                "word": "Claim",
+                "text": "One sentence a fact-checker says is false. A fact-checker is a newsroom that checks a viral report. A video, a headline, or a quote from a relative is not yet a claim.",
+            },
+            {
+                "word": "Edition",
+                "text": "The same encyclopedia in one language. We use three: English, Hindi, and Urdu.",
+            },
+        ],
+        "notes": (
+            "I read the four words slowly. "
+            "A revert is not a friendship and it is not a national side. "
+            "A claim is one false sentence."
+        ),
+    },
+    {
+        "layout": "questions",
+        "label": "THE QUESTIONS",
+        "title": "What we are asking.",
+        "items": [
+            "On the English pages, when one person undoes another's edit, do those fights stay inside one country, or do they cross between India and Pakistan?",
+            "After a fact-checker said a sentence was false, how long did the page keep stating that sentence as if it were true?",
+            "Which country's news sites does each language cite?",
+            "Are the Hindi and Urdu pages their own writing, or a translation of the English page?",
+        ],
+        "footer": "Question 1 is read with question 3. Question 2 is read with question 4. A fifth idea, that Hindi pages are opened a lot and edited very little, is only something we noticed. It is not one of the tests.",
+        "notes": (
+            "Four questions. The first goes with the third. The second goes with the fourth, "
+            "because a sentence on a pasted translation is not the same as a sentence written during the war."
+        ),
+    },
+    {
+        "layout": "figure",
+        "label": "THE PEOPLE",
+        "title": "Each dot is a person.",
+        "body": "A line means one person undid the other's edit. The dots are not colored by country. Only 8 lines join two people with a public country sign: 23 point to India, 1 to Pakistan. Too few to decide.",
+        "notes": (
+            "I point at the picture. 487 people, 445 lines, 8 labelled pairs. Then I stop. We cannot decide."
+        ),
+    },
+    {
+        "layout": "prose",
+        "label": "THE RULE",
+        "title": "A false sentence counts only if the page states it as fact.",
+        "body": (
+            "We copied lines from fact-check pages and searched the Wikipedia history for them.\n\n"
+            "If the page says the report is false, the words are there, but Wikipedia is correcting the report. That does not count.\n\n"
+            "If the page says “Pakistan claimed this,” it is quoting someone. That does not count either.\n\n"
+            "It counts only when the page itself says the false thing as though it were true. We then record the minute it was added, and the minute it was taken out."
+        ),
+        "notes": (
+            "Two cases do not count: the page correcting a claim, and the page quoting a claim. "
+            "One case counts: the page stating it as fact."
+        ),
+    },
+    {
+        "layout": "prose",
+        "label": "THE LIST",
+        "title": "113 copied lines. 25 of them are false sentences.",
+        "size": 18,
+        "body": (
+            "The 113 lines came off fact-check pages. Some are a relative's quote. Some are about a recycled video. Some are the same claim printed twice.\n\n"
+            "After reading each line, 25 are false sentences that could appear in an encyclopedia article. Ten make India look right. Thirteen make Pakistan look right. Two flatter neither side.\n\n"
+            "The newsrooms are Alt News, BOOM, and DFRAC. All three are Indian. PIB, an Indian government site, is a fourth source, but many of its checks are short videos and we have not watched them. No Pakistani fact-checker is in the list.\n\n"
+            "This list can tell us what these outlets debunked. It cannot, by itself, tell the full story of what each side claimed."
+        ),
+        "notes": (
+            "113 is not the number of claims. 25 is. "
+            "Then the limit: Indian fact-checkers, videos we did not watch, and no Pakistani fact-checker."
+        ),
+    },
+    {
+        "layout": "findings",
+        "label": "WHAT WE FOUND",
+        "title": "Two of the 25 were stated as fact. Both were gone within a day.",
+        "cards": [
+            {
+                "big": "39 seconds",
+                "text": "On 9 May, just before 1 in the afternoon India time, the English page said Pakistani authorities had admitted that the port in Karachi was badly damaged. The next save took that sentence out.",
+            },
+            {
+                "big": "Three times",
+                "text": "On 8 May the same page said Pakistan's army spokesperson had admitted losing two JF-17 fighter jets. The sentence was removed, put back twice in the same hour, and removed again each time within minutes.",
+            },
+        ],
+        "after": (
+            "None of the 25 sentences is still written as fact.\n\n"
+            "Both sentences we found make India look right. We did not find one that makes Pakistan look right stated as fact. Our fact-checkers are Indian, so this is a count, not a conclusion about the two countries."
+        ),
+        "notes": (
+            "Karachi port, 39 seconds. Two jets, removed three times inside an hour. "
+            "Both flatter India. I do not turn that into a verdict on the countries."
+        ),
+    },
+    {
+        "layout": "prose",
+        "label": "HINDI AND URDU",
+        "title": "The Hindi page and the Urdu page are not the same kind of page.",
+        "size": 18,
+        "body": (
+            "The Hindi page about the war was created on 12 May, two days after the fighting stopped. The first save was already a long page, because someone translated the English page and pasted it in. Only 27 edits came after that. The 39-second Karachi sentence was already gone before this page existed.\n\n"
+            "The Urdu page was created on 7 May, while the fighting was still going on. It started short and grew as people wrote it.\n\n"
+            "Where Hindi or Urdu mentions Karachi, the sentence says Pakistan claimed that drones were sent toward the city. That is not the admission about the port.\n\n"
+            "The Urdu page also says one JF-17 was shot down. That is not the sentence about the spokesperson admitting two losses."
+        ),
+        "notes": (
+            "Hindi arrives after the ceasefire, as a paste. Urdu is written during the war. "
+            "The two English sentences are not the sentences on those pages."
+        ),
+    },
+    {
+        "layout": "prose",
+        "label": "THE NEWS SITES",
+        "title": "We listed the news sites. We do not yet know most of their countries.",
+        "body": (
+            "Each Wikipedia page names the websites it used as sources.\n\n"
+            "We tried to mark each site Indian, Pakistani, international, or not yet known.\n\n"
+            "On the count we already ran, more than half the sites had no country. Many of the Indian-looking counts came from ordinary pages, such as the page about the prime minister, not from links added during the war.\n\n"
+            "We stopped. We will not guess a country. We will not say that Hindi avoids Pakistani newspapers, or that Urdu avoids Indian ones."
+        ),
+        "notes": "We have the list of sites. We do not have the countries. Guessing would invent a result.",
+    },
+    {
+        "layout": "prose",
+        "label": "THE LIMIT",
+        "title": "What we will not say.",
+        "body": (
+            "We will not say the editors split into an Indian side and a Pakistani side. We do not have the evidence.\n\n"
+            "We will not say there were no sides. Missing evidence is not proof that the sides were absent.\n\n"
+            "We will not name a Wikipedia account. We will not call any person a nationalist.\n\n"
+            "Wikipedia does not tell us an editor's age or city. We do not guess them."
+        ),
+        "notes": "Four boundaries. The second one matters: we also do not claim that camps were absent.",
+    },
+    {
+        "layout": "prose",
+        "label": "WHERE WE ARE",
+        "title": "Where the paper stands.",
+        "body": (
+            "The title is Tales of Two Sides.\n\n"
+            "The opening is the fighting. Wikipedia is where the two stories had to be written down, under rules anyone can read, in three languages.\n\n"
+            "What we can say today: on the English pages, people were undoing each other's edits. Two false sentences were stated as fact, and both were gone within a day.\n\n"
+            "What we cannot say yet: whose news is cited, and how Hindi and Urdu treat all 25 sentences once those sentences are searched in Hindi and Urdu words."
+        ),
+        "notes": "One sentence we can say. One sentence we cannot. I do not add a new question here.",
+    },
+]
 
 
 def build() -> Path:
@@ -273,39 +431,10 @@ def build() -> Path:
     total = len(SLIDES)
     for number, spec in enumerate(SLIDES, start=1):
         slide = deck.slides.add_slide(blank)
-        background = slide.shapes.add_shape(1, Emu(0), Emu(0), W, H)
-        background.fill.solid()
-        background.fill.fore_color.rgb = WHITE
-        background.line.fill.background()
-
-        top = Inches(0.38)
-        if spec.get("kicker"):
-            kicker = _box(slide, Inches(0.55), top, Inches(12.2), Inches(0.32))
-            _write(kicker, [spec["kicker"]], 14, NAVY, bold=True, space_after=0)
-            top = Inches(0.72)
-
-        title = _box(slide, Inches(0.55), top, Inches(12.2), Inches(0.95))
-        title.word_wrap = True
-        _write(title, [spec["title"]], 30, NAVY, bold=True, space_after=0)
-
-        body_top = top + Inches(1.05)
-        if spec.get("image"):
-            body = _box(slide, Inches(0.55), body_top, Inches(12.2), Inches(0.95))
-            _write(body, [p for p in spec["body"].split("\n\n") if p], 16, INK, space_after=2)
-            slide.shapes.add_picture(str(spec["image"]), Inches(1.15), Inches(2.55), height=Inches(4.4))
-        else:
-            body = _box(slide, Inches(0.55), body_top, Inches(12.2), Inches(5.7))
-            try:
-                body._txBody.bodyPr.set("anchor", "t")
-            except Exception:
-                pass
-            _write(body, [p for p in spec["body"].split("\n\n") if p], 20, INK, space_after=12)
-        _footer(slide, number, total)
-        _notes(slide, spec["notes"])
+        BUILDERS[spec["layout"]](slide, spec, number, total)
     deck.save(OUT)
     return OUT
 
 
 if __name__ == "__main__":
-    path = build()
-    print(path)
+    print(build())
