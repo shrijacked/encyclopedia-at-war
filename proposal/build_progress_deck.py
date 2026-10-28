@@ -83,8 +83,35 @@ def _write(frame, blocks, size, color, bold=False, space_after=8, align=PP_ALIGN
         _run(paragraph, block, size, bold, color)
 
 
-def _notes(slide, text):
+def _ensure_notes_body(slide, donor):
+    """Slides inserted later have notes pages with no body box. Copy one in."""
+    from copy import deepcopy
+    from pptx.oxml.ns import qn
+
+    notes = slide.notes_slide
+    if notes.notes_text_frame is not None:
+        return notes.notes_text_frame
+    source = None
+    for shape in donor.notes_slide._element.iter(qn("p:sp")):
+        ph = shape.find(".//" + qn("p:ph"))
+        if ph is not None and ph.get("type") == "body":
+            source = shape
+            break
+    if source is None:
+        return None
+    clone = deepcopy(source)
+    name = clone.find(".//" + qn("p:cNvPr"))
+    if name is not None:
+        name.set("id", "900")
+    tree = notes._element.find(qn("p:cSld")).find(qn("p:spTree"))
+    tree.append(clone)
+    return notes.notes_text_frame
+
+
+def _notes(slide, text, donor=None):
     frame = slide.notes_slide.notes_text_frame
+    if frame is None and donor is not None:
+        frame = _ensure_notes_body(slide, donor)
     if frame is None:
         return
     frame.text = text
@@ -484,6 +511,121 @@ def _replace_run_text(shape, new_text: str) -> None:
                 return
 
 
+def _fill_frame(shape, blocks, size, space_after=10):
+    shape.text_frame.clear()
+    shape.text_frame.word_wrap = True
+    _write(shape.text_frame, blocks, size, INK, space_after=space_after, spacing=1.05)
+
+
+NOTES_PICTURE = """This slide is only the picture where nobody is colored. Read it like this.
+
+Each dot is one person who edited the English Wikipedia pages about this war. There are 487 dots. A line between two dots means one of those people undid the other's edit. There are 445 lines. The line is not friendship, and it is not a national side. It only means: this person undid that person's edit.
+
+Say clearly: we did not color the dots by country on this slide. For almost everyone, Wikipedia does not tell us a country.
+
+Then point at the chart on the right, but do not explain the numbers yet. Say: that chart is about the few lines where both people have a public country sign. The next slide reads that chart in plain words. Stay here only long enough to show the picture."""
+
+NOTES_UNCOLORED = """This slide explains the uncolored picture. Do not talk about the colored dots here. Those are the next slide. Read this straight through.
+
+The picture you just showed has 487 people and 445 lines. A line means one person undid the other's edit. Those dots were not colored by country.
+
+A country mark is not a home address. We do not know where someone lives. The only mark we have is public. For example, the person also edits Hindi Wikipedia, or also edits Urdu Wikipedia.
+
+That sign exists for 24 people. Twenty-three of those signs point toward India. One sign points toward Pakistan. The other 463 people have no sign at all.
+
+Now the chart on the previous slide. It does not count every line. It counts a line only when both people have a sign. If either person has no sign, that line is left out. Only 8 lines pass that test. Two of those 8 connect an India sign to the Pakistan sign. The other 6 connect two India signs. That is the whole of the "only 8 lines" sentence.
+
+Then the grey bar. That bar is the random guess. Because 23 of the 24 signs say India, if you paired the signs at random you would get a cross only about 1 time in 12. We saw 2 crosses in 8. That is a bit higher than the random guess.
+
+Then read p slowly. p equals 0.326 means: if there were no real pattern, a gap this size would still show up about one time in three. One time in three is ordinary luck. We do not call that a discovery.
+
+Then read power slowly. Power equals 0 means the test is too weak to answer either way. Even if two real sides existed, this test would almost never notice them, because 463 people have no sign. So we do not say the editors split into two camps, and we do not say they did not.
+
+Stop. The next slide only adds color."""
+
+NOTES_COLORED = """This slide is only the colored picture. Do not repeat p or power. Those were the previous slide.
+
+Say: this is the same 487 people. The only change is color.
+
+Grey means no country sign. There are 463 grey dots. Most of the picture stays grey. Say that twice if you need to.
+
+Dark blue means the public sign points toward India. There are 23 blue dots. They are scattered through the picture. They do not sit together as one side.
+
+The one rust dot means the public sign points toward Pakistan. One person.
+
+Then the conclusion, slowly. Coloring the dots by country does not reveal two camps. It shows that we cannot see a country for almost anyone. A color is not a home address. It is not a claim that the person is Indian or Pakistani. It is only that public sign, such as editing Hindi Wikipedia or Urdu Wikipedia.
+
+Stop there."""
+
+
+def fix_chart_slides(path: Path = OUT) -> Path:
+    """Slide 7 explains the uncolored chart. Slide 8 explains country color only.
+
+    Does not rewrite any other slide, so bold added in PowerPoint stays.
+    """
+    deck = Presentation(path)
+    lines = _slide_has(deck, "What those 8 lines are")
+    numbers = _slide_has(deck, "What changes if we color the dots by country")
+    if numbers is None:
+        numbers = _slide_has(deck, "What p = 0.326 and power = 0 mean")
+    if lines is None or numbers is None:
+        raise SystemExit("Could not find the chart slides to separate.")
+    slide7 = deck.slides[lines]
+    for shape in slide7.shapes:
+        if not shape.has_text_frame:
+            continue
+        text = shape.text_frame.text
+        if text.startswith("The previous picture") or text.startswith("A country color is not"):
+            shape.width = Inches(12.05)
+            _fill_frame(
+                shape,
+                [
+                    "The previous picture has 487 people and 445 lines. A line means one person undid the other's edit. Those dots are not colored by country.",
+                    "A country mark is not a home address. It is a public sign, such as also editing Hindi Wikipedia or Urdu Wikipedia. That sign exists for 24 people. 23 signs point toward India. 1 points toward Pakistan. The other 463 people have no sign.",
+                    "The chart counts a line only when both people have a sign. A line with no sign on either end is left out. Only 8 lines pass. 2 of those 8 connect an India sign to the Pakistan sign. The other 6 connect two India signs.",
+                    "The grey bar is the random guess. Because 23 of the 24 signs say India, chance would draw a cross on only about 1 line in 12. We saw 2 crosses in 8.",
+                    "p = 0.326 means this: if there were no real pattern, a gap this size would still show up about one time in three. We do not call that a discovery.",
+                    "Power = 0 means the test is too weak to answer either way. Even if two real sides existed, this test would almost never notice them, because 463 people have no sign.",
+                ],
+                16,
+                space_after=8,
+            )
+    _notes(slide7, NOTES_UNCOLORED, donor=deck.slides[5])
+
+    slide8 = deck.slides[numbers]
+    for shape in list(slide8.shapes):
+        if not shape.has_text_frame:
+            # Pull the picture fully onto the slide. It was running off the right edge.
+            shape.left = Inches(7.05)
+            shape.width = Inches(5.45)
+            shape.height = Inches(4.55)
+            shape.top = Inches(1.85)
+            continue
+        text = shape.text_frame.text
+        if text.startswith("What p ="):
+            _replace_run_text(shape, "What changes if we color the dots by country.")
+        elif text.startswith("The grey bar") or text.startswith("A country color"):
+            shape.width = Inches(6.2)
+            _fill_frame(
+                shape,
+                [
+                    "This is the same picture as the one before. The only change is the color.",
+                    "Grey means no country sign. There are 463 grey dots.",
+                    "Dark blue means the public sign points toward India. There are 23 of those.",
+                    "The one rust dot means the public sign points toward Pakistan.",
+                    "Coloring does not reveal two camps. Almost every dot stays grey. The blue dots are scattered through the picture. They do not form a side of their own.",
+                ],
+                16,
+                space_after=8,
+            )
+    _notes(slide8, NOTES_COLORED, donor=deck.slides[5])
+    picture = _slide_has(deck, "Each dot is a person.")
+    if picture is not None:
+        _notes(deck.slides[picture], NOTES_PICTURE)
+    deck.save(path)
+    return path
+
+
 def add_country_slide(path: Path = OUT) -> Path:
     """Put the plain-language explanation on its own slides. Do not rewrite other slides."""
     deck = Presentation(path)
@@ -554,7 +696,9 @@ def add_country_slide(path: Path = OUT) -> Path:
 
 if __name__ == "__main__":
     import sys
-    if "--add-country-slide" in sys.argv:
+    if "--fix-chart-slides" in sys.argv:
+        print(fix_chart_slides())
+    elif "--add-country-slide" in sys.argv:
         print(add_country_slide())
     elif "--rebuild" in sys.argv:
         print(build())
