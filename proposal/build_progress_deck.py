@@ -84,7 +84,10 @@ def _write(frame, blocks, size, color, bold=False, space_after=8, align=PP_ALIGN
 
 
 def _notes(slide, text):
-    slide.notes_slide.notes_text_frame.text = text
+    frame = slide.notes_slide.notes_text_frame
+    if frame is None:
+        return
+    frame.text = text
 
 
 def _chrome(slide, number, total, label):
@@ -436,5 +439,81 @@ def build() -> Path:
     return OUT
 
 
+COUNTRY_FIGURE = ROOT / "figures" / "tales" / "revert_ties_by_country.png"
+
+
+def _renumber(deck):
+    import re
+    total = len(deck.slides)
+    for index, slide in enumerate(deck.slides, start=1):
+        for shape in slide.shapes:
+            if not shape.has_text_frame:
+                continue
+            for paragraph in shape.text_frame.paragraphs:
+                for run in paragraph.runs:
+                    text = run.text or ""
+                    page = re.fullmatch(r"\s*(\d+)\s*/\s*(\d+)\s*", text)
+                    if page:
+                        run.text = f"{index}  /  {total}"
+                        continue
+                    label = re.match(r"^(\d{2})(\s{2,})(\S.*)$", text)
+                    if label and len(text) < 40:
+                        run.text = f"{index:02d}{label.group(2)}{label.group(3)}"
+
+
+def add_country_slide(path: Path = OUT) -> Path:
+    """Insert one slide after 'Each dot is a person.' Do not rewrite other slides."""
+    deck = Presentation(path)
+    for slide in deck.slides:
+        for shape in slide.shapes:
+            if shape.has_text_frame and "Coloring the dots by country" in shape.text_frame.text:
+                return path
+    blank = deck.slide_layouts[6]
+    slide = deck.slides.add_slide(blank)
+    total = len(deck.slides)
+    _chrome(slide, 7, total, "IF WE COLORED THEM")
+    _title(slide, "Coloring the dots by country barely changes the picture.", height=Inches(0.95), size=26)
+    copy = _box(slide, Inches(0.62), Inches(1.75), Inches(6.35), Inches(5.15))
+    _write(
+        copy,
+        [
+            "A country color is not a home address. We only have a public sign, such as the person also editing Hindi Wikipedia or Urdu Wikipedia.",
+            "That sign exists for 24 of the 487 people. 23 signs point toward India. 1 sign points toward Pakistan. The other 463 people stay grey.",
+            "The chart on the previous slide counts a line only when both people have a sign. There are 8 such lines. 2 of them connect an India sign to the Pakistan sign. The other 6 connect two India signs.",
+            "The grey bar is the random guess: about 1 cross line in 12, because almost every sign says India. We saw 2 cross lines in 8. With only 8 lines, a gap like that still happens about one time in three when there is no real pattern. That is what p = 0.326 means. It is not a discovery.",
+            "Power = 0 means the test is too weak to answer. Even if two real sides existed, this test would almost never notice them, because 463 people have no sign.",
+        ],
+        13,
+        INK,
+        space_after=7,
+        spacing=1.02,
+    )
+    slide.shapes.add_picture(str(COUNTRY_FIGURE), Inches(7.05), Inches(1.85), height=Inches(4.9))
+    _notes(
+        slide,
+        "I explain the 8 lines first: both ends have a public country sign. "
+        "2 of those 8 cross. 6 stay inside the India signs. "
+        "p = 0.326 means a gap this size shows up about one time in three by luck. "
+        "Power 0 means we could not have detected camps even if they were there. "
+        "The colored picture stays mostly grey."
+    )
+    listing = deck.slides._sldIdLst
+    element = listing[-1]
+    listing.remove(element)
+    listing.insert(6, element)
+    _renumber(deck)
+    deck.save(path)
+    return path
+
+
 if __name__ == "__main__":
-    print(build())
+    import sys
+    if "--add-country-slide" in sys.argv:
+        print(add_country_slide())
+    elif "--rebuild" in sys.argv:
+        print(build())
+    else:
+        raise SystemExit(
+            "Refusing to rebuild the deck. A full rebuild erases bold added in PowerPoint. "
+            "Use --add-country-slide to insert one slide, or --rebuild on a copy."
+        )

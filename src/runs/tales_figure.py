@@ -23,6 +23,37 @@ OUT = ROOT / "figures/tales/revert_ties.png"
 NOTE = ROOT / "figures/tales/revert_ties.md"
 
 
+def colored_by_country(path: Path = ROOT / "figures/tales/revert_ties_by_country.png") -> Path:
+    """Color only editors with a public country sign. Do not write usernames."""
+    import sys
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    from src.runs.camp_test_v2 import _graph, _reverse_map, reconstruct_labels
+
+    graph = _graph()
+    _strict, broad = reconstruct_labels(_reverse_map())
+    unknown = [n for n in graph.nodes if broad.get(n) not in ("india", "pakistan")]
+    india = [n for n in graph.nodes if broad.get(n) == "india"]
+    pakistan = [n for n in graph.nodes if broad.get(n) == "pakistan"]
+    pos = nx.spring_layout(graph, seed=7, k=0.15)
+    fig, ax = plt.subplots(figsize=(7.2, 5.4))
+    nx.draw_networkx_edges(graph, pos, ax=ax, alpha=0.18, width=0.35, edge_color="#8A847A")
+    nx.draw_networkx_nodes(graph, pos, nodelist=unknown, ax=ax, node_size=9, node_color="#C8C2B6", linewidths=0)
+    nx.draw_networkx_nodes(graph, pos, nodelist=india, ax=ax, node_size=28, node_color="#1B3A5F", linewidths=0)
+    nx.draw_networkx_nodes(graph, pos, nodelist=pakistan, ax=ax, node_size=80, node_color="#8E3B2E", linewidths=0.6, edgecolors="#1C1917")
+    ax.set_axis_off()
+    ax.set_title("Same people. Color means a public sign, not a home address.", fontsize=11)
+    ax.scatter([], [], s=18, c="#C8C2B6", label=f"No country sign ({len(unknown)})")
+    ax.scatter([], [], s=28, c="#1B3A5F", label=f"Sign points to India ({len(india)})")
+    ax.scatter([], [], s=40, c="#8E3B2E", label=f"Sign points to Pakistan ({len(pakistan)})")
+    ax.legend(frameon=False, loc="lower center", bbox_to_anchor=(0.5, -0.08), ncol=1, fontsize=8)
+    fig.tight_layout()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(path, dpi=140, bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+    return path
+
+
 def main() -> None:
     edges = pd.read_csv(EDGES)
     graph = nx.Graph()
