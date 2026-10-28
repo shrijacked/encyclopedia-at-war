@@ -46,6 +46,8 @@ The earlier pitch (English as a high-attention arena, Hindi and Urdu as low-atte
 
 ## 4. Closest related work (all verified to exist — starting reading list & presentation material)
 
+The working list for the paper is [REFERENCES.md](../literature/REFERENCES.md). Add a paper there. Do not start a second list.
+
 | Paper | Venue/Year | Relation |
 |---|---|---|
 | Keegan, Gergle & Contractor — *Staying in the Loop: Wikipedia's Breaking News Collaborations* | WikiSym 2012 | Canonical breaking-news editor-network method this project updates (English-only, pre-2015) |
