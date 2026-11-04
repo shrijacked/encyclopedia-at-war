@@ -1,7 +1,7 @@
 """Week 7: weekly snapshots count a domain once, and H3c stays blocked when UNK is high."""
 
 from src.citations import label_country
-from src.week7 import h3c_decision, last_text_in_range, last_texts_by_week, unk_share
+from src.week7 import citation_sets, h3c_decision, last_text_in_range, last_texts_by_week, unk_share
 from collections import Counter
 
 
@@ -27,6 +27,28 @@ def test_slice_uses_the_last_text_in_range():
     text = last_text_in_range(revisions, "2025-05-07", "2025-05-10")
     assert text == "https://bbc.com/b"
     assert last_text_in_range(revisions, "2025-04-22", "2025-05-06") is None
+
+
+def test_added_domains_ignore_what_was_already_on_the_page():
+    revisions = [
+        {"timestamp": "2025-04-01T00:00:00Z", "content": "<ref>https://dawn.com/a</ref>"},
+        {"timestamp": "2025-05-08T00:00:00Z", "content": "<ref>https://dawn.com/a</ref> {{cite web|url=https://bbc.com/b}}"},
+    ]
+    got = citation_sets(revisions, "2025-04-22T00:00:00Z", "2025-06-30T23:59:59Z")
+    assert got["added"] == ["bbc.com"]
+    assert got["imported"] == []
+
+
+def test_a_first_save_inside_the_window_is_imported_not_added():
+    revisions = [
+        {"timestamp": "2025-05-12T11:40:51Z", "content": "<ref>https://dawn.com/a</ref>"},
+        {"timestamp": "2025-05-20T00:00:00Z", "content": "<ref>https://dawn.com/a</ref> {{cite web|url=https://bbc.com/b}}"},
+    ]
+    got = citation_sets(
+        revisions, "2025-04-22T00:00:00Z", "2025-06-30T23:59:59Z", split_creation=True
+    )
+    assert got["imported"] == ["dawn.com"]
+    assert got["added"] == ["bbc.com"]
 
 
 def test_unknown_domain_stays_unknown():

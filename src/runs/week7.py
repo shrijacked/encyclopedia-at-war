@@ -14,25 +14,28 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.citations import extract_urls, label_country
-from src.config import CORPUS_DIR, FIG_WEEK7, PHASES, RAW, WEEK7_DIR
+from src.citations import label_country
+from src.config import CORPUS_DIR, EVENT_END_TS, EVENT_START_TS, FIG_WEEK7, RAW, WEEK7_DIR
 from src.week7 import (
+    citation_sets,
     empty_counts,
     h3c_decision,
-    last_text_in_range,
-    last_texts_by_week,
     skew_index,
     unk_share,
 )
 
 
 def _page_record(edition: str, title: str, revisions: list[dict]) -> dict:
-    weeks = {week: extract_urls(text) for week, text in last_texts_by_week(revisions).items()}
-    slices = {}
-    for name, start, end in PHASES:
-        text = last_text_in_range(revisions, start, end)
-        slices[name] = extract_urls(text) if text else []
-    return {"edition": edition, "title": title, "weeks": weeks, "slices": slices}
+    sets = citation_sets(
+        revisions, EVENT_START_TS, EVENT_END_TS, split_creation=edition in ("hi", "ur")
+    )
+    return {
+        "edition": edition,
+        "title": title,
+        "weeks": sets["weeks"],
+        "added": sets["added"],
+        "imported": sets["imported"],
+    }
 
 
 def _load_core_titles() -> list[str]:
@@ -85,35 +88,29 @@ def _count_domains(domains: list[str]) -> Counter:
 def summarize(extracted: dict) -> dict:
     weekly = {}
     by_edition_window = {}
-    by_slice = {name: {} for name, _, _ in PHASES}
+    by_slice = {"event_window": {}}
+    imported_counts = {}
     unk_domains = Counter()
     pages_used = Counter()
     for page in extracted["pages"]:
         edition = page["edition"]
         pages_used[edition] += 1
         by_edition_window.setdefault(edition, empty_counts())
-        # Window coverage: union of domains on the last slice that has text, else the last week.
-        window_domains = []
-        for name, _, _ in reversed(PHASES):
-            if page["slices"].get(name):
-                window_domains = page["slices"][name]
-                break
-        if not window_domains and page["weeks"]:
-            last_week = sorted(page["weeks"])[-1]
-            window_domains = page["weeks"][last_week]
+        window_domains = page.get("added") or []
         for domain in window_domains:
             if label_country(domain) == "UNK":
                 unk_domains[domain] += 1
         add_into = by_edition_window[edition]
         snap = _count_domains(window_domains)
         add_into.update(snap)
+        by_slice["event_window"].setdefault(edition, empty_counts())
+        by_slice["event_window"][edition].update(snap)
+        imported_counts.setdefault(edition, empty_counts())
+        imported_counts[edition].update(_count_domains(page.get("imported") or []))
         for week, domains in page["weeks"].items():
             weekly.setdefault(week, {})
             weekly[week].setdefault(edition, empty_counts())
             weekly[week][edition].update(_count_domains(domains))
-        for name, _, _ in PHASES:
-            by_slice[name].setdefault(edition, empty_counts())
-            by_slice[name][edition].update(_count_domains(page["slices"].get(name) or []))
 
     series = []
     for week in sorted(weekly):
@@ -135,6 +132,10 @@ def summarize(extracted: dict) -> dict:
         "ur_langlinks_recorded": extracted["ur_langlinks"],
         "hi_pages_with_text": extracted["hi_on_disk"],
         "ur_pages_with_text": extracted["ur_on_disk"],
+        "imported_counts": {
+            edition: {"IN": counts["IN"], "PK": counts["PK"], "INTL": counts["INTL"], "UNK": counts["UNK"]}
+            for edition, counts in sorted(imported_counts.items())
+        },
         "window_counts": {
             edition: {
                 "IN": counts["IN"],
@@ -167,7 +168,13 @@ def _figure(summary: dict) -> None:
             cell = row.get(edition) or {}
             shares.append(cell.get("unk_share"))
         if any(v is not None for v in shares):
-            ax.plot(range(len(weeks)), [0 if v is None else v for v in shares], marker="o", color=color, label=edition)
+            ax.plot(
+                range(len(weeks)),
+                [float("nan") if v is None else v for v in shares],
+                marker="o",
+                color=color,
+                label=edition,
+            )
     ax.axhline(0.2, color="#9B2D3B", linestyle="--", label="20% unlabeled block")
     ax.set_xticks(range(len(weeks)))
     ax.set_xticklabels(weeks, rotation=45, ha="right")
@@ -194,7 +201,10 @@ def main() -> None:
         "# Week 7 citation note",
         "",
         "62 English core articles, plus Hindi and Urdu langlink pages that already have text on disk.",
-        "Each week uses the last wikitext that week. Each domain is counted once in that snapshot.",
+        "A domain counts when it was added during 22 Apr–30 Jun 2025. A domain already on the page before 22 Apr does not count.",
+        "On Hindi and Urdu, domains present on the first save are imported, not locally added.",
+        "Archives count as the original site. A link outside a reference or a citation template does not count.",
+        "NON_OUTLET (platforms, archives, government hosts) is not an unlabeled news outlet.",
         "",
         f"- H3c published: {published} (`week7_citations.json` → `h3c.published`)",
         f"- Unlabeled share: {summary['h3c'].get('unk_share')} (`week7_citations.json` → `h3c.unk_share`)",

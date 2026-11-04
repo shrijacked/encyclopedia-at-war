@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from collections import Counter
+from typing import Optional
 
 import networkx as nx
 import pandas as pd
@@ -12,7 +13,8 @@ from src.preprocess import (
     EditorMap,
     is_revert_summary,
     looks_like_bot_name,
-    sha1_identity_reverts,
+    sha1_identity_reverts_multi,
+    tag_based_reverts,
 )
 
 
@@ -43,28 +45,76 @@ def arena_bundles(bundles: list[dict]) -> list[dict]:
     return out
 
 
+def _in_window(timestamp: Optional[str], edge_window) -> bool:
+    if edge_window is None:
+        return True
+    start, end = edge_window
+    return bool(timestamp) and start <= timestamp <= end
+
+
+def _int_tags(raw: dict) -> dict[int, list[str]]:
+    return {int(key): value for key, value in (raw or {}).items()}
+
+
 def build_en_revert_network(
     bundles: list[dict],
     editor_map: EditorMap,
     edge_csv=None,
+    tags_by_title: Optional[dict] = None,
+    edge_window: Optional[tuple] = None,
 ) -> dict:
+    """Revert ties.
+
+    When `tags_by_title` has a page, the graph uses Wikipedia's revert tags and
+    credits every reverted editor. Otherwise it uses SHA1 identity and also
+    credits every reverted editor. SHA1 stays the comparison, not a second graph.
+    `edge_window` keeps reverting revisions inside the window. Detection still
+    sees earlier revisions, so a May revert can undo an April edit.
+    """
     nodes_users = set()
     edges_raw = []
     summary_reverts = 0
     sha_reverts = 0
+    primary_reverts = 0
+    pages_with_tags = 0
+    agreements = []
 
     for bundle in bundles:
         if bundle.get("edition") != "en" or bundle.get("missing"):
             continue
+        title = bundle.get("title")
         revs = [r for r in bundle.get("revisions", []) if not looks_like_bot_name(r.get("user"))]
         for r in revs:
-            if r.get("user"):
+            if r.get("user") and _in_window(r.get("timestamp"), edge_window):
                 nodes_users.add(r["user"])
-            if is_revert_summary(r.get("comment")):
+            if is_revert_summary(r.get("comment")) and _in_window(r.get("timestamp"), edge_window):
                 summary_reverts += 1
-        sha_edges = sha1_identity_reverts(revs)
-        sha_reverts += len(sha_edges)
-        for e in sha_edges:
+        sha_edges = sha1_identity_reverts_multi(revs)
+        tags = None
+        if tags_by_title is not None and title in tags_by_title:
+            tags = _int_tags(tags_by_title[title])
+            pages_with_tags += 1
+            chosen = tag_based_reverts(revs, tags)
+        else:
+            chosen = sha_edges
+        sha_kept = [e for e in sha_edges if _in_window(e.get("timestamp"), edge_window)]
+        chosen_kept = [e for e in chosen if _in_window(e.get("timestamp"), edge_window)]
+        sha_reverts += len(sha_kept)
+        primary_reverts += len(chosen_kept)
+        if tags is not None:
+            tag_ids = {e["rev_id"] for e in chosen_kept}
+            sha_ids = {e["rev_id"] for e in sha_kept}
+            agreements.append(
+                {
+                    "title": title,
+                    "tag_reverts": len(tag_ids),
+                    "sha1_reverts": len(sha_ids),
+                    "in_both": len(tag_ids & sha_ids),
+                    "tag_only": len(tag_ids - sha_ids),
+                    "sha1_only": len(sha_ids - tag_ids),
+                }
+            )
+        for e in chosen_kept:
             if e.get("reverter") and e.get("reverted") and e["reverter"] != e["reverted"]:
                 if looks_like_bot_name(e["reverter"]) or looks_like_bot_name(e["reverted"]):
                     continue
@@ -105,6 +155,10 @@ def build_en_revert_network(
         "nodes": n_nodes,
         "signed_revert_edges": n_edges,
         "sha1_reverts": sha_reverts,
+        "primary_reverts": primary_reverts,
+        "detector": "tag" if pages_with_tags else "sha1_identity_multi",
+        "pages_with_tags": pages_with_tags,
+        "detector_agreement": agreements,
         "summary_reverts": summary_reverts,
         "weakly_connected_components": weakly,
         "density": density,

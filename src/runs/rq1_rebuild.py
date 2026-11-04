@@ -67,8 +67,20 @@ def main() -> None:
     bundles = _load_core_metadata()
     core = core_event_bundles(bundles, EVENT_START_TS, EVENT_END_TS)
     emap = EditorMap()
+    tags_by_title = {}
+    for title in _core_titles():
+        path = RAW / f"tags__en__{title.replace('/', '_')}.json"
+        if path.exists():
+            tags_by_title[title] = json.loads(path.read_text())
 
-    revert = build_en_revert_network(core, emap, edge_csv=OUT / "rq1_v2_revert_edges.csv")
+    # Full stored history so a May revert can undo an April edit. Edges stay in the window.
+    revert = build_en_revert_network(
+        bundles,
+        emap,
+        edge_csv=OUT / "rq1_v2_revert_edges.csv",
+        tags_by_title=tags_by_title,
+        edge_window=(EVENT_START_TS, EVENT_END_TS),
+    )
     coedit = build_timewindow_coedit_network(core, emap, window_hours=24.0,
                                              edge_csv=OUT / "rq1_v2_coedit_edges.csv")
     emap.save()
@@ -86,7 +98,8 @@ def main() -> None:
         "window": f"{EVENT_START_TS}..{EVENT_END_TS}",
         "n_core_pages_with_event_revisions": sum(1 for b in core if b["revisions"]),
         "arena_pages_present": arena_pages,
-        "revert": revert["stats"],
+        "revert": {k: v for k, v in revert["stats"].items() if k != "detector_agreement"},
+        "detector_agreement_by_page": revert["stats"].get("detector_agreement"),
         "coedit": coedit["stats"],
         "phases_instant": rates,
         "community_null_model": null_model,
@@ -108,7 +121,8 @@ def main() -> None:
         f"- Core pages with event-window revisions: {payload['n_core_pages_with_event_revisions']} (`rq1_v2.json` -> `n_core_pages_with_event_revisions`)",
         f"- Revert nodes: {revert['stats']['nodes']} (`rq1_v2.json` -> `revert.nodes`)",
         f"- Revert edges: {revert['stats']['signed_revert_edges']} (`rq1_v2.json` -> `revert.signed_revert_edges`)",
-        f"- SHA1 reverts (raw): {revert['stats']['sha1_reverts']} (`rq1_v2.json` -> `revert.sha1_reverts`)",
+        f"- Detector: {revert['stats']['detector']} on {revert['stats']['pages_with_tags']} pages (`rq1_v2.json` -> `revert.detector`)",
+        f"- SHA1 reverts in the window, for comparison: {revert['stats']['sha1_reverts']} (`rq1_v2.json` -> `revert.sha1_reverts`)",
         f"- Co-edit (<=24h) nodes/edges: {coedit['stats']['nodes']}/{coedit['stats']['edges']} (`rq1_v2.json` -> `coedit`)",
         f"- Community count vs degree-preserving null (modularity z): {null_model.get('z_score')} (`rq1_v2.json` -> `community_null_model.z_score`)",
         "",

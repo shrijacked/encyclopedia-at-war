@@ -83,6 +83,49 @@ def test_coedit_is_shared_article_and_revert_is_identity():
     assert rev.edges[src, dst]["sign"] == -1
 
 
+def test_revert_that_undoes_two_editors_produces_two_ties(tmp_path):
+    """A restore of an earlier version undoes every editor in between, not only the last one."""
+    bundle = {
+        "edition": "en",
+        "title": "2025 India–Pakistan conflict",
+        "revisions": [
+            {"revid": 1, "timestamp": "2025-05-01T00:00:00Z", "user": "Ada", "sha1": "a"},
+            {"revid": 2, "timestamp": "2025-05-01T01:00:00Z", "user": "Bea", "sha1": "b"},
+            {"revid": 3, "timestamp": "2025-05-01T02:00:00Z", "user": "Cy", "sha1": "c"},
+            {"revid": 4, "timestamp": "2025-05-01T03:00:00Z", "user": "Ada", "sha1": "a"},
+        ],
+    }
+    report = build_en_revert_network([bundle], EditorMap(path=tmp_path / "map.json"))
+    assert report["stats"]["signed_revert_edges"] == 2
+
+
+def test_tag_detector_is_the_graph_when_tags_are_passed(tmp_path):
+    """A partial revert has a new hash. The tag, not the hash, credits both editors."""
+    bundle = {
+        "edition": "en",
+        "title": "2025 India–Pakistan conflict",
+        "revisions": [
+            {"revid": 1, "timestamp": "2025-05-01T00:00:00Z", "user": "Ada", "sha1": "a"},
+            {"revid": 2, "timestamp": "2025-05-01T01:00:00Z", "user": "Bea", "sha1": "b"},
+            {"revid": 3, "timestamp": "2025-05-01T02:00:00Z", "user": "Cy", "sha1": "c"},
+            {"revid": 4, "timestamp": "2025-05-01T03:00:00Z", "user": "Dee", "sha1": "d"},
+        ],
+    }
+    tags = {
+        "2025 India–Pakistan conflict": {
+            2: ["mw-reverted"],
+            3: ["mw-reverted"],
+            4: ["mw-undo"],
+        }
+    }
+    report = build_en_revert_network(
+        [bundle], EditorMap(path=tmp_path / "map.json"), tags_by_title=tags
+    )
+    assert report["stats"]["signed_revert_edges"] == 2
+    assert report["stats"]["detector"] == "tag"
+    assert report["stats"]["sha1_reverts"] == 0
+
+
 def test_revert_builder_does_not_write_a_csv_unless_asked(tmp_path):
     target = tmp_path / "nope.csv"
     build_en_revert_network(_bundles()[1:2], EditorMap(path=tmp_path / "map.json"), edge_csv=None)

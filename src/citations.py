@@ -6,7 +6,34 @@ import re
 from urllib.parse import urlparse
 
 URL_RE = re.compile(r"https?://[^\s\]\|<>\"]+", re.I)
-CITE_URL_RE = re.compile(r"\|\s*url\s*=\s*(https?://[^\s\|\}]+)", re.I)
+CITE_URL_RE = re.compile(r"\|\s*(?:url|archive-url)\s*=\s*(https?://[^\s\|\}]+)", re.I)
+REF_RE = re.compile(r"<ref\b[^>]*>(.*?)</ref>", re.I | re.S)
+WAYBACK_RE = re.compile(
+    r"https?://(?:www\.)?web\.archive\.org/web/\d+[a-z_]*/(https?://\S+)",
+    re.I,
+)
+OTHER_ARCHIVE_RE = re.compile(
+    r"https?://(?:www\.)?(?:ghostarchive\.org|archive\.(?:is|ph|today)|webcitation\.org)/\S*?/(https?://\S+)",
+    re.I,
+)
+# Archives, platforms, and government hosts are not news outlets.
+# An exact outlet entry above still wins, so pib.gov.in stays IN.
+NON_OUTLET = {
+    "youtube.com", "youtu.be", "twitter.com", "x.com", "facebook.com", "instagram.com",
+    "google.com", "books.google.com", "web.archive.org", "archive.org",
+    "ghostarchive.org", "archive.is", "archive.ph", "archive.today", "webcitation.org",
+    "wikipedia.org", "wikimedia.org", "commons.wikimedia.org",
+}
+# Country-code endings. Generic hosts (.com, .org, .io, .ai) are not in this map.
+CCTLD = {
+    "in": "IN", "pk": "PK",
+    "uk": "INTL", "fr": "INTL", "de": "INTL", "ca": "INTL", "au": "INTL", "us": "INTL",
+    "cn": "INTL", "qa": "INTL", "ae": "INTL", "sa": "INTL", "tr": "INTL", "jp": "INTL",
+    "ru": "INTL", "ua": "INTL", "il": "INTL", "eg": "INTL", "bd": "INTL", "np": "INTL",
+    "lk": "INTL", "sg": "INTL", "my": "INTL", "id": "INTL", "kr": "INTL", "ir": "INTL",
+    "nl": "INTL", "se": "INTL", "no": "INTL", "es": "INTL", "it": "INTL", "pl": "INTL",
+    "br": "INTL", "za": "INTL", "nz": "INTL", "ie": "INTL",
+}
 
 # Hand-coded, conservative labels for domains that appear in the pilot.
 # Unknown stays unknown. Do not invent outlet nationality.
@@ -125,16 +152,30 @@ def normalize_domain(url: str) -> str | None:
     return host or None
 
 
+def original_target(url: str) -> str:
+    """An archive snapshot counts as the page it saved, not as the archive."""
+    raw = (url or "").strip().rstrip("].),")
+    match = WAYBACK_RE.search(raw) or OTHER_ARCHIVE_RE.search(raw)
+    if match:
+        return match.group(1).rstrip("].),")
+    return raw
+
+
 def extract_urls(wikitext: str) -> list[str]:
+    """Domains inside a reference or a citation template. A bare link does not count."""
     if not wikitext:
         return []
-    found = URL_RE.findall(wikitext) + CITE_URL_RE.findall(wikitext)
+    found: list[str] = []
+    for body in REF_RE.findall(wikitext):
+        found.extend(URL_RE.findall(body))
+        found.extend(CITE_URL_RE.findall(body))
+    found.extend(CITE_URL_RE.findall(wikitext))
     out, seen = [], set()
     for raw in found:
-        d = normalize_domain(raw)
-        if d and d not in seen:
-            seen.add(d)
-            out.append(d)
+        domain = normalize_domain(original_target(raw))
+        if domain and domain not in seen:
+            seen.add(domain)
+            out.append(domain)
     return out
 
 
@@ -151,13 +192,44 @@ def snapshot_counts(wikitext: str) -> dict:
         "pk_count": countries.get("PK", 0),
         "intl_count": countries.get("INTL", 0),
         "unk_count": countries.get("UNK", 0),
+        "non_outlet_count": countries.get("NON_OUTLET", 0),
     }
 
 
-def label_country(domain: str) -> str:
+def _is_non_outlet(domain: str) -> bool:
+    parts = domain.split(".")
+    for index in range(len(parts)):
+        if ".".join(parts[index:]) in NON_OUTLET:
+            return True
+    if domain.endswith(".gov") or domain.endswith(".gov.in") or domain.endswith(".nic.in") or domain.endswith(".gov.pk"):
+        return True
+    return False
+
+
+def _cctld(domain: str) -> str | None:
+    parts = domain.split(".")
+    if len(parts) < 2:
+        return None
+    return CCTLD.get(parts[-1])
+
+
+def label_country(domain: str, extra: dict | None = None) -> str:
+    """Hand table, then a dot-bounded parent, then non-outlets, then a country-code ending.
+
+    `extra` is an optional Wikidata map of domain to IN, PK, or INTL. It does not
+    override the hand table. `pratidintime.com` is not `time.com`.
+    """
+    if not domain:
+        return "UNK"
     if domain in DOMAIN_COUNTRY:
         return DOMAIN_COUNTRY[domain]
-    for key, val in DOMAIN_COUNTRY.items():
-        if domain.endswith(key):
-            return val
-    return "UNK"
+    parts = domain.split(".")
+    for index in range(1, len(parts)):
+        parent = ".".join(parts[index:])
+        if parent in DOMAIN_COUNTRY:
+            return DOMAIN_COUNTRY[parent]
+    if _is_non_outlet(domain):
+        return "NON_OUTLET"
+    if extra and domain in extra:
+        return extra[domain]
+    return _cctld(domain) or "UNK"

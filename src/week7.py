@@ -1,4 +1,4 @@
-"""Week 7 citations: one snapshot per page per week, each domain once.
+"""Week 7 citations: domains added during the event window, each domain once.
 
 H3c is published only when unlabeled domains are under 20% on the pages in the matrix.
 H3b and H3d are not computed here.
@@ -9,7 +9,7 @@ from __future__ import annotations
 from collections import Counter
 from datetime import datetime
 
-from src.citations import label_country, snapshot_counts
+from src.citations import extract_urls, label_country, snapshot_counts
 from src.config import EVENT_END, EVENT_START, PHASES
 
 
@@ -47,6 +47,64 @@ def last_text_in_range(revisions: list[dict], start: str, end: str) -> str | Non
             chosen = text
             chosen_ts = ts
     return chosen
+
+
+def citation_sets(revisions: list[dict], start: str, end: str, split_creation: bool = False) -> dict:
+    """Domains added inside the window.
+
+    English pages compare the last text before the window with the last text
+    inside it. Hindi and Urdu pass split_creation=True: domains on a first
+    revision that falls inside the window are imported, not locally added.
+    """
+    rows = []
+    for rev in revisions:
+        text = rev.get("content")
+        stamp = rev.get("timestamp") or ""
+        if text and len(stamp) >= 20:
+            rows.append((stamp, text))
+    rows.sort()
+    if not rows:
+        return {"imported": [], "added": [], "weeks": {}}
+    inside = [(stamp, text) for stamp, text in rows if start <= stamp <= end]
+    if not inside:
+        return {"imported": [], "added": [], "weeks": {}}
+    last = extract_urls(inside[-1][1])
+    first_stamp, first_text = rows[0]
+    if split_creation and start <= first_stamp <= end:
+        imported = extract_urls(first_text)
+        base = set(imported)
+        imported_list = imported
+    else:
+        before = [text for stamp, text in rows if stamp < start]
+        base = set(extract_urls(before[-1])) if before else set()
+        imported_list = []
+    seen = set(base)
+    by_week: dict[str, list[str]] = {}
+    last_by_week: dict[str, str] = {}
+    for stamp, text in inside:
+        last_by_week[iso_week(stamp[:10])] = text
+    for week in sorted(last_by_week):
+        domains = extract_urls(last_by_week[week])
+        by_week[week] = [domain for domain in domains if domain not in seen]
+        seen.update(domains)
+    return {
+        "imported": imported_list,
+        "added": [domain for domain in last if domain not in base],
+        "weeks": by_week,
+    }
+
+
+def unk_bounds(counts: Counter) -> dict:
+    """Three readings of the unlabeled outlets. Non-outlets are already excluded."""
+    india = counts["IN"]
+    pakistan = counts["PK"]
+    international = counts["INTL"]
+    unknown = counts["UNK"]
+    return {
+        "unk_as_india": {"IN": india + unknown, "PK": pakistan, "INTL": international},
+        "unk_as_pakistan": {"IN": india, "PK": pakistan + unknown, "INTL": international},
+        "unk_excluded": {"IN": india, "PK": pakistan, "INTL": international},
+    }
 
 
 def add_counts(total: Counter, wikitext: str) -> None:
@@ -89,12 +147,14 @@ def h3c_decision(by_edition: dict[str, Counter], by_slice: dict[str, dict[str, C
         }
         for edition, counts in sorted(by_edition.items())
     }
+    bounds = unk_bounds(pooled)
     if share is None or share >= 0.2:
         return {
             "published": False,
             "reason": "Unlabeled domains are 20% or more of the citation snapshots, so the H3c matrix is not published.",
             "unk_share": share,
             "coverage": coverage,
+            "bounds": bounds,
         }
     matrix = {}
     for slice_name, editions in by_slice.items():
@@ -102,7 +162,7 @@ def h3c_decision(by_edition: dict[str, Counter], by_slice: dict[str, dict[str, C
             edition: {"IN": c["IN"], "PK": c["PK"], "INTL": c["INTL"]}
             for edition, c in sorted(editions.items())
         }
-    return {"published": True, "unk_share": share, "coverage": coverage, "matrix": matrix}
+    return {"published": True, "unk_share": share, "coverage": coverage, "matrix": matrix, "bounds": bounds}
 
 
 def empty_counts() -> Counter:
