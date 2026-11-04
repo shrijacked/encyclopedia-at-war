@@ -1,0 +1,913 @@
+{
+  "what_this_is": "False episodes are the signed 23 October scan. True episodes are an unsigned draft. The baseline is other sentences, not verified truth. user_verified is false.",
+  "user_verified": false,
+  "false": {
+    "n": 4,
+    "n_removed": 4,
+    "status": "counts_only",
+    "median_seconds": null
+  },
+  "false_episodes": [
+    {
+      "line_id": "L020",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-09T07:28:56Z",
+      "removed_at": "2025-05-09T07:29:35Z",
+      "censored": false,
+      "seconds": 39.0,
+      "group": "false",
+      "valence": "pro_india"
+    },
+    {
+      "line_id": "L038",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-08T16:27:06Z",
+      "removed_at": "2025-05-08T16:30:34Z",
+      "censored": false,
+      "seconds": 208.0,
+      "group": "false",
+      "valence": "pro_india"
+    },
+    {
+      "line_id": "L038",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-08T16:34:17Z",
+      "removed_at": "2025-05-08T16:35:10Z",
+      "censored": false,
+      "seconds": 53.0,
+      "group": "false",
+      "valence": "pro_india"
+    },
+    {
+      "line_id": "L038",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-08T16:36:06Z",
+      "removed_at": "2025-05-08T16:36:54Z",
+      "censored": false,
+      "seconds": 48.0,
+      "group": "false",
+      "valence": "pro_india"
+    }
+  ],
+  "true": {
+    "n": 89,
+    "n_removed": 80,
+    "status": "tested",
+    "median_seconds": 19631.0
+  },
+  "true_episodes": [
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-06T21:01:41Z",
+      "removed_at": "2025-05-06T21:09:25Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-06T21:04:55Z",
+      "removed_at": "2025-05-06T21:09:25Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-06T21:10:24Z",
+      "removed_at": "2025-05-06T22:42:56Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-06T21:10:24Z",
+      "removed_at": "2025-05-07T03:10:38Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T05:00:08Z",
+      "removed_at": "2025-05-07T05:02:54Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T05:26:56Z",
+      "removed_at": "2025-05-07T06:33:29Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T03:13:10Z",
+      "removed_at": "2025-05-07T06:33:29Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T09:24:14Z",
+      "removed_at": "2025-05-07T09:32:36Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T09:24:14Z",
+      "removed_at": "2025-05-07T09:32:36Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T09:34:12Z",
+      "removed_at": "2025-05-07T09:36:27Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T09:34:12Z",
+      "removed_at": "2025-05-07T09:36:27Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T04",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T08:13:14Z",
+      "removed_at": "2025-05-07T09:36:48Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T02",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T03:17:57Z",
+      "removed_at": "2025-05-07T10:11:32Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T10:15:41Z",
+      "removed_at": "2025-05-07T10:45:34Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T10:15:41Z",
+      "removed_at": "2025-05-07T10:45:34Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T11:31:04Z",
+      "removed_at": "2025-05-07T11:32:08Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T11:38:49Z",
+      "removed_at": "2025-05-07T11:59:28Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T12:05:06Z",
+      "removed_at": "2025-05-07T12:20:30Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T11:31:04Z",
+      "removed_at": "2025-05-07T12:20:30Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T12:21:55Z",
+      "removed_at": "2025-05-07T12:23:32Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T12:23:32Z",
+      "removed_at": "2025-05-07T15:35:46Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T15:37:08Z",
+      "removed_at": "2025-05-07T15:39:04Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T03",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-08T07:01:10Z",
+      "removed_at": "2025-05-08T07:12:26Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-07T15:41:51Z",
+      "removed_at": "2025-05-08T09:17:47Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-08T11:56:12Z",
+      "removed_at": "2025-05-08T11:58:03Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-08T12:58:20Z",
+      "removed_at": "2025-05-08T18:28:04Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T06",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-08T19:12:44Z",
+      "removed_at": "2025-05-08T19:14:16Z",
+      "censored": false,
+      "event_type": "air_war"
+    },
+    {
+      "line_id": "T07",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-10T12:27:50Z",
+      "removed_at": "2025-05-10T12:38:36Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T07",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-10T13:27:26Z",
+      "removed_at": "2025-05-10T13:42:24Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T10",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-10T14:32:31Z",
+      "removed_at": "2025-05-10T15:02:10Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T10",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-10T16:56:47Z",
+      "removed_at": "2025-05-10T21:19:29Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T07",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-10T13:46:41Z",
+      "removed_at": "2025-05-10T22:35:04Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T07",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-11T00:11:31Z",
+      "removed_at": "2025-05-11T11:50:44Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T06",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-11T18:28:07Z",
+      "removed_at": "2025-05-11T18:33:00Z",
+      "censored": false,
+      "event_type": "air_war"
+    },
+    {
+      "line_id": "T07",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-11T18:28:07Z",
+      "removed_at": "2025-05-11T18:33:00Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T06",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-11T18:55:14Z",
+      "removed_at": "2025-05-11T20:39:26Z",
+      "censored": false,
+      "event_type": "air_war"
+    },
+    {
+      "line_id": "T07",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-11T18:55:14Z",
+      "removed_at": "2025-05-11T20:39:26Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T06",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-12T05:49:52Z",
+      "removed_at": "2025-05-12T20:44:04Z",
+      "censored": false,
+      "event_type": "air_war"
+    },
+    {
+      "line_id": "T07",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-12T05:49:52Z",
+      "removed_at": "2025-05-16T21:01:27Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T07",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-16T22:08:39Z",
+      "removed_at": "2025-05-17T08:41:54Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T07",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-17T09:02:27Z",
+      "removed_at": "2025-05-17T09:15:35Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T06",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-20T11:57:07Z",
+      "removed_at": "2025-05-20T12:47:16Z",
+      "censored": false,
+      "event_type": "air_war"
+    },
+    {
+      "line_id": "T06",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-20T19:09:28Z",
+      "removed_at": "2025-05-20T19:17:14Z",
+      "censored": false,
+      "event_type": "air_war"
+    },
+    {
+      "line_id": "T06",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-20T19:42:57Z",
+      "removed_at": "2025-05-21T07:10:11Z",
+      "censored": false,
+      "event_type": "air_war"
+    },
+    {
+      "line_id": "T07",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-20T05:14:18Z",
+      "removed_at": "2025-05-21T10:40:42Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T06",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-22T03:46:35Z",
+      "removed_at": "2025-05-22T10:21:40Z",
+      "censored": false,
+      "event_type": "air_war"
+    },
+    {
+      "line_id": "T06",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-22T21:01:06Z",
+      "removed_at": "2025-05-22T21:20:22Z",
+      "censored": false,
+      "event_type": "air_war"
+    },
+    {
+      "line_id": "T06",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-06-20T04:00:23Z",
+      "removed_at": "2025-06-20T11:51:07Z",
+      "censored": false,
+      "event_type": "air_war"
+    },
+    {
+      "line_id": "T02",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-18T13:38:16Z",
+      "removed_at": "2025-06-23T12:43:42Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T02",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-10-29T03:56:13Z",
+      "removed_at": "2025-10-29T11:33:59Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-12-08T02:32:31Z",
+      "removed_at": "2025-12-08T16:44:15Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-12-08T02:32:31Z",
+      "removed_at": "2025-12-08T16:44:15Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-12-08T16:47:06Z",
+      "removed_at": "2025-12-08T22:39:40Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-12-08T16:47:06Z",
+      "removed_at": "2025-12-08T22:39:40Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T10",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-11-02T11:48:14Z",
+      "removed_at": "2026-03-18T21:39:01Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T07",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-05-21T13:19:37Z",
+      "removed_at": null,
+      "censored": true,
+      "event_type": "ceasefire"
+    },
+    {
+      "line_id": "T02",
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "inserted_at": "2025-10-30T19:28:32Z",
+      "removed_at": null,
+      "censored": true,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-22T14:58:14Z",
+      "removed_at": "2025-04-22T17:14:41Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-22T17:27:43Z",
+      "removed_at": "2025-04-22T17:37:40Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-22T17:39:07Z",
+      "removed_at": "2025-04-22T18:23:58Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-23T01:29:01Z",
+      "removed_at": "2025-04-23T03:15:27Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-23T04:57:40Z",
+      "removed_at": "2025-04-23T16:37:02Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T03",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-23T17:34:30Z",
+      "removed_at": "2025-04-24T07:50:04Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T09",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-23T16:55:47Z",
+      "removed_at": "2025-04-24T07:50:04Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T03",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-24T16:37:54Z",
+      "removed_at": "2025-04-25T12:53:56Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-25T13:13:13Z",
+      "removed_at": "2025-04-25T13:41:19Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-26T03:28:57Z",
+      "removed_at": "2025-04-26T08:56:08Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T03",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-26T05:42:26Z",
+      "removed_at": "2025-04-26T08:56:08Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T02",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-26T21:10:31Z",
+      "removed_at": "2025-04-27T01:12:05Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T03",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-26T21:10:31Z",
+      "removed_at": "2025-04-29T14:17:41Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T04",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-04-23T16:12:39Z",
+      "removed_at": "2025-04-29T14:17:41Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-05-07T05:53:22Z",
+      "removed_at": "2025-05-07T11:46:51Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-05-09T21:33:39Z",
+      "removed_at": "2025-05-10T16:49:28Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-05-12T12:54:28Z",
+      "removed_at": "2025-05-13T07:08:38Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T02",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-05-12T12:54:28Z",
+      "removed_at": "2025-05-13T07:08:38Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-07-25T11:18:52Z",
+      "removed_at": "2025-07-25T16:27:26Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T02",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-07-25T11:18:52Z",
+      "removed_at": "2025-07-25T16:27:26Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T02",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2026-06-27T01:52:44Z",
+      "removed_at": "2026-07-02T10:28:17Z",
+      "censored": false,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T03",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2026-06-27T01:52:44Z",
+      "removed_at": "2026-07-02T10:28:17Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T04",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2026-06-27T01:52:44Z",
+      "removed_at": "2026-07-02T10:28:17Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T01",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2025-08-17T10:58:13Z",
+      "removed_at": null,
+      "censored": true,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T02",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2026-07-03T00:00:40Z",
+      "removed_at": null,
+      "censored": true,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T03",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2026-07-03T00:00:40Z",
+      "removed_at": null,
+      "censored": true,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T04",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2026-07-03T00:00:40Z",
+      "removed_at": null,
+      "censored": true,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T05",
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "inserted_at": "2026-07-19T13:31:20Z",
+      "removed_at": null,
+      "censored": true,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T04",
+      "edition": "hi",
+      "page": "पहलगाम हमला 2025",
+      "inserted_at": "2025-04-24T09:19:24Z",
+      "removed_at": null,
+      "censored": true,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T01",
+      "edition": "hi",
+      "page": "पहलगाम हमला 2025",
+      "inserted_at": "2025-04-24T10:26:55Z",
+      "removed_at": null,
+      "censored": true,
+      "event_type": "pahalgam"
+    },
+    {
+      "line_id": "T05",
+      "edition": "ur",
+      "page": "پاک بھارت تنازع 2025ء",
+      "inserted_at": "2025-05-10T13:41:28Z",
+      "removed_at": "2025-05-11T01:07:59Z",
+      "censored": false,
+      "event_type": "strikes"
+    },
+    {
+      "line_id": "T07",
+      "edition": "ur",
+      "page": "پاک بھارت تنازع 2025ء",
+      "inserted_at": "2025-05-10T13:41:28Z",
+      "removed_at": "2025-05-11T01:07:59Z",
+      "censored": false,
+      "event_type": "ceasefire"
+    }
+  ],
+  "true_by_claim": {
+    "T01": 26,
+    "T05": 16,
+    "T04": 5,
+    "T02": 9,
+    "T03": 7,
+    "T06": 10,
+    "T07": 12,
+    "T10": 3,
+    "T09": 1
+  },
+  "baseline": {
+    "n": 1912,
+    "n_removed": 1912,
+    "status": "tested",
+    "median_seconds": 3181.0
+  },
+  "false_percentiles": [
+    {
+      "line_id": "L020",
+      "seconds": 39.0,
+      "n_baseline": 483,
+      "percentile": 0.024844720496894408
+    },
+    {
+      "line_id": "L038",
+      "seconds": 208.0,
+      "n_baseline": 481,
+      "percentile": 0.19542619542619544
+    },
+    {
+      "line_id": "L038",
+      "seconds": 53.0,
+      "n_baseline": 474,
+      "percentile": 0.0379746835443038
+    },
+    {
+      "line_id": "L038",
+      "seconds": 48.0,
+      "n_baseline": 474,
+      "percentile": 0.03375527426160337
+    }
+  ],
+  "verdict": {
+    "h2d": "inconclusive",
+    "reason": "The false group has 4 removed episodes and the true group has 89. A median test needs 10 in each. This is a count."
+  },
+  "figure": "figures/tales/longevity.png"
+}

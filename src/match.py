@@ -230,13 +230,14 @@ def first_content_revid(revisions: list[dict]) -> int | None:
     return None
 
 
-def assertion_code(text: str, patterns: list) -> str:
+def assertion_code(text: str, patterns: list, normalized: str | None = None) -> str:
     """Heuristic 3-way frame near the claim: denied / attributed / asserted.
 
     A PRIOR for the human coder, never a verified reading. Empty when no match.
+    `normalized` skips a second whitespace collapse when the caller already did it.
     """
     compiled = _compiled_groups(patterns)
-    blob = _normalize(text or "")
+    blob = normalized if normalized is not None else _normalize(text or "")
     cluster = _matching_cluster(blob, compiled)
     if cluster is None:
         return ""
