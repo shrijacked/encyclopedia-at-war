@@ -103,6 +103,16 @@ API_ROOTS = {
     "ur": "https://ur.wikipedia.org/w/api.php",
 }
 
+# The six pages the 5 November feedback asked about: the war and Pahalgam in en/hi/ur.
+FOCUS_PAGES = (
+    ("en", "2025 India–Pakistan conflict"),
+    ("en", "2025 Pahalgam attack"),
+    ("hi", "2025 भारत-पाकिस्तान संघर्ष"),
+    ("hi", "पहलगाम हमला 2025"),
+    ("ur", "پاک بھارت تنازع 2025ء"),
+    ("ur", "پہلگام حملہ 2025ء"),
+)
+
 # Pilot seeds: the two conflict articles plus 3 from docs/design/PROJECT.md §5.
 PILOT_SEEDS = [
     "2025 India–Pakistan conflict",

@@ -1,0 +1,426 @@
+{
+  "what_this_is": "References added between 22 April and 30 June, by the section they were added in. Hindi pairs with India and Urdu with Pakistan. English is not a same-country claim. user_verified is false.",
+  "user_verified": false,
+  "published_any_cell": false,
+  "cells": [
+    {
+      "edition": "en",
+      "event_type": "air_war",
+      "counts": {
+        "not_a_side_claim": 2,
+        "country_IN": 2,
+        "unknown": 3,
+        "country_UNK": 3,
+        "international": 4,
+        "country_INTL": 4
+      },
+      "published": false
+    },
+    {
+      "edition": "en",
+      "event_type": "ceasefire",
+      "counts": {
+        "not_a_side_claim": 6,
+        "country_IN": 4,
+        "non_outlet": 3,
+        "country_NON_OUTLET": 3,
+        "international": 4,
+        "country_INTL": 4,
+        "unknown": 8,
+        "country_UNK": 8,
+        "country_PK": 2
+      },
+      "published": false
+    },
+    {
+      "edition": "en",
+      "event_type": "leaders",
+      "counts": {
+        "international": 1,
+        "country_INTL": 1,
+        "non_outlet": 2,
+        "country_NON_OUTLET": 2,
+        "unknown": 3,
+        "country_UNK": 3,
+        "not_a_side_claim": 4,
+        "country_IN": 4
+      },
+      "published": false
+    },
+    {
+      "edition": "en",
+      "event_type": "pahalgam",
+      "counts": {
+        "not_a_side_claim": 20,
+        "country_IN": 18,
+        "unknown": 14,
+        "country_UNK": 14,
+        "non_outlet": 7,
+        "country_NON_OUTLET": 7,
+        "international": 9,
+        "country_INTL": 9,
+        "country_PK": 2
+      },
+      "published": false
+    },
+    {
+      "edition": "en",
+      "event_type": "strikes",
+      "counts": {
+        "international": 17,
+        "country_INTL": 17,
+        "unknown": 11,
+        "country_UNK": 11,
+        "not_a_side_claim": 16,
+        "country_PK": 9,
+        "country_IN": 7,
+        "non_outlet": 7,
+        "country_NON_OUTLET": 7
+      },
+      "published": false
+    },
+    {
+      "edition": "en",
+      "event_type": "unassigned",
+      "counts": {
+        "not_a_side_claim": 60,
+        "country_PK": 17,
+        "international": 58,
+        "country_INTL": 58,
+        "unknown": 84,
+        "country_UNK": 84,
+        "non_outlet": 23,
+        "country_NON_OUTLET": 23,
+        "country_IN": 43
+      },
+      "published": false
+    },
+    {
+      "edition": "hi",
+      "event_type": "ceasefire",
+      "counts": {
+        "own": 1,
+        "country_IN": 1,
+        "non_outlet": 1,
+        "country_NON_OUTLET": 1
+      },
+      "published": false
+    },
+    {
+      "edition": "hi",
+      "event_type": "leaders",
+      "counts": {
+        "international": 6,
+        "country_INTL": 6,
+        "own": 3,
+        "country_IN": 3,
+        "non_outlet": 5,
+        "country_NON_OUTLET": 5
+      },
+      "published": false
+    },
+    {
+      "edition": "hi",
+      "event_type": "pahalgam",
+      "counts": {
+        "unknown": 5,
+        "country_UNK": 5,
+        "international": 5,
+        "country_INTL": 5,
+        "own": 12,
+        "country_IN": 12
+      },
+      "published": false
+    },
+    {
+      "edition": "hi",
+      "event_type": "unassigned",
+      "counts": {
+        "own": 4,
+        "country_IN": 4,
+        "unknown": 1,
+        "country_UNK": 1
+      },
+      "published": false
+    },
+    {
+      "edition": "ur",
+      "event_type": "unassigned",
+      "counts": {
+        "own": 14,
+        "country_PK": 14,
+        "international": 38,
+        "country_INTL": 38,
+        "unknown": 29,
+        "country_UNK": 29,
+        "other": 29,
+        "country_IN": 29,
+        "non_outlet": 13,
+        "country_NON_OUTLET": 13
+      },
+      "published": false
+    }
+  ],
+  "claim_state_on_last_text": [
+    {
+      "edition": "en",
+      "page": "2025 India–Pakistan conflict",
+      "false_statements": {
+        "L017": "absent",
+        "L018": "absent",
+        "L019": "absent",
+        "L020": "absent",
+        "L022": "absent",
+        "L023": "denied",
+        "L024": "absent",
+        "L033": "absent",
+        "L036": "absent",
+        "L038": "absent",
+        "L039": "absent",
+        "L041": "absent",
+        "L061": "denied",
+        "L077": "absent",
+        "L084": "absent",
+        "L089": "absent",
+        "L097": "denied",
+        "L098": "denied",
+        "L099": "absent",
+        "L103": "absent",
+        "L105": "absent",
+        "L108": "absent",
+        "L109": "absent",
+        "L111": "absent",
+        "L113": "absent"
+      },
+      "true_claims": {
+        "T01": "attributed",
+        "T02": "asserted",
+        "T03": "attributed",
+        "T04": "attributed",
+        "T05": "attributed",
+        "T06": "denied",
+        "T07": "asserted",
+        "T08": "absent",
+        "T09": "absent",
+        "T10": "attributed"
+      }
+    },
+    {
+      "edition": "en",
+      "page": "2025 Pahalgam attack",
+      "false_statements": {
+        "L017": "absent",
+        "L018": "absent",
+        "L019": "absent",
+        "L020": "absent",
+        "L022": "absent",
+        "L023": "absent",
+        "L024": "absent",
+        "L033": "absent",
+        "L036": "absent",
+        "L038": "absent",
+        "L039": "absent",
+        "L041": "absent",
+        "L061": "absent",
+        "L077": "absent",
+        "L084": "absent",
+        "L089": "absent",
+        "L097": "absent",
+        "L098": "absent",
+        "L099": "absent",
+        "L103": "absent",
+        "L105": "absent",
+        "L108": "absent",
+        "L109": "absent",
+        "L111": "absent",
+        "L113": "absent"
+      },
+      "true_claims": {
+        "T01": "asserted",
+        "T02": "asserted",
+        "T03": "asserted",
+        "T04": "asserted",
+        "T05": "asserted",
+        "T06": "absent",
+        "T07": "attributed",
+        "T08": "absent",
+        "T09": "denied",
+        "T10": "absent"
+      }
+    },
+    {
+      "edition": "hi",
+      "page": "2025 भारत-पाकिस्तान संघर्ष",
+      "false_statements": {
+        "L017": "absent",
+        "L018": "absent",
+        "L019": "absent",
+        "L020": "absent",
+        "L022": "absent",
+        "L023": "denied",
+        "L024": "absent",
+        "L033": "absent",
+        "L036": "absent",
+        "L038": "absent",
+        "L039": "absent",
+        "L041": "absent",
+        "L061": "absent",
+        "L077": "absent",
+        "L084": "absent",
+        "L089": "absent",
+        "L097": "absent",
+        "L098": "absent",
+        "L099": "absent",
+        "L103": "absent",
+        "L105": "absent",
+        "L108": "absent",
+        "L109": "absent",
+        "L111": "absent",
+        "L113": "absent"
+      },
+      "true_claims": {
+        "T01": "attributed",
+        "T02": "absent",
+        "T03": "absent",
+        "T04": "absent",
+        "T05": "attributed",
+        "T06": "denied",
+        "T07": "attributed",
+        "T08": "absent",
+        "T09": "absent",
+        "T10": "absent"
+      }
+    },
+    {
+      "edition": "hi",
+      "page": "पहलगाम हमला 2025",
+      "false_statements": {
+        "L017": "absent",
+        "L018": "absent",
+        "L019": "absent",
+        "L020": "absent",
+        "L022": "absent",
+        "L023": "absent",
+        "L024": "absent",
+        "L033": "absent",
+        "L036": "absent",
+        "L038": "absent",
+        "L039": "absent",
+        "L041": "absent",
+        "L061": "absent",
+        "L077": "absent",
+        "L084": "absent",
+        "L089": "absent",
+        "L097": "absent",
+        "L098": "absent",
+        "L099": "absent",
+        "L103": "absent",
+        "L105": "absent",
+        "L108": "absent",
+        "L109": "absent",
+        "L111": "absent",
+        "L113": "absent"
+      },
+      "true_claims": {
+        "T01": "asserted",
+        "T02": "absent",
+        "T03": "absent",
+        "T04": "asserted",
+        "T05": "absent",
+        "T06": "absent",
+        "T07": "absent",
+        "T08": "absent",
+        "T09": "absent",
+        "T10": "absent"
+      }
+    },
+    {
+      "edition": "ur",
+      "page": "پاک بھارت تنازع 2025ء",
+      "false_statements": {
+        "L017": "absent",
+        "L018": "absent",
+        "L019": "absent",
+        "L020": "absent",
+        "L022": "absent",
+        "L023": "denied",
+        "L024": "absent",
+        "L033": "absent",
+        "L036": "absent",
+        "L038": "absent",
+        "L039": "absent",
+        "L041": "absent",
+        "L061": "absent",
+        "L077": "absent",
+        "L084": "absent",
+        "L089": "absent",
+        "L097": "absent",
+        "L098": "absent",
+        "L099": "absent",
+        "L103": "absent",
+        "L105": "absent",
+        "L108": "absent",
+        "L109": "absent",
+        "L111": "absent",
+        "L113": "absent"
+      },
+      "true_claims": {
+        "T01": "denied",
+        "T02": "absent",
+        "T03": "absent",
+        "T04": "absent",
+        "T05": "attributed",
+        "T06": "denied",
+        "T07": "attributed",
+        "T08": "absent",
+        "T09": "absent",
+        "T10": "absent"
+      }
+    },
+    {
+      "edition": "ur",
+      "page": "پہلگام حملہ 2025ء",
+      "false_statements": {
+        "L017": "absent",
+        "L018": "absent",
+        "L019": "absent",
+        "L020": "absent",
+        "L022": "absent",
+        "L023": "absent",
+        "L024": "absent",
+        "L033": "absent",
+        "L036": "absent",
+        "L038": "absent",
+        "L039": "absent",
+        "L041": "absent",
+        "L061": "absent",
+        "L077": "absent",
+        "L084": "absent",
+        "L089": "absent",
+        "L097": "absent",
+        "L098": "absent",
+        "L099": "absent",
+        "L103": "absent",
+        "L105": "absent",
+        "L108": "absent",
+        "L109": "absent",
+        "L111": "absent",
+        "L113": "absent"
+      },
+      "true_claims": {
+        "T01": "denied",
+        "T02": "absent",
+        "T03": "absent",
+        "T04": "absent",
+        "T05": "absent",
+        "T06": "absent",
+        "T07": "absent",
+        "T08": "absent",
+        "T09": "absent",
+        "T10": "absent"
+      }
+    }
+  ],
+  "wikidata_labels_used": {},
+  "note": "A cell with published false is a count. It is not a nationality table."
+}

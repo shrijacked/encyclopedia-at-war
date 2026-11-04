@@ -1,0 +1,52 @@
+{
+  "what_this_is": "First-save source overlap with English, and how much of the last save was not in the first save. user_verified is false. A high overlap is a copy of the sources, not a translation tag.",
+  "user_verified": false,
+  "pages": [
+    {
+      "overlap": {
+        "edition": "hi",
+        "title": "2025 भारत-पाकिस्तान संघर्ष",
+        "created": "2025-05-12T11:40:51Z",
+        "first_bytes": 124693,
+        "revisions": 27,
+        "edits_after_creation": 26,
+        "creation_summary_mentions_translation": false,
+        "contenttranslation_tag": false,
+        "english_revision_timestamp": "2025-05-12T11:13:42Z",
+        "page_domains": 91,
+        "english_domains": 91,
+        "shared_domains": 91,
+        "jaccard": 1.0
+      },
+      "sentences": {
+        "sentences_on_first_save": 251,
+        "sentences_on_last_save": 265,
+        "sentences_on_last_that_were_not_on_first": 234,
+        "share_of_last_added_after_first": 0.883
+      }
+    },
+    {
+      "overlap": {
+        "edition": "ur",
+        "title": "پاک بھارت تنازع 2025ء",
+        "created": "2025-05-07T03:00:22Z",
+        "first_bytes": 1472,
+        "revisions": 298,
+        "edits_after_creation": 297,
+        "creation_summary_mentions_translation": false,
+        "contenttranslation_tag": null,
+        "english_revision_timestamp": "2025-05-07T03:00:04Z",
+        "page_domains": 0,
+        "english_domains": 30,
+        "shared_domains": 0,
+        "jaccard": 0.0
+      },
+      "sentences": {
+        "sentences_on_first_save": 8,
+        "sentences_on_last_save": 235,
+        "sentences_on_last_that_were_not_on_first": 235,
+        "share_of_last_added_after_first": 1.0
+      }
+    }
+  ]
+}

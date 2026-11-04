@@ -183,6 +183,34 @@ def original_target(url: str) -> str:
     return raw
 
 
+def domains_with_offsets(wikitext: str) -> list[tuple[str, int]]:
+    """First occurrence of each cited domain, and where it sits in the text.
+
+    Same inclusion rule as `extract_urls`: a reference body or a citation
+    template. The offset is used to name the section.
+    """
+    if not wikitext:
+        return []
+    found: list[tuple[str, int]] = []
+    for match in REF_RE.finditer(wikitext):
+        body = match.group(1)
+        base = match.start(1)
+        for url in URL_RE.finditer(body):
+            found.append((url.group(0), base + url.start()))
+        for url in CITE_URL_RE.finditer(body):
+            found.append((url.group(1), base + url.start(1)))
+    for url in CITE_URL_RE.finditer(wikitext):
+        found.append((url.group(1), url.start(1)))
+    out: list[tuple[str, int]] = []
+    seen: set[str] = set()
+    for raw, offset in found:
+        domain = normalize_domain(original_target(raw))
+        if domain and domain not in seen:
+            seen.add(domain)
+            out.append((domain, offset))
+    return out
+
+
 def extract_urls(wikitext: str) -> list[str]:
     """Domains inside a reference or a citation template. A bare link does not count."""
     if not wikitext:

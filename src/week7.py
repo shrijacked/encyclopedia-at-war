@@ -165,6 +165,34 @@ def h3c_decision(by_edition: dict[str, Counter], by_slice: dict[str, dict[str, C
     return {"published": True, "unk_share": share, "coverage": coverage, "matrix": matrix, "bounds": bounds}
 
 
+def side_relation(edition: str, country: str) -> str:
+    """Hindi is paired with India. Urdu is paired with Pakistan.
+
+    English is counted and is not a same-country claim. Non-outlets are
+    outside the share. Unknown stays unknown.
+    """
+    if country == "NON_OUTLET":
+        return "non_outlet"
+    if country == "INTL":
+        return "international"
+    if country not in {"IN", "PK"}:
+        return "unknown"
+    home = {"hi": "IN", "ur": "PK"}.get(edition)
+    if home is None:
+        return "not_a_side_claim"
+    if country == home:
+        return "own"
+    return "other"
+
+
+def cell_is_published(n_labeled: int, n_unknown: int) -> bool:
+    """A cell is published only under 20% unknown and at least 20 labelled refs."""
+    total = n_labeled + n_unknown
+    if total == 0 or n_labeled < 20:
+        return False
+    return (n_unknown / total) < 0.2
+
+
 def empty_counts() -> Counter:
     return Counter({"IN": 0, "PK": 0, "INTL": 0, "UNK": 0, "domains": 0})
 

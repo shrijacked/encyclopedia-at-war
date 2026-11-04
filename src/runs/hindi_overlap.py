@@ -64,50 +64,72 @@ def english_text_at(path: Path, cutoff: str) -> tuple[str, str]:
     return chosen_ts, _decode_string(blob, value_at)
 
 
-def main() -> None:
-    hi_path = RAW / f"hi__{HI_TITLE}.json"
-    en_path = RAW / f"en__{EN_TITLE}.json"
-    hi = json.loads(hi_path.read_text(encoding="utf-8"))
-    revisions = hi.get("revisions") or []
+def cited_overlap(page_path: Path, english_path: Path, edition: str) -> dict:
+    """Cited domains on a page's first save, against English at that moment.
+
+    Does not store a username. A high overlap is evidence of a copy of the
+    sources. It is not, by itself, a translation tag.
+    """
+    page = json.loads(page_path.read_text(encoding="utf-8"))
+    revisions = page.get("revisions") or []
     first = revisions[0]
-    hi_text = first.get("content") or ""
+    text = first.get("content") or ""
     summary = first.get("comment") or ""
-    en_ts, en_text = english_text_at(en_path, first.get("timestamp") or CUTOFF)
-    hi_domains = extract_urls(hi_text)
-    en_domains = extract_urls(en_text)
-    hi_set, en_set = set(hi_domains), set(en_domains)
-    union = hi_set | en_set
-    both = hi_set & en_set
-    tag_path = RAW / f"tags__hi__{HI_TITLE}.json"
+    en_ts, en_text = english_text_at(english_path, first.get("timestamp") or CUTOFF)
+    page_domains = set(extract_urls(text))
+    en_domains = set(extract_urls(en_text))
+    union = page_domains | en_domains
+    both = page_domains & en_domains
+    tag_path = RAW / f"tags__{edition}__{page.get('title')}.json"
     translation_tag = None
     if tag_path.exists():
         tags = json.loads(tag_path.read_text())
         first_tags = tags.get(str(first.get("revid"))) or tags.get(first.get("revid")) or []
         translation_tag = "contenttranslation" in first_tags
-    payload = {
-        "what_this_is": (
-            "Cited-domain overlap between the Hindi war page's first save and the "
-            "English war page at that moment. user_verified is false. A username "
-            "is not stored."
-        ),
-        "hindi_created": first.get("timestamp"),
-        "hindi_first_bytes": first.get("size"),
-        "hindi_revisions": len(revisions),
-        "hindi_edits_after_creation": max(0, len(revisions) - 1),
+    return {
+        "edition": edition,
+        "title": page.get("title"),
+        "created": first.get("timestamp"),
+        "first_bytes": first.get("size"),
+        "revisions": len(revisions),
+        "edits_after_creation": max(0, len(revisions) - 1),
         "creation_summary_mentions_translation": bool(
             summary and any(word in summary.lower() for word in ("translat", "अनुवाद", "ترجم"))
         ),
         "contenttranslation_tag": translation_tag,
         "english_revision_timestamp": en_ts,
-        "hindi_domains": len(hi_set),
-        "english_domains": len(en_set),
+        "page_domains": len(page_domains),
+        "english_domains": len(en_domains),
         "shared_domains": len(both),
         "jaccard": round(len(both) / len(union), 3) if union else None,
+    }
+
+
+def main() -> None:
+    payload = cited_overlap(RAW / f"hi__{HI_TITLE}.json", RAW / f"en__{EN_TITLE}.json", "hi")
+    # Keep the keys the 4 November file already used.
+    written = {
+        "what_this_is": (
+            "Cited-domain overlap between the Hindi war page's first save and the "
+            "English war page at that moment. user_verified is false. A username "
+            "is not stored."
+        ),
+        "hindi_created": payload["created"],
+        "hindi_first_bytes": payload["first_bytes"],
+        "hindi_revisions": payload["revisions"],
+        "hindi_edits_after_creation": payload["edits_after_creation"],
+        "creation_summary_mentions_translation": payload["creation_summary_mentions_translation"],
+        "contenttranslation_tag": payload["contenttranslation_tag"],
+        "english_revision_timestamp": payload["english_revision_timestamp"],
+        "hindi_domains": payload["page_domains"],
+        "english_domains": payload["english_domains"],
+        "shared_domains": payload["shared_domains"],
+        "jaccard": payload["jaccard"],
         "user_verified": False,
     }
     out = CORPUS_DIR / "hindi_war_page_overlap.json"
-    out.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
-    print(json.dumps(payload, indent=2, ensure_ascii=False))
+    out.write_text(json.dumps(written, indent=2, ensure_ascii=False) + "\n")
+    print(json.dumps(written, indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":
