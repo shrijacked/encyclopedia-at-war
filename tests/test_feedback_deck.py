@@ -1,0 +1,70 @@
+import shutil
+from pathlib import Path
+
+from pptx import Presentation
+
+from proposal.build_progress_deck import fix_feedback_slides
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / "proposal" / "tales_of_two_sides.pptx"
+TITLES = (
+    "Undo lines, without country colours.",
+    "How long a false sentence stayed up.",
+    "Whose news, one kind of event at a time.",
+    "Hindi was opened, and barely edited.",
+)
+
+
+def _bold_runs(slide) -> int:
+    count = 0
+    for shape in slide.shapes:
+        if not shape.has_text_frame:
+            continue
+        for paragraph in shape.text_frame.paragraphs:
+            for run in paragraph.runs:
+                if run.font.bold:
+                    count += 1
+    return count
+
+
+def _texts(deck) -> list[str]:
+    found = []
+    for slide in deck.slides:
+        for shape in slide.shapes:
+            if shape.has_text_frame:
+                found.append(shape.text_frame.text)
+    return found
+
+
+def test_feedback_patch_is_idempotent_and_keeps_bold(tmp_path: Path):
+    dest = tmp_path / "deck.pptx"
+    shutil.copy(SOURCE, dest)
+    before = Presentation(dest)
+    cover_bold = _bold_runs(before.slides[0])
+    fighting = next(
+        shape.text_frame.text
+        for shape in before.slides[1].shapes
+        if shape.has_text_frame and shape.text_frame.text.startswith("On 22 April")
+    )
+    before_blob = "\n".join(_texts(before))
+    already = sum(title in before_blob for title in TITLES)
+    start_count = len(before.slides)
+
+    fix_feedback_slides(dest)
+    fix_feedback_slides(dest)
+
+    after = Presentation(dest)
+    blob = "\n".join(_texts(after))
+    expected = start_count if already == len(TITLES) else start_count + (len(TITLES) - already)
+    assert len(after.slides) == expected
+    for title in TITLES:
+        assert blob.count(title) == 1
+    assert "not a fifth question" in blob
+    assert "how long did a correct sentence stay" in blob
+    assert _bold_runs(after.slides[0]) == cover_bold
+    fighting_after = next(
+        shape.text_frame.text
+        for shape in after.slides[1].shapes
+        if shape.has_text_frame and shape.text_frame.text.startswith("On 22 April")
+    )
+    assert fighting_after == fighting

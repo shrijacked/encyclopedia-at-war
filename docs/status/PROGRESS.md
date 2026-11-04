@@ -2,7 +2,7 @@
 
 **Course week:** 7. See the audit correction below — several Week 3–7 gates are NOT met.  
 **Hard rule (student, 2026-09-22):** Do not start the next week until the current week's gate in `docs/design/PROJECT.md` §8 is met.  
-**Updated:** 2026-11-04 (student signed the 23 October coding; audit fixes in progress)  
+**Updated:** 2026-11-05 (November feedback queue run; new rows are unsigned drafts)  
 **Mode this session:** WORK — fix the audit findings
 
 ## Audit fixes (2026-11-04)
@@ -15,6 +15,33 @@
 - Soch Fact Check added 34 in-window pages. The titles are listed and have not been read, so they are not part of the 25. AFP returned HTTP 403.
 - A planted sentence check is not a recall estimate and is not on the slides. Hindi and Urdu patterns for the two English episodes found no copy.
 - Comparison page, Death and funeral of Pope Francis, same length of time: 1,242 edits, 73 revert ties. One page, not the 62-page war set.
+
+## Feedback queue (5 Nov)
+
+Record: `docs/updates/PROF-FEEDBACK-2026-11-05.md`. Review: `docs/audits/2026-11-05-autoplan.md`. One task per pass. A box is ticked only after its test and its run. New coding stays `user_verified: false`.
+
+- [x] t1 Record the feedback and the three corrections (Hindi copy, old 8/24 numbers, 46 of 585 coloured).
+- [x] t2 Pre-register H2d and the per-event-type citation cell. Update PROJECT.md and REFERENCES.md.
+- [x] t3 Event types, the disagreement rule, and the true-claim sourcing rule. 25 of 25 assigned.
+- [x] t4 True-claim draft. 10 comparison rows, each with a BBC quote and a Guardian quote. Reuters 401, AP 403.
+- [x] t5 Sentence lifetimes. 8,725 episodes on the six pages. Urdu full stop is a sentence end.
+- [x] t6 Longevity. 4 false episodes, 89 true-draft episodes. Counts only. Figure drawn.
+- [x] t7 Section types. Hindi headings drafted. Urdu headings stored and not typed.
+- [x] t8 Sourcing by event type. No cell published. Wikidata action API: 16 lookups with no entity, then HTTP 429.
+- [x] t9 Undo lines by event type. 277 ties on the six pages, 49.7 per 1,000 edits. 216 unassigned. 10 cross-page editors.
+- [x] t10 Hindi first save still 91 of 91. Urdu first save 1,472 bytes and 0 shared sites. 234 of 265 Hindi sentences on the last save are worded differently from the first.
+- [x] t11 Deck patched to 20 slides. A second run added nothing. `build()` was not used.
+- [x] t12 Render attempted. LibreOffice.app is not on this machine (the `soffice` shim points at it). PowerPoint automation did not return. Text was measured against the boxes and the two long captions were shortened.
+- [x] t13 Tests: 120 passed. Review note: `docs/audits/2026-11-05-review.md`.
+
+## Show on Monday or Tuesday
+
+All of this is an unsigned draft except the signed 23 October false episodes.
+
+1. Four false sentences stated as fact lasted 39, 48, 53, and 208 seconds. Other sentences added the same day lasted a median of 53 minutes. Between 2% and 20% of those were that short. Not a test: the false group has 4, and the rule needs 10.
+2. No event-type nationality cell is published. The unknown share or the labelled count misses the gate on every cell.
+3. On the six pages, 277 undo lines, and 216 start in the lead or in a section that is not one kind of event. Urdu sections are not typed. 10 editors have an undo line on more than one page. One colour.
+4. The Hindi first save still matches the English sources, 91 of 91. The Urdu first save matches none of them.
 
 ## Sign-off (2026-11-04)
 
@@ -144,9 +171,11 @@ All lock/modify recommendations in `docs/status/PILOT-REPORT.md` are **endorsed 
 3. Camp labels — none issued.
 4. Week 7 labeled counts are higher for Indian outlets than Pakistani outlets on en, hi, and ur. Flagged, not a finding. The unlabeled share is 58.5%, so the H3c matrix is blocked. A benign reading is that the label table knows more English-language Indian outlets, and that English Wikipedia cites pages its editors can read. This is content dynamics, not a claim about national bias. **Audit note (2026-09-29):** this pattern is partly an artefact — the label table is itself skewed (44 IN / 12 PK / 44 INTL) and counts whole-page snapshots dominated by non-conflict pages (Narendra Modi, IAF, BrahMos). Not reportable until the citation measure is rebuilt (audit L5).
 5. **(2026-09-29) "H1 refuted."** Withdrawn. Marked as controversial *because it was being reported as a result at all*: the test cannot detect camps in principle (see audit correction at top). H1 is UNTESTED. No camp label was ever issued on any editor.
+6. **(2026-11-05) Urdu added-reference counts, not split by event.** On the Urdu pages, references added during the war and not placed in a typed section: 14 Pakistani, 29 Indian, 38 international, 29 unknown. The unknown share is over 20%, the sections are untyped, and `user_verified` is false. Not a finding. Not on the slide as a nationality result. File: `sourcing_by_type_2026-11-05.json`.
 
 ## Prof-feedback log
 
+- 2026-11-05: notes received. RQ2 should compare false and correct sentences. RQ3 should be split by event type, Hindi and Urdu first. The fifth question stays a finding. Record: `docs/updates/PROF-FEEDBACK-2026-11-05.md`. The notes still say 8 lines and 24 labels, and they call the Hindi page directly written. Both are corrected in that file.
 - 2026-10-23: meeting on pitch, question weight, and the network. Decisions in `docs/updates/PROF-MEETING-2026-10-23.md`. Student delegated claim coding, match reading, and revert reading, with a note required on every judgment.
 - 2026-10-23 (assertion scan): of the 25 conflict false statements, 2 were stated as fact on the English conflict article and both were gone within 24 hours (Karachi Port, 39 seconds; the JF-17 loss, removed three times within minutes). None were still asserted in the last stored revision. Note: `data/derived/claims/ASSERTION-SCAN-NOTE-2026-10-23.md`. Not a survival chart.
 - 2026-10-28 (deck): the talk is `proposal/tales_of_two_sides.pptx`, built by `proposal/build_progress_deck.py`. Same words, with a cover, cards, and the network figure. The old `research_proposal_slides.pptx` name is retired.
@@ -173,3 +202,4 @@ All lock/modify recommendations in `docs/status/PILOT-REPORT.md` are **endorsed 
 - 2026-09-24 (Week 6): RQ1 core on that same graph. 21 Louvain communities of size ≥2. Main k-core is k=3 with 16 editors. Top-10 betweenness brokers are older on average (3,261 vs 2,005 account-days) but the permutation p-value is 0.072, so tenure is not a significant broker marker. Editor–article bipartite graph: 84 editors on both articles, 416 on one. Public signals among 111 editors with a revert tie: 7 India, 1 Pakistan, 103 unknown. Zero communities have a national majority. Alignment p-value 1.0. ~~H1 is refuted and still publishable: no national clustering.~~ **WITHDRAWN 2026-09-29 (audit L1): H1 is UNTESTED, not refuted — the test cannot detect camps with 8/111 labels and Louvain on revert ties; no null model was run.** Editing hour cannot separate India and Pakistan. No person is labeled a nationalist. Pre-conflict edit counts are capped at 500 (62 of 103 hit the cap; median is the cap, not a true median). Files: `week6_rq1.json`, `week6_note.md`, `week6_tenure.json`, `figures/week6/week6_*.png`.
 - 2026-09-24 (Week 7 block): Citation snapshots for the 62 English core pages plus the 4 Hindi and 4 Urdu langlink pages that already have text. 32 Hindi and 43 Urdu langlinks are recorded; the other pages were not downloaded. Each week uses the last wikitext that week, and each domain is counted once. After expanding the label table to outlets whose country is public knowledge, unlabeled domains are still 2,087 of 3,566 (58.5%). Archives, Google Books, and YouTube were left unlabeled on purpose. 1,016 unlabeled pairs are domains that appear on only one page, so they were not guessed. The H3c matrix is not published. Weekly unlabeled shares are in `week7_citations.json` and `figures/week7/week7_unk_coverage.png`. H3b and H3d were not run. Week 8 was not started.
 - 2026-10-12: removed the superseded deck builder (`proposal/build_slides.py`), its speaker script, the August beamer sources, the compiled RQ-map handout, and the simulated `figures/projections/` images. Current deck is `proposal/build_progress_deck.py` → `proposal/research_proposal_slides.pptx`.
+- 2026-11-05: false-versus-true longevity is a count. 4 signed false episodes (39s, 48s, 53s, 208s). 89 unsigned true-draft episodes. Same-day baseline median 53 minutes. H2d inconclusive. No event-type citation cell published. Six-page revert rate 49.7 per 1,000 edits, against 58.8 on the Pope Francis page and the published 77.0 on the 62-page core. Hindi first save remains 91 of 91 sources. Urdu first save shares 0 sources and is 1,472 bytes. Deck is 20 slides. `user_verified` is false on every new file.

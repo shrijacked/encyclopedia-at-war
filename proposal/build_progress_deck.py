@@ -9,6 +9,7 @@ Run: .venv/bin/python proposal/build_progress_deck.py
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 from pptx import Presentation
@@ -972,10 +973,255 @@ def fix_hindi_slide(path: Path = OUT) -> Path:
     return path
 
 
+def _shape_startswith(slide, prefixes: tuple[str, ...]):
+    for shape in slide.shapes:
+        if shape.has_text_frame and any(shape.text_frame.text.startswith(prefix) for prefix in prefixes):
+            return shape
+    return None
+
+
+def _load_json(path: Path) -> dict | None:
+    if not path.exists():
+        return None
+    return json.loads(path.read_text())
+
+
+def _views_pair(edition: str, title: str) -> tuple[int, int] | None:
+    import csv
+
+    path = ROOT / "data/derived/pilot/pilot_pageview_edit.csv"
+    if not path.exists():
+        return None
+    with path.open(encoding="utf-8") as handle:
+        for row in csv.DictReader(handle):
+            if row["edition"] == edition and row["title"] == title:
+                return int(float(row["views"])), int(float(row["edits"]))
+    return None
+
+
+def _comma(value: int) -> str:
+    return f"{value:,}"
+
+
+def fix_feedback_slides(path: Path = OUT) -> Path:
+    """Patch the 5 November slides in place. A second run adds nothing.
+
+    Does not call build(), so bold set in PowerPoint on the other slides stays.
+    """
+    deck = Presentation(path)
+    questions = _slide_has(deck, "What we are asking.")
+    if questions is None:
+        raise SystemExit("Could not find the questions slide.")
+    q2 = _shape_startswith(
+        deck.slides[questions],
+        (
+            "After a fact-checker said a sentence was false",
+            "After a fact-checker said a sentence was false, how long did the page keep stating it, and how long did a correct sentence stay?",
+        ),
+    )
+    q3 = _shape_startswith(
+        deck.slides[questions],
+        (
+            "Which country's news sites",
+            "On the Hindi and Urdu pages, whose news is cited",
+        ),
+    )
+    footer = _shape_startswith(
+        deck.slides[questions],
+        (
+            "Question 1 is read with question 3.",
+            "Questions 1 and 3 are read together",
+        ),
+    )
+    if q2 is None or q3 is None or footer is None:
+        raise SystemExit("Could not find the question sentences to patch.")
+    _fill_frame(
+        q2,
+        ["After a fact-checker said a sentence was false, how long did the page keep stating it, and how long did a correct sentence stay?"],
+        18,
+    )
+    _fill_frame(
+        q3,
+        ["On the Hindi and Urdu pages, whose news is cited for each kind of event?"],
+        18,
+    )
+    _fill_frame(
+        footer,
+        ["Questions 1 and 3 are read together, and so are 2 and 4. The Hindi reading gap is a finding, not a fifth question."],
+        14,
+    )
+
+    longevity = _load_json(ROOT / "data/derived/claims/longevity_2026-11-05.json")
+    sourcing = _load_json(ROOT / "data/derived/claims/sourcing_by_type_2026-11-05.json")
+    reverts = _load_json(ROOT / "data/derived/rq1_v2/revert_by_type.json")
+    hi_views = _views_pair("hi", "2025 भारत-पाकिस्तान संघर्ष")
+    en_views = _views_pair("en", "2025 India–Pakistan conflict")
+
+    if longevity and longevity.get("false"):
+        seconds = [row.get("seconds") for row in longevity.get("false_episodes") or [] if row.get("seconds") is not None]
+        shown = ", ".join(f"{value:.0f}" for value in seconds) + " seconds" if seconds else "an untimed stretch"
+        base = (longevity.get("baseline") or {}).get("median_seconds")
+        base_line = (
+            f"Other sentences added the same day had a median of {round(base / 60)} minutes. That median is descriptive."
+            if base else "The same-day baseline has no median."
+        )
+        ranks = longevity.get("false_percentiles") or []
+        low = min((row["percentile"] for row in ranks if row.get("percentile") is not None), default=None)
+        high = max((row["percentile"] for row in ranks if row.get("percentile") is not None), default=None)
+        rank_line = (
+            f"Between {low:.0%} and {high:.0%} of those other sentences were gone in that time or less."
+            if low is not None else ""
+        )
+        long_lines = [
+            f"Four false episodes lasted {shown}. The true-claim draft has {longevity['true']['n']} episodes. A test needs 10 false ones, so this is a count.",
+            (base_line + " " + rank_line).strip() + " Unverified draft.",
+        ]
+    else:
+        long_lines = ["The longevity comparison has not been written into the data file yet."]
+
+    if sourcing:
+        published = sourcing.get("published_any_cell")
+        source_lines = [
+            "Added during the war, inside a section. Hindi pairs with India. Urdu pairs with Pakistan. English is not a same-country claim.",
+            ("At least one cell clears the gate." if published else "No cell is under 20% unknown with 20 labelled references. Counts only. Not a nationality table.")
+            + " Unverified draft.",
+        ]
+    else:
+        source_lines = ["The event-type source count has not been written into the data file yet."]
+
+    if reverts:
+        unassigned = (reverts.get("by_event_type") or {}).get("unassigned", 0)
+        revert_lines = [
+            f"On these six pages, {reverts['ties']} undo lines. {reverts['ties_per_1000_edits']} per 1,000 edits.",
+            f"{unassigned} of them start in the lead or in a section that is not one event. Urdu sections are not typed.",
+            f"Pope Francis: {reverts['comparison']['pope_francis_per_1000']} per 1,000 edits. The 62-page war core was 77.0.",
+            f"Editors with an undo line on more than one page: {reverts['cross_page_editors']}. One colour. Unverified draft.",
+        ]
+    else:
+        revert_lines = ["The undo-by-event count has not been written into the data file yet."]
+
+    if hi_views and en_views:
+        view_lines = [
+            f"The Hindi war page was opened {_comma(hi_views[0])} times and edited {_comma(hi_views[1])} times.",
+            f"The English war page was opened {_comma(en_views[0])} times and edited {_comma(en_views[1])} times.",
+            "Hindi was not read more than English. It was edited by far fewer people. This is a count from the pilot file, not a test.",
+        ]
+    else:
+        view_lines = ["The view and edit counts are not in the pilot file."]
+
+    specs = [
+        (
+            "What changes if we color the dots by country.",
+            "THE UNDOS",
+            "Undo lines, without country colours.",
+            revert_lines,
+            ROOT / "figures/tales/revert_ties_by_type.png",
+        ),
+        (
+            "Two of the 25 were stated as fact.",
+            "HOW LONG",
+            "How long a false sentence stayed up.",
+            long_lines,
+            ROOT / "figures/tales/longevity.png",
+        ),
+        (
+            "We listed the news sites.",
+            "WHOSE NEWS",
+            "Whose news, one kind of event at a time.",
+            source_lines,
+            ROOT / "figures/tales/sourcing_by_event_type.png",
+        ),
+        (
+            "The Hindi page and the Urdu page are not the same kind of page.",
+            "A FINDING",
+            "Hindi was opened, and barely edited.",
+            view_lines,
+            ROOT / "figures/deck/views_four_pages.png",
+        ),
+    ]
+    for anchor, label, title, lines, image in specs:
+        if _slide_has(deck, title) is not None:
+            slide = deck.slides[_slide_has(deck, title)]
+            body = None
+            for shape in slide.shapes:
+                if not shape.has_text_frame:
+                    continue
+                text = shape.text_frame.text
+                if text and title not in text and "Tales of Two Sides" not in text and not text[:2].isdigit():
+                    body = shape
+                    break
+            if body is not None:
+                _fill_frame(body, lines, 16, space_after=8)
+        else:
+            at = _slide_has(deck, anchor)
+            if at is None:
+                raise SystemExit(f"Could not find the slide that holds: {anchor}")
+            slide = deck.slides.add_slide(deck.slide_layouts[6])
+            _chrome(slide, at + 2, len(deck.slides), label)
+            _title(slide, title, height=Inches(0.7), size=28)
+            copy = _box(slide, Inches(0.62), Inches(1.6), Inches(12.05), Inches(1.45))
+            _write(copy, lines, 16, INK, space_after=6, spacing=1.02)
+            _append_and_move(deck, at + 1)
+        placed = deck.slides[_slide_has(deck, title)]
+        if image.exists():
+            _swap_picture(placed, Inches(0.9), Inches(3.15), Inches(11.5), Inches(3.55), image)
+        _notes(
+            placed,
+            "Unverified draft. Read the sentences. Do not add a conclusion the file does not support.",
+            donor=deck.slides[questions],
+        )
+
+    hindi = _slide_has(deck, "The Hindi page about the war was created")
+    if hindi is not None:
+        body = _shape_startswith(
+            deck.slides[hindi],
+            ("The Hindi page about the war was created",),
+        )
+        if body is not None:
+            _fill_frame(
+                body,
+                [
+                    "The Hindi page about the war was created on 12 May, two days after the fighting stopped. The first save was already 124,693 bytes. 26 edits came after that.",
+                    "That first save cited 91 websites. All 91 were already on the English page 27 minutes earlier. It is not tagged as Wikipedia's translation tool.",
+                    "By the last save, 234 of 265 sentences were worded differently from that first save. A changed sentence counts as new. Unverified draft.",
+                    "The Urdu page was created on 7 May, during the fighting, at 1,472 bytes. Its first save cited none of the 30 sites then on the English page. No tag file is stored for that save.",
+                    "Where Hindi or Urdu mentions Karachi, the sentence says Pakistan claimed that drones were sent toward the city. That is not the admission about the port.",
+                ],
+                16,
+                space_after=6,
+            )
+
+    closing = _slide_has(deck, "Where the paper stands.")
+    if closing is None:
+        raise SystemExit("Could not find the closing slide.")
+    body = _shape_startswith(
+        deck.slides[closing],
+        ("The title is Tales of Two Sides.", "The title is Tales of Two Sides. The opening is the fighting."),
+    )
+    if body is None:
+        raise SystemExit("Could not find the closing paragraph.")
+    _fill_frame(
+        body,
+        [
+            "The title is Tales of Two Sides.",
+            "What we can say: people undid each other's edits, and two false sentences were stated as fact and gone within a day.",
+            "What is drafted, and not signed: how those false sentences compare with correct ones, whose news each kind of event cites, and the Hindi and Urdu pages.",
+            "What we cannot say: that the editors split into two national sides.",
+        ],
+        18,
+        space_after=8,
+    )
+    _renumber(deck)
+    deck.save(path)
+    return path
+
+
 if __name__ == "__main__":
     import sys
     if "--network-slides" in sys.argv:
         print(fix_network_slides())
+    elif "--feedback-slides" in sys.argv:
+        print(fix_feedback_slides())
     elif "--claim-slides" in sys.argv:
         print(fix_claim_slides())
     elif "--citation-slide" in sys.argv:
