@@ -13,3 +13,7 @@ Order, first match wins:
 The nationality matrix is published only when `UNK` is under 20% of IN + PK + INTL + UNK. `NON_OUTLET` is outside that share. The same counts are also reported three ways: leftover `UNK` treated as Indian, as Pakistani, and dropped.
 
 Hindi and Urdu domains present on the first save are `imported`. Domains that appear later are `added`. English compares the last text before 22 April 2025 with the last text inside 22 April–30 June 2025.
+
+## Labels added 4 November 2026
+
+These domains were added to the hand table or the non-outlet list on that date, from the most common unlabeled names. They have not been checked against a second source. `newindianexpress.com`, `abplive.com`, `news.abplive.com`, and `fortuneindia.com` are marked IN. `aaj.tv` and `urdupoint.com` are marked PK. `trt.global`, `middleeasteye.net`, `iiss.org`, `stimson.org`, `defence-ua.com`, `tbsnews.net`, `timesofisrael.com`, `euronews.com`, `rferl.org`, `atlanticcouncil.org`, `nzz.ch`, `arab.news`, `themedialine.org`, `caliber.az`, and `amu.tv` are marked INTL. `un.org`, `msn.com`, `tandfonline.com`, and `brillonline.com` are non-outlets, as is any host containing `.gov.` or ending in `.edu` or `.mil`.

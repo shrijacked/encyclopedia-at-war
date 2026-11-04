@@ -1,5 +1,5 @@
 {
-  "what_this_is": "Public language-edition sign for editors with a revert tie. At least 5 edits. Not a nationality. Urdu edits do not mean Pakistani. user_verified is false.",
+  "what_this_is": "Public language-edition sign for editors with a revert or talk tie. At least 5 edits. Not a nationality. The list of which language editions produced the sign is not stored. user_verified is false.",
   "min_edits": 5,
   "revert_tied_editors": 938,
   "looked_up": 938,
@@ -13,17 +13,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki",
-        "knwiki",
-        "mlwiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [
-        "urwiki"
-      ],
       "editor": "Editor_001",
       "home_label": "unknown",
       "looked_up": true
@@ -45,8 +34,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_004",
       "home_label": "unknown",
       "looked_up": true
@@ -54,10 +41,6 @@
     {
       "label": "pakistan",
       "rule": "pakistani_language_wiki",
-      "india_wikis": [],
-      "pakistan_wikis": [
-        "urwiki"
-      ],
       "editor": "Editor_005",
       "home_label": "unknown",
       "looked_up": true
@@ -65,8 +48,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_006",
       "home_label": "unknown",
       "looked_up": true
@@ -74,8 +55,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_007",
       "home_label": "unknown",
       "looked_up": true
@@ -83,8 +62,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_008",
       "home_label": "unknown",
       "looked_up": true
@@ -92,8 +69,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_009",
       "home_label": "unknown",
       "looked_up": true
@@ -101,8 +76,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_010",
       "home_label": "unknown",
       "looked_up": true
@@ -110,8 +83,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_011",
       "home_label": "unknown",
       "looked_up": true
@@ -119,10 +90,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_012",
       "home_label": "unknown",
       "looked_up": true
@@ -130,8 +97,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_013",
       "home_label": "unknown",
       "looked_up": true
@@ -139,8 +104,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_014",
       "home_label": "unknown",
       "looked_up": true
@@ -148,8 +111,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_015",
       "home_label": "unknown",
       "looked_up": true
@@ -157,10 +118,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_016",
       "home_label": "unknown",
       "looked_up": true
@@ -168,8 +125,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_017",
       "home_label": "unknown",
       "looked_up": true
@@ -177,10 +132,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_018",
       "home_label": "unknown",
       "looked_up": true
@@ -188,16 +139,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki",
-        "newiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [
-        "urwiki"
-      ],
       "editor": "Editor_019",
       "home_label": "unknown",
       "looked_up": true
@@ -205,10 +146,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_020",
       "home_label": "unknown",
       "looked_up": true
@@ -216,8 +153,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_021",
       "home_label": "unknown",
       "looked_up": true
@@ -225,8 +160,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_022",
       "home_label": "unknown",
       "looked_up": true
@@ -234,8 +167,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_023",
       "home_label": "unknown",
       "looked_up": true
@@ -243,8 +174,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_024",
       "home_label": "unknown",
       "looked_up": true
@@ -252,8 +181,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_025",
       "home_label": "unknown",
       "looked_up": true
@@ -261,10 +188,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_026",
       "home_label": "unknown",
       "looked_up": true
@@ -272,8 +195,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_027",
       "home_label": "unknown",
       "looked_up": true
@@ -281,8 +202,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_028",
       "home_label": "unknown",
       "looked_up": true
@@ -290,8 +209,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_029",
       "home_label": "unknown",
       "looked_up": true
@@ -299,8 +216,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_030",
       "home_label": "unknown",
       "looked_up": true
@@ -308,10 +223,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_031",
       "home_label": "unknown",
       "looked_up": true
@@ -319,8 +230,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_032",
       "home_label": "unknown",
       "looked_up": true
@@ -328,8 +237,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_033",
       "home_label": "unknown",
       "looked_up": true
@@ -337,8 +244,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_034",
       "home_label": "unknown",
       "looked_up": true
@@ -346,8 +251,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_035",
       "home_label": "unknown",
       "looked_up": true
@@ -355,8 +258,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_036",
       "home_label": "unknown",
       "looked_up": true
@@ -364,8 +265,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_037",
       "home_label": "unknown",
       "looked_up": true
@@ -373,10 +272,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_038",
       "home_label": "unknown",
       "looked_up": true
@@ -384,10 +279,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_039",
       "home_label": "unknown",
       "looked_up": true
@@ -395,8 +286,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_040",
       "home_label": "unknown",
       "looked_up": true
@@ -404,8 +293,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_041",
       "home_label": "unknown",
       "looked_up": true
@@ -413,11 +300,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_042",
       "home_label": "unknown",
       "looked_up": true
@@ -425,8 +307,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_043",
       "home_label": "unknown",
       "looked_up": true
@@ -434,8 +314,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_044",
       "home_label": "unknown",
       "looked_up": true
@@ -443,8 +321,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_045",
       "home_label": "unknown",
       "looked_up": true
@@ -452,8 +328,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_046",
       "home_label": "unknown",
       "looked_up": true
@@ -461,10 +335,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "tewiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_047",
       "home_label": "unknown",
       "looked_up": true
@@ -472,11 +342,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "mlwiki",
-        "tawiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_048",
       "home_label": "unknown",
       "looked_up": true
@@ -484,8 +349,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_049",
       "home_label": "unknown",
       "looked_up": true
@@ -493,8 +356,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_050",
       "home_label": "unknown",
       "looked_up": true
@@ -502,8 +363,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_051",
       "home_label": "unknown",
       "looked_up": true
@@ -511,8 +370,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_052",
       "home_label": "unknown",
       "looked_up": true
@@ -520,8 +377,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_053",
       "home_label": "unknown",
       "looked_up": true
@@ -529,8 +384,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_054",
       "home_label": "unknown",
       "looked_up": true
@@ -538,8 +391,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_055",
       "home_label": "unknown",
       "looked_up": true
@@ -547,8 +398,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_056",
       "home_label": "unknown",
       "looked_up": true
@@ -556,8 +405,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_057",
       "home_label": "unknown",
       "looked_up": true
@@ -565,8 +412,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_058",
       "home_label": "unknown",
       "looked_up": true
@@ -574,8 +419,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_059",
       "home_label": "unknown",
       "looked_up": true
@@ -583,8 +426,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_060",
       "home_label": "unknown",
       "looked_up": true
@@ -592,8 +433,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_061",
       "home_label": "unknown",
       "looked_up": true
@@ -601,10 +440,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "mlwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_062",
       "home_label": "unknown",
       "looked_up": true
@@ -612,25 +447,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "bnwiki",
-        "guwiki",
-        "hiwiki",
-        "knwiki",
-        "mlwiki",
-        "mrwiki",
-        "newiki",
-        "orwiki",
-        "sawiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [
-        "pnbwiki",
-        "pswiki",
-        "sdwiki",
-        "urwiki"
-      ],
       "editor": "Editor_063",
       "home_label": "unknown",
       "looked_up": true
@@ -638,8 +454,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_064",
       "home_label": "unknown",
       "looked_up": true
@@ -647,10 +461,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "mrwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_065",
       "home_label": "unknown",
       "looked_up": true
@@ -658,15 +468,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [
-        "pnbwiki",
-        "pswiki",
-        "sdwiki",
-        "urwiki"
-      ],
       "editor": "Editor_066",
       "home_label": "unknown",
       "looked_up": true
@@ -674,10 +475,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_067",
       "home_label": "unknown",
       "looked_up": true
@@ -685,8 +482,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_068",
       "home_label": "unknown",
       "looked_up": true
@@ -694,8 +489,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_069",
       "home_label": "unknown",
       "looked_up": true
@@ -703,8 +496,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_070",
       "home_label": "unknown",
       "looked_up": true
@@ -712,8 +503,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_071",
       "home_label": "unknown",
       "looked_up": true
@@ -721,8 +510,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_072",
       "home_label": "unknown",
       "looked_up": true
@@ -730,10 +517,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_073",
       "home_label": "unknown",
       "looked_up": true
@@ -741,10 +524,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_074",
       "home_label": "unknown",
       "looked_up": true
@@ -752,8 +531,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_075",
       "home_label": "unknown",
       "looked_up": true
@@ -761,14 +538,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [
-        "pnbwiki",
-        "pswiki",
-        "urwiki"
-      ],
       "editor": "Editor_081",
       "home_label": "unknown",
       "looked_up": true
@@ -776,8 +545,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_085",
       "home_label": "unknown",
       "looked_up": true
@@ -785,8 +552,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_087",
       "home_label": "unknown",
       "looked_up": true
@@ -801,8 +566,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_089",
       "home_label": "unknown",
       "looked_up": true
@@ -817,10 +580,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_091",
       "home_label": "unknown",
       "looked_up": true
@@ -842,8 +601,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_094",
       "home_label": "unknown",
       "looked_up": true
@@ -851,10 +608,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_095",
       "home_label": "unknown",
       "looked_up": true
@@ -862,8 +615,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_096",
       "home_label": "unknown",
       "looked_up": true
@@ -871,10 +622,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_097",
       "home_label": "unknown",
       "looked_up": true
@@ -882,8 +629,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_098",
       "home_label": "unknown",
       "looked_up": true
@@ -891,8 +636,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_099",
       "home_label": "unknown",
       "looked_up": true
@@ -900,10 +643,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_100",
       "home_label": "unknown",
       "looked_up": true
@@ -911,8 +650,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_101",
       "home_label": "unknown",
       "looked_up": true
@@ -920,8 +657,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_102",
       "home_label": "unknown",
       "looked_up": true
@@ -929,8 +664,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_103",
       "home_label": "unknown",
       "looked_up": true
@@ -959,8 +692,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1039",
       "home_label": "unknown",
       "looked_up": true
@@ -968,8 +699,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_104",
       "home_label": "unknown",
       "looked_up": true
@@ -984,8 +713,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1041",
       "home_label": "unknown",
       "looked_up": true
@@ -993,8 +720,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1042",
       "home_label": "unknown",
       "looked_up": true
@@ -1002,18 +727,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki",
-        "mlwiki",
-        "mrwiki",
-        "newiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [
-        "urwiki"
-      ],
       "editor": "Editor_1043",
       "home_label": "unknown",
       "looked_up": true
@@ -1021,8 +734,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1044",
       "home_label": "unknown",
       "looked_up": true
@@ -1037,8 +748,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1046",
       "home_label": "unknown",
       "looked_up": true
@@ -1053,8 +762,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1048",
       "home_label": "unknown",
       "looked_up": true
@@ -1062,13 +769,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [
-        "pnbwiki",
-        "urwiki"
-      ],
       "editor": "Editor_1049",
       "home_label": "unknown",
       "looked_up": true
@@ -1076,10 +776,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_105",
       "home_label": "unknown",
       "looked_up": true
@@ -1087,8 +783,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1050",
       "home_label": "unknown",
       "looked_up": true
@@ -1096,8 +790,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1051",
       "home_label": "unknown",
       "looked_up": true
@@ -1119,8 +811,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1055",
       "home_label": "unknown",
       "looked_up": true
@@ -1128,8 +818,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1056",
       "home_label": "unknown",
       "looked_up": true
@@ -1137,8 +825,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1057",
       "home_label": "unknown",
       "looked_up": true
@@ -1160,10 +846,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "mlwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_106",
       "home_label": "unknown",
       "looked_up": true
@@ -1178,8 +860,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_107",
       "home_label": "unknown",
       "looked_up": true
@@ -1187,8 +867,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_108",
       "home_label": "unknown",
       "looked_up": true
@@ -1196,8 +874,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1085",
       "home_label": "unknown",
       "looked_up": true
@@ -1205,10 +881,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_109",
       "home_label": "unknown",
       "looked_up": true
@@ -1216,8 +888,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1099",
       "home_label": "unknown",
       "looked_up": true
@@ -1225,8 +895,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_110",
       "home_label": "unknown",
       "looked_up": true
@@ -1234,8 +902,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1101",
       "home_label": "unknown",
       "looked_up": true
@@ -1243,8 +909,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1104",
       "home_label": "unknown",
       "looked_up": true
@@ -1252,8 +916,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_111",
       "home_label": "unknown",
       "looked_up": true
@@ -1261,8 +923,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1115",
       "home_label": "unknown",
       "looked_up": true
@@ -1270,8 +930,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1118",
       "home_label": "unknown",
       "looked_up": true
@@ -1279,8 +937,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_112",
       "home_label": "unknown",
       "looked_up": true
@@ -1288,8 +944,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1120",
       "home_label": "unknown",
       "looked_up": true
@@ -1297,8 +951,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_113",
       "home_label": "unknown",
       "looked_up": true
@@ -1306,8 +958,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1137",
       "home_label": "unknown",
       "looked_up": true
@@ -1315,8 +965,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_114",
       "home_label": "unknown",
       "looked_up": true
@@ -1324,8 +972,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1142",
       "home_label": "unknown",
       "looked_up": true
@@ -1333,8 +979,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1147",
       "home_label": "unknown",
       "looked_up": true
@@ -1342,10 +986,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_115",
       "home_label": "unknown",
       "looked_up": true
@@ -1353,8 +993,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_116",
       "home_label": "unknown",
       "looked_up": true
@@ -1362,10 +1000,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "mlwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_117",
       "home_label": "unknown",
       "looked_up": true
@@ -1373,8 +1007,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_118",
       "home_label": "unknown",
       "looked_up": true
@@ -1382,8 +1014,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1183",
       "home_label": "unknown",
       "looked_up": true
@@ -1412,10 +1042,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "knwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_121",
       "home_label": "unknown",
       "looked_up": true
@@ -1423,8 +1049,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_122",
       "home_label": "unknown",
       "looked_up": true
@@ -1432,8 +1056,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_123",
       "home_label": "unknown",
       "looked_up": true
@@ -1448,8 +1070,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_124",
       "home_label": "unknown",
       "looked_up": true
@@ -1457,8 +1077,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_125",
       "home_label": "unknown",
       "looked_up": true
@@ -1466,10 +1084,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_126",
       "home_label": "unknown",
       "looked_up": true
@@ -1477,8 +1091,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1292",
       "home_label": "unknown",
       "looked_up": true
@@ -1486,8 +1098,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1302",
       "home_label": "unknown",
       "looked_up": true
@@ -1495,8 +1105,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1310",
       "home_label": "unknown",
       "looked_up": true
@@ -1504,8 +1112,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1313",
       "home_label": "unknown",
       "looked_up": true
@@ -1534,8 +1140,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1369",
       "home_label": "unknown",
       "looked_up": true
@@ -1543,8 +1147,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1384",
       "home_label": "unknown",
       "looked_up": true
@@ -1559,8 +1161,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1427",
       "home_label": "unknown",
       "looked_up": true
@@ -1568,8 +1168,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1445",
       "home_label": "unknown",
       "looked_up": true
@@ -1577,12 +1175,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [
-        "urwiki"
-      ],
       "editor": "Editor_1454",
       "home_label": "unknown",
       "looked_up": true
@@ -1590,8 +1182,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1467",
       "home_label": "unknown",
       "looked_up": true
@@ -1599,8 +1189,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1480",
       "home_label": "unknown",
       "looked_up": true
@@ -1608,8 +1196,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1489",
       "home_label": "unknown",
       "looked_up": true
@@ -1617,8 +1203,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1508",
       "home_label": "unknown",
       "looked_up": true
@@ -1626,10 +1210,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_1562",
       "home_label": "unknown",
       "looked_up": true
@@ -1637,8 +1217,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1571",
       "home_label": "unknown",
       "looked_up": true
@@ -1646,8 +1224,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1599",
       "home_label": "unknown",
       "looked_up": true
@@ -1655,8 +1231,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1602",
       "home_label": "unknown",
       "looked_up": true
@@ -1664,8 +1238,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1646",
       "home_label": "unknown",
       "looked_up": true
@@ -1673,8 +1245,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_173",
       "home_label": "unknown",
       "looked_up": true
@@ -1682,8 +1252,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1741",
       "home_label": "unknown",
       "looked_up": true
@@ -1691,8 +1259,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1757",
       "home_label": "unknown",
       "looked_up": true
@@ -1700,8 +1266,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1787",
       "home_label": "unknown",
       "looked_up": true
@@ -1709,8 +1273,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1818",
       "home_label": "unknown",
       "looked_up": true
@@ -1718,8 +1280,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_182",
       "home_label": "unknown",
       "looked_up": true
@@ -1727,8 +1287,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1852",
       "home_label": "unknown",
       "looked_up": true
@@ -1736,8 +1294,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1868",
       "home_label": "unknown",
       "looked_up": true
@@ -1752,8 +1308,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1894",
       "home_label": "unknown",
       "looked_up": true
@@ -1761,8 +1315,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1895",
       "home_label": "unknown",
       "looked_up": true
@@ -1770,8 +1322,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_190",
       "home_label": "unknown",
       "looked_up": true
@@ -1779,8 +1329,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1929",
       "home_label": "unknown",
       "looked_up": true
@@ -1788,8 +1336,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1936",
       "home_label": "unknown",
       "looked_up": true
@@ -1797,8 +1343,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1954",
       "home_label": "unknown",
       "looked_up": true
@@ -1806,8 +1350,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1967",
       "home_label": "unknown",
       "looked_up": true
@@ -1815,8 +1357,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1972",
       "home_label": "unknown",
       "looked_up": true
@@ -1824,8 +1364,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1974",
       "home_label": "unknown",
       "looked_up": true
@@ -1833,8 +1371,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1986",
       "home_label": "unknown",
       "looked_up": true
@@ -1842,8 +1378,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_1993",
       "home_label": "unknown",
       "looked_up": true
@@ -1851,8 +1385,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2063",
       "home_label": "unknown",
       "looked_up": true
@@ -1860,8 +1392,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2110",
       "home_label": "unknown",
       "looked_up": true
@@ -1869,8 +1399,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2115",
       "home_label": "unknown",
       "looked_up": true
@@ -1885,8 +1413,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2175",
       "home_label": "unknown",
       "looked_up": true
@@ -1894,10 +1420,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_2220",
       "home_label": "unknown",
       "looked_up": true
@@ -1905,8 +1427,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2240",
       "home_label": "unknown",
       "looked_up": true
@@ -1914,8 +1434,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2249",
       "home_label": "unknown",
       "looked_up": true
@@ -1937,8 +1455,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2304",
       "home_label": "unknown",
       "looked_up": true
@@ -1946,11 +1462,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki",
-        "mlwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_2309",
       "home_label": "unknown",
       "looked_up": true
@@ -1958,8 +1469,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2386",
       "home_label": "unknown",
       "looked_up": true
@@ -1967,8 +1476,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2404",
       "home_label": "unknown",
       "looked_up": true
@@ -1976,11 +1483,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki",
-        "mrwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_2428",
       "home_label": "unknown",
       "looked_up": true
@@ -1988,10 +1490,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_2436",
       "home_label": "unknown",
       "looked_up": true
@@ -1999,10 +1497,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "tewiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_2458",
       "home_label": "unknown",
       "looked_up": true
@@ -2010,10 +1504,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_2484",
       "home_label": "unknown",
       "looked_up": true
@@ -2021,8 +1511,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2529",
       "home_label": "unknown",
       "looked_up": true
@@ -2030,8 +1518,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2531",
       "home_label": "unknown",
       "looked_up": true
@@ -2039,12 +1525,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [
-        "urwiki"
-      ],
       "editor": "Editor_2541",
       "home_label": "unknown",
       "looked_up": true
@@ -2052,13 +1532,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki",
-        "knwiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_2549",
       "home_label": "unknown",
       "looked_up": true
@@ -2066,8 +1539,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2554",
       "home_label": "unknown",
       "looked_up": true
@@ -2075,8 +1546,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2562",
       "home_label": "unknown",
       "looked_up": true
@@ -2084,13 +1553,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "aswiki",
-        "bnwiki",
-        "hiwiki",
-        "mlwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_2567",
       "home_label": "unknown",
       "looked_up": true
@@ -2098,8 +1560,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2611",
       "home_label": "unknown",
       "looked_up": true
@@ -2107,8 +1567,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2623",
       "home_label": "unknown",
       "looked_up": true
@@ -2116,8 +1574,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2625",
       "home_label": "unknown",
       "looked_up": true
@@ -2125,8 +1581,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2626",
       "home_label": "unknown",
       "looked_up": true
@@ -2134,11 +1588,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "aswiki",
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_2628",
       "home_label": "unknown",
       "looked_up": true
@@ -2146,8 +1595,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2682",
       "home_label": "unknown",
       "looked_up": true
@@ -2155,10 +1602,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "mlwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_2714",
       "home_label": "unknown",
       "looked_up": true
@@ -2166,8 +1609,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2723",
       "home_label": "unknown",
       "looked_up": true
@@ -2175,8 +1616,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2734",
       "home_label": "unknown",
       "looked_up": true
@@ -2184,10 +1623,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_2755",
       "home_label": "unknown",
       "looked_up": true
@@ -2202,8 +1637,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_278",
       "home_label": "unknown",
       "looked_up": true
@@ -2211,8 +1644,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2784",
       "home_label": "unknown",
       "looked_up": true
@@ -2227,8 +1658,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2815",
       "home_label": "unknown",
       "looked_up": true
@@ -2236,8 +1665,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2828",
       "home_label": "unknown",
       "looked_up": true
@@ -2245,8 +1672,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2836",
       "home_label": "unknown",
       "looked_up": true
@@ -2254,8 +1679,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2839",
       "home_label": "unknown",
       "looked_up": true
@@ -2263,8 +1686,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2843",
       "home_label": "unknown",
       "looked_up": true
@@ -2272,8 +1693,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2868",
       "home_label": "unknown",
       "looked_up": true
@@ -2288,10 +1707,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_2923",
       "home_label": "unknown",
       "looked_up": true
@@ -2299,8 +1714,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2927",
       "home_label": "unknown",
       "looked_up": true
@@ -2308,8 +1721,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_2961",
       "home_label": "unknown",
       "looked_up": true
@@ -2317,8 +1728,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3004",
       "home_label": "unknown",
       "looked_up": true
@@ -2326,8 +1735,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3013",
       "home_label": "unknown",
       "looked_up": true
@@ -2335,8 +1742,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3036",
       "home_label": "unknown",
       "looked_up": true
@@ -2344,14 +1749,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki",
-        "knwiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3057",
       "home_label": "unknown",
       "looked_up": true
@@ -2359,8 +1756,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3067",
       "home_label": "unknown",
       "looked_up": true
@@ -2368,14 +1763,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki",
-        "mrwiki",
-        "newiki",
-        "sawiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3079",
       "home_label": "unknown",
       "looked_up": true
@@ -2383,8 +1770,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3089",
       "home_label": "unknown",
       "looked_up": true
@@ -2392,8 +1777,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3095",
       "home_label": "unknown",
       "looked_up": true
@@ -2401,8 +1784,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3137",
       "home_label": "unknown",
       "looked_up": true
@@ -2410,10 +1791,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3187",
       "home_label": "unknown",
       "looked_up": true
@@ -2421,11 +1798,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3189",
       "home_label": "unknown",
       "looked_up": true
@@ -2433,8 +1805,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3194",
       "home_label": "unknown",
       "looked_up": true
@@ -2442,8 +1812,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3195",
       "home_label": "unknown",
       "looked_up": true
@@ -2451,8 +1819,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3204",
       "home_label": "unknown",
       "looked_up": true
@@ -2460,8 +1826,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3214",
       "home_label": "unknown",
       "looked_up": true
@@ -2469,8 +1833,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3277",
       "home_label": "unknown",
       "looked_up": true
@@ -2485,8 +1847,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3375",
       "home_label": "unknown",
       "looked_up": true
@@ -2494,10 +1854,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3382",
       "home_label": "unknown",
       "looked_up": true
@@ -2505,8 +1861,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3391",
       "home_label": "unknown",
       "looked_up": true
@@ -2514,10 +1868,6 @@
     {
       "label": "pakistan",
       "rule": "pakistani_language_wiki",
-      "india_wikis": [],
-      "pakistan_wikis": [
-        "urwiki"
-      ],
       "editor": "Editor_3415",
       "home_label": "unknown",
       "looked_up": true
@@ -2525,8 +1875,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3417",
       "home_label": "unknown",
       "looked_up": true
@@ -2541,8 +1889,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_346",
       "home_label": "unknown",
       "looked_up": true
@@ -2550,14 +1896,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki",
-        "mlwiki",
-        "mrwiki",
-        "sawiki",
-        "tawiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3462",
       "home_label": "unknown",
       "looked_up": true
@@ -2565,8 +1903,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3476",
       "home_label": "unknown",
       "looked_up": true
@@ -2574,8 +1910,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3501",
       "home_label": "unknown",
       "looked_up": true
@@ -2583,21 +1917,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "bnwiki",
-        "guwiki",
-        "hiwiki",
-        "mlwiki",
-        "mrwiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [
-        "pnbwiki",
-        "pswiki",
-        "sdwiki",
-        "urwiki"
-      ],
       "editor": "Editor_3512",
       "home_label": "unknown",
       "looked_up": true
@@ -2605,8 +1924,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3513",
       "home_label": "unknown",
       "looked_up": true
@@ -2614,8 +1931,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3566",
       "home_label": "unknown",
       "looked_up": true
@@ -2623,8 +1938,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3567",
       "home_label": "unknown",
       "looked_up": true
@@ -2639,8 +1952,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3570",
       "home_label": "unknown",
       "looked_up": true
@@ -2648,8 +1959,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3571",
       "home_label": "unknown",
       "looked_up": true
@@ -2657,8 +1966,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3572",
       "home_label": "unknown",
       "looked_up": true
@@ -2666,8 +1973,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3573",
       "home_label": "unknown",
       "looked_up": true
@@ -2675,8 +1980,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3574",
       "home_label": "unknown",
       "looked_up": true
@@ -2684,10 +1987,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "mlwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3575",
       "home_label": "unknown",
       "looked_up": true
@@ -2695,8 +1994,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3576",
       "home_label": "unknown",
       "looked_up": true
@@ -2704,8 +2001,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3577",
       "home_label": "unknown",
       "looked_up": true
@@ -2748,8 +2043,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3584",
       "home_label": "unknown",
       "looked_up": true
@@ -2764,8 +2057,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3586",
       "home_label": "unknown",
       "looked_up": true
@@ -2780,10 +2071,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3588",
       "home_label": "unknown",
       "looked_up": true
@@ -2805,8 +2092,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3591",
       "home_label": "unknown",
       "looked_up": true
@@ -2821,8 +2106,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3593",
       "home_label": "unknown",
       "looked_up": true
@@ -2830,8 +2113,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3594",
       "home_label": "unknown",
       "looked_up": true
@@ -2839,8 +2120,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3595",
       "home_label": "unknown",
       "looked_up": true
@@ -2848,8 +2127,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3596",
       "home_label": "unknown",
       "looked_up": true
@@ -2857,8 +2134,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3597",
       "home_label": "unknown",
       "looked_up": true
@@ -2866,8 +2141,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3598",
       "home_label": "unknown",
       "looked_up": true
@@ -2875,8 +2148,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3599",
       "home_label": "unknown",
       "looked_up": true
@@ -2884,8 +2155,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3600",
       "home_label": "unknown",
       "looked_up": true
@@ -2893,8 +2162,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3601",
       "home_label": "unknown",
       "looked_up": true
@@ -2916,8 +2183,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3604",
       "home_label": "unknown",
       "looked_up": true
@@ -2932,8 +2197,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3606",
       "home_label": "unknown",
       "looked_up": true
@@ -2941,8 +2204,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3607",
       "home_label": "unknown",
       "looked_up": true
@@ -2957,8 +2218,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3609",
       "home_label": "unknown",
       "looked_up": true
@@ -2980,8 +2239,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3612",
       "home_label": "unknown",
       "looked_up": true
@@ -2996,8 +2253,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3614",
       "home_label": "unknown",
       "looked_up": true
@@ -3012,8 +2267,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3616",
       "home_label": "unknown",
       "looked_up": true
@@ -3056,8 +2309,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3622",
       "home_label": "unknown",
       "looked_up": true
@@ -3072,8 +2323,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3624",
       "home_label": "unknown",
       "looked_up": true
@@ -3095,8 +2344,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3627",
       "home_label": "unknown",
       "looked_up": true
@@ -3111,8 +2358,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3629",
       "home_label": "unknown",
       "looked_up": true
@@ -3141,8 +2386,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3633",
       "home_label": "unknown",
       "looked_up": true
@@ -3164,8 +2407,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3636",
       "home_label": "unknown",
       "looked_up": true
@@ -3173,8 +2414,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3637",
       "home_label": "unknown",
       "looked_up": true
@@ -3182,8 +2421,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3638",
       "home_label": "unknown",
       "looked_up": true
@@ -3198,8 +2435,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3640",
       "home_label": "unknown",
       "looked_up": true
@@ -3228,8 +2463,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3644",
       "home_label": "unknown",
       "looked_up": true
@@ -3244,8 +2477,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3646",
       "home_label": "unknown",
       "looked_up": true
@@ -3274,15 +2505,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki",
-        "mlwiki",
-        "mrwiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3650",
       "home_label": "unknown",
       "looked_up": true
@@ -3297,8 +2519,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3652",
       "home_label": "unknown",
       "looked_up": true
@@ -3320,8 +2540,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3655",
       "home_label": "unknown",
       "looked_up": true
@@ -3329,8 +2547,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3656",
       "home_label": "unknown",
       "looked_up": true
@@ -3394,8 +2610,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3665",
       "home_label": "unknown",
       "looked_up": true
@@ -3438,8 +2652,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3671",
       "home_label": "unknown",
       "looked_up": true
@@ -3461,8 +2673,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3674",
       "home_label": "unknown",
       "looked_up": true
@@ -3498,8 +2708,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3679",
       "home_label": "unknown",
       "looked_up": true
@@ -3514,8 +2722,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3681",
       "home_label": "unknown",
       "looked_up": true
@@ -3530,8 +2736,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3683",
       "home_label": "unknown",
       "looked_up": true
@@ -3539,8 +2743,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3684",
       "home_label": "unknown",
       "looked_up": true
@@ -3548,8 +2750,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3685",
       "home_label": "unknown",
       "looked_up": true
@@ -3557,8 +2757,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3686",
       "home_label": "unknown",
       "looked_up": true
@@ -3566,8 +2764,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3687",
       "home_label": "unknown",
       "looked_up": true
@@ -3596,8 +2792,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3691",
       "home_label": "unknown",
       "looked_up": true
@@ -3605,8 +2799,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3692",
       "home_label": "unknown",
       "looked_up": true
@@ -3614,8 +2806,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3693",
       "home_label": "unknown",
       "looked_up": true
@@ -3623,8 +2813,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3694",
       "home_label": "unknown",
       "looked_up": true
@@ -3632,8 +2820,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3695",
       "home_label": "unknown",
       "looked_up": true
@@ -3641,8 +2827,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3696",
       "home_label": "unknown",
       "looked_up": true
@@ -3650,8 +2834,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3697",
       "home_label": "unknown",
       "looked_up": true
@@ -3659,8 +2841,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3698",
       "home_label": "unknown",
       "looked_up": true
@@ -3668,8 +2848,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3699",
       "home_label": "unknown",
       "looked_up": true
@@ -3691,8 +2869,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3702",
       "home_label": "unknown",
       "looked_up": true
@@ -3707,8 +2883,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3704",
       "home_label": "unknown",
       "looked_up": true
@@ -3723,8 +2897,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3706",
       "home_label": "unknown",
       "looked_up": true
@@ -3760,10 +2932,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3712",
       "home_label": "unknown",
       "looked_up": true
@@ -3771,8 +2939,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3713",
       "home_label": "unknown",
       "looked_up": true
@@ -3780,8 +2946,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3714",
       "home_label": "unknown",
       "looked_up": true
@@ -3817,8 +2981,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3719",
       "home_label": "unknown",
       "looked_up": true
@@ -3847,8 +3009,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3723",
       "home_label": "unknown",
       "looked_up": true
@@ -3856,8 +3016,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3724",
       "home_label": "unknown",
       "looked_up": true
@@ -3886,15 +3044,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki",
-        "mrwiki",
-        "tawiki"
-      ],
-      "pakistan_wikis": [
-        "urwiki"
-      ],
       "editor": "Editor_3728",
       "home_label": "unknown",
       "looked_up": true
@@ -3923,8 +3072,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3733",
       "home_label": "unknown",
       "looked_up": true
@@ -3932,8 +3079,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3734",
       "home_label": "unknown",
       "looked_up": true
@@ -3948,8 +3093,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3736",
       "home_label": "unknown",
       "looked_up": true
@@ -3957,8 +3100,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3737",
       "home_label": "unknown",
       "looked_up": true
@@ -3966,8 +3107,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3738",
       "home_label": "unknown",
       "looked_up": true
@@ -3975,8 +3114,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3739",
       "home_label": "unknown",
       "looked_up": true
@@ -3991,8 +3128,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3741",
       "home_label": "unknown",
       "looked_up": true
@@ -4014,8 +3149,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3744",
       "home_label": "unknown",
       "looked_up": true
@@ -4030,10 +3163,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3746",
       "home_label": "unknown",
       "looked_up": true
@@ -4055,8 +3184,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3749",
       "home_label": "unknown",
       "looked_up": true
@@ -4064,12 +3191,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki",
-        "mlwiki",
-        "tawiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3750",
       "home_label": "unknown",
       "looked_up": true
@@ -4098,8 +3219,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3754",
       "home_label": "unknown",
       "looked_up": true
@@ -4107,8 +3226,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3755",
       "home_label": "unknown",
       "looked_up": true
@@ -4116,14 +3233,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki",
-        "mrwiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3756",
       "home_label": "unknown",
       "looked_up": true
@@ -4138,8 +3247,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3758",
       "home_label": "unknown",
       "looked_up": true
@@ -4161,8 +3268,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3761",
       "home_label": "unknown",
       "looked_up": true
@@ -4170,8 +3275,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3762",
       "home_label": "unknown",
       "looked_up": true
@@ -4179,8 +3282,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3763",
       "home_label": "unknown",
       "looked_up": true
@@ -4195,8 +3296,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3765",
       "home_label": "unknown",
       "looked_up": true
@@ -4211,8 +3310,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3767",
       "home_label": "unknown",
       "looked_up": true
@@ -4220,8 +3317,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3768",
       "home_label": "unknown",
       "looked_up": true
@@ -4236,8 +3331,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3770",
       "home_label": "unknown",
       "looked_up": true
@@ -4252,8 +3345,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3772",
       "home_label": "unknown",
       "looked_up": true
@@ -4261,8 +3352,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3773",
       "home_label": "unknown",
       "looked_up": true
@@ -4277,8 +3366,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3775",
       "home_label": "unknown",
       "looked_up": true
@@ -4300,8 +3387,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3778",
       "home_label": "unknown",
       "looked_up": true
@@ -4309,8 +3394,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3779",
       "home_label": "unknown",
       "looked_up": true
@@ -4325,8 +3408,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3781",
       "home_label": "unknown",
       "looked_up": true
@@ -4334,11 +3415,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3782",
       "home_label": "unknown",
       "looked_up": true
@@ -4346,8 +3422,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3783",
       "home_label": "unknown",
       "looked_up": true
@@ -4355,8 +3429,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3784",
       "home_label": "unknown",
       "looked_up": true
@@ -4364,15 +3436,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "hiwiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [
-        "pnbwiki",
-        "urwiki"
-      ],
       "editor": "Editor_3785",
       "home_label": "unknown",
       "looked_up": true
@@ -4387,8 +3450,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3787",
       "home_label": "unknown",
       "looked_up": true
@@ -4396,10 +3457,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_3788",
       "home_label": "unknown",
       "looked_up": true
@@ -4414,8 +3471,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3790",
       "home_label": "unknown",
       "looked_up": true
@@ -4423,17 +3478,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "aswiki",
-        "bnwiki",
-        "hiwiki",
-        "mlwiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [
-        "urwiki"
-      ],
       "editor": "Editor_3791",
       "home_label": "unknown",
       "looked_up": true
@@ -4448,8 +3492,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3793",
       "home_label": "unknown",
       "looked_up": true
@@ -4457,8 +3499,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3794",
       "home_label": "unknown",
       "looked_up": true
@@ -4466,8 +3506,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3795",
       "home_label": "unknown",
       "looked_up": true
@@ -4482,8 +3520,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3797",
       "home_label": "unknown",
       "looked_up": true
@@ -4491,8 +3527,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3798",
       "home_label": "unknown",
       "looked_up": true
@@ -4528,8 +3562,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3803",
       "home_label": "unknown",
       "looked_up": true
@@ -4537,8 +3569,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3810",
       "home_label": "unknown",
       "looked_up": true
@@ -4546,8 +3576,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3829",
       "home_label": "unknown",
       "looked_up": true
@@ -4562,8 +3590,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3865",
       "home_label": "unknown",
       "looked_up": true
@@ -4585,8 +3611,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_389",
       "home_label": "unknown",
       "looked_up": true
@@ -4594,8 +3618,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3890",
       "home_label": "unknown",
       "looked_up": true
@@ -4631,8 +3653,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3925",
       "home_label": "unknown",
       "looked_up": true
@@ -4647,8 +3667,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3970",
       "home_label": "unknown",
       "looked_up": true
@@ -4663,8 +3681,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_3983",
       "home_label": "unknown",
       "looked_up": true
@@ -4679,8 +3695,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4009",
       "home_label": "unknown",
       "looked_up": true
@@ -4702,10 +3716,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_4019",
       "home_label": "unknown",
       "looked_up": true
@@ -4720,8 +3730,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4029",
       "home_label": "unknown",
       "looked_up": true
@@ -4729,8 +3737,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4048",
       "home_label": "unknown",
       "looked_up": true
@@ -4759,8 +3765,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4079",
       "home_label": "unknown",
       "looked_up": true
@@ -4768,8 +3772,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4123",
       "home_label": "unknown",
       "looked_up": true
@@ -4777,8 +3779,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4136",
       "home_label": "unknown",
       "looked_up": true
@@ -4786,8 +3786,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4138",
       "home_label": "unknown",
       "looked_up": true
@@ -4795,8 +3793,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4142",
       "home_label": "unknown",
       "looked_up": true
@@ -4804,8 +3800,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4143",
       "home_label": "unknown",
       "looked_up": true
@@ -4813,8 +3807,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4147",
       "home_label": "unknown",
       "looked_up": true
@@ -4829,8 +3821,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4169",
       "home_label": "unknown",
       "looked_up": true
@@ -4866,8 +3856,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4203",
       "home_label": "unknown",
       "looked_up": true
@@ -4896,8 +3884,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4219",
       "home_label": "unknown",
       "looked_up": true
@@ -4926,8 +3912,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4245",
       "home_label": "unknown",
       "looked_up": true
@@ -4942,8 +3926,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4264",
       "home_label": "unknown",
       "looked_up": true
@@ -4958,8 +3940,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4280",
       "home_label": "unknown",
       "looked_up": true
@@ -4981,8 +3961,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4310",
       "home_label": "unknown",
       "looked_up": true
@@ -4990,8 +3968,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4328",
       "home_label": "unknown",
       "looked_up": true
@@ -4999,8 +3975,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4334",
       "home_label": "unknown",
       "looked_up": true
@@ -5015,8 +3989,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4346",
       "home_label": "unknown",
       "looked_up": true
@@ -5059,8 +4031,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4373",
       "home_label": "unknown",
       "looked_up": true
@@ -5075,8 +4045,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4391",
       "home_label": "unknown",
       "looked_up": true
@@ -5091,8 +4059,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4410",
       "home_label": "unknown",
       "looked_up": true
@@ -5100,8 +4066,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4412",
       "home_label": "unknown",
       "looked_up": true
@@ -5151,8 +4115,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4421",
       "home_label": "unknown",
       "looked_up": true
@@ -5160,8 +4122,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4422",
       "home_label": "unknown",
       "looked_up": true
@@ -5183,8 +4143,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4425",
       "home_label": "unknown",
       "looked_up": true
@@ -5192,8 +4150,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4426",
       "home_label": "unknown",
       "looked_up": true
@@ -5201,8 +4157,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4427",
       "home_label": "unknown",
       "looked_up": true
@@ -5217,8 +4171,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4429",
       "home_label": "unknown",
       "looked_up": true
@@ -5233,8 +4185,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4431",
       "home_label": "unknown",
       "looked_up": true
@@ -5242,8 +4192,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4432",
       "home_label": "unknown",
       "looked_up": true
@@ -5258,8 +4206,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4434",
       "home_label": "unknown",
       "looked_up": true
@@ -5274,8 +4220,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4436",
       "home_label": "unknown",
       "looked_up": true
@@ -5290,18 +4234,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki",
-        "knwiki",
-        "mlwiki",
-        "mrwiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [
-        "urwiki"
-      ],
       "editor": "Editor_4438",
       "home_label": "unknown",
       "looked_up": true
@@ -5316,8 +4248,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4440",
       "home_label": "unknown",
       "looked_up": true
@@ -5325,8 +4255,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4441",
       "home_label": "unknown",
       "looked_up": true
@@ -5334,8 +4262,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4442",
       "home_label": "unknown",
       "looked_up": true
@@ -5343,8 +4269,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4443",
       "home_label": "unknown",
       "looked_up": true
@@ -5352,8 +4276,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4444",
       "home_label": "unknown",
       "looked_up": true
@@ -5382,8 +4304,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4448",
       "home_label": "unknown",
       "looked_up": true
@@ -5391,8 +4311,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4449",
       "home_label": "unknown",
       "looked_up": true
@@ -5400,8 +4318,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4450",
       "home_label": "unknown",
       "looked_up": true
@@ -5409,8 +4325,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4451",
       "home_label": "unknown",
       "looked_up": true
@@ -5418,8 +4332,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4452",
       "home_label": "unknown",
       "looked_up": true
@@ -5427,8 +4339,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4453",
       "home_label": "unknown",
       "looked_up": true
@@ -5436,8 +4346,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4454",
       "home_label": "unknown",
       "looked_up": true
@@ -5445,8 +4353,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4455",
       "home_label": "unknown",
       "looked_up": true
@@ -5461,8 +4367,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4457",
       "home_label": "unknown",
       "looked_up": true
@@ -5477,8 +4381,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4459",
       "home_label": "unknown",
       "looked_up": true
@@ -5507,8 +4409,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4463",
       "home_label": "unknown",
       "looked_up": true
@@ -5516,8 +4416,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4464",
       "home_label": "unknown",
       "looked_up": true
@@ -5525,8 +4423,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4465",
       "home_label": "unknown",
       "looked_up": true
@@ -5534,8 +4430,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4466",
       "home_label": "unknown",
       "looked_up": true
@@ -5543,8 +4437,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4467",
       "home_label": "unknown",
       "looked_up": true
@@ -5552,8 +4444,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4468",
       "home_label": "unknown",
       "looked_up": true
@@ -5575,8 +4465,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4471",
       "home_label": "unknown",
       "looked_up": true
@@ -5598,8 +4486,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4474",
       "home_label": "unknown",
       "looked_up": true
@@ -5607,8 +4493,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4475",
       "home_label": "unknown",
       "looked_up": true
@@ -5616,8 +4500,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4476",
       "home_label": "unknown",
       "looked_up": true
@@ -5625,8 +4507,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4477",
       "home_label": "unknown",
       "looked_up": true
@@ -5634,8 +4514,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4478",
       "home_label": "unknown",
       "looked_up": true
@@ -5643,8 +4521,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4479",
       "home_label": "unknown",
       "looked_up": true
@@ -5666,8 +4542,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4482",
       "home_label": "unknown",
       "looked_up": true
@@ -5675,8 +4549,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4483",
       "home_label": "unknown",
       "looked_up": true
@@ -5712,8 +4584,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4488",
       "home_label": "unknown",
       "looked_up": true
@@ -5728,8 +4598,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4490",
       "home_label": "unknown",
       "looked_up": true
@@ -5737,8 +4605,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4491",
       "home_label": "unknown",
       "looked_up": true
@@ -5760,8 +4626,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4494",
       "home_label": "unknown",
       "looked_up": true
@@ -5769,8 +4633,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4495",
       "home_label": "unknown",
       "looked_up": true
@@ -5792,8 +4654,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4498",
       "home_label": "unknown",
       "looked_up": true
@@ -5801,8 +4661,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4499",
       "home_label": "unknown",
       "looked_up": true
@@ -5824,10 +4682,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_4502",
       "home_label": "unknown",
       "looked_up": true
@@ -5835,8 +4689,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4503",
       "home_label": "unknown",
       "looked_up": true
@@ -5844,8 +4696,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4504",
       "home_label": "unknown",
       "looked_up": true
@@ -5853,8 +4703,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4505",
       "home_label": "unknown",
       "looked_up": true
@@ -5862,8 +4710,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4506",
       "home_label": "unknown",
       "looked_up": true
@@ -5892,10 +4738,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_4510",
       "home_label": "unknown",
       "looked_up": true
@@ -5903,8 +4745,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4511",
       "home_label": "unknown",
       "looked_up": true
@@ -5919,8 +4759,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4513",
       "home_label": "unknown",
       "looked_up": true
@@ -5949,8 +4787,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4517",
       "home_label": "unknown",
       "looked_up": true
@@ -5958,8 +4794,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4518",
       "home_label": "unknown",
       "looked_up": true
@@ -5967,8 +4801,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4519",
       "home_label": "unknown",
       "looked_up": true
@@ -5976,8 +4808,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4520",
       "home_label": "india",
       "looked_up": true
@@ -5992,8 +4822,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4522",
       "home_label": "unknown",
       "looked_up": true
@@ -6001,8 +4829,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4523",
       "home_label": "unknown",
       "looked_up": true
@@ -6010,8 +4836,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4524",
       "home_label": "unknown",
       "looked_up": true
@@ -6019,10 +4843,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_4525",
       "home_label": "unknown",
       "looked_up": true
@@ -6044,8 +4864,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4528",
       "home_label": "unknown",
       "looked_up": true
@@ -6053,8 +4871,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4529",
       "home_label": "unknown",
       "looked_up": true
@@ -6076,8 +4892,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4532",
       "home_label": "unknown",
       "looked_up": true
@@ -6085,8 +4899,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4533",
       "home_label": "unknown",
       "looked_up": true
@@ -6094,8 +4906,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4534",
       "home_label": "unknown",
       "looked_up": true
@@ -6103,8 +4913,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4535",
       "home_label": "unknown",
       "looked_up": true
@@ -6112,8 +4920,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4536",
       "home_label": "unknown",
       "looked_up": true
@@ -6121,8 +4927,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4537",
       "home_label": "unknown",
       "looked_up": true
@@ -6130,8 +4934,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4538",
       "home_label": "unknown",
       "looked_up": true
@@ -6153,8 +4955,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4541",
       "home_label": "unknown",
       "looked_up": true
@@ -6197,8 +4997,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4547",
       "home_label": "unknown",
       "looked_up": true
@@ -6227,8 +5025,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4551",
       "home_label": "unknown",
       "looked_up": true
@@ -6236,8 +5032,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4552",
       "home_label": "unknown",
       "looked_up": true
@@ -6245,8 +5039,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4553",
       "home_label": "unknown",
       "looked_up": true
@@ -6310,8 +5102,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4562",
       "home_label": "unknown",
       "looked_up": true
@@ -6319,8 +5109,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4563",
       "home_label": "unknown",
       "looked_up": true
@@ -6363,8 +5151,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4569",
       "home_label": "unknown",
       "looked_up": true
@@ -6372,8 +5158,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4570",
       "home_label": "unknown",
       "looked_up": true
@@ -6395,8 +5179,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4573",
       "home_label": "unknown",
       "looked_up": true
@@ -6418,8 +5200,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4576",
       "home_label": "unknown",
       "looked_up": true
@@ -6427,8 +5207,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4577",
       "home_label": "unknown",
       "looked_up": true
@@ -6450,8 +5228,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4580",
       "home_label": "unknown",
       "looked_up": true
@@ -6459,10 +5235,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_4581",
       "home_label": "unknown",
       "looked_up": true
@@ -6477,8 +5249,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4583",
       "home_label": "unknown",
       "looked_up": true
@@ -6500,10 +5270,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_4586",
       "home_label": "unknown",
       "looked_up": true
@@ -6511,8 +5277,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4587",
       "home_label": "unknown",
       "looked_up": true
@@ -6520,8 +5284,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4588",
       "home_label": "unknown",
       "looked_up": true
@@ -6529,8 +5291,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4589",
       "home_label": "unknown",
       "looked_up": true
@@ -6552,8 +5312,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4592",
       "home_label": "unknown",
       "looked_up": true
@@ -6561,8 +5319,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4593",
       "home_label": "unknown",
       "looked_up": true
@@ -6584,8 +5340,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4596",
       "home_label": "unknown",
       "looked_up": true
@@ -6607,8 +5361,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4599",
       "home_label": "unknown",
       "looked_up": true
@@ -6679,8 +5431,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4609",
       "home_label": "unknown",
       "looked_up": true
@@ -6695,8 +5445,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4611",
       "home_label": "unknown",
       "looked_up": true
@@ -6704,8 +5452,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4612",
       "home_label": "unknown",
       "looked_up": true
@@ -6727,8 +5473,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4615",
       "home_label": "unknown",
       "looked_up": true
@@ -6750,8 +5494,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4618",
       "home_label": "unknown",
       "looked_up": true
@@ -6759,8 +5501,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4619",
       "home_label": "unknown",
       "looked_up": true
@@ -6775,8 +5515,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4621",
       "home_label": "unknown",
       "looked_up": true
@@ -6784,8 +5522,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4622",
       "home_label": "unknown",
       "looked_up": true
@@ -6793,8 +5529,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4623",
       "home_label": "unknown",
       "looked_up": true
@@ -6802,8 +5536,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4624",
       "home_label": "unknown",
       "looked_up": true
@@ -6818,8 +5550,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4626",
       "home_label": "unknown",
       "looked_up": true
@@ -6827,8 +5557,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4627",
       "home_label": "unknown",
       "looked_up": true
@@ -6864,8 +5592,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4632",
       "home_label": "unknown",
       "looked_up": true
@@ -6873,8 +5599,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4633",
       "home_label": "unknown",
       "looked_up": true
@@ -6882,8 +5606,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4634",
       "home_label": "unknown",
       "looked_up": true
@@ -6891,8 +5613,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4635",
       "home_label": "unknown",
       "looked_up": true
@@ -6907,11 +5627,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_4637",
       "home_label": "unknown",
       "looked_up": true
@@ -6919,8 +5634,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4638",
       "home_label": "unknown",
       "looked_up": true
@@ -6935,8 +5648,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4640",
       "home_label": "unknown",
       "looked_up": true
@@ -6951,8 +5662,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4642",
       "home_label": "unknown",
       "looked_up": true
@@ -6960,8 +5669,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4643",
       "home_label": "unknown",
       "looked_up": true
@@ -6976,8 +5683,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4645",
       "home_label": "unknown",
       "looked_up": true
@@ -6992,8 +5697,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4647",
       "home_label": "unknown",
       "looked_up": true
@@ -7008,8 +5711,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4649",
       "home_label": "unknown",
       "looked_up": true
@@ -7024,8 +5725,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4651",
       "home_label": "unknown",
       "looked_up": true
@@ -7040,8 +5739,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4653",
       "home_label": "unknown",
       "looked_up": true
@@ -7049,8 +5746,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4654",
       "home_label": "unknown",
       "looked_up": true
@@ -7058,8 +5753,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4655",
       "home_label": "unknown",
       "looked_up": true
@@ -7088,8 +5781,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4659",
       "home_label": "unknown",
       "looked_up": true
@@ -7097,8 +5788,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4660",
       "home_label": "unknown",
       "looked_up": true
@@ -7134,8 +5823,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4665",
       "home_label": "unknown",
       "looked_up": true
@@ -7150,8 +5837,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4667",
       "home_label": "unknown",
       "looked_up": true
@@ -7159,8 +5844,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4668",
       "home_label": "unknown",
       "looked_up": true
@@ -7175,8 +5858,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4670",
       "home_label": "unknown",
       "looked_up": true
@@ -7184,8 +5865,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4671",
       "home_label": "unknown",
       "looked_up": true
@@ -7193,8 +5872,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4672",
       "home_label": "unknown",
       "looked_up": true
@@ -7202,8 +5879,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4673",
       "home_label": "unknown",
       "looked_up": true
@@ -7218,8 +5893,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4675",
       "home_label": "unknown",
       "looked_up": true
@@ -7227,8 +5900,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4676",
       "home_label": "unknown",
       "looked_up": true
@@ -7243,8 +5914,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4678",
       "home_label": "unknown",
       "looked_up": true
@@ -7252,8 +5921,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4679",
       "home_label": "unknown",
       "looked_up": true
@@ -7303,8 +5970,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4686",
       "home_label": "unknown",
       "looked_up": true
@@ -7312,11 +5977,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki",
-        "mrwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_4687",
       "home_label": "unknown",
       "looked_up": true
@@ -7324,8 +5984,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4688",
       "home_label": "unknown",
       "looked_up": true
@@ -7333,8 +5991,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4689",
       "home_label": "unknown",
       "looked_up": true
@@ -7349,8 +6005,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4691",
       "home_label": "unknown",
       "looked_up": true
@@ -7358,8 +6012,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4692",
       "home_label": "unknown",
       "looked_up": true
@@ -7374,8 +6026,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4694",
       "home_label": "unknown",
       "looked_up": true
@@ -7383,8 +6033,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4695",
       "home_label": "unknown",
       "looked_up": true
@@ -7392,8 +6040,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4696",
       "home_label": "unknown",
       "looked_up": true
@@ -7408,8 +6054,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4698",
       "home_label": "unknown",
       "looked_up": true
@@ -7417,8 +6061,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4699",
       "home_label": "unknown",
       "looked_up": true
@@ -7426,8 +6068,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4700",
       "home_label": "unknown",
       "looked_up": true
@@ -7435,8 +6075,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4701",
       "home_label": "unknown",
       "looked_up": true
@@ -7444,8 +6082,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_4702",
       "home_label": "unknown",
       "looked_up": true
@@ -7453,8 +6089,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_614",
       "home_label": "unknown",
       "looked_up": true
@@ -7462,22 +6096,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "aswiki",
-        "bnwiki",
-        "hiwiki",
-        "knwiki",
-        "mlwiki",
-        "mrwiki",
-        "newiki",
-        "orwiki",
-        "tawiki",
-        "tewiki"
-      ],
-      "pakistan_wikis": [
-        "pnbwiki",
-        "urwiki"
-      ],
       "editor": "Editor_617",
       "home_label": "unknown",
       "looked_up": true
@@ -7485,8 +6103,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_631",
       "home_label": "unknown",
       "looked_up": true
@@ -7494,8 +6110,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_673",
       "home_label": "unknown",
       "looked_up": true
@@ -7503,8 +6117,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_679",
       "home_label": "unknown",
       "looked_up": true
@@ -7512,8 +6124,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_693",
       "home_label": "unknown",
       "looked_up": true
@@ -7542,10 +6152,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "bnwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_790",
       "home_label": "unknown",
       "looked_up": true
@@ -7553,8 +6159,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_791",
       "home_label": "unknown",
       "looked_up": true
@@ -7569,8 +6173,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_793",
       "home_label": "unknown",
       "looked_up": true
@@ -7578,14 +6180,6 @@
     {
       "label": "unknown",
       "rule": "both_language_groups",
-      "india_wikis": [
-        "bnwiki",
-        "hiwiki"
-      ],
-      "pakistan_wikis": [
-        "pnbwiki",
-        "urwiki"
-      ],
       "editor": "Editor_794",
       "home_label": "unknown",
       "looked_up": true
@@ -7621,8 +6215,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_799",
       "home_label": "unknown",
       "looked_up": true
@@ -7630,8 +6222,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_800",
       "home_label": "unknown",
       "looked_up": true
@@ -7660,8 +6250,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_804",
       "home_label": "unknown",
       "looked_up": true
@@ -7669,8 +6257,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_805",
       "home_label": "unknown",
       "looked_up": true
@@ -7678,8 +6264,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_806",
       "home_label": "unknown",
       "looked_up": true
@@ -7694,8 +6278,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_808",
       "home_label": "unknown",
       "looked_up": true
@@ -7752,8 +6334,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_816",
       "home_label": "unknown",
       "looked_up": true
@@ -7761,8 +6341,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_817",
       "home_label": "unknown",
       "looked_up": true
@@ -7770,8 +6348,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_818",
       "home_label": "unknown",
       "looked_up": true
@@ -7779,8 +6355,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_819",
       "home_label": "unknown",
       "looked_up": true
@@ -7788,8 +6362,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_820",
       "home_label": "unknown",
       "looked_up": true
@@ -7797,8 +6369,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_821",
       "home_label": "unknown",
       "looked_up": true
@@ -7813,8 +6383,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_823",
       "home_label": "unknown",
       "looked_up": true
@@ -7822,8 +6390,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_824",
       "home_label": "unknown",
       "looked_up": true
@@ -7838,8 +6404,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_826",
       "home_label": "unknown",
       "looked_up": true
@@ -7854,8 +6418,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_828",
       "home_label": "unknown",
       "looked_up": true
@@ -7863,8 +6425,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_829",
       "home_label": "unknown",
       "looked_up": true
@@ -7872,8 +6432,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_830",
       "home_label": "unknown",
       "looked_up": true
@@ -7888,10 +6446,6 @@
     {
       "label": "india",
       "rule": "indian_language_wiki",
-      "india_wikis": [
-        "hiwiki"
-      ],
-      "pakistan_wikis": [],
       "editor": "Editor_832",
       "home_label": "unknown",
       "looked_up": true
@@ -7913,8 +6467,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_835",
       "home_label": "unknown",
       "looked_up": true
@@ -7922,8 +6474,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_836",
       "home_label": "unknown",
       "looked_up": true
@@ -7931,8 +6481,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_837",
       "home_label": "unknown",
       "looked_up": true
@@ -7947,8 +6495,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_839",
       "home_label": "unknown",
       "looked_up": true
@@ -7977,8 +6523,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_843",
       "home_label": "unknown",
       "looked_up": true
@@ -7993,8 +6537,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_845",
       "home_label": "unknown",
       "looked_up": true
@@ -8016,8 +6558,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_852",
       "home_label": "unknown",
       "looked_up": true
@@ -8025,8 +6565,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_860",
       "home_label": "unknown",
       "looked_up": true
@@ -8034,8 +6572,6 @@
     {
       "label": "unknown",
       "rule": "no_language_signal",
-      "india_wikis": [],
-      "pakistan_wikis": [],
       "editor": "Editor_869",
       "home_label": "unknown",
       "looked_up": true

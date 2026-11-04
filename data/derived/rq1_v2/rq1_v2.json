@@ -52,7 +52,9 @@
         "editor": "Editor_032",
         "betweenness": 0.0009682068187159921
       }
-    ]
+    ],
+    "sha1_reverting_edits": 577,
+    "sha1_editor_ties": 1118
   },
   "detector_agreement_by_page": [
     {
@@ -853,7 +855,12 @@
     "note": "z near 0 means the community count is what the degree sequence alone produces."
   },
   "comparison_article_baseline": {
-    "status": "TODO_NETWORK",
-    "note": "Audit L7: run this same pipeline on one matched 2025 non-conflict breaking-news article. Needs a fresh download; not yet fetched."
+    "status": "BUILT",
+    "file": "data/derived/rq1_v2/baseline_pope.json",
+    "war_edits": 9610,
+    "war_revert_ties_per_1000_edits": 77.0,
+    "pope_edits": 1242,
+    "pope_revert_ties_per_1000_edits": 58.8,
+    "note": "Editor ids in the Pope file use the Baseline_ prefix and are not the war Editor_ ids."
   }
 }

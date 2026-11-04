@@ -21,7 +21,9 @@ def _normalize(text: str) -> str:
 
 _DENIAL = re.compile(
     r"discredited|false reports?|unverified|misinformation|fact[- ]check|fake news|"
-    r"debunk(?:ed)?|rumou?rs?|circulated stories|widely circulated|fog of war",
+    r"debunk(?:ed)?|rumou?rs?|circulated stories|widely circulated|fog of war|"
+    r"झूठ|गलत खबर|असत्य|"
+    r"غلط|جھوٹ|مسترد",
     re.I,
 )
 
@@ -178,7 +180,9 @@ _CN_RE = re.compile(
 )
 _ATTRIB_RE = re.compile(
     r"claim(?:ed|s)?|alleged|according to|said (?:that|on)|asserted|reported that|"
-    r"purported|stated that|as per",
+    r"purported|stated that|as per|"
+    r"के अनुसार|ने कहा|का दावा|दावा किया|"
+    r"کے مطابق|نے کہا|کا دعوی|دعویٰ",
     re.I,
 )
 

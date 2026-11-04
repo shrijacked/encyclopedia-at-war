@@ -37,7 +37,16 @@ def test_soch_keeps_articles_and_drops_navigation():
     ]
 
 
-def test_boom_keeps_conflict_fact_checks_only():
+def test_soch_title_codes_the_three_known_mistakes():
+    from src.runs.code_soch import code_title
+
+    gaza = code_title("Gaza airstrikes passed off as Indian attack on Pakistan’s Bahawalpur")
+    jet = code_title("Pakistan did not shoot down Indian jet in Bahawalpur after Pahalgam attack")
+    pulwama = code_title("No, Pakistan did not admit to taking part in the Pulwama terror attack")
+    assert gaza["falsity_scope"] == "artifact"
+    assert gaza["in_survival_set"] is False
+    assert jet["valence"] == "pro_pakistan"
+    assert pulwama["valence"] == "pro_india"
     html = """
     <a href="/fact-check/politics">nav</a>
     <a href="/fact-check/viral-photo-operation-sindoor-iaf-rafale-squadron-leader-rohit-kataria-death-fact-check-28571">item</a>

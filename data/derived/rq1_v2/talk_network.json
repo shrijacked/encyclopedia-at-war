@@ -1,9 +1,9 @@
 {
-  "what_this_is": "Talk-page replies during 22 Apr\u201330 Jun 2025. A reply is the nearest earlier comment in the same thread at a smaller indent. user_verified is false. No username is stored.",
+  "what_this_is": "Talk-page replies during 22 Apr\u201330 Jun 2025. A reply is the nearest earlier comment in the same thread at a smaller indent. Bullet and numbered replies count. A comment copied onto a second archive page is kept once. user_verified is false. No username is stored.",
   "pages": 29,
-  "comments_in_window": 5216,
+  "comments_in_window": 5131,
   "unsigned_dropped": 29,
-  "reply_edges": 3901,
-  "coparticipation_edges": 10336,
+  "reply_edges": 3987,
+  "coparticipation_edges": 10220,
   "user_verified": false
 }

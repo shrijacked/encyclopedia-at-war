@@ -49,7 +49,12 @@ def _indent(fragment: str) -> int:
         lowered = stripped.lower()
         if lowered.startswith("{{outdent") or lowered.startswith("{{od"):
             return 0
-        return len(stripped) - len(stripped.lstrip(":"))
+        marks = 0
+        for char in stripped:
+            if char not in ":*#":
+                break
+            marks += 1
+        return marks
     return 0
 
 
@@ -113,6 +118,39 @@ def parse_comments(wikitext: str, start: str, end: str) -> dict:
                 break
         comment["reply_to"] = target
     return {"comments": comments, "unsigned": unsigned}
+
+
+def combine_pages(pages: list[list[dict]]) -> list[dict]:
+    """Join per-page comment lists.
+
+    `reply_to` is an index into its own page. Copying the pages together
+    without remapping would point a reply at the wrong page. A comment with
+    the same person and timestamp on a second page is a copy and is dropped.
+    """
+    seen = set()
+    combined = []
+    for comments in pages:
+        local = []
+        index_map = {}
+        for index, comment in enumerate(comments):
+            key = (comment.get("user"), comment.get("timestamp"))
+            if key in seen:
+                continue
+            seen.add(key)
+            index_map[index] = len(local)
+            local.append(dict(comment))
+        base = len(combined)
+        for index, comment in enumerate(comments):
+            if index not in index_map:
+                continue
+            row = local[index_map[index]]
+            target = comment.get("reply_to")
+            if target in index_map:
+                row["reply_to"] = base + index_map[target]
+            else:
+                row["reply_to"] = None
+            combined.append(row)
+    return combined
 
 
 def reply_edges(comments: list[dict]) -> list[tuple[str, str]]:

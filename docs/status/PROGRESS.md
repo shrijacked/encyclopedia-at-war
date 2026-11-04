@@ -8,12 +8,12 @@
 ## Audit fixes (2026-11-04)
 
 - Revert ties now use Wikipedia's revert tags and credit every editor a revert undid. On the 62 English pages the two detectors agree on 545 reverting edits, with 33 tag-only and 32 hash-only. The picture is 585 people and 687 lines.
-- Country signs were looked up for all 938 editors who have a revert or a talk reply. On the revert picture, 45 signs point toward India and 1 toward Pakistan. 16 lines join two signed people. 2 of those cross. p = 0.33. Power = 0.04. Still inconclusive.
-- Talk replies are the other network. 46 signed replies, none cross, p = 0.4. Not an echo chamber the test can call.
+- Country signs were looked up for all 938 editors who have a revert or a talk reply. On the revert picture, 45 signs point toward India and 1 toward Pakistan. 16 lines join two signed people. 2 of those cross. p = 0.33. Power = 0. Still inconclusive. The power check uses that 45-to-1 imbalance, not two equal camps.
+- Talk replies are the other network. 29 signed replies, p = 0.82, power = 0. The verdict is inconclusive.
 - The Hindi war page's first save cites the same 91 sites as the English page 27 minutes earlier. It is not tagged as Wikipedia's translation tool. 26 edits came after.
 - Citation count is links added during the war, inside references. 29% of news sites still have no country, so the nationality table stays unpublished. Wikidata's query service timed out.
-- Soch Fact Check added 34 in-window pages. Title codes, not yet checked: 19 sentences, 15 videos. AFP returned HTTP 403.
-- A planted rewording check caught 51 of 75 sentences. Hindi and Urdu patterns for the two English episodes found no copy.
+- Soch Fact Check added 34 in-window pages. The titles are listed and have not been read, so they are not part of the 25. AFP returned HTTP 403.
+- A planted sentence check is not a recall estimate and is not on the slides. Hindi and Urdu patterns for the two English episodes found no copy.
 - Comparison page, Death and funeral of Pope Francis, same length of time: 1,242 edits, 73 revert ties. One page, not the 62-page war set.
 
 ## Sign-off (2026-11-04)

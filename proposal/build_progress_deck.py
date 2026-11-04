@@ -811,8 +811,8 @@ def fix_network_slides(path: Path = OUT) -> Path:
                     "The sign on the previous slide is not a nationality. It exists for 46 people. 45 signs point toward India. 1 points toward Pakistan. The other 539 people have no sign.",
                     "The chart counts a line only when both people have a sign. Only 16 lines pass. 2 of those 16 connect an India sign to the Pakistan sign. The other 14 connect two India signs.",
                     "The grey bar is the random guess. Because 45 of the 46 signs say India, chance would draw a cross on fewer than 1 of these 16 lines. We saw 2.",
-                    "p = 0.33 means a gap this size would still show up about one time in three. Power = 0.04 means the test is too weak to answer either way.",
-                    "On the talk page a line is a reply, not a fight. 46 replies join two people with a sign, and none of those 46 cross. p = 0.4. That is not an echo chamber we can call.",
+                    "p = 0.33 means a gap this size would still show up about one time in three. Power = 0 means the test is too weak to answer either way.",
+                    "On the talk page a line is a reply, not a fight. 29 replies join two people with a sign. p = 0.82. Power = 0. With two Pakistan signs, the test is too weak to call an echo chamber.",
                 ],
                 15,
                 space_after=6,
@@ -841,7 +841,7 @@ def fix_network_slides(path: Path = OUT) -> Path:
     donor = deck.slides[people]
     _notes(deck.slides[people], "585 people, 687 lines. 46 have a sign, 45 toward India and 1 toward Pakistan. 16 lines join two signed people. I do not decide from that.", donor=donor)
     _notes(deck.slides[sign], "45 and 1 are editing signs, not nationalities. We looked up every person in the picture. 539 have no sign.", donor=donor)
-    _notes(deck.slides[lines], "16 labelled lines. 2 cross. p = 0.33. Power = 0.04. Then the talk page: 46 signed replies, none cross, p = 0.4. Not an echo chamber I can call.", donor=donor)
+    _notes(deck.slides[lines], "16 labelled lines. 2 cross. p = 0.33. Power = 0. Talk replies: 29 signed replies, p = 0.82, power = 0. Too weak to call an echo chamber.", donor=donor)
     _notes(deck.slides[colored], "539 grey, 45 blue, 1 rust. Coloring does not make two camps.", donor=donor)
     deck.save(path)
     return path
@@ -864,7 +864,7 @@ def fix_claim_slides(path: Path = OUT) -> Path:
                 [
                     "The 113 lines came off fact-check pages. Some are a relative's quote. Some are about a recycled video. Some are the same claim printed twice.",
                     "After reading each line, 25 are false sentences that could appear in an encyclopedia article. Ten make India look right. Thirteen make Pakistan look right. Two flatter neither side.",
-                    "Alt News, BOOM, and DFRAC are Indian. PIB's videos were not watched. Soch Fact Check, in Pakistan, had 34 pages in the same weeks. From the titles, 19 look like sentences and 15 are videos. Those Soch codes are not checked yet. AFP's site refused the connection.",
+                    "Alt News, BOOM, and DFRAC are Indian. PIB's videos were not watched. Soch Fact Check, in Pakistan, published 34 pages in the same weeks. Those pages are listed, and the articles have not been read, so they are not part of the 25. AFP's site refused the connection.",
                     "This list can tell us what these outlets debunked. It cannot, by itself, tell the full story of what each side claimed.",
                 ],
                 16,
@@ -879,7 +879,7 @@ def fix_claim_slides(path: Path = OUT) -> Path:
                     [
                         "None of the 25 sentences is still written as fact.",
                         "Both sentences we found make India look right. We did not find one that makes Pakistan look right stated as fact. Our first fact-checkers are Indian, so this is a count, not a conclusion about the two countries.",
-                        "A check with reworded sentences caught 51 of 75. The search can miss a sentence that uses different words. Hindi and Urdu patterns for these two sentences found no copy of them.",
+                        "Hindi and Urdu wording for these two sentences was searched and not found. A planted sentence check is not a measure of how often the search misses a real sentence.",
                     ],
                     16,
                     space_after=8,

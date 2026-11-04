@@ -17,7 +17,13 @@ if str(ROOT) not in sys.path:
 from src.config import DERIVED, EVENT_END_TS, EVENT_START_TS, RAW
 from src.mediawiki import api_query
 from src.preprocess import EditorMap
-from src.talk_threads import coparticipation_edges, parse_comments, pseudonymized_edges, reply_edges
+from src.talk_threads import (
+    combine_pages,
+    coparticipation_edges,
+    parse_comments,
+    pseudonymized_edges,
+    reply_edges,
+)
 from src.week6 import between_group_test, camp_power_simulation, h1_verdict_v2
 
 TITLES = ("2025 India–Pakistan conflict", "2025 Pahalgam attack")
@@ -79,15 +85,16 @@ def fetch() -> list[Path]:
 
 
 def build() -> None:
-    comments = []
+    pages = []
     unsigned = 0
-    pages = 0
+    n_pages = 0
     for path in sorted(RAW.glob("talktext__en__*.json")):
         payload = json.loads(path.read_text(encoding="utf-8"))
         parsed = parse_comments(payload.get("wikitext") or "", EVENT_START_TS, EVENT_END_TS)
-        comments.extend(parsed["comments"])
+        pages.append(parsed["comments"])
         unsigned += parsed["unsigned"]
-        pages += 1
+        n_pages += 1
+    comments = combine_pages(pages)
     editor_map = EditorMap()
     replies = pseudonymized_edges(reply_edges(comments), editor_map.get)
     together = pseudonymized_edges(coparticipation_edges(comments), editor_map.get)
@@ -98,10 +105,11 @@ def build() -> None:
     summary = {
         "what_this_is": (
             "Talk-page replies during 22 Apr–30 Jun 2025. A reply is the nearest "
-            "earlier comment in the same thread at a smaller indent. "
-            "user_verified is false. No username is stored."
+            "earlier comment in the same thread at a smaller indent. Bullet and "
+            "numbered replies count. A comment copied onto a second archive page "
+            "is kept once. user_verified is false. No username is stored."
         ),
-        "pages": pages,
+        "pages": n_pages,
         "comments_in_window": len(comments),
         "unsigned_dropped": unsigned,
         "reply_edges": len(replies),
@@ -137,6 +145,7 @@ def h1b() -> None:
             graph.add_edge(row["source"], row["target"])
     between = between_group_test(graph, labels, n_perm=999, seed=0)
     labeled = [node for node in graph.nodes if labels.get(node) in ("india", "pakistan")]
+    counts = Counter(labels.get(node) for node in labeled)
     frac = len(labeled) / max(graph.number_of_nodes(), 1)
     power = camp_power_simulation(
         n_nodes=max(graph.number_of_nodes(), 2),
@@ -146,6 +155,8 @@ def h1b() -> None:
         n_sims=100,
         n_perm=199,
         seed=0,
+        n_india_labels=counts.get("india", 0),
+        n_pakistan_labels=counts.get("pakistan", 0),
     )
     verdict = h1_verdict_v2(between, power, {}, {})
     observed = between.get("observed")

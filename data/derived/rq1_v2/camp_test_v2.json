@@ -27,6 +27,8 @@
       "n_edges": 687,
       "frac_labeled": 1e-06,
       "cross_prob_assumed": 0.8,
+      "n_india_labels": 0,
+      "n_pakistan_labels": 0,
       "n_sims": 100,
       "detection_rate": 0.0,
       "alpha": 0.05,
@@ -70,8 +72,10 @@
       "n_edges": 687,
       "frac_labeled": 0.07863247863247863,
       "cross_prob_assumed": 0.8,
+      "n_india_labels": 45,
+      "n_pakistan_labels": 1,
       "n_sims": 100,
-      "detection_rate": 0.04,
+      "detection_rate": 0.0,
       "alpha": 0.05,
       "note": "Share of planted-camp graphs at this size/coverage where the test reached significance."
     },
@@ -86,7 +90,7 @@
     },
     "verdict": {
       "h1": "inconclusive",
-      "reason": "Test underpowered at the real label coverage (labelled revert pairs=16, detection_rate=0.04). No conclusion about camps can be drawn \u2014 this is NOT 'refuted'.",
+      "reason": "Test underpowered at the real label coverage (labelled revert pairs=16, detection_rate=0.0). No conclusion about camps can be drawn \u2014 this is NOT 'refuted'.",
       "cluster_level_only": true,
       "persons_labeled_nationalist": 0
     }

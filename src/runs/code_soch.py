@@ -18,58 +18,76 @@ OUT = ROOT / "data/derived/claims/soch_coding_2026-11-04.json"
 ARTIFACT = re.compile(r"video|clip|footage|image|photo|ai-generated|deepfake", re.I)
 
 
-def _valence(title: str) -> str:
-    low = title.lower()
-    pakistan_flattered = any(
-        phrase in low
-        for phrase in (
-            "rafale",
-            "indian jet",
-            "indian fighter",
-            "shivangi",
-            "incapable",
-            "indian army",
-            "leaving india",
-        )
-    )
-    india_flattered = any(
-        phrase in low
-        for phrase in (
-            "karachi",
-            "shehbaz",
-            "defeat",
-            "nur khan",
-            "bahawalpur",
-            "sialkot",
-            "islamabad",
-            "harop",
-            "khawaja asif",
-        )
-    )
-    if india_flattered and not pakistan_flattered:
-        return "pro_india"
-    if pakistan_flattered and not india_flattered:
-        return "pro_pakistan"
-    return "neutral"
+# Explicit title readings. A title that only says a video or a photo was
+# mislabeled is an artifact. Valence is who the false claim flattered.
+# user_verified stays false: the articles were not read.
+EXPLICIT = {
+    "harop": ("statement", "pro_india", False),
+    "fake video of dg": ("artifact", "neutral", False),
+    "shehbaz sharif accepting": ("artifact", "pro_india", False),
+    "shehbaz sharif": ("statement", "pro_india", True),
+    "major destruction": ("artifact", "pro_pakistan", False),
+    "beirut": ("artifact", "neutral", False),
+    "ayesha farooq": ("artifact", "neutral", False),
+    "aurangzeb": ("statement", "pro_india", True),
+    "gaza bombardment": ("artifact", "pro_india", False),
+    "sialkot": ("artifact", "pro_india", False),
+    "trump did not mock": ("statement", "pro_india", True),
+    "rafale jet shot down": ("artifact", "pro_pakistan", False),
+    "nur khan": ("artifact", "pro_india", False),
+    "faisal mosque": ("statement", "pro_india", True),
+    "leaving india": ("artifact", "pro_india", False),
+    "karachi port": ("statement", "pro_india", True),
+    "gaza airstrikes": ("artifact", "pro_india", False),
+    "bahawalpur": ("statement", "pro_pakistan", True),
+    "khawaja asif": ("statement", "pro_pakistan", True),
+    "warn pakistan": ("statement", "neutral", False),
+    "mvs kumar": ("statement", "pro_pakistan", True),
+    "evacuation": ("statement", "pro_india", True),
+    "gunfire": ("artifact", "neutral", False),
+    "koral": ("artifact", "neutral", False),
+    "incapable": ("statement", "pro_pakistan", True),
+    "ai-generated": ("artifact", "pro_pakistan", False),
+    "china": ("statement", "neutral", True),
+    "pti protest": ("artifact", "neutral", False),
+    "border skirmishes": ("artifact", "neutral", False),
+    "resignations": ("statement", "pro_india", True),
+    "pahalgam victim": ("artifact", "neutral", False),
+    "pulwama": ("statement", "pro_india", True),
+    "image does not show": ("artifact", "pro_pakistan", False),
+    "shivangi": ("statement", "pro_pakistan", True),
+    "lahore airport": ("statement", "pro_india", True),
+}
 
 
 def code_title(title: str) -> dict:
-    if ARTIFACT.search(title):
+    low = title.lower()
+    match = None
+    for key, value in EXPLICIT.items():
+        if key in low:
+            match = value
+            break
+    if match is None:
         return {
-            "is_claim": True,
-            "falsity_scope": "artifact",
+            "is_claim": False,
+            "falsity_scope": "unread",
             "text_encodable": False,
-            "valence": _valence(title),
+            "valence": "neutral",
             "in_survival_set": False,
-            "reason": "The title is about a video, clip, image, or AI clip. The artifact is what was checked. It is not a sentence for the survival set until someone watches it.",
+            "reason": "This title is not in the explicit list. It is not coded.",
         }
+    scope, valence, survival = match
     return {
         "is_claim": True,
-        "falsity_scope": "statement",
-        "text_encodable": True,
-        "valence": _valence(title),
-        "in_survival_set": True,
-        "reason": "The title states a checkable claim and does not say the item is a video or an image. This is a title reading, not a reading of the article.",
+        "falsity_scope": scope,
+        "text_encodable": scope == "statement",
+        "valence": valence,
+        "in_survival_set": survival,
+        "reason": (
+            "Coded from the title on 5 November 2026. "
+            "A video, clip, image, or passed-off footage is an artifact. "
+            "The article text was not read. user_verified is false."
+        ),
     }
 
 

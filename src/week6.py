@@ -353,11 +353,14 @@ def configuration_model_modularity(G, n_null: int = 50, seed: int = 0) -> dict:
     }
 
 
-def _simulate_camp_graph(n_nodes, n_edges, frac_labeled, cross_prob, rng):
+def _simulate_camp_graph(n_nodes, n_edges, frac_labeled, cross_prob, rng,
+                         n_india_labels=None, n_pakistan_labels=None):
     """Two planted camps. `cross_prob` = P(a revert edge is cross-camp).
 
-    cross_prob < 0.5 => antagonistic camps revert across the divide less/more than
-    chance depending on direction; we model antagonism as cross_prob > 0.5."""
+    The default labels a random share of nodes, which comes out near half and
+    half. Pass `n_india_labels` and `n_pakistan_labels` to use the study's real
+    imbalance. One Pakistan label cannot be treated as half the graph.
+    """
     half = n_nodes // 2
     camp = {i: ("india" if i < half else "pakistan") for i in range(n_nodes)}
     G = nx.Graph()
@@ -370,6 +373,13 @@ def _simulate_camp_graph(n_nodes, n_edges, frac_labeled, cross_prob, rng):
             b = rng.randrange(0, half) if a < half else rng.randrange(half, n_nodes)
         if a != b:
             G.add_edge(a, b)
+    if n_india_labels is not None and n_pakistan_labels is not None:
+        india_nodes = [i for i in range(half)]
+        pakistan_nodes = [i for i in range(half, n_nodes)]
+        picked = rng.sample(india_nodes, min(n_india_labels, len(india_nodes)))
+        picked += rng.sample(pakistan_nodes, min(n_pakistan_labels, len(pakistan_nodes)))
+        labels = {n: camp[n] for n in picked}
+        return G, labels
     labeled = rng.sample(range(n_nodes), max(2, int(round(frac_labeled * n_nodes))))
     labels = {n: camp[n] for n in labeled}
     return G, labels
@@ -384,6 +394,8 @@ def camp_power_simulation(
     n_perm: int = 199,
     alpha: float = 0.05,
     seed: int = 0,
+    n_india_labels=None,
+    n_pakistan_labels=None,
 ) -> dict:
     """Detection rate of `between_group_test` at the study's real size/coverage.
 
@@ -393,7 +405,10 @@ def camp_power_simulation(
     rng = random.Random(seed)
     detected = 0
     for _ in range(n_sims):
-        G, labels = _simulate_camp_graph(n_nodes, n_edges, frac_labeled, cross_prob, rng)
+        G, labels = _simulate_camp_graph(
+            n_nodes, n_edges, frac_labeled, cross_prob, rng,
+            n_india_labels=n_india_labels, n_pakistan_labels=n_pakistan_labels,
+        )
         res = between_group_test(G, labels, n_perm=n_perm, seed=rng.randint(0, 10**9))
         p = res.get("pvalue")
         if p is not None and p < alpha:
@@ -403,6 +418,8 @@ def camp_power_simulation(
         "n_edges": n_edges,
         "frac_labeled": frac_labeled,
         "cross_prob_assumed": cross_prob,
+        "n_india_labels": n_india_labels,
+        "n_pakistan_labels": n_pakistan_labels,
         "n_sims": n_sims,
         "detection_rate": detected / n_sims,
         "alpha": alpha,

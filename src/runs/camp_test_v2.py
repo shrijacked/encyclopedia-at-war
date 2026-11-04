@@ -94,9 +94,11 @@ def _coverage(G, labels):
 def _run(G, labels, name):
     n_lab, frac = _coverage(G, labels)
     between = between_group_test(G, labels, n_perm=999, seed=0)
+    counts = Counter(labels.get(node) for node in G.nodes if labels.get(node) in ("india", "pakistan"))
     power = camp_power_simulation(
         n_nodes=G.number_of_nodes(), n_edges=G.number_of_edges(),
         frac_labeled=max(frac, 1e-6), cross_prob=0.8, n_sims=100, n_perm=199, seed=0,
+        n_india_labels=counts.get("india", 0), n_pakistan_labels=counts.get("pakistan", 0),
     )
     null_model = configuration_model_modularity(nx.DiGraph(G), n_null=50, seed=0)
     verdict = h1_verdict_v2(between, power, null_model, tenure={})

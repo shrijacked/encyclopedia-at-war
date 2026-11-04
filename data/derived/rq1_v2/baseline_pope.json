@@ -27,5 +27,9 @@
     "mean_degree": 0.3956639566395664,
     "max_degree": 11
   },
-  "user_verified": false
+  "user_verified": false,
+  "editor_id_prefix": "Baseline_",
+  "revert_ties_per_1000_edits": 58.8,
+  "war_revert_ties_per_1000_edits": 77.0,
+  "comparison_note": "Directed revert ties per 1,000 edits. The war number is the 62-page core. This page is one article. Editor ids use the Baseline_ prefix."
 }

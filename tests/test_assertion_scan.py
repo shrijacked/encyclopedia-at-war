@@ -22,3 +22,5 @@ def test_hindi_and_urdu_patterns_catch_their_own_wording():
     assert assertion_code(hindi, row["patterns_hi"]) == "asserted"
     assert assertion_code(urdu, row["patterns_ur"]) == "asserted"
     assert assertion_code(hindi, row["patterns"]) == ""
+    attributed = "पाकिस्तान के अनुसार कराची बंदर को भारी क्षति हुई।"
+    assert assertion_code(attributed, row["patterns_hi"]) == "attributed"

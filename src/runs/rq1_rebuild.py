@@ -104,9 +104,12 @@ def main() -> None:
         "phases_instant": rates,
         "community_null_model": null_model,
         "comparison_article_baseline": {
-            "status": "TODO_NETWORK",
-            "note": "Audit L7: run this same pipeline on one matched 2025 non-conflict "
-                    "breaking-news article. Needs a fresh download; not yet fetched.",
+            "status": "BUILT",
+            "file": "data/derived/rq1_v2/baseline_pope.json",
+            "note": (
+                "Death and funeral of Pope Francis, 21 Apr–30 Jun 2025. "
+                "Editor ids in that file use the Baseline_ prefix and are not the war Editor_ ids."
+            ),
         },
     }
     (OUT / "rq1_v2.json").write_text(json.dumps(payload, indent=2, default=str))
@@ -122,7 +125,7 @@ def main() -> None:
         f"- Revert nodes: {revert['stats']['nodes']} (`rq1_v2.json` -> `revert.nodes`)",
         f"- Revert edges: {revert['stats']['signed_revert_edges']} (`rq1_v2.json` -> `revert.signed_revert_edges`)",
         f"- Detector: {revert['stats']['detector']} on {revert['stats']['pages_with_tags']} pages (`rq1_v2.json` -> `revert.detector`)",
-        f"- SHA1 reverts in the window, for comparison: {revert['stats']['sha1_reverts']} (`rq1_v2.json` -> `revert.sha1_reverts`)",
+        f"- SHA1 editor-ties in the window (one revert can make several): {revert['stats']['sha1_reverts']} (`rq1_v2.json` -> `revert.sha1_reverts`). This is not a count of reverting edits.",
         f"- Co-edit (<=24h) nodes/edges: {coedit['stats']['nodes']}/{coedit['stats']['edges']} (`rq1_v2.json` -> `coedit`)",
         f"- Community count vs degree-preserving null (modularity z): {null_model.get('z_score')} (`rq1_v2.json` -> `community_null_model.z_score`)",
         "",

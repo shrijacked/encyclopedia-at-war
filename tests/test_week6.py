@@ -20,6 +20,7 @@ from src.week6 import (
     permutation_pvalue,
     public_signal,
     userbox_signal,
+    _simulate_camp_graph,
 )
 
 
@@ -114,6 +115,19 @@ def test_between_group_test_detects_planted_antagonism():
     res = between_group_test(G, labels, n_perm=199, seed=0)
     assert res["n_labeled_pairs"] > 0
     assert res["pvalue"] is not None and res["pvalue"] < 0.05
+
+
+def test_one_pakistan_label_is_not_treated_as_half_the_graph():
+    """The real sign list is about 45 to 1, not half and half."""
+    import random
+    from collections import Counter
+
+    _graph, labels = _simulate_camp_graph(
+        120, 100, 0.5, 0.9, random.Random(0), n_india_labels=45, n_pakistan_labels=1,
+    )
+    counts = Counter(labels.values())
+    assert counts["pakistan"] == 1
+    assert counts["india"] == 45
 
 
 def test_power_simulation_reports_low_power_at_sparse_coverage():

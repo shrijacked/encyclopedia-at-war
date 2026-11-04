@@ -67,7 +67,7 @@ def main() -> None:
     labels = broad["label_counts"]
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    fig, axes = plt.subplots(1, 2, figsize=(11.2, 4.6))
+    fig, axes = plt.subplots(1, 3, figsize=(14.4, 4.6))
 
     ax = axes[0]
     pos = nx.spring_layout(graph, seed=7, k=0.15)
@@ -102,6 +102,22 @@ def main() -> None:
         va="top",
         fontsize=9,
     )
+
+    ax = axes[2]
+    talk_path = ROOT / "data/derived/rq1_v2/talk_reply_edges.csv"
+    talk = nx.Graph()
+    if talk_path.exists():
+        talk_edges = pd.read_csv(talk_path)
+        for row in talk_edges.itertuples(index=False):
+            talk.add_edge(row.source, row.target)
+    if talk.number_of_edges():
+        talk_pos = nx.spring_layout(talk, seed=7, k=0.12)
+        nx.draw_networkx_edges(talk, talk_pos, ax=ax, alpha=0.15, width=0.3, edge_color="#8E3B2E")
+        nx.draw_networkx_nodes(talk, talk_pos, ax=ax, node_size=6, node_color="#8E3B2E", linewidths=0)
+    ax.set_axis_off()
+    ax.set_title(
+        f"Who replied to whom\n{talk.number_of_nodes()} editors, {talk.number_of_edges()} replies"
+    )
     fig.suptitle("Tales of Two Sides — English revert network, 22 Apr–30 Jun 2025", fontsize=12)
     fig.tight_layout()
     fig.savefig(OUT, dpi=140)
@@ -117,7 +133,8 @@ def main() -> None:
                 "Editors are not colored by side. A public side label exists for too few of them.",
                 "",
                 f"- Editors with a revert tie: {graph.number_of_nodes()} (`rq1_v2_revert_edges.csv`).",
-                f"- Revert ties: {graph.number_of_edges()} (same file).",
+                f"- Revert ties: {graph.number_of_edges()} (same file, undirected).",
+                f"- Talk replies: {talk.number_of_nodes()} editors, {talk.number_of_edges()} lines (`talk_reply_edges.csv`).",
                 f"- Labelled revert pairs: {test['n_labeled_pairs']} (`camp_test_v2.json` → `broad_cross_wiki.between_group_test`).",
                 f"- Observed cross-side share: {observed}. Expected under a label shuffle: {expected}. p = {test['pvalue']}.",
                 f"- Power at this coverage: {power}.",

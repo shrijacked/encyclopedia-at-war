@@ -1,7 +1,7 @@
 """Talk threads: nested replies, unsigned comments, outdents, and the event window."""
 
 from src.preprocess import EditorMap
-from src.talk_threads import coparticipation_edges, parse_comments, pseudonymized_edges, reply_edges
+from src.talk_threads import combine_pages, coparticipation_edges, parse_comments, pseudonymized_edges, reply_edges
 
 WINDOW = ("2025-04-22T00:00:00Z", "2025-06-30T23:59:59Z")
 
@@ -31,11 +31,33 @@ def test_nested_reply_unsigned_outdent_and_window():
     assert ("Bea", "Ada") in edges
     assert ("Cy", "Bea") in edges
     assert ("Eve", "Dee") in edges
+    assert ("Bea", "Ada") in reply_edges(parse_comments(
+        "== Vote ==\nQuestion. [[User:Ada|Ada]] ([[User talk:Ada|talk]]) 01:00, 8 May 2025 (UTC)\n"
+        "* Support. [[User:Bea|Bea]] ([[User talk:Bea|talk]]) 02:00, 8 May 2025 (UTC)\n",
+        *WINDOW,
+    )["comments"])
     assert all(edge[0] != "Dee" for edge in edges)
     pairs = coparticipation_edges(comments)
     assert ("Ada", "Bea") in pairs
     assert ("Ada", "Dee") in pairs
     assert all("Late" not in pair for pair in pairs)
+
+
+def test_pages_do_not_point_replies_at_each_other():
+    page_one = [
+        {"user": "Ada", "timestamp": "t1", "thread": "A", "indent": 0, "reply_to": None},
+        {"user": "Bea", "timestamp": "t2", "thread": "A", "indent": 1, "reply_to": 0},
+    ]
+    page_two = [
+        {"user": "Ada", "timestamp": "t1", "thread": "A", "indent": 0, "reply_to": None},
+        {"user": "Cy", "timestamp": "t3", "thread": "B", "indent": 0, "reply_to": None},
+        {"user": "Dee", "timestamp": "t4", "thread": "B", "indent": 1, "reply_to": 1},
+    ]
+    edges = reply_edges(combine_pages([page_one, page_two]))
+    assert ("Bea", "Ada") in edges
+    assert ("Dee", "Cy") in edges
+    assert ("Dee", "Ada") not in edges
+    assert sum(1 for edge in edges if "Ada" in edge and edge[0] == "Bea") == 1
 
 
 def test_saved_edges_use_editor_ids(tmp_path):

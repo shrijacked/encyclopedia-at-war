@@ -88,6 +88,8 @@ def main() -> None:
             sign["editor"] = editor
             sign["home_label"] = home_label
             sign["looked_up"] = True
+            sign.pop("india_wikis", None)
+            sign.pop("pakistan_wikis", None)
             rows.append(sign)
         if index % 25 == 0:
             print(f"  {index}/{len(ids)}", flush=True)

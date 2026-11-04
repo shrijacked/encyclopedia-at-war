@@ -39,7 +39,7 @@ Design and status notes are under `docs/`. Code and outputs are grouped by stage
 | Path | What it holds |
 |---|---|
 | `src/` | Library: download, matching, networks, citations |
-| `src/runs/` | Entry points: `pilot`, `week5`, `week6`, `week7` |
+| `src/runs/` | Entry points: `pilot`, `week5`, `week6`, `week7`, `rq1_rebuild`, `fetch_labels`, `talk_network`, `hindi_overlap`, `soch_census`, `code_soch`, `recall_check`, `baseline_article`, `wikidata_labels` |
 | `data/derived/pilot/` | Stage-0 tables |
 | `data/derived/corpus/` | Frozen article list |
 | `data/derived/claims/` | Fact-check census and catalogue |

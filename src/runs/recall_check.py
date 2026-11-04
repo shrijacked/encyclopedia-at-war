@@ -47,14 +47,14 @@ def probe(statements: list[dict] | None = None) -> dict:
         rows.append({"line_id": row["line_id"], "caught": caught})
     return {
         "what_this_is": (
-            "Three planted paraphrases per false statement. "
-            "The first keeps the original words. The other two reword them. "
-            "Caught means the strict pattern still calls the sentence an assertion. "
+            "Three planted sentences per statement. This is not a recall estimate. "
+            "The first sentence copies the search words, so it is caught by construction. "
+            "A real recall check would be a loose reading of the Wikipedia pages. "
             "user_verified is false."
         ),
         "planted": total,
         "caught": hits,
-        "recall": round(hits / total, 3) if total else None,
+        "recall": None,
         "rows": rows,
         "user_verified": False,
     }
@@ -63,7 +63,7 @@ def probe(statements: list[dict] | None = None) -> dict:
 def main() -> None:
     payload = probe()
     OUT.write_text(json.dumps(payload, indent=2) + "\n")
-    print(json.dumps({"planted": payload["planted"], "caught": payload["caught"], "recall": payload["recall"]}))
+    print(json.dumps({"planted": payload["planted"], "caught": payload["caught"], "recall": None}))
 
 
 if __name__ == "__main__":
