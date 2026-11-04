@@ -1,6 +1,7 @@
 """Link extraction for the fact-check page census."""
 
 from src.census import (
+    soch_article_urls,
     altnews_article_urls,
     article_opening,
     body_claim_lines,
@@ -21,6 +22,18 @@ def test_altnews_drops_nav_and_keeps_articles():
     urls = altnews_article_urls(html)
     assert urls == [
         "https://www.altnews.in/more-unrelated-clips-go-viral-as-state-of-karachi-after-operation-sindoor/"
+    ]
+
+
+def test_soch_keeps_articles_and_drops_navigation():
+    html = """
+    <a href="https://www.sochfactcheck.com/about-us/">about</a>
+    <a href="https://www.sochfactcheck.com/category/conflict/">cat</a>
+    <a href="https://www.sochfactcheck.com/page/2/?s=operation+sindoor">next</a>
+    <a href="https://www.sochfactcheck.com/fake-video-of-dg-isprs-speech-on-operation-sindoor-going-viral/">item</a>
+    """
+    assert soch_article_urls(html) == [
+        "https://www.sochfactcheck.com/fake-video-of-dg-isprs-speech-on-operation-sindoor-going-viral/"
     ]
 
 

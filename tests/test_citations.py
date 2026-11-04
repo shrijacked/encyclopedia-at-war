@@ -22,6 +22,7 @@ def test_country_labels_are_conservative():
     assert label_country("web.archive.org") == "NON_OUTLET"
     assert label_country("youtube.com") == "NON_OUTLET"
     assert label_country("example.co.in") == "IN"
+    assert label_country("mfa.gov.af") == "NON_OUTLET"
     assert label_country("pib.gov.in") == "IN"
 
 
@@ -43,6 +44,8 @@ def test_suffix_match_stops_at_a_dot():
     assert label_country("craft.com") == "UNK"
     assert label_country("microsoft.com") == "UNK"
     assert label_country("edition.cnn.com") == "INTL"
+    assert label_country("newindianexpress.com") == "IN"
+    assert label_country("english.aaj.tv") == "PK"
 
 
 def test_archive_url_keeps_the_original_and_bare_urls_do_not_count():

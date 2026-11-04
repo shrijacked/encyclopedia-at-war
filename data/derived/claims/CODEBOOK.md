@@ -5,9 +5,9 @@ fields. The hard rule was that a person codes them and `user_verified` stays fal
 until then.
 
 On 23 October 2026 the catalogue was coded, with a written judgment on every row. The result is
-`claim_coding_2026-10-23.json`. `user_verified` is still false: this is not an
-independent human code, and it is not a blind double-code. The empty template is
-kept so a later human pass can still be compared.
+`claim_coding_2026-10-23.json`. On 4 November 2026 the student signed that file,
+the match reading, the revert reading, and the assertion scan. `user_verified`
+is true on those four files. A row added after that date is not covered.
 
 ## Fields
 

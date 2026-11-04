@@ -128,6 +128,17 @@ def reply_edges(comments: list[dict]) -> list[tuple[str, str]]:
     return edges
 
 
+def pseudonymized_edges(pairs: list[tuple[str, str]], editor_of) -> list[tuple[str, str]]:
+    """Map raw usernames to Editor_ ids. Drop a pair the map cannot name."""
+    out = []
+    for left, right in pairs:
+        a = editor_of(left)
+        b = editor_of(right)
+        if a and b and a != b and a.startswith("Editor_") and b.startswith("Editor_"):
+            out.append((a, b))
+    return out
+
+
 def coparticipation_edges(comments: list[dict]) -> list[tuple[str, str]]:
     """Undirected pair of distinct editors who both wrote in the same thread."""
     by_thread: dict[str, list[str]] = {}

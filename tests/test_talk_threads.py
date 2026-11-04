@@ -1,6 +1,7 @@
 """Talk threads: nested replies, unsigned comments, outdents, and the event window."""
 
-from src.talk_threads import coparticipation_edges, parse_comments, reply_edges
+from src.preprocess import EditorMap
+from src.talk_threads import coparticipation_edges, parse_comments, pseudonymized_edges, reply_edges
 
 WINDOW = ("2025-04-22T00:00:00Z", "2025-06-30T23:59:59Z")
 
@@ -35,3 +36,12 @@ def test_nested_reply_unsigned_outdent_and_window():
     assert ("Ada", "Bea") in pairs
     assert ("Ada", "Dee") in pairs
     assert all("Late" not in pair for pair in pairs)
+
+
+def test_saved_edges_use_editor_ids(tmp_path):
+    parsed = parse_comments(PAGE, *WINDOW)
+    mapped = pseudonymized_edges(reply_edges(parsed["comments"]), EditorMap(path=tmp_path / "map.json").get)
+    assert mapped
+    assert all(a.startswith("Editor_") and b.startswith("Editor_") for a, b in mapped)
+    blob = " ".join(f"{a} {b}" for a, b in mapped)
+    assert "Ada" not in blob and "Bea" not in blob

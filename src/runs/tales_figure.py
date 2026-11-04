@@ -28,10 +28,11 @@ def colored_by_country(path: Path = ROOT / "figures/tales/revert_ties_by_country
     import sys
     if str(ROOT) not in sys.path:
         sys.path.insert(0, str(ROOT))
-    from src.runs.camp_test_v2 import _graph, _reverse_map, reconstruct_labels
+    from src.runs.camp_test_v2 import _graph, labels_from_file
 
     graph = _graph()
-    _strict, broad = reconstruct_labels(_reverse_map())
+    stored = labels_from_file()
+    broad = stored[1] if stored else {}
     unknown = [n for n in graph.nodes if broad.get(n) not in ("india", "pakistan")]
     india = [n for n in graph.nodes if broad.get(n) == "india"]
     pakistan = [n for n in graph.nodes if broad.get(n) == "pakistan"]

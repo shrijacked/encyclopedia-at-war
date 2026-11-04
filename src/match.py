@@ -34,6 +34,11 @@ def phrase_regex(phrase: str) -> re.Pattern:
     parts = []
     for word in phrase.split():
         escaped = re.escape(word)
+        # Devanagari and Urdu vowel signs are not ASCII word characters, so \b
+        # splits a word in the middle. Match those tokens as written.
+        if any(ord(ch) > 127 for ch in word):
+            parts.append(escaped)
+            continue
         if len(word) <= 5:
             parts.append(rf"\b{escaped}\b")
         else:

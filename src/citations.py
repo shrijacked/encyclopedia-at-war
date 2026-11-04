@@ -23,6 +23,7 @@ NON_OUTLET = {
     "google.com", "books.google.com", "web.archive.org", "archive.org",
     "ghostarchive.org", "archive.is", "archive.ph", "archive.today", "webcitation.org",
     "wikipedia.org", "wikimedia.org", "commons.wikimedia.org",
+    "un.org", "msn.com", "tandfonline.com", "brillonline.com",
 }
 # Country-code endings. Generic hosts (.com, .org, .io, .ai) are not in this map.
 CCTLD = {
@@ -94,6 +95,9 @@ DOMAIN_COUNTRY = {
     "pib.nic.in": "IN",
     "scroll.in": "IN",
     "bharat-rakshak.com": "IN",
+    "newindianexpress.com": "IN",
+    "abplive.com": "IN",
+    "news.abplive.com": "IN",
     "eurasiantimes.com": "IN",
     "dailytimes.com.pk": "PK",
     "nation.com.pk": "PK",
@@ -135,10 +139,28 @@ DOMAIN_COUNTRY = {
     "asiatimes.com": "INTL",
     "moneycontrol.com": "IN",
     "dunyanews.tv": "PK",
+    "aaj.tv": "PK",
     "twz.com": "INTL",
     "globalsecurity.org": "INTL",
     "fas.org": "INTL",
     "defense-update.com": "INTL",
+    "trt.global": "INTL",
+    "middleeasteye.net": "INTL",
+    "iiss.org": "INTL",
+    "stimson.org": "INTL",
+    "defence-ua.com": "INTL",
+    "tbsnews.net": "INTL",
+    "timesofisrael.com": "INTL",
+    "euronews.com": "INTL",
+    "rferl.org": "INTL",
+    "atlanticcouncil.org": "INTL",
+    "nzz.ch": "INTL",
+    "arab.news": "INTL",
+    "themedialine.org": "INTL",
+    "caliber.az": "INTL",
+    "amu.tv": "INTL",
+    "fortuneindia.com": "IN",
+    "urdupoint.com": "PK",
 }
 
 
@@ -201,7 +223,13 @@ def _is_non_outlet(domain: str) -> bool:
     for index in range(len(parts)):
         if ".".join(parts[index:]) in NON_OUTLET:
             return True
-    if domain.endswith(".gov") or domain.endswith(".gov.in") or domain.endswith(".nic.in") or domain.endswith(".gov.pk"):
+    if (
+        domain.endswith(".gov")
+        or domain.endswith(".mil")
+        or domain.endswith(".edu")
+        or ".gov." in domain
+        or domain.endswith(".nic.in")
+    ):
         return True
     return False
 

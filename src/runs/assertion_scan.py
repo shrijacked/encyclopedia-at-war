@@ -28,7 +28,9 @@ STATEMENTS = [
     {"line_id": "L019", "valence": "neutral", "proposition": "Jaishankar said Chinese satellites helped Pakistan.",
      "anchor": "jaishankar", "patterns": [["jaishankar", "satellite"]]},
     {"line_id": "L020", "valence": "pro_india", "proposition": "The Indian Navy attacked and destroyed Karachi port.",
-     "anchor": "karachi port", "patterns": [["karachi port", "heavy damage"], ["navy", "destroyed", "karachi port"]]},
+     "anchor": "karachi port", "patterns": [["karachi port", "heavy damage"], ["navy", "destroyed", "karachi port"]],
+     "patterns_hi": [["कराची", "बंदर", "क्षति"], ["कराची", "पोर्ट", "नुकसान"]],
+     "patterns_ur": [["کراچی", "بندرگاہ", "نقصان"], ["کراچی", "پورٹ", "تباہ"]]},
     {"line_id": "L022", "valence": "pro_india", "proposition": "Indian forces attacked Islamabad and PM Shehbaz Sharif surrendered.",
      "anchor": "surrender", "patterns": [["shehbaz", "surrendered"], ["sharif", "surrendered"], ["islamabad", "surrendered"]]},
     {"line_id": "L023", "valence": "pro_india", "proposition": "LeT commander Qari Mohammad Iqbal was killed in the Operation Sindoor strike on Kotli.",
@@ -40,7 +42,9 @@ STATEMENTS = [
     {"line_id": "L036", "valence": "pro_pakistan", "proposition": "Asim Munir was invited to the US Army's 250th anniversary parade.",
      "anchor": "munir", "patterns": [["munir", "250th"], ["munir", "anniversary parade"]]},
     {"line_id": "L038", "valence": "pro_india", "proposition": "DG ISPR Ahmed Sharif Chaudhry admitted Pakistan lost two JF-17s.",
-     "anchor": "jf-17", "patterns": [["jf-17", "admitted"], ["chaudhry", "jf-17", "lost"]]},
+     "anchor": "jf-17", "patterns": [["jf-17", "admitted"], ["chaudhry", "jf-17", "lost"]],
+     "patterns_hi": [["जेएफ-17", "स्वीकार"], ["JF-17", "स्वीकार"]],
+     "patterns_ur": [["جے ایف-17", "تسلیم"], ["JF-17", "تسلیم"]]},
     {"line_id": "L039", "valence": "pro_pakistan", "proposition": "Trump mocked Indian Air Force pilots over Rafale losses.",
      "anchor": "trump", "patterns": [["trump", "flying lessons"], ["trump", "rafale", "pilots"]]},
     {"line_id": "L041", "valence": "pro_pakistan", "proposition": "Pakistani missiles destroyed the Adani-owned Hazira port.",
@@ -233,20 +237,38 @@ def scan_file_episodes(edition: str, title: str, path: Path, statements: list[di
     return finished, counts
 
 
+def rows_for(edition: str) -> list[dict]:
+    """English uses the English patterns. Hindi and Urdu use only patterns a person supplied."""
+    key = {"hi": "patterns_hi", "ur": "patterns_ur"}.get(edition)
+    if key is None:
+        return STATEMENTS
+    chosen = []
+    for row in STATEMENTS:
+        extra = row.get(key)
+        if not extra:
+            continue
+        copied = dict(row)
+        copied["patterns"] = extra
+        copied["anchor"] = extra[0][0]
+        chosen.append(copied)
+    return chosen
+
+
 def main() -> None:
     files = article_files()
-    anchors = [row["anchor"] for row in STATEMENTS]
     episodes: list[dict] = []
     revision_counts: dict[str, Counter] = {row["line_id"]: Counter() for row in STATEMENTS}
     scanned = 0
     skipped = 0
     for edition, title, path in files:
-        if not file_has_anchor(path, anchors):
+        rows = rows_for(edition)
+        anchors = [row["anchor"] for row in rows]
+        if not anchors or not file_has_anchor(path, anchors):
             skipped += 1
             continue
         scanned += 1
         print(f"scan {edition} {title}", flush=True)
-        found, counts = scan_file_episodes(edition, title, path, STATEMENTS)
+        found, counts = scan_file_episodes(edition, title, path, rows)
         episodes.extend(found)
         for line_id, counter in counts.items():
             revision_counts[line_id].update(counter)

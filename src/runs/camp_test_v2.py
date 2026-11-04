@@ -104,7 +104,9 @@ def _run(G, labels, name):
         "label_set": name,
         "n_labeled_nodes": n_lab,
         "label_coverage": round(frac, 4),
-        "label_counts": dict(Counter(v for v in labels.values() if v in ("india", "pakistan"))),
+        "label_counts": dict(Counter(
+            labels.get(node) for node in G.nodes if labels.get(node) in ("india", "pakistan")
+        )),
         "between_group_test": between,
         "power_at_real_coverage": power,
         "community_null_model": null_model,
@@ -112,11 +114,32 @@ def _run(G, labels, name):
     }
 
 
+def labels_from_file():
+    path = OUT / "editor_labels.json"
+    if not path.exists():
+        return None
+    payload = json.loads(path.read_text())
+    strict, broad = {}, {}
+    for row in payload.get("editors") or []:
+        editor = row.get("editor")
+        if not editor:
+            continue
+        broad[editor] = row.get("label") or "unknown"
+        strict[editor] = row.get("home_label") or "unknown"
+    return strict, broad
+
+
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     G = _graph()
-    name_to_id = _reverse_map()
-    strict, broad = reconstruct_labels(name_to_id)
+    stored = labels_from_file()
+    if stored is None:
+        name_to_id = _reverse_map()
+        strict, broad = reconstruct_labels(name_to_id)
+        source = "api_cache"
+    else:
+        strict, broad = stored
+        source = "editor_labels.json"
     payload = {
         "what_this_is": (
             "Camp test v2 (audit L1). Between-group revert test vs a label-shuffled null, "
@@ -126,6 +149,7 @@ def main() -> None:
         ),
         "graph": {"nodes": G.number_of_nodes(), "edges": G.number_of_edges(),
                   "source": "rq1_v2_revert_edges.csv (full core, event window)"},
+        "label_source": source,
         "min_cross_wiki_edits_for_broad_label": MIN_EDITS,
         "strict_home_wiki": _run(G, strict, "strict_home_wiki"),
         "broad_cross_wiki": _run(G, broad, "broad_cross_wiki"),

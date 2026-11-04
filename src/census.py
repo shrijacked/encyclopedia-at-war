@@ -77,6 +77,23 @@ def boom_article_urls(html: str) -> list[str]:
     return list(dict.fromkeys(out))
 
 
+_SOCH_SKIP = ("/category/", "/page/", "/tag/", "/about", "/contact", "/methodology", "/author/")
+
+
+def soch_article_urls(html: str) -> list[str]:
+    found = re.findall(r'href="(https://www\.sochfactcheck\.com/[^"#?]+)"', html)
+    out = []
+    for raw in found:
+        url = raw if raw.endswith("/") else raw + "/"
+        if any(part in url for part in _SOCH_SKIP):
+            continue
+        slug = url.strip("/").rsplit("/", 1)[-1]
+        if slug.count("-") < 4:
+            continue
+        out.append(url)
+    return list(dict.fromkeys(out))
+
+
 def dfrac_article_urls(html: str) -> list[str]:
     found = re.findall(
         r"https://dfrac\.org/en/2025/(?:04|05|06)/\d{2}/[a-z0-9\-]+/?",

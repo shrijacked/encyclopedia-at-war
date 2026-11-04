@@ -205,6 +205,7 @@ def main() -> None:
         "On Hindi and Urdu, domains present on the first save are imported, not locally added.",
         "Archives count as the original site. A link outside a reference or a citation template does not count.",
         "NON_OUTLET (platforms, archives, government hosts) is not an unlabeled news outlet.",
+        "Wikidata's query service timed out from this machine, so no Wikidata country was added.",
         "",
         f"- H3c published: {published} (`week7_citations.json` → `h3c.published`)",
         f"- Unlabeled share: {summary['h3c'].get('unk_share')} (`week7_citations.json` → `h3c.unk_share`)",
