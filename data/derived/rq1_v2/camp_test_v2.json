@@ -1,10 +1,11 @@
 {
   "what_this_is": "Camp test v2 (audit L1). Between-group revert test vs a label-shuffled null, a degree-preserving modularity null, and a power analysis at the real label coverage. Verdict is inconclusive when the test lacks power \u2014 absence of a detectable signal is not evidence of no camps. Cluster-level only.",
   "graph": {
-    "nodes": 487,
-    "edges": 445,
+    "nodes": 585,
+    "edges": 687,
     "source": "rq1_v2_revert_edges.csv (full core, event window)"
   },
+  "label_source": "editor_labels.json",
   "min_cross_wiki_edits_for_broad_label": 5,
   "strict_home_wiki": {
     "label_set": "strict_home_wiki",
@@ -22,8 +23,8 @@
       "note": "No labelled-labelled revert pairs; test has no material."
     },
     "power_at_real_coverage": {
-      "n_nodes": 487,
-      "n_edges": 445,
+      "n_nodes": 585,
+      "n_edges": 687,
       "frac_labeled": 1e-06,
       "cross_prob_assumed": 0.8,
       "n_sims": 100,
@@ -33,10 +34,10 @@
     },
     "community_null_model": {
       "status": "ok",
-      "modularity_observed": 0.8393081681605841,
-      "null_mean": 0.8498021375701285,
-      "null_std": 0.008186814573548163,
-      "z_score": -1.2818134959903345,
+      "modularity_observed": 0.7904449232894534,
+      "null_mean": 0.7331947601390314,
+      "null_std": 0.00649245263563388,
+      "z_score": 8.817956227543961,
       "n_null": 50,
       "note": "z near 0 means the community count is what the degree sequence alone produces."
     },
@@ -49,43 +50,43 @@
   },
   "broad_cross_wiki": {
     "label_set": "broad_cross_wiki",
-    "n_labeled_nodes": 24,
-    "label_coverage": 0.0493,
+    "n_labeled_nodes": 46,
+    "label_coverage": 0.0786,
     "label_counts": {
-      "india": 23,
-      "pakistan": 1
+      "pakistan": 1,
+      "india": 45
     },
     "between_group_test": {
       "statistic": "cross_camp_revert_share",
-      "n_labeled_nodes": 24,
-      "n_labeled_pairs": 8,
-      "observed": 0.25,
-      "expected_under_null": 0.08233233233233234,
-      "pvalue": 0.326,
+      "n_labeled_nodes": 46,
+      "n_labeled_pairs": 16,
+      "observed": 0.125,
+      "expected_under_null": 0.04454454454454455,
+      "pvalue": 0.33,
       "n_perm": 999
     },
     "power_at_real_coverage": {
-      "n_nodes": 487,
-      "n_edges": 445,
-      "frac_labeled": 0.049281314168377825,
+      "n_nodes": 585,
+      "n_edges": 687,
+      "frac_labeled": 0.07863247863247863,
       "cross_prob_assumed": 0.8,
       "n_sims": 100,
-      "detection_rate": 0.0,
+      "detection_rate": 0.04,
       "alpha": 0.05,
       "note": "Share of planted-camp graphs at this size/coverage where the test reached significance."
     },
     "community_null_model": {
       "status": "ok",
-      "modularity_observed": 0.8393081681605841,
-      "null_mean": 0.8498021375701285,
-      "null_std": 0.008186814573548163,
-      "z_score": -1.2818134959903345,
+      "modularity_observed": 0.7904449232894534,
+      "null_mean": 0.7331947601390314,
+      "null_std": 0.00649245263563388,
+      "z_score": 8.817956227543961,
       "n_null": 50,
       "note": "z near 0 means the community count is what the degree sequence alone produces."
     },
     "verdict": {
       "h1": "inconclusive",
-      "reason": "Test underpowered at the real label coverage (labelled revert pairs=8, detection_rate=0.0). No conclusion about camps can be drawn \u2014 this is NOT 'refuted'.",
+      "reason": "Test underpowered at the real label coverage (labelled revert pairs=16, detection_rate=0.04). No conclusion about camps can be drawn \u2014 this is NOT 'refuted'.",
       "cluster_level_only": true,
       "persons_labeled_nationalist": 0
     }

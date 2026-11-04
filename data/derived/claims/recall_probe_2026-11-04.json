@@ -1,0 +1,209 @@
+{
+  "what_this_is": "Three planted paraphrases per false statement. The first keeps the original words. The other two reword them. Caught means the strict pattern still calls the sentence an assertion. user_verified is false.",
+  "planted": 75,
+  "caught": 51,
+  "recall": 0.68,
+  "rows": [
+    {
+      "line_id": "L017",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L018",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L019",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L020",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L022",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L023",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L024",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L033",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L036",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L038",
+      "caught": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "line_id": "L039",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L041",
+      "caught": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "line_id": "L061",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L077",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L084",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L089",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L097",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L098",
+      "caught": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "line_id": "L099",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L103",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L105",
+      "caught": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "line_id": "L108",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L109",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "line_id": "L111",
+      "caught": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "line_id": "L113",
+      "caught": [
+        true,
+        false,
+        true
+      ]
+    }
+  ],
+  "user_verified": false
+}

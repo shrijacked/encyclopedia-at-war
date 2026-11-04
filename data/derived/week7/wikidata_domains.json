@@ -1,0 +1,8 @@
+{
+  "what_this_is": "Wikidata country lookup was attempted and did not return. The query service timed out. No domain was labeled from Wikidata. user_verified is false.",
+  "status": "timeout",
+  "queried": 0,
+  "labeled": 0,
+  "domains": {},
+  "user_verified": false
+}

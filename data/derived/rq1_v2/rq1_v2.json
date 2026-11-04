@@ -9,48 +9,549 @@
   "revert": {
     "editors_nonbot": 1646,
     "nodes": 1646,
-    "signed_revert_edges": 481,
-    "sha1_reverts": 658,
+    "signed_revert_edges": 740,
+    "sha1_reverts": 1118,
+    "primary_reverts": 869,
+    "detector": "tag",
+    "pages_with_tags": 62,
     "summary_reverts": 632,
-    "weakly_connected_components": 1259,
-    "density": 0.00017764350899481841,
-    "mean_degree": 0.5844471445929527,
-    "max_degree": 28,
+    "weakly_connected_components": 1156,
+    "density": 0.0002732977061458745,
+    "mean_degree": 0.8991494532199271,
+    "max_degree": 37,
     "top_betweenness": [
       {
         "editor": "Editor_036",
-        "betweenness": 0.0018228049101299158
+        "betweenness": 0.0018006437407187303
       },
       {
         "editor": "Editor_818",
-        "betweenness": 0.001674613211231586
+        "betweenness": 0.001799049302876428
       },
       {
-        "editor": "Editor_054",
-        "betweenness": 0.0012372906057040681
+        "editor": "Editor_081",
+        "betweenness": 0.0017444820344560766
+      },
+      {
+        "editor": "Editor_793",
+        "betweenness": 0.0013590873458477126
       },
       {
         "editor": "Editor_047",
-        "betweenness": 0.001077832057742425
-      },
-      {
-        "editor": "Editor_052",
-        "betweenness": 0.0008637328721414538
-      },
-      {
-        "editor": "Editor_032",
-        "betweenness": 0.0007260813938869534
+        "betweenness": 0.0012236428001963912
       },
       {
         "editor": "Editor_023",
-        "betweenness": 0.0007244288718230992
+        "betweenness": 0.001195642878745845
       },
       {
-        "editor": "Editor_049",
-        "betweenness": 0.0006856748670029342
+        "editor": "Editor_038",
+        "betweenness": 0.0010895011394756254
+      },
+      {
+        "editor": "Editor_032",
+        "betweenness": 0.0009682068187159921
       }
     ]
   },
+  "detector_agreement_by_page": [
+    {
+      "title": "2025 Afghanistan\u2013Pakistan conflict",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "2025 India\u2013Pakistan conflict",
+      "tag_reverts": 124,
+      "sha1_reverts": 121,
+      "in_both": 114,
+      "tag_only": 10,
+      "sha1_only": 7
+    },
+    {
+      "title": "2025 India\u2013Pakistan crisis",
+      "tag_reverts": 25,
+      "sha1_reverts": 28,
+      "in_both": 25,
+      "tag_only": 0,
+      "sha1_only": 3
+    },
+    {
+      "title": "2025 Pahalgam attack",
+      "tag_reverts": 45,
+      "sha1_reverts": 46,
+      "in_both": 43,
+      "tag_only": 2,
+      "sha1_only": 3
+    },
+    {
+      "title": "2025 Pakistan Super League",
+      "tag_reverts": 11,
+      "sha1_reverts": 12,
+      "in_both": 11,
+      "tag_only": 0,
+      "sha1_only": 1
+    },
+    {
+      "title": "Akashteer",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Asim Munir",
+      "tag_reverts": 14,
+      "sha1_reverts": 13,
+      "in_both": 13,
+      "tag_only": 1,
+      "sha1_only": 0
+    },
+    {
+      "title": "Bahawalpur",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Border Security Force",
+      "tag_reverts": 1,
+      "sha1_reverts": 1,
+      "in_both": 1,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "BrahMos",
+      "tag_reverts": 9,
+      "sha1_reverts": 9,
+      "in_both": 9,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Chengdu J-10",
+      "tag_reverts": 32,
+      "sha1_reverts": 32,
+      "in_both": 31,
+      "tag_only": 1,
+      "sha1_only": 1
+    },
+    {
+      "title": "Chief of Defence Staff (India)",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Chunian",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Dassault Mirage 2000",
+      "tag_reverts": 2,
+      "sha1_reverts": 2,
+      "in_both": 2,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Dassault Rafale",
+      "tag_reverts": 60,
+      "sha1_reverts": 61,
+      "in_both": 59,
+      "tag_only": 1,
+      "sha1_only": 2
+    },
+    {
+      "title": "Drone warfare",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Eastern Command (India)",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Erieye",
+      "tag_reverts": 7,
+      "sha1_reverts": 7,
+      "in_both": 7,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Field marshal (Pakistan)",
+      "tag_reverts": 12,
+      "sha1_reverts": 12,
+      "in_both": 12,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Global Times",
+      "tag_reverts": 1,
+      "sha1_reverts": 1,
+      "in_both": 1,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "HQ-16",
+      "tag_reverts": 7,
+      "sha1_reverts": 8,
+      "in_both": 7,
+      "tag_only": 0,
+      "sha1_only": 1
+    },
+    {
+      "title": "HQ-9",
+      "tag_reverts": 9,
+      "sha1_reverts": 11,
+      "in_both": 9,
+      "tag_only": 0,
+      "sha1_only": 2
+    },
+    {
+      "title": "Hizbul Mujahideen",
+      "tag_reverts": 4,
+      "sha1_reverts": 3,
+      "in_both": 2,
+      "tag_only": 2,
+      "sha1_only": 1
+    },
+    {
+      "title": "IAI Harop",
+      "tag_reverts": 3,
+      "sha1_reverts": 3,
+      "in_both": 3,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Indian Air Force",
+      "tag_reverts": 2,
+      "sha1_reverts": 2,
+      "in_both": 2,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "India\u2013Pakistan border",
+      "tag_reverts": 3,
+      "sha1_reverts": 2,
+      "in_both": 2,
+      "tag_only": 1,
+      "sha1_only": 0
+    },
+    {
+      "title": "India\u2013Pakistan relations",
+      "tag_reverts": 1,
+      "sha1_reverts": 1,
+      "in_both": 1,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Indus Waters Treaty",
+      "tag_reverts": 23,
+      "sha1_reverts": 24,
+      "in_both": 22,
+      "tag_only": 1,
+      "sha1_only": 2
+    },
+    {
+      "title": "Insurgency in Jammu and Kashmir",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Ishaq Dar",
+      "tag_reverts": 3,
+      "sha1_reverts": 3,
+      "in_both": 3,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Islamabad\u2013New Delhi hotline",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "JD Vance",
+      "tag_reverts": 5,
+      "sha1_reverts": 5,
+      "in_both": 5,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Jaish-e-Mohammed",
+      "tag_reverts": 12,
+      "sha1_reverts": 13,
+      "in_both": 12,
+      "tag_only": 0,
+      "sha1_only": 1
+    },
+    {
+      "title": "Jammu Airport",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Kashmir conflict",
+      "tag_reverts": 3,
+      "sha1_reverts": 2,
+      "in_both": 2,
+      "tag_only": 1,
+      "sha1_only": 0
+    },
+    {
+      "title": "Kirana Hills Site",
+      "tag_reverts": 13,
+      "sha1_reverts": 13,
+      "in_both": 12,
+      "tag_only": 1,
+      "sha1_only": 1
+    },
+    {
+      "title": "Lashkar-e-Taiba",
+      "tag_reverts": 25,
+      "sha1_reverts": 24,
+      "in_both": 21,
+      "tag_only": 4,
+      "sha1_only": 3
+    },
+    {
+      "title": "Line of Control",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Narendra Modi",
+      "tag_reverts": 3,
+      "sha1_reverts": 2,
+      "in_both": 2,
+      "tag_only": 1,
+      "sha1_only": 0
+    },
+    {
+      "title": "Neelum\u2013Jhelum Hydropower Plant",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "No. 15 Squadron PAF",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "No. 17 Squadron IAF",
+      "tag_reverts": 4,
+      "sha1_reverts": 4,
+      "in_both": 4,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "PAF Base Bholari",
+      "tag_reverts": 4,
+      "sha1_reverts": 4,
+      "in_both": 4,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "PAF Base Murid",
+      "tag_reverts": 2,
+      "sha1_reverts": 2,
+      "in_both": 2,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "PAF Base Mushaf",
+      "tag_reverts": 4,
+      "sha1_reverts": 4,
+      "in_both": 4,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "PAF Base Nur Khan",
+      "tag_reverts": 30,
+      "sha1_reverts": 33,
+      "in_both": 30,
+      "tag_only": 0,
+      "sha1_only": 3
+    },
+    {
+      "title": "PAF Base Qadri",
+      "tag_reverts": 1,
+      "sha1_reverts": 1,
+      "in_both": 1,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "PAF Base Shahbaz",
+      "tag_reverts": 5,
+      "sha1_reverts": 5,
+      "in_both": 5,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Pakistan Air Force",
+      "tag_reverts": 8,
+      "sha1_reverts": 8,
+      "in_both": 8,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Pakistan and state-sponsored terrorism",
+      "tag_reverts": 1,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 1,
+      "sha1_only": 0
+    },
+    {
+      "title": "Pakistan and weapons of mass destruction",
+      "tag_reverts": 3,
+      "sha1_reverts": 2,
+      "in_both": 2,
+      "tag_only": 1,
+      "sha1_only": 0
+    },
+    {
+      "title": "Poonch (town)",
+      "tag_reverts": 3,
+      "sha1_reverts": 3,
+      "in_both": 3,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Rajiv Ghai",
+      "tag_reverts": 1,
+      "sha1_reverts": 1,
+      "in_both": 1,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Rajnath Singh",
+      "tag_reverts": 2,
+      "sha1_reverts": 2,
+      "in_both": 2,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "S-400 missile system",
+      "tag_reverts": 16,
+      "sha1_reverts": 16,
+      "in_both": 16,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Saab 2000",
+      "tag_reverts": 1,
+      "sha1_reverts": 1,
+      "in_both": 1,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Shehbaz Sharif",
+      "tag_reverts": 18,
+      "sha1_reverts": 18,
+      "in_both": 17,
+      "tag_only": 1,
+      "sha1_only": 1
+    },
+    {
+      "title": "Sofiya Qureshi",
+      "tag_reverts": 4,
+      "sha1_reverts": 2,
+      "in_both": 2,
+      "tag_only": 2,
+      "sha1_only": 0
+    },
+    {
+      "title": "Sukhoi Su-30MKI",
+      "tag_reverts": 9,
+      "sha1_reverts": 7,
+      "in_both": 7,
+      "tag_only": 2,
+      "sha1_only": 0
+    },
+    {
+      "title": "TRT World",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Udhampur Air Force Station",
+      "tag_reverts": 3,
+      "sha1_reverts": 3,
+      "in_both": 3,
+      "tag_only": 0,
+      "sha1_only": 0
+    },
+    {
+      "title": "Xinhua News Agency",
+      "tag_reverts": 0,
+      "sha1_reverts": 0,
+      "in_both": 0,
+      "tag_only": 0,
+      "sha1_only": 0
+    }
+  ],
   "coedit": {
     "nodes": 1646,
     "edges": 47183,
@@ -344,10 +845,10 @@
   },
   "community_null_model": {
     "status": "ok",
-    "modularity_observed": 0.8315137578896337,
-    "null_mean": 0.8467047355701909,
-    "null_std": 0.010880284908766887,
-    "z_score": -1.3961930048648772,
+    "modularity_observed": 0.794544474621967,
+    "null_mean": 0.7340181775509775,
+    "null_std": 0.006873779105378341,
+    "z_score": 8.805388730579233,
     "n_null": 50,
     "note": "z near 0 means the community count is what the degree sequence alone produces."
   },

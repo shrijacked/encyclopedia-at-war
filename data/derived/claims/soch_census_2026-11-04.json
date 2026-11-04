@@ -1,0 +1,759 @@
+{
+  "what_this_is": "Soch Fact Check pages found by search for operation sindoor and pahalgam. AFP Fact Check returned HTTP 403 from this machine, so it is not in the count. These rows are not part of the signed 23 October coding. user_verified is false.",
+  "afp_status": "HTTP 403 from factcheck.afp.com",
+  "discovered": 75,
+  "in_window": 34,
+  "rows": [
+    {
+      "url": "https://www.sochfactcheck.com/india-sent-israeli-harop-drones-to-pakistan-debris-analysis-finds/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "India sent Israeli Harop drones to Pakistan, debris analysis finds - Soch Fact Check",
+      "published": "2025-05-12",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/akshay-kumar-criticise-indian-army-performance-operation-sindoor-declassified-documentary/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Akshay Kumar did not criticise Indian Army’s performance in Operation Sindoor",
+      "published": "2026-08-31",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/india-ex-defence-chief-anil-chauhan-did-not-say-he-was-asked-to-resign-after-operation-sindoor-against-pakistan/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "India’s ex-defence chief did not say ‘was asked to resign’ after Operation Sindoor",
+      "published": "2026-07-15",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/indian-govt-letter-directing-military-prepare-operation-sindoor-2-0-is-ai-generated/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Indian govt’s letter directing military to prepare for ‘Operation Sindoor 2.0’ is AI-generated",
+      "published": "2026-06-30",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/fake-video-of-dg-isprs-speech-on-operation-sindoor-going-viral/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Fake video of DG ISPR’s speech on Operation Sindoor going viral - Soch Fact Check",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/video-of-shashi-tharoor-praising-pakistan-for-us-iran-ceasefire-is-fake/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Video of Shashi Tharoor praising Pakistan for US-Iran ceasefire is fake - Soch Fact Check",
+      "published": "2026-04-27",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/video-of-imran-khans-sister-appealing-to-indian-pm-modi-is-doctored/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Video of Imran Khan’s sister appealing to Indian PM Modi is doctored - Soch Fact Check",
+      "published": "2025-12-31",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/no-indian-opposition-parties-did-not-ask-the-government-why-rafale-pilot-shivangi-singh-is-missing/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "No, Indian opposition parties did not ask the government why Rafale pilot Shivangi Singh is missing - Soch Fact Check",
+      "published": "2025-08-31",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/post-claims-muslim-female-athletes-refused-to-shake-hands-with-indian-army-officer/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Post claims Muslim female athletes refused to shake hands with Indian army officer? - Soch Fact Check",
+      "published": "2025-07-30",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/jared-kushner-old-remarks-pakistan-israel-wrongly-linked-to-army-chief-asim-munir-us-visit-2025/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Kushner’s old remarks about Pakistan, Israel resurface after army chief visits US",
+      "published": "2025-07-28",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/elon-musk-deepfakes-about-pakistan-india-go-viral-on-social-media-starlink-nuclear/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Elon Musk deepfakes about Pakistan, India go viral on social media",
+      "published": "2025-07-18",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/footage-of-shehbaz-sharif-accepting-pakistan-defeat-to-india-is-ai-generated-war-2025/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Clip of Shehbaz Sharif accepting Pakistan’s defeat to India is AI-generated",
+      "published": "2025-06-27",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/false-claim-pakistan-pm-shehbaz-sharif-hospitalised-military-escalation-india/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "False claim PM Shehbaz Sharif ‘hospitalised’ before tensions with India",
+      "published": "2025-05-31",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/meta-platforms-were-not-only-blocked-in-pakistan/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Meta platforms were not only blocked in Pakistan - Soch Fact Check",
+      "published": "2024-03-05",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/former-mna-bilal-virk-was-not-injured-due-to-police-violence/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Former MNA Bilal Virk was not injured due to police violence - Soch Fact Check",
+      "published": "2023-12-29",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/siasat-pk-imran-riaz-sabir-shakir-attribute-false-quote-pdm-formation-mohammad-zubair/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Siasat.pk attributes false quote about PDM formation to Mohammad Zubair",
+      "published": "2024-01-03",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/omar-sarfaraz-cheema-is-not-hospitalised-in-jail/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Omar Sarfaraz Cheema is not hospitalised in jail - Soch Fact Check",
+      "published": "2024-10-31",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/ai-tools-used-to-fabricate-image-from-sindh-rawadari-march/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "AI tools used to fabricate image from Sindh Rawadari March - Soch Fact Check",
+      "published": "2024-10-30",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/pti-official-shaukat-tarin-tweets-old-video-to-slam-pakistan-govt-sindh-flood/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "PTI official tweets old video to slam Pakistan govt — Soch Fact Check",
+      "published": "2023-01-27",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/pakistan-is-not-closing-down-its-consulate-in-kandahar-twitter-hacked/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Pakistan is not closing down its consulate in Kandahar - Soch Fact Check",
+      "published": "2022-12-22",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/afghan-singer-hasiba-noori-haseeba-was-not-killed-in-peshawar-quetta-pakistan/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Afghan singer Hasiba Noori was not killed in Peshawar",
+      "published": "2023-07-17",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/hamas-did-not-cut-open-israeli-pregnant-womans-stomach-and-take-out-the-fetus/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Hamas did not cut open Israeli pregnant woman’s stomach and take out the fetus - Soch Fact Check",
+      "published": "2024-08-31",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/video-shows-major-destruction-at-line-of-control-loc-after-pakistan-attacked-india-may-2025/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Video shows ‘major destruction’ at LoC after Pakistan attacked India?",
+      "published": "2025-05-31",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/beirut-explosion-video-from-2020-falsely-linked-to-india-pakistan-conflict/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Beirut explosion video from 2020 falsely linked to India-Pakistan conflict",
+      "published": "2025-05-31",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/footage-falsely-links-ayesha-farooq-to-the-india-pakistan-conflict/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Footage falsely links Ayesha Farooq to the India-Pakistan conflict",
+      "published": "2025-05-31",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/viral-letter-claiming-avm-aurangzeb-ahmeds-termination-is-satire/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Viral letter claiming AVM Aurangzeb Ahmed’s termination is satire - Soch Fact Check",
+      "published": "2025-05-30",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/gaza-palestine-bombardment-video-falsely-shared-as-india-attack-on-sialkot-pakistan/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Gaza bombardment video falsely shared as Indian attack on Sialkot",
+      "published": "2025-05-26",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/trump-did-not-mock-pakistan-over-indus-waters-treaty-dispute/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Trump did not mock Pakistan over Indus Waters Treaty dispute - Soch Fact Check",
+      "published": "2025-05-16",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/video-does-not-show-rafale-jet-shot-down-by-pakistan-near-loc/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Video does not show Rafale jet shot down by Pakistan near LoC - Soch Fact Check",
+      "published": "2025-05-16",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/this-video-of-fire-near-rawalpindi-nur-khan-airbase-is-not-from-india-may-2025-attack-pakistan/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Clip of fire near Nur Khan Airbase not from India’s May 2025 attack",
+      "published": "2025-05-10",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/no-drone-attack-on-islamabad-faisal-mosque-contrary-to-viral-reports-india-pakistan-escalation/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "No drone attack on Islamabad’s Faisal Mosque, contrary to reports",
+      "published": "2025-05-09",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/footage-falsely-shared-as-pakistanis-leaving-india-in-droves/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Footage falsely shared as Pakistanis leaving India in droves - Soch Fact Check",
+      "published": "2025-05-09",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/india-did-not-attack-karachi-port/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "India did not attack Karachi port - Soch Fact Check",
+      "published": "2025-05-09",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/2023-airstrikes-in-gaza-palestine-passed-off-as-india-attack-2025-on-pakistan-bahawalpur/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Gaza airstrikes passed off as Indian attack on Pakistan’s Bahawalpur",
+      "published": "2025-05-09",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/khawaja-asifs-remarks-on-indian-fighter-jets-misrepresented-pakistan-india/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Khawaja Asif’s remarks on Indian fighter jets misrepresented - Soch Fact Check",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/did-the-us-president-warn-pakistan-against-attacking-india/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Did the US President warn Pakistan against attacking India? - Soch Fact Check",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/general-mvs-kumar-arrested-after-accusing-india-of-orchestrating-pahalgam-attack/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "General MVS Kumar arrested after accusing India of orchestrating Pahalgam attack? - Soch Fact Check",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/deputy-commissioner-lahore-did-not-issue-evacuation-notification/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Deputy Commissioner Lahore did not issue evacuation notification - Soch Fact Check",
+      "published": "2025-05-08",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/viral-clip-of-gunfire-across-loc-kashmir-predates-indias-7-may-attack-on-pakistan-leepa-valley/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Clip of gunfire across LoC predates India’s May attack on Pakistan",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/fabricated-audio-added-over-bbc-broadcast-about-alleged-koral-use/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Fabricated audio added over BBC broadcast about alleged KORAL use - Soch Fact Check",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/indian-army-incapable-of-fighting-a-war-against-pakistan/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Indian Army incapable of fighting a war against Pakistan? - Soch Fact Check",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/video-of-indian-rafale-jet-destroyed-is-ai-generated/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Video of destroyed ‘Indian Rafale jet’ is AI-generated - Soch Fact Check",
+      "published": "2025-05-07",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/false-claims-about-chinas-actions-after-pahalgam-attack-debunked/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "False claims about China's actions after Pahalgam attack debunked - Soch Fact Check",
+      "published": "2025-04-30",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/pti-protest-video-falsely-linked-to-the-recent-india-pakistan-clashes/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "PTI protest video falsely linked to the recent India-Pakistan clashes",
+      "published": "2025-04-30",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/old-video-of-border-skirmishes-resurfaces-in-the-aftermath-of-the-pahalgam-attack/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Old video of border skirmishes resurfaces in the aftermath of the Pahalgam attack",
+      "published": "2025-04-29",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/letter-reports-mass-resignations-within-pakistan-army/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Letter reports mass resignations within Pakistan Army? - Soch Fact Check",
+      "published": "2025-04-29",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/viral-video-misattributed-to-pahalgam-victim/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Viral video misattributed to Pahalgam victim - Soch Fact Check",
+      "published": "2025-04-28",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/pakistan-did-not-shoot-down-indian-jet-in-bahawalpur-after-pahalgam-kashmir-attack-loc/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Pakistan did not shoot down Indian jet in Bahawalpur after Pahalgam attack",
+      "published": "2025-04-30",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/letter-ordering-dismissal-of-army-officer-in-indian-administered-kashmir-is-fake/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Letter ordering dismissal of army officer in Indian-administered Kashmir is fake - Soch Fact Check",
+      "published": "2026-10-18",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/no-india-has-not-offered-to-restore-the-indus-waters-treaty-in-exchange-for-pakistan-reopening-its-airspace/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "No, India has not offered to restore the Indus Waters Treaty in exchange for Pakistan reopening its airspace - Soch Fact Check",
+      "published": "2026-07-01",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/donald-trump-did-not-say-india-begged-for-a-ceasefire-with-pakistan-in-may-2025/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Trump did not say India ‘begged for a ceasefire’ with Pakistan in May 2025",
+      "published": "2026-06-30",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/cnn-intl-diplomatic-editor-nic-robertson-comments-on-may-2025-india-pakistan-conflict-misrepresented-online/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "CNN editor’s comments on 2025 India-Pakistan conflict misrepresented online",
+      "published": "2026-06-01",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/old-clip-passed-off-as-showing-a-jaffar-express-targeted-in-november-2025/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Old clip passed off as showing a Jaffar Express targeted in November 2025",
+      "published": "2025-11-30",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/video-does-not-show-houthis-spokesperson-issuing-a-threat-to-pakistan/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Video does not show Houthis' spokesperson issuing a threat to Pakistan",
+      "published": "2025-09-30",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/this-video-of-pakistan-soldiers-allegedly-targeted-on-a-mountain-is-not-from-recent-afghanistan-pakistan-clashes/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "This video of Pakistan soldiers allegedly targeted on a mountain is not from recent Afghanistan-Pakistan clashes",
+      "published": "2025-10-30",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/viral-claims-of-imran-khans-death-are-false/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Viral claims of Imran Khan’s death are false - Soch Fact Check",
+      "published": "2025-11-27",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/video-of-ptis-basharat-raja-boycotting-general-elections-2024-is-a-deepfake/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Video of PTI’s Basharat Raja boycotting elections is a deepfake - SFC",
+      "published": "2024-02-07",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/no-abrar-ul-haq-did-not-sing-a-melody-to-honour-gen-asim-munir/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "No, Abrar-ul-Haq did not sing a melody to honour Gen Asim Munir",
+      "published": "2023-06-28",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/general-elections-2024-google-trends-did-not-predict-pti-win-in-polls-adnan-hashmi-inspired-analyst/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Google Trends did not predict PTI win in Pakistan's 2024 election",
+      "published": "2024-02-14",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/imran-khan-did-not-ask-for-coas-extension-in-dunya-news-interview-kamran-khan-dkks/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Imran Khan did not ask for COAS’s extension - Soch Fact Check",
+      "published": "2022-09-19",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/pm-imran-khans-joke-about-bankers-attire-misrepresented-as-directive/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "PM Imran Khan’s joke about bankers’ attire misrepresented as directive - Soch Fact Check",
+      "published": "2022-01-24",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/ai-slopper-fabricates-american-sentiment-about-pakistan-post-2025-india-conflict-artificial-intelligence/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "AI slopper fabricates Americans’ sentiment about Pakistan post-2025 India conflict - Soch Fact Check",
+      "published": "2026-05-31",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/no-modi-did-not-admit-pakistan-shot-down-indian-rafales-in-may-2025/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "No, Modi did not admit Pakistan shot down Indian Rafales in May 2025 - Soch Fact Check",
+      "published": "2026-02-27",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/video-of-aleema-khan-calling-asim-munir-a-radicalised-islamist-is-doctored/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Video of Aleema Khan calling Asim Munir a ‘radicalised Islamist’ is doctored",
+      "published": "2025-12-11",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/no-evidence-pakistan-zindabad-song-by-indian-canadian-sikh-singer-bv-singh-is-authentic-ai/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "No evidence ‘Pakistan Zindabad’ song by Indian-Canadian Sikh singer is authentic",
+      "published": "2025-10-01",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/india-defence-chief-gen-anil-chauhan-did-not-admit-to-losing-seven-jets-in-pakistan-war-may-2025/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Top Indian military official did not admit to losing seven jets in Pakistan war",
+      "published": "2025-09-30",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/did-donald-trump-really-blame-india-for-pakistan-floods-2025/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Did Trump really blame India for Pakistan floods?",
+      "published": "2025-09-30",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/did-trump-troll-india-by-wearing-fighter-jet-pin-during-meeting-with-pakistani-leaders/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Did Trump ‘troll’ India by wearing jet pin in meeting with Pakistani leaders?",
+      "published": "2025-09-30",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/image-of-dua-lipa-wearing-pakistan-cricket-teams-jersey-is-altered/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Image of Dua Lipa wearing Pakistan cricket team’s jersey is altered",
+      "published": "2025-09-30",
+      "in_window": false,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/the-daily-telegraph-did-not-publish-article-praising-pakistan-air-force/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "The Daily Telegraph did not publish article praising Pakistan Air Force - Soch Fact Check",
+      "published": "2025-07-25",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/no-pakistan-did-not-admit-to-taking-part-in-the-pulwama-terror-attack/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "No, Pakistan did not admit to taking part in the Pulwama terror attack - Soch Fact Check",
+      "published": "2025-06-20",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/image-does-not-show-indian-jet-shot-down-by-pakistan-air-force/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Image does not show Indian jet shot down by Pakistan Air Force - Soch Fact Check",
+      "published": "2025-05-31",
+      "in_window": true,
+      "text_encodable_guess": false,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/indian-pilot-shivangi-singh-landed-in-pakistan/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Indian pilot Shivangi Singh landed in Pakistan? - Soch Fact Check",
+      "published": "2025-05-31",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/fake-letter-imran-khan-linked-to-pakistan-army-chief-gen-qamar-bajwa-noshki-panjgur/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Fake letter to Imran Khan linked to Pakistan Army Chief — Soch Fact Check",
+      "published": "2022-02-25",
+      "in_window": false,
+      "text_encodable_guess": true,
+      "user_verified": false
+    },
+    {
+      "url": "https://www.sochfactcheck.com/indian-outlets-falsely-claim-pakistan-army-plane-caught-fire-at-lahore-airport/",
+      "http": 200,
+      "outlet": "Soch",
+      "title": "Indian outlets falsely claim Pakistan Army plane caught fire at Lahore Airport",
+      "published": "2025-04-30",
+      "in_window": true,
+      "text_encodable_guess": true,
+      "user_verified": false
+    }
+  ],
+  "user_verified": false
+}

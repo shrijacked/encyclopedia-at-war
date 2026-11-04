@@ -1,0 +1,15 @@
+{
+  "what_this_is": "Cited-domain overlap between the Hindi war page's first save and the English war page at that moment. user_verified is false. A username is not stored.",
+  "hindi_created": "2025-05-12T11:40:51Z",
+  "hindi_first_bytes": 124693,
+  "hindi_revisions": 27,
+  "hindi_edits_after_creation": 26,
+  "creation_summary_mentions_translation": false,
+  "contenttranslation_tag": false,
+  "english_revision_timestamp": "2025-05-12T11:13:42Z",
+  "hindi_domains": 91,
+  "english_domains": 91,
+  "shared_domains": 91,
+  "jaccard": 1.0,
+  "user_verified": false
+}

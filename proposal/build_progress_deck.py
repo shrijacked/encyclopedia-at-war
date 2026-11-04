@@ -749,9 +749,219 @@ def add_country_slide(path: Path = OUT) -> Path:
     return path
 
 
+def _swap_picture(slide, left, top, width, height, image: Path) -> None:
+    from pptx.enum.shapes import MSO_SHAPE_TYPE
+
+    for shape in list(slide.shapes):
+        if shape.shape_type == MSO_SHAPE_TYPE.PICTURE:
+            shape._element.getparent().remove(shape._element)
+    slide.shapes.add_picture(str(image), left, top, width, height)
+
+
+def fix_network_slides(path: Path = OUT) -> Path:
+    """New revert graph: 585 people, 687 lines, 16 labelled lines. Still inconclusive."""
+    deck = Presentation(path)
+    people = _slide_has(deck, "Each dot is a person.")
+    sign = _slide_has(deck, "What points toward India means.")
+    lines = _slide_has(deck, "What those 16 lines are.") or _slide_has(deck, "What those 8 lines are.")
+    colored = _slide_has(deck, "What changes if we color the dots by country.")
+    if None in (people, sign, lines, colored):
+        raise SystemExit("Could not find the network slides.")
+    for shape in deck.slides[people].shapes:
+        if shape.has_text_frame and shape.text_frame.text.startswith("A line means one person undid"):
+            _fill_frame(
+                shape,
+                [
+                    "A line means one person undid the other's edit. The dots are not colored by country. We looked up all 585 people. 46 have a public country sign: 45 point toward India, 1 toward Pakistan. Only 16 lines join two of those people. Too few to decide.",
+                ],
+                18,
+                space_after=8,
+            )
+    _swap_picture(
+        deck.slides[people], Inches(1.05), Inches(2.32), Inches(11.08), Inches(4.55),
+        OUT.parent.parent / "figures/tales/revert_ties.png",
+    )
+    for shape in deck.slides[sign].shapes:
+        if shape.has_text_frame and shape.text_frame.text.startswith("This does not mean"):
+            _fill_frame(
+                shape,
+                [
+                    "This does not mean 45 people are Indian and 1 person is Pakistani. We do not know anyone's nationality, or where they live.",
+                    "Wikipedia does not list a country for an editor. The only mark we can see is which other language editions they also edit. A sign counts only after at least 5 edits. One stray edit does not count.",
+                    "It points toward India when those 5 edits are on an Indian-language Wikipedia: Hindi, Bengali, Tamil, Telugu, Marathi, Malayalam, Kannada, Gujarati, Odia, Sanskrit, Nepali, or Assamese. And the person does not also have 5 edits on a Pakistani-language Wikipedia.",
+                    "It points toward Pakistan when those 5 edits are on Urdu, Punjabi, Sindhi, or Pashto Wikipedia, and the person does not also have 5 edits on an Indian-language Wikipedia.",
+                    "We looked up every person in the picture. 46 have one of these signs. 45 fall on the India side. 1 falls on the Pakistan side. The other 539 have no sign.",
+                ],
+                16,
+                space_after=8,
+            )
+    for shape in deck.slides[lines].shapes:
+        if not shape.has_text_frame:
+            continue
+        text = shape.text_frame.text
+        if "THE 8 LINES" in text:
+            _replace_run_text(shape, text.replace("THE 8 LINES", "THE 16 LINES"))
+        elif text.startswith("What those 8 lines"):
+            _replace_run_text(shape, "What those 16 lines are.")
+        elif text.startswith("The previous picture"):
+            _fill_frame(
+                shape,
+                [
+                    "The previous picture has 585 people and 687 lines. A line means one person undid the other's edit. Those dots are not colored by country.",
+                    "The sign on the previous slide is not a nationality. It exists for 46 people. 45 signs point toward India. 1 points toward Pakistan. The other 539 people have no sign.",
+                    "The chart counts a line only when both people have a sign. Only 16 lines pass. 2 of those 16 connect an India sign to the Pakistan sign. The other 14 connect two India signs.",
+                    "The grey bar is the random guess. Because 45 of the 46 signs say India, chance would draw a cross on fewer than 1 of these 16 lines. We saw 2.",
+                    "p = 0.33 means a gap this size would still show up about one time in three. Power = 0.04 means the test is too weak to answer either way.",
+                    "On the talk page a line is a reply, not a fight. 46 replies join two people with a sign, and none of those 46 cross. p = 0.4. That is not an echo chamber we can call.",
+                ],
+                15,
+                space_after=6,
+            )
+    for shape in deck.slides[colored].shapes:
+        if shape.has_text_frame and (
+            shape.text_frame.text.startswith("This is the same picture")
+            or shape.text_frame.text.startswith("Grey means")
+        ):
+            _fill_frame(
+                shape,
+                [
+                    "This is the same picture. The only change is the color.",
+                    "Grey means no country sign. There are 539 grey dots.",
+                    "Dark blue is the India editing sign. 45 dots. Blue is not a nationality.",
+                    "The one rust dot is the Pakistan editing sign.",
+                    "Coloring does not reveal two camps. Almost every dot stays grey.",
+                ],
+                16,
+                space_after=8,
+            )
+    _swap_picture(
+        deck.slides[colored], Inches(7.05), Inches(1.85), Inches(5.45), Inches(4.55),
+        OUT.parent.parent / "figures/tales/revert_ties_by_country.png",
+    )
+    donor = deck.slides[people]
+    _notes(deck.slides[people], "585 people, 687 lines. 46 have a sign, 45 toward India and 1 toward Pakistan. 16 lines join two signed people. I do not decide from that.", donor=donor)
+    _notes(deck.slides[sign], "45 and 1 are editing signs, not nationalities. We looked up every person in the picture. 539 have no sign.", donor=donor)
+    _notes(deck.slides[lines], "16 labelled lines. 2 cross. p = 0.33. Power = 0.04. Then the talk page: 46 signed replies, none cross, p = 0.4. Not an echo chamber I can call.", donor=donor)
+    _notes(deck.slides[colored], "539 grey, 45 blue, 1 rust. Coloring does not make two camps.", donor=donor)
+    deck.save(path)
+    return path
+
+
+def fix_claim_slides(path: Path = OUT) -> Path:
+    """Soch census and the rewording check. Does not change the signed count of 25."""
+    deck = Presentation(path)
+    listed = _slide_has(deck, "The 113 lines came off fact-check pages")
+    if listed is None:
+        raise SystemExit("Could not find the claim-list slide.")
+    slide = deck.slides[listed]
+    for shape in slide.shapes:
+        if not shape.has_text_frame:
+            continue
+        text = shape.text_frame.text
+        if text.startswith("The 113 lines came off"):
+            _fill_frame(
+                shape,
+                [
+                    "The 113 lines came off fact-check pages. Some are a relative's quote. Some are about a recycled video. Some are the same claim printed twice.",
+                    "After reading each line, 25 are false sentences that could appear in an encyclopedia article. Ten make India look right. Thirteen make Pakistan look right. Two flatter neither side.",
+                    "Alt News, BOOM, and DFRAC are Indian. PIB's videos were not watched. Soch Fact Check, in Pakistan, had 34 pages in the same weeks. From the titles, 19 look like sentences and 15 are videos. Those Soch codes are not checked yet. AFP's site refused the connection.",
+                    "This list can tell us what these outlets debunked. It cannot, by itself, tell the full story of what each side claimed.",
+                ],
+                16,
+                space_after=8,
+            )
+    found = _slide_has(deck, "None of the 25 sentences is still written as fact")
+    if found is not None:
+        for shape in deck.slides[found].shapes:
+            if shape.has_text_frame and shape.text_frame.text.startswith("None of the 25"):
+                _fill_frame(
+                    shape,
+                    [
+                        "None of the 25 sentences is still written as fact.",
+                        "Both sentences we found make India look right. We did not find one that makes Pakistan look right stated as fact. Our first fact-checkers are Indian, so this is a count, not a conclusion about the two countries.",
+                        "A check with reworded sentences caught 51 of 75. The search can miss a sentence that uses different words. Hindi and Urdu patterns for these two sentences found no copy of them.",
+                    ],
+                    16,
+                    space_after=8,
+                )
+    deck.save(path)
+    return path
+
+
+def fix_citation_slide(path: Path = OUT) -> Path:
+    """The news-site slide. Numbers are the rebuilt added-in-window count."""
+    deck = Presentation(path)
+    index = _slide_has(deck, "Each Wikipedia page names the websites")
+    if index is None:
+        raise SystemExit("Could not find the news-site slide.")
+    slide = deck.slides[index]
+    for shape in slide.shapes:
+        if not shape.has_text_frame:
+            continue
+        if shape.text_frame.text.startswith("Each Wikipedia page names"):
+            _fill_frame(
+                shape,
+                [
+                    "A news site counts only if it was added between 22 April and 30 June, and only if the link sits in a reference. An archive link counts as the original site, not as the archive.",
+                    "On that count, 29% of the news sites still have no country. We publish a nationality table only when the unknown share is under 20%. It is not.",
+                    "Wikidata's country lookup did not answer, so those sites stay unknown. We will not guess a country. We will not say that Hindi avoids Pakistani newspapers, or that Urdu avoids Indian ones.",
+                ],
+                18,
+                space_after=10,
+            )
+    _notes(
+        slide,
+        "The old count, where more than half the sites had no country, is retired. This is a new count: links added during the war. 29% are still unknown, so the table stays unpublished.",
+        donor=deck.slides[5],
+    )
+    deck.save(path)
+    return path
+
+
+def fix_hindi_slide(path: Path = OUT) -> Path:
+    """Slide about the Hindi war page. Uses the domain overlap, not a guess."""
+    deck = Presentation(path)
+    index = _slide_has(deck, "The Hindi page about the war was created")
+    if index is None:
+        raise SystemExit("Could not find the Hindi and Urdu slide.")
+    slide = deck.slides[index]
+    for shape in slide.shapes:
+        if not shape.has_text_frame:
+            continue
+        text = shape.text_frame.text
+        if text.startswith("The Hindi page about the war"):
+            _fill_frame(
+                shape,
+                [
+                    "The Hindi page about the war was created on 12 May, two days after the fighting stopped. The first save was already 124,693 bytes. 26 edits came after that.",
+                    "That first save cited 91 websites. All 91 were already on the English page 27 minutes earlier. The sources match a copy. The save is tagged as a visual-editor edit, not as Wikipedia's translation tool, and the edit summary does not say translated.",
+                    "The 39-second Karachi sentence was already gone before this page existed.",
+                    "The Urdu page was created on 7 May, while the fighting was still going on. It started short and grew as people wrote it.",
+                    "Where Hindi or Urdu mentions Karachi, the sentence says Pakistan claimed that drones were sent toward the city. That is not the admission about the port. The Urdu page also says one JF-17 was shot down. That is not the sentence about the spokesperson admitting two losses.",
+                ],
+                16,
+                space_after=8,
+            )
+    _notes(
+        slide,
+        "The first Hindi save has the same 91 sources as the English page 27 minutes earlier. It is not tagged as Wikipedia's translation tool. 26 edits came after the first save. Urdu was written during the fighting.",
+        donor=deck.slides[5],
+    )
+    deck.save(path)
+    return path
+
+
 if __name__ == "__main__":
     import sys
-    if "--explain-sign" in sys.argv:
+    if "--network-slides" in sys.argv:
+        print(fix_network_slides())
+    elif "--claim-slides" in sys.argv:
+        print(fix_claim_slides())
+    elif "--citation-slide" in sys.argv:
+        print(fix_citation_slide())
+    elif "--hindi-slide" in sys.argv:
+        print(fix_hindi_slide())
+    elif "--explain-sign" in sys.argv:
         print(explain_country_sign())
     elif "--fix-chart-slides" in sys.argv:
         print(fix_chart_slides())

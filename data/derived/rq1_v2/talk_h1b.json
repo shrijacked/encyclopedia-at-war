@@ -1,0 +1,37 @@
+{
+  "what_this_is": "H1b. An echo chamber would put reply ties inside a side more often than a label shuffle. The instructor expects no echo chamber. user_verified is false.",
+  "reply_nodes": 446,
+  "reply_edges": 2452,
+  "between_group_test": {
+    "statistic": "cross_camp_revert_share",
+    "n_labeled_nodes": 42,
+    "n_labeled_pairs": 46,
+    "observed": 0.0,
+    "expected_under_null": 0.0943552247900072,
+    "pvalue": 0.4,
+    "n_perm": 999
+  },
+  "power_at_real_coverage": {
+    "n_nodes": 446,
+    "n_edges": 2452,
+    "frac_labeled": 0.09417040358744394,
+    "cross_prob_assumed": 0.2,
+    "n_sims": 100,
+    "detection_rate": 0.71,
+    "alpha": 0.05,
+    "note": "Share of planted-camp graphs at this size/coverage where the test reached significance."
+  },
+  "plain_reading": "None of the 46 signed replies cross. Chance already expected only about 9% to cross, because almost every sign points toward India. p = 0.4, so this is not an echo chamber the test can call. The stored verdict word 'refuted' is the old function's name for 'not a significant departure'. It is not a finding that sides were absent.",
+  "direction": "more_inside_than_chance",
+  "verdict": {
+    "h1": "refuted",
+    "reason": "Test had adequate power, yet cross-camp reverts do not depart from the null. No two-camp antagonism at the cluster level.",
+    "cluster_level_only": true,
+    "persons_labeled_nationalist": 0,
+    "tenure_context": {
+      "brokers_older": false,
+      "pvalue": null
+    }
+  },
+  "user_verified": false
+}

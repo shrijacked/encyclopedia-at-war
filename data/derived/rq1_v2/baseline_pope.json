@@ -1,0 +1,31 @@
+{
+  "what_this_is": "Comparison revert network. Death and funeral of Pope Francis, 21 Apr\u201330 Jun 2025. Not a national two-side conflict. No username is stored in this file.",
+  "title": "Death and funeral of Pope Francis",
+  "window": "2025-04-21T00:00:00Z..2025-06-30T23:59:59Z",
+  "revisions_in_window": 1242,
+  "revert": {
+    "editors_nonbot": 369,
+    "nodes": 369,
+    "signed_revert_edges": 73,
+    "sha1_reverts": 109,
+    "primary_reverts": 94,
+    "detector": "tag",
+    "pages_with_tags": 1,
+    "detector_agreement": [
+      {
+        "title": "Death and funeral of Pope Francis",
+        "tag_reverts": 51,
+        "sha1_reverts": 49,
+        "in_both": 48,
+        "tag_only": 3,
+        "sha1_only": 1
+      }
+    ],
+    "summary_reverts": 46,
+    "weakly_connected_components": 326,
+    "density": 0.0005375868976081065,
+    "mean_degree": 0.3956639566395664,
+    "max_degree": 11
+  },
+  "user_verified": false
+}
