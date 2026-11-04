@@ -3,8 +3,8 @@
 null for the community count.
 
 Writes data/derived/rq1_v2/ alongside the Week 5/6 files (originals untouched).
-Does not download. The comparison-article baseline (audit L7) needs a fresh page
-download and is left as a marked TODO at the end.
+Does not download. If baseline_pope.json is already on disk, the per-1,000-edit
+comparison is written into rq1_v2.json. Otherwise that field stays a TODO.
 """
 
 from __future__ import annotations
@@ -62,6 +62,26 @@ def _load_core_metadata() -> list[dict]:
     return bundles
 
 
+def baseline_comparison(war_edits: int, war_edges: int, pope: dict | None) -> dict:
+    """Per-1,000-edit revert rates. Missing Pope file stays a TODO, not a fake zero."""
+    if not pope:
+        return {
+            "status": "TODO_NETWORK",
+            "note": "The Pope Francis comparison has not been built.",
+        }
+    pope_edits = pope["revisions_in_window"]
+    pope_edges = pope["revert"]["signed_revert_edges"]
+    return {
+        "status": "BUILT",
+        "file": "data/derived/rq1_v2/baseline_pope.json",
+        "war_edits": war_edits,
+        "war_revert_ties_per_1000_edits": round(1000 * war_edges / war_edits, 1) if war_edits else None,
+        "pope_edits": pope_edits,
+        "pope_revert_ties_per_1000_edits": round(1000 * pope_edges / pope_edits, 1) if pope_edits else None,
+        "note": "Editor ids in the Pope file use the Baseline_ prefix and are not the war Editor_ ids.",
+    }
+
+
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     bundles = _load_core_metadata()
@@ -84,11 +104,15 @@ def main() -> None:
     coedit = build_timewindow_coedit_network(core, emap, window_hours=24.0,
                                              edge_csv=OUT / "rq1_v2_coedit_edges.csv")
     emap.save()
+    revert["stats"]["sha1_editor_ties"] = revert["stats"]["sha1_reverts"]
 
     rates = phase_rates(core, PHASES_INSTANT)
     null_model = configuration_model_modularity(revert["graph"], n_null=50, seed=0)
 
     arena_pages = [b.get("title") for b in core if b.get("title") in ARENA_TITLES]
+    war_edits = sum(row["edits"] for row in rates.values())
+    pope_path = OUT / "baseline_pope.json"
+    pope = json.loads(pope_path.read_text()) if pope_path.exists() else None
     payload = {
         "what_this_is": (
             "RQ1 v2. Revert and time-window co-edit networks on the full English core "
@@ -103,14 +127,9 @@ def main() -> None:
         "coedit": coedit["stats"],
         "phases_instant": rates,
         "community_null_model": null_model,
-        "comparison_article_baseline": {
-            "status": "BUILT",
-            "file": "data/derived/rq1_v2/baseline_pope.json",
-            "note": (
-                "Death and funeral of Pope Francis, 21 Apr–30 Jun 2025. "
-                "Editor ids in that file use the Baseline_ prefix and are not the war Editor_ ids."
-            ),
-        },
+        "comparison_article_baseline": baseline_comparison(
+            war_edits, revert["stats"]["signed_revert_edges"], pope
+        ),
     }
     (OUT / "rq1_v2.json").write_text(json.dumps(payload, indent=2, default=str))
 
@@ -125,7 +144,8 @@ def main() -> None:
         f"- Revert nodes: {revert['stats']['nodes']} (`rq1_v2.json` -> `revert.nodes`)",
         f"- Revert edges: {revert['stats']['signed_revert_edges']} (`rq1_v2.json` -> `revert.signed_revert_edges`)",
         f"- Detector: {revert['stats']['detector']} on {revert['stats']['pages_with_tags']} pages (`rq1_v2.json` -> `revert.detector`)",
-        f"- SHA1 editor-ties in the window (one revert can make several): {revert['stats']['sha1_reverts']} (`rq1_v2.json` -> `revert.sha1_reverts`). This is not a count of reverting edits.",
+        f"- SHA1 editor-ties in the window (one revert can make several): {revert['stats']['sha1_editor_ties']} (`rq1_v2.json` -> `revert.sha1_editor_ties`). Reverting edits: {revert['stats']['sha1_reverting_edits']} (`rq1_v2.json` -> `revert.sha1_reverting_edits`).",
+        f"- Comparison, revert ties per 1,000 edits: war {payload['comparison_article_baseline'].get('war_revert_ties_per_1000_edits')}, Pope Francis page {payload['comparison_article_baseline'].get('pope_revert_ties_per_1000_edits')} (`rq1_v2.json` -> `comparison_article_baseline`).",
         f"- Co-edit (<=24h) nodes/edges: {coedit['stats']['nodes']}/{coedit['stats']['edges']} (`rq1_v2.json` -> `coedit`)",
         f"- Community count vs degree-preserving null (modularity z): {null_model.get('z_score')} (`rq1_v2.json` -> `community_null_model.z_score`)",
         "",

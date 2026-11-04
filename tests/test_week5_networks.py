@@ -97,6 +97,41 @@ def test_revert_that_undoes_two_editors_produces_two_ties(tmp_path):
     }
     report = build_en_revert_network([bundle], EditorMap(path=tmp_path / "map.json"))
     assert report["stats"]["signed_revert_edges"] == 2
+    assert report["stats"]["sha1_reverts"] == 2
+    assert report["stats"]["sha1_reverting_edits"] == 1
+
+
+def test_baseline_ids_do_not_reuse_the_war_prefix(tmp_path):
+    from src.runs.baseline_article import relabel_baseline_csv
+
+    path = tmp_path / "edges.csv"
+    path.write_text("source,target\nEditor_001,Editor_002\n")
+    relabel_baseline_csv(path)
+    text = path.read_text()
+    assert "Editor_" not in text
+    assert "Baseline_001,Baseline_002" in text
+
+
+def test_picture_box_does_not_stretch_a_wide_figure():
+    from proposal.build_progress_deck import fit_box
+
+    width, height = fit_box(1108, 455, 3130, 1000)
+    assert width <= 1108 and height <= 455
+    assert abs((width / height) - (3130 / 1000)) < 0.02
+
+
+def test_comparison_rates_come_from_the_pope_file():
+    from src.runs.rq1_rebuild import baseline_comparison
+
+    missing = baseline_comparison(1000, 70, None)
+    assert missing["status"] == "TODO_NETWORK"
+    built = baseline_comparison(9610, 740, {
+        "revisions_in_window": 1242,
+        "revert": {"signed_revert_edges": 73},
+    })
+    assert built["status"] == "BUILT"
+    assert built["pope_revert_ties_per_1000_edits"] == 58.8
+    assert built["war_revert_ties_per_1000_edits"] == 77.0
 
 
 def test_tag_detector_is_the_graph_when_tags_are_passed(tmp_path):

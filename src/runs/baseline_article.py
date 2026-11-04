@@ -63,19 +63,37 @@ def fetch_metadata() -> list[dict]:
     return revisions
 
 
+def relabel_baseline_csv(path: Path) -> None:
+    """The comparison network must not reuse the war pages' Editor_ ids."""
+    path.write_text(path.read_text().replace("Editor_", "Baseline_"))
+
+
+def ties_per_thousand(edges: int, edits: int) -> float:
+    if not edits:
+        return 0.0
+    return round(1000 * edges / edits, 1)
+
+
 def main() -> None:
-    revisions = fetch_metadata()
-    tags = fetch_revision_tags("en", TITLE)
     bundle_path = RAW / "baseline__en__Death and funeral of Pope Francis.json"
-    bundle_path.write_text(json.dumps({"title": TITLE, "revisions": revisions}))
-    (RAW / "tags__en__Death and funeral of Pope Francis.json").write_text(json.dumps(tags))
+    tags_path = RAW / "tags__en__Death and funeral of Pope Francis.json"
+    if bundle_path.exists() and tags_path.exists() and "--fetch" not in sys.argv:
+        revisions = json.loads(bundle_path.read_text())["revisions"]
+        tags = json.loads(tags_path.read_text())
+    else:
+        revisions = fetch_metadata()
+        tags = fetch_revision_tags("en", TITLE)
+        bundle_path.write_text(json.dumps({"title": TITLE, "revisions": revisions}))
+        tags_path.write_text(json.dumps(tags))
+    edge_csv = OUT / "baseline_revert_edges.csv"
     report = build_en_revert_network(
         [{"edition": "en", "title": TITLE, "revisions": revisions}],
         EditorMap(path=RAW / "baseline_editor_map.json"),
-        edge_csv=OUT / "baseline_revert_edges.csv",
+        edge_csv=edge_csv,
         tags_by_title={TITLE: tags},
         edge_window=(START, END),
     )
+    relabel_baseline_csv(edge_csv)
     stats = {key: value for key, value in report["stats"].items() if key != "top_betweenness"}
     payload = {
         "what_this_is": (
@@ -86,6 +104,10 @@ def main() -> None:
         "title": TITLE,
         "window": f"{START}..{END}",
         "revisions_in_window": len(revisions),
+        "editor_id_prefix": "Baseline_",
+        "revert_ties_per_1000_edits": ties_per_thousand(
+            stats.get("signed_revert_edges") or 0, len(revisions)
+        ),
         "revert": stats,
         "user_verified": False,
     }

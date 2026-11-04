@@ -75,6 +75,7 @@ def build_en_revert_network(
     edges_raw = []
     summary_reverts = 0
     sha_reverts = 0
+    sha_reverting_edits = 0
     primary_reverts = 0
     pages_with_tags = 0
     agreements = []
@@ -100,6 +101,7 @@ def build_en_revert_network(
         sha_kept = [e for e in sha_edges if _in_window(e.get("timestamp"), edge_window)]
         chosen_kept = [e for e in chosen if _in_window(e.get("timestamp"), edge_window)]
         sha_reverts += len(sha_kept)
+        sha_reverting_edits += len({e["rev_id"] for e in sha_kept})
         primary_reverts += len(chosen_kept)
         if tags is not None:
             tag_ids = {e["rev_id"] for e in chosen_kept}
@@ -155,6 +157,7 @@ def build_en_revert_network(
         "nodes": n_nodes,
         "signed_revert_edges": n_edges,
         "sha1_reverts": sha_reverts,
+        "sha1_reverting_edits": sha_reverting_edits,
         "primary_reverts": primary_reverts,
         "detector": "tag" if pages_with_tags else "sha1_identity_multi",
         "pages_with_tags": pages_with_tags,

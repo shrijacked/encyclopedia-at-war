@@ -3,11 +3,14 @@
   "title": "Death and funeral of Pope Francis",
   "window": "2025-04-21T00:00:00Z..2025-06-30T23:59:59Z",
   "revisions_in_window": 1242,
+  "editor_id_prefix": "Baseline_",
+  "revert_ties_per_1000_edits": 58.8,
   "revert": {
     "editors_nonbot": 369,
     "nodes": 369,
     "signed_revert_edges": 73,
     "sha1_reverts": 109,
+    "sha1_reverting_edits": 49,
     "primary_reverts": 94,
     "detector": "tag",
     "pages_with_tags": 1,
@@ -27,9 +30,5 @@
     "mean_degree": 0.3956639566395664,
     "max_degree": 11
   },
-  "user_verified": false,
-  "editor_id_prefix": "Baseline_",
-  "revert_ties_per_1000_edits": 58.8,
-  "war_revert_ties_per_1000_edits": 77.0,
-  "comparison_note": "Directed revert ties per 1,000 edits. The war number is the 62-page core. This page is one article. Editor ids use the Baseline_ prefix."
+  "user_verified": false
 }

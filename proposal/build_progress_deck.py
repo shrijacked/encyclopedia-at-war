@@ -749,13 +749,34 @@ def add_country_slide(path: Path = OUT) -> Path:
     return path
 
 
+def fit_box(box_w: int, box_h: int, pixel_w: int, pixel_h: int) -> tuple[int, int]:
+    """Largest size that fits in the box and keeps the picture's aspect ratio."""
+    image_ratio = pixel_w / pixel_h
+    if box_w / box_h > image_ratio:
+        return int(box_h * image_ratio), box_h
+    return box_w, int(box_w / image_ratio)
+
+
 def _swap_picture(slide, left, top, width, height, image: Path) -> None:
+    """Fit the picture inside the box without stretching it."""
+    import struct
+
     from pptx.enum.shapes import MSO_SHAPE_TYPE
 
     for shape in list(slide.shapes):
         if shape.shape_type == MSO_SHAPE_TYPE.PICTURE:
             shape._element.getparent().remove(shape._element)
-    slide.shapes.add_picture(str(image), left, top, width, height)
+    header = image.read_bytes()[16:24]
+    pixel_w, pixel_h = struct.unpack(">II", header)
+    box_w, box_h = int(width), int(height)
+    new_w, new_h = fit_box(box_w, box_h, pixel_w, pixel_h)
+    slide.shapes.add_picture(
+        str(image),
+        int(left) + (box_w - new_w) // 2,
+        int(top) + (box_h - new_h) // 2,
+        new_w,
+        new_h,
+    )
 
 
 def fix_network_slides(path: Path = OUT) -> Path:
@@ -879,7 +900,7 @@ def fix_claim_slides(path: Path = OUT) -> Path:
                     [
                         "None of the 25 sentences is still written as fact.",
                         "Both sentences we found make India look right. We did not find one that makes Pakistan look right stated as fact. Our first fact-checkers are Indian, so this is a count, not a conclusion about the two countries.",
-                        "Hindi and Urdu wording for these two sentences was searched and not found. A planted sentence check is not a measure of how often the search misses a real sentence.",
+                        "Hindi and Urdu wording for these two sentences was searched and not found.",
                     ],
                     16,
                     space_after=8,
