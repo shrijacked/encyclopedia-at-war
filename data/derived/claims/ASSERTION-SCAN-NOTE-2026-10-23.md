@@ -1,6 +1,6 @@
 # Assertion scan — 23 October 2026
 
-Searched the 25 conflict false statements for text the page states as fact. A debunk, a negation, or an attribution does not count. `user_verified` is false. Patterns are English only, so a Hindi or Urdu sentence that never uses those English words is not in this count.
+Searched the 25 conflict false statements for text the page states as fact. A debunk, a negation, or an attribution does not count. The student signed this scan on 4 November 2026 (`user_verified` true, `verified_by` student). Patterns are English only, so a Hindi or Urdu sentence that never uses those English words is not in this count.
 
 Pages scanned: 86. Pages skipped (none of the anchor words): 52.
 

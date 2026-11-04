@@ -110,20 +110,21 @@ def main() -> None:
     live = [r for r in rows if r["created_before_strikes"] and r["provenance"] == "grew_live"]
     payload = {
         "what_this_is": (
-            "hi/ur provenance (audit L6). 'grew_live' + created before the strikes are the "
-            "pages that were genuinely LIVE during the event; the rest are post-hoc or bulk "
-            "translations and must not be read as wartime editing behaviour. Lag is vs the "
-            "English counterpart's creation where that is reliably known."
+            "hi/ur provenance (audit L6). existed_before_strikes lists pages that already "
+            "existed before the strikes and were not a bulk import. That includes ordinary "
+            "pages such as a biography, so it is not a list of wartime editing. A page created "
+            "after the ceasefire, or created as one large first save, is not in that list. "
+            "Lag is vs the English counterpart's creation where that is reliably known."
         ),
         "strikes_instant": STRIKES_UTC,
         "event_end": EVENT_END_TS,
         "n_pages": len(rows),
-        "n_live_during_event": len(live),
-        "live_pages": [f"{r['edition']}:{r['title']}" for r in live],
+        "n_existed_before_strikes": len(live),
+        "existed_before_strikes": [f"{r['edition']}:{r['title']}" for r in live],
         "pages": rows,
     }
     (CORPUS_DIR / "hiur_provenance.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2))
-    print(f"provenance: {len(rows)} hi/ur pages, {len(live)} live during the event")
+    print(f"provenance: {len(rows)} hi/ur pages, {len(live)} existed before the strikes and were not a bulk import")
     for r in rows:
         if r["title"] and ("संघर्ष" in r["title"] or "تنازع" in r["title"] or "हमला" in r["title"] or "حملہ" in r["title"]):
             print(f"  {r['edition']} {r['title'][:24]}: created {r['creation_ts']} "

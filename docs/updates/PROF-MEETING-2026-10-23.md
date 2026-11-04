@@ -55,7 +55,7 @@ The transcript says 113 claims, down from 130, and about 70% done. In the repo t
 
 The four outlets in the design are Alt News, BOOM, DFRAC, and PIB. The transcript names Alt News and PIB. BOOM and DFRAC are the other two already in the catalogue. PIB's May PDF had no extractable text, and many PIB checks are short videos. A conclusion that needs those videos is not available until the videos are watched. This coding pass does not watch them.
 
-The student delegated the line coding, the match reading, and the revert reading on 23 October, and asked for a written note on every judgment. That delegation is recorded on each file. `user_verified` stays false: an assistant code is not an independent human code.
+The student delegated the line coding, the match reading, and the revert reading on 23 October, and asked for a written note on every judgment. That delegation is recorded on each file. On 4 November 2026 the student signed those four files (`claim_coding_2026-10-23.json`, `match_review_2026-10-23.json`, `revert_review_2026-10-23.json`, `assertion_scan_2026-10-23.json`). `user_verified` is true on them. A later scan is a different file and is not covered by this signature.
 
 ## What this meeting did not do
 

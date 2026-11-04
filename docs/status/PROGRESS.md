@@ -2,14 +2,25 @@
 
 **Course week:** 7. See the audit correction below — several Week 3–7 gates are NOT met.  
 **Hard rule (student, 2026-09-22):** Do not start the next week until the current week's gate in `docs/design/PROJECT.md` §8 is met.  
-**Updated:** 2026-10-27 (meeting leftovers closed under the title Tales of Two Sides)  
-**Mode this session:** WORK — apply the 23 Oct meeting, then the delegated claim, match, and revert reads
+**Updated:** 2026-11-04 (student signed the 23 October coding; audit fixes in progress)  
+**Mode this session:** WORK — fix the audit findings
+
+## Sign-off (2026-11-04)
+
+The student checked the 23 October claim coding, match reading, revert reading, and assertion scan, and signed them. `user_verified` is true, `verified_by` is `student`, `verified_on` is `2026-11-04` on:
+
+- `data/derived/claims/claim_coding_2026-10-23.json`
+- `data/derived/claims/match_review_2026-10-23.json`
+- `data/derived/claims/revert_review_2026-10-23.json`
+- `data/derived/claims/assertion_scan_2026-10-23.json`
+
+Anything produced after this date (new fact-checker rows, Hindi and Urdu wording, talk-page parsing, new country labels) stays `user_verified: false` until it is checked.
 
 ## Meeting (2026-10-23)
 
 Record: `docs/updates/PROF-MEETING-2026-10-23.md`. Pitch is now the two sides during Operation Sindoor, then Wikipedia as a platform treated as neutral. RQ2 stays its own question. RQ1 is read with RQ3, RQ2 with RQ4, RQ5 is an observation. The camp hypothesis is now "more links across sides than inside them," and the labelled graph still cannot test it (8 pairs, power 0). The September yes/no list is still open except that "no camps" stays withdrawn.
 
-Delegated reads, all `user_verified: false`:
+Delegated reads. Signed by the student on 4 November 2026 (see Sign-off above):
 
 - Claims: `data/derived/claims/claim_coding_2026-10-23.json`. 113 lines, 6 code changes, **25** conflict false statements (10 pro-India, 13 pro-Pakistan, 2 neutral). Under 100, so the census fallback stands. Note: `CLAIM-CODING-NOTE-2026-10-23.md`.
 - Matches: `data/derived/claims/match_review_2026-10-23.json`. 21 hits. One false statement asserted as fact: Karachi Port, 39 seconds on 9 May, checked in the raw text. The other hits are denials, wrong phrases, citations, or the disputed Rafale line.

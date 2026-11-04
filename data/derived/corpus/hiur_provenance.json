@@ -1,10 +1,10 @@
 {
-  "what_this_is": "hi/ur provenance (audit L6). 'grew_live' + created before the strikes are the pages that were genuinely LIVE during the event; the rest are post-hoc or bulk translations and must not be read as wartime editing behaviour. Lag is vs the English counterpart's creation where that is reliably known.",
+  "what_this_is": "hi/ur provenance (audit L6). existed_before_strikes lists pages that already existed before the strikes and were not a bulk import. That includes ordinary pages such as a biography, so it is not a list of wartime editing. A page created after the ceasefire, or created as one large first save, is not in that list. Lag is vs the English counterpart's creation where that is reliably known.",
   "strikes_instant": "2025-05-06T19:35:00Z",
   "event_end": "2025-06-30T23:59:59Z",
   "n_pages": 75,
-  "n_live_during_event": 57,
-  "live_pages": [
+  "n_existed_before_strikes": 57,
+  "existed_before_strikes": [
     "hi:एस-400 मिसाइल प्रणाली",
     "hi:कश्मीर विवाद",
     "hi:चेंगदू जे-10",

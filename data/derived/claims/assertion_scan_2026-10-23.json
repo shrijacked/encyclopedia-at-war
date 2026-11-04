@@ -1,5 +1,5 @@
 {
-  "what_this_is": "Assertion episodes for the 25 conflict false statements. A sentence that calls the claim false, or attributes it to someone, is not an episode. user_verified is false. English search patterns only.",
+  "what_this_is": "Assertion episodes for the 25 conflict false statements. A sentence that calls the claim false, or attributes it to someone, is not an episode. The student signed this file on 4 November 2026. English search patterns only.",
   "n_statements": 25,
   "pages_scanned": 86,
   "pages_skipped_no_anchor": 52,
@@ -257,6 +257,8 @@
       "revision_states": {}
     }
   },
-  "user_verified": false,
-  "namesake_rejected": "L077 matched Mohammad Yousuf Kataria next to the word killed. The pilot claim requires the name Rohit Kataria. No stored page contains that name."
+  "user_verified": true,
+  "namesake_rejected": "L077 matched Mohammad Yousuf Kataria next to the word killed. The pilot claim requires the name Rohit Kataria. No stored page contains that name.",
+  "verified_by": "student",
+  "verified_on": "2026-11-04"
 }

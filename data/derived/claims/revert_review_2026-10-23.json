@@ -1,5 +1,5 @@
 {
-  "what_this_is": "Delegated re-read of the 100-revert sample, 23 October 2026. Judged from the redacted edit summaries already stored locally. Revision ids and usernames are not in this file. user_verified is false.",
+  "what_this_is": "Delegated re-read of the 100-revert sample, 23 October 2026. Judged from the redacted edit summaries already stored locally. Revision ids and usernames are not in this file. The student signed this file on 4 November 2026.",
   "n": 100,
   "n_changed": 1,
   "summary": {
@@ -29,7 +29,7 @@
       "review_2026_10_23": "Changed from antivandal_or_unexplained to content_dispute. The summary reverts an unexplained removal and says Mumbai is not in the Kashmir valley. That is a factual correction, not vandalism. It is not on the India/Pakistan narrative axis. Still a real interpersonal revert.",
       "revert_summary_redacted": "[[Help:Reverting|Reverting]] unexplained content removal mumbai is not in kashmir valley.",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R002",
@@ -43,7 +43,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) See [[Talk:2025_India–Pakistan_conflict#Al_Jazeera_removal?]] and then conclude who is doing cherry picking and \"Bias",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user])Unexplained removal of WP:RS from Analysis section. Biased editing.",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R003",
@@ -57,7 +57,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "/* Analysis */WP:RS. None of these sources are neutral or third-party. Only use third-party neutral sources, especially in the Analysis section.",
       "reverted_edit_summary_redacted": "/* Analysis */ Added to list",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R004",
@@ -71,7 +71,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) Rv invalid Wikilawyering",
       "reverted_edit_summary_redacted": "/* Analysis */ WP:RHETORIC, WP:DRAMA, WP:POPCORN, WP:INACCURACY, WP:CONTEXTMATTERS. This hyperbole has no place in Wikipedia.",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R005",
@@ -85,7 +85,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "/* Aerial skirmishes */WP:RS",
       "reverted_edit_summary_redacted": "/* Aerial skirmishes */ I did not think any pakistani airfict entred indian airspace?",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R006",
@@ -99,7 +99,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "WP:RS",
       "reverted_edit_summary_redacted": "/* 8 May */",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R007",
@@ -113,7 +113,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) See your talk page. You refuse to discuss, keep pushing and I will take further action as edit warring and WP:OWNING",
       "reverted_edit_summary_redacted": "Every sources are RS. don't push POV",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R008",
@@ -127,7 +127,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) Reverted disruptive edit",
       "reverted_edit_summary_redacted": "news taken down",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R009",
@@ -141,7 +141,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) - an IAF casualty at Udhampur is verified in the New York Times report.",
       "reverted_edit_summary_redacted": "Removed incorrect claims and redundant information not supported by citations and cleaned up the article",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R010",
@@ -155,7 +155,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) See [[WP:RSANI]]. And this is the last warning to stop edit warring. Bring this to the talk page if you are so confid",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user]) So what he gave a interview to ANI so it will be cited also Kugelman is already cited above in article as well by neu",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R011",
@@ -169,7 +169,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Revision of an unsourced edit.",
       "reverted_edit_summary_redacted": "Changed important info",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R012",
@@ -183,7 +183,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Rv copyright violation",
       "reverted_edit_summary_redacted": "Restore sourced content",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R013",
@@ -197,7 +197,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) Its the only tag that can be linked to a talk page discuusion. Mostr commonly used in disputed content.",
       "reverted_edit_summary_redacted": "I don't think this is the right tag; it seems to suggest that the locations/images are possibly inaccurate or nonfactual, while the linked discussion is about the inclusion of the the images",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R014",
@@ -211,7 +211,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Reverted 1 edit by [user] ([user]): Discuss on talk, it has been there for long.",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user])its a calim, not a fact.",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R015",
@@ -225,7 +225,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) Al-Jazeera is a reliable source.",
       "reverted_edit_summary_redacted": "The position of the quote has been adjusted",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R016",
@@ -239,7 +239,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Reverted edit by [user] ([user]) to last version by [user]",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R017",
@@ -253,7 +253,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Please read the report, it says soldier, not officer, don't spread misinformation",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user]) - an IAF casualty at Udhampur is verified in the New York Times report.",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R018",
@@ -267,7 +267,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user])",
       "reverted_edit_summary_redacted": "Image is irrelevant to this section of the article",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R019",
@@ -281,7 +281,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user])",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user]) p",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R020",
@@ -295,7 +295,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Unclear additions- cancelled on 8 may was fine but adding each exam schedule in every city here is not required; Undid revision [diff] by [user] ([user])",
       "reverted_edit_summary_redacted": "These edits are not neutral pov and adding a tweet as a \"report\" to a sensitive issue is quite unique and not encouraged; Undid revision [diff] by [user] ([us",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R021",
@@ -309,7 +309,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]); unsourced",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R022",
@@ -323,7 +323,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "no consensus",
       "reverted_edit_summary_redacted": "Casualities section needs not a justification of India's attack which sources /* Pakistan */",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R023",
@@ -337,7 +337,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) See talk page",
       "reverted_edit_summary_redacted": "Unexplained sourced content removal",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R024",
@@ -351,7 +351,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) - See talk page",
       "reverted_edit_summary_redacted": "There is nothing meant as hilarious addition here other than the factual addition which came from the minister mentioned and not from WP editor; assume good faith and check the facts before",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R025",
@@ -365,7 +365,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) not once there was ever a consensus to use opinion pieces, you need to gain consensus if you want to use it",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user]) partisanal removal, discuss on Talk",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R026",
@@ -379,7 +379,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user]): [user], I am not sure what you are doing here; does the source mix up the strikes on the two days, or are you doing it?",
       "reverted_edit_summary_redacted": "/* Impact */New dimension already covered",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R027",
@@ -393,7 +393,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) it is SOURCED. Kindly counter-source to disprove it",
       "reverted_edit_summary_redacted": "/* Responsibility */ not yet, kindly dont push POV, independent sources needed, not other such reported",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R028",
@@ -407,7 +407,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restore content baselessly removed by Rishu Shukla. Revert addition of a pro-Indian website by Aviator Jr.",
       "reverted_edit_summary_redacted": "/* Analysis */",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R029",
@@ -421,7 +421,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user])I really think we have enough opinions.",
       "reverted_edit_summary_redacted": "/* Analysis */",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R030",
@@ -435,7 +435,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "[[Help:Reverting|Reverting]] unexplained content removal [[Help:Reverting|Reverting]] [[Wikipedia:Vandalism|vandalism]] or test edit",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R031",
@@ -449,7 +449,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) What does adding a citation needed tag have to do with infobox purpose?",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user]) MOS:INFOBOXREF",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R032",
@@ -463,7 +463,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "I explained in the talk page that this is not a verifiable claim but just bits and pieces, \"In one clip - geolocated by BBC Verify to a field near the city of Bathinda in India's Punjab stat",
       "reverted_edit_summary_redacted": "updated",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R033",
@@ -477,7 +477,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user]): Content about Daniel Pearl is [[WP:UNDUE]] for this article, other content was discussed at the talk page and a resolution was reached",
       "reverted_edit_summary_redacted": "International significant coverage event; related and can't be referred as justification; Discuss on talk page before editing again; Undid revision [diff] by",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R034",
@@ -491,7 +491,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Reverted edit by [user] ([user]) to last version by [user]",
       "reverted_edit_summary_redacted": "Factsss",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R035",
@@ -505,7 +505,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) [[MOS:TERRORIST]]",
       "reverted_edit_summary_redacted": "' a terrorist attack occurred in Pahalgam, Kashmir, India, ' as per USA Embassy in India",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R036",
@@ -519,7 +519,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) per [[WP:NOTMEMORIAL]]. Sorry brother but the privacy of the victims is important",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user])",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R037",
@@ -533,7 +533,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) the discussion is ongoing regarding what sources to use, this was added through discussion and should not be unanimou",
       "reverted_edit_summary_redacted": "/* Impact */Disagree with the reason for removal, this happened after a notable event regarding two notable businesses [[Karachi Bakery]] and [[Bombay Bakery]], please list at talk why you t",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R038",
@@ -547,7 +547,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user]): Per [[WP:NOTMEMORIAL]] we do not add list of victims.",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R039",
@@ -561,7 +561,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user]): My bad",
       "reverted_edit_summary_redacted": "/* Reactions */ Don’t need to repeat the country name.",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R040",
@@ -575,7 +575,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Please discuss and respond in talk page before attempting this again.",
       "reverted_edit_summary_redacted": "Adding United Nations General Assembly link",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R041",
@@ -589,7 +589,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user])",
       "reverted_edit_summary_redacted": "Clarified, no doubts or speculation!",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R042",
@@ -603,7 +603,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Every sources are RS. don't push POV",
       "reverted_edit_summary_redacted": "No RS",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R043",
@@ -617,7 +617,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "There is nothing meant as hilarious addition here other than the factual addition which came from the minister mentioned and not from WP editor; assume good faith and check the facts before",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user]) -A completely unexpected and hilarious contribution from an experienced editor!",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R044",
@@ -631,7 +631,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Discussion needed. Undid revision [diff] by [user] ([user])",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R045",
@@ -645,7 +645,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user])not a minor edit",
       "reverted_edit_summary_redacted": "rm clop vio [[mw:MiniEdit| #MiniEdit]]",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R046",
@@ -659,7 +659,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) unexplained removal",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R047",
@@ -673,7 +673,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user]): Significant reverts made without appropriate explanation",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R048",
@@ -687,7 +687,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]); can't be part of that attributed statement",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R049",
@@ -701,7 +701,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restoring link to an existing page with a clearly related article readded by reverting this; Undid revision [diff] by [user] ([user])",
       "reverted_edit_summary_redacted": "Adding a tweet as an \"report\"-edly source over such a sensitive issueclearly presents a lack of understanding of policies with continuos edits of similar structure; Undid revision [[Special:",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R050",
@@ -715,7 +715,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user]): It's covered and sourced in the Responsibility section.",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R051",
@@ -729,7 +729,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) It literally says per Geo TV",
       "reverted_edit_summary_redacted": "rv IP",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R052",
@@ -743,7 +743,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user]): Self revert.",
       "reverted_edit_summary_redacted": "restoe sourced",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R053",
@@ -757,7 +757,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "undid accidentally",
       "reverted_edit_summary_redacted": "Both the media cited are reliable third party sources and the experts quoted are independent; an Australian war analyst and a British commentator. Don't revert without valid arguments.",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R054",
@@ -771,7 +771,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user])",
       "reverted_edit_summary_redacted": "unsourced, https://en.wikipedia.org/w/index.php?title=2025_Pahalgam_attack&diff=prev&oldid=[id]",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R055",
@@ -785,7 +785,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) there have been arrests and violence over the conflict; people protesting or supporting dining outlets is definitely",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user]) the discussion is ongoing regarding what sources to use, this was added through discussion and should not be unanimou",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R056",
@@ -799,7 +799,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Per [[WP:RSPANI]], we shouldn't be using that source; I am unconvinced that the quote is [[WP:DUE]] anyway?",
       "reverted_edit_summary_redacted": "/* Analysis */",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R057",
@@ -813,7 +813,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) Those changes were not made specifically at that edit. Please discuss in talk page before making this revert",
       "reverted_edit_summary_redacted": "rm changes made using explanation of \"revert to stable\".... no such \"stable\" version exists",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R058",
@@ -827,7 +827,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "rv IP",
       "reverted_edit_summary_redacted": "added [[Category:Attacks in Asia in 2025]] using [[WP:HC|HotCat]]",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R059",
@@ -841,7 +841,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user]): I don't think any of this revision is needed; I notice sourced content has been removed as well",
       "reverted_edit_summary_redacted": "it's not timeline section",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R060",
@@ -855,7 +855,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "These edits are not neutral pov and adding a tweet as a \"report\" to a sensitive issue is quite unique and not encouraged; Undid revision [diff] by [user] ([us",
       "reverted_edit_summary_redacted": "Problematic edits by [user] user; refrain from changing entire wordings of the article; Undid revision [diff] by [user] ([user])",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R061",
@@ -869,7 +869,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user])yes I did, both on talk page and the articoes.",
       "reverted_edit_summary_redacted": "No proper justification for removing content [[Special:Diff/[id]|Undue?]]",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R062",
@@ -883,7 +883,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) keep nationalities of planes",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R063",
@@ -897,7 +897,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Reverted edits by [user] ([user]) to last version by [user]",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R064",
@@ -911,7 +911,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user]): Use talk page first",
       "reverted_edit_summary_redacted": "Hilariously [[WP:UNDUE]], discuss in talk page before adding this to [[WP:LEDE]]",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R065",
@@ -925,7 +925,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user]): These are not mentioned in third party sources, these were contested by me, there is no consensus for these, you cannot call them camps or te",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user]) these are claims and presented as such, you have also removed locational info; take it to Talk",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R066",
@@ -939,7 +939,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Loitering munition is the commonly used term",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R067",
@@ -953,7 +953,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user]): If you want to add this claim, then please add also the neutral commentary calling it \"bizarre\"",
       "reverted_edit_summary_redacted": "/* Aerial skirmishes */",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R068",
@@ -967,7 +967,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) ditto. reverted so go to talk",
       "reverted_edit_summary_redacted": "Dreameditsbrooklyn : you cannot pick whivh you like",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R069",
@@ -981,7 +981,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user])",
       "reverted_edit_summary_redacted": "CNN, Reuters and TRT World reports Unidentified planes/Indian Planes being shot down",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R070",
@@ -995,7 +995,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user])",
       "reverted_edit_summary_redacted": "/* top */removed propaganda",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R071",
@@ -1009,7 +1009,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undo per MOS:TERRORIST: \"Value-laden labels – such as calling an organization a cult, an individual a racist, sexist, terrorist, or freedom fighter, or a sexual practice a perversion – may e",
       "reverted_edit_summary_redacted": "Updated to reflect that sources clearly describe the incident as a 'terror attack' or 'terrorist attack ' in title/first line (per [[WP:VERIFY]] and [[WP:SOURCEMISREP]])",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R072",
@@ -1023,7 +1023,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user])",
       "reverted_edit_summary_redacted": "Clarified, no doubts or speculation",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R073",
@@ -1037,7 +1037,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Both the media cited are reliable third party sources and the experts quoted are independent; an Australian war analyst and a British commentator. Don't revert without valid arguments.",
       "reverted_edit_summary_redacted": "The sources that your are quoting that \" India had a superiority\" are not neutral or third-party. Do not make bold statements and conclusions without consensus.",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R074",
@@ -1051,7 +1051,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user])WP: RHETORIC. Wikipedia does not endorse or encourage rhetoric and strong wording. Rhetoric does not belong in Wikiped",
       "reverted_edit_summary_redacted": "/* Analysis */",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R075",
@@ -1065,7 +1065,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "restore before ai content",
       "reverted_edit_summary_redacted": "/* Operation Sindoor */ rmv unsourced and AI-generated content",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R076",
@@ -1079,7 +1079,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "seek consensus first",
       "reverted_edit_summary_redacted": "/* Impact */Since some of the content is newly added",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R077",
@@ -1093,7 +1093,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) Undiscussed, contentious changes should most definitely not be pushed unto the lead. Follow the BRD cycle and get con",
       "reverted_edit_summary_redacted": "There are hundreds of edits being done to this article everyday, are they all being done with prior consensus. We do not have to synthesize many sources in one sentence, we can source this t",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R078",
@@ -1107,7 +1107,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]); Please achieve [[WP:CONSENSUS]] before making further edits",
       "reverted_edit_summary_redacted": "Per talk page",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R079",
@@ -1121,7 +1121,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Reverted 1 edit by [user] ([user]) to last revision by [user]",
       "reverted_edit_summary_redacted": "Added content",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R080",
@@ -1135,7 +1135,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Rv, no improvement",
       "reverted_edit_summary_redacted": "/* top */ Reordering chronologically, and reverting some new content",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R081",
@@ -1149,7 +1149,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) we go as per [[WP:RS]] no source mention’s involvement of foriegn nationals.",
       "reverted_edit_summary_redacted": "Revision of an unsourced edit.",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R082",
@@ -1163,7 +1163,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Restored revision [id] by [user] ([user]): No need for this.",
       "reverted_edit_summary_redacted": "/* 7 May */ No need for this now",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R083",
@@ -1177,7 +1177,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]); that is useful information, which has been here for almost a month; go to talk page again to contest it.",
       "reverted_edit_summary_redacted": "/* 10 May */We are not a newspaper, explosions and flames can cause panic, no country’s people are prone to that",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R084",
@@ -1191,7 +1191,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) Refrain from edit warring. Discuss in Talk page. WP does not endorse WP:RHETORIC, WP:DRAMA, WP:INACCURACY",
       "reverted_edit_summary_redacted": "/* Analysis */ Add",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R085",
@@ -1205,7 +1205,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "This is all gossip, nothing to do with Operation Sindoor; plenty of [[WP:OR]] commentary too",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user]); Why is it \"non-analysis\"?",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R086",
@@ -1219,7 +1219,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "This was reverted before. Please discuss on talk page and get consensus for changing SD. Provide edit summary for future edits. Islamic terrorism is not a attack type. Undid revision [[Speci",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R087",
@@ -1233,7 +1233,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) Reverted restoration of primary source",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user]); Please achieve [[WP:CONSENSUS]] before making further edits",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R088",
@@ -1247,7 +1247,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) See source",
       "reverted_edit_summary_redacted": "/* Casualties */ Fixed typo",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R089",
@@ -1261,7 +1261,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Reverted source removals and original research statements",
       "reverted_edit_summary_redacted": "Removed an unsourced sentence",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R090",
@@ -1275,7 +1275,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) Reverting Vandalism of genuine article",
       "reverted_edit_summary_redacted": "Rv copyright violation",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R091",
@@ -1289,7 +1289,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Read [[WP:NOTMEMORIAL]]",
       "reverted_edit_summary_redacted": "/* International reactions */",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R092",
@@ -1303,7 +1303,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) That's not vandalism. It's preventing a copyright violation. You can't just copy the text directly from a source and",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user]) Reverting Vandalism of genuine article",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R093",
@@ -1317,7 +1317,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user])My removals were not accidental.",
       "reverted_edit_summary_redacted": "/* Analysis */ Adding text that inadvertently got deleted in the crossfire",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R094",
@@ -1331,7 +1331,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user])not minor",
       "reverted_edit_summary_redacted": "Refined page",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R095",
@@ -1345,7 +1345,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Two sources are in the article body",
       "reverted_edit_summary_redacted": "False news, it’s only published on “India TV news” which has reliability issues. If anyone can show minimum 2 sources about this news, then please revert me",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R096",
@@ -1359,7 +1359,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Please discuss and respond in talk page before attempting this again.",
       "reverted_edit_summary_redacted": "Please discuss and respond in talk page before attempting this again.",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R097",
@@ -1373,7 +1373,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]) goodfaith",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R098",
@@ -1387,7 +1387,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Undid revision [diff] by [user] ([user]); unexplained revert; constitutes [[WP:edit warring]]",
       "reverted_edit_summary_redacted": "Undid revision [diff] by [user] ([user])",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R099",
@@ -1401,7 +1401,7 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Reverted 1 edit by [user] ([user]): Unsourced",
       "reverted_edit_summary_redacted": "Added some for details",
-      "user_verified": false
+      "user_verified": true
     },
     {
       "sample_id": "R100",
@@ -1415,7 +1415,10 @@
       "review_2026_10_23": "Kept the September label. Read the redacted revert summary and the undone-edit summary. Did not re-diff the full wikitext for this row.",
       "revert_summary_redacted": "Reverted 2 edits by [user] ([user]): Was there a source that said \"Fifteen days later\" or is it [[WP:OR]]?",
       "reverted_edit_summary_redacted": "",
-      "user_verified": false
+      "user_verified": true
     }
-  ]
+  ],
+  "user_verified": true,
+  "verified_by": "student",
+  "verified_on": "2026-11-04"
 }
