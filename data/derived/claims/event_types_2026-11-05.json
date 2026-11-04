@@ -1,0 +1,38 @@
+{
+  "what_this_is": "Draft. Assigns each of the 25 signed conflict false statements to one event type. user_verified is false. A note is the judgment, not a new claim.",
+  "user_verified": false,
+  "types": [
+    {"id": "pahalgam", "label": "The Pahalgam attack and who was blamed"},
+    {"id": "strikes", "label": "Strikes, damage, and the home front"},
+    {"id": "air_war", "label": "The air war: aircraft, pilots, and losses"},
+    {"id": "leaders", "label": "Leaders, admissions, and surrender"},
+    {"id": "ceasefire", "label": "The ceasefire, diplomacy, and foreign roles"}
+  ],
+  "assignments": [
+    {"line_id": "L017", "event_type": "strikes", "note": "A closed Delhi–Mumbai air route is home-front disruption, not an air-combat loss."},
+    {"line_id": "L018", "event_type": "strikes", "note": "An explosion at Jaipur airport is a damage claim."},
+    {"line_id": "L019", "event_type": "leaders", "note": "The sentence is about what Jaishankar said, so it sits with leaders rather than with the strikes."},
+    {"line_id": "L020", "event_type": "strikes", "note": "Karachi port damage. This is one of the two sentences later stated as fact."},
+    {"line_id": "L022", "event_type": "leaders", "note": "Shehbaz Sharif surrendered. A leader claim."},
+    {"line_id": "L023", "event_type": "strikes", "note": "A named commander killed in a strike on Kotli."},
+    {"line_id": "L024", "event_type": "leaders", "note": "Asim Munir resigned. A leader claim."},
+    {"line_id": "L033", "event_type": "ceasefire", "note": "Trump, the ceasefire, and who was credited."},
+    {"line_id": "L036", "event_type": "leaders", "note": "An invitation to Asim Munir. It is about the person, not the ceasefire talks."},
+    {"line_id": "L038", "event_type": "air_war", "note": "Two JF-17s. This is the other sentence later stated as fact."},
+    {"line_id": "L039", "event_type": "air_war", "note": "A claim about Rafale pilots."},
+    {"line_id": "L041", "event_type": "strikes", "note": "Hazira port. A damage claim."},
+    {"line_id": "L061", "event_type": "air_war", "note": "A graphic comparing military losses. Treated as the air-war loss argument."},
+    {"line_id": "L077", "event_type": "air_war", "note": "A named pilot killed."},
+    {"line_id": "L084", "event_type": "strikes", "note": "What was hit: military sites or civilians. A damage claim."},
+    {"line_id": "L089", "event_type": "leaders", "note": "Shehbaz Sharif admitted defeat."},
+    {"line_id": "L097", "event_type": "strikes", "note": "A radiation leak after a strike."},
+    {"line_id": "L098", "event_type": "air_war", "note": "A named pilot captured."},
+    {"line_id": "L099", "event_type": "leaders", "note": "Modi, Shah, and Jaishankar apologised."},
+    {"line_id": "L103", "event_type": "strikes", "note": "ATMs and ransomware. Home front."},
+    {"line_id": "L105", "event_type": "air_war", "note": "A claim about Chinese help shooting down Indian jets."},
+    {"line_id": "L108", "event_type": "strikes", "note": "A hacked army video link. Home front, not a leader's speech."},
+    {"line_id": "L109", "event_type": "pahalgam", "note": "A UN resolution about who the Pahalgam attackers targeted."},
+    {"line_id": "L111", "event_type": "air_war", "note": "A slogan about the Pakistan Air Force."},
+    {"line_id": "L113", "event_type": "strikes", "note": "Kirana Hills and nuclear fallout. A strike claim."}
+  ]
+}

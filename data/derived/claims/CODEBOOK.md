@@ -55,3 +55,34 @@ same pages in the same weeks. Without it, a short survival time cannot be read a
 - PIB fact-check listing (0 lines so far; the May PDF had no extractable text).
 - Add AFP/Reuters fact-checks and at least one Pakistani fact-checker (e.g. Soch Fact
   Check) so the source pool is not exclusively Indian.
+
+## Event types (5 November 2026) — draft, not signed
+
+Five kinds of event. A statement gets one. The assignment is
+`event_types_2026-11-05.json`. `user_verified` is false.
+
+1. **pahalgam** — the Pahalgam attack and who was blamed.
+2. **strikes** — strikes, damage, and the home front.
+3. **air_war** — aircraft, pilots, and losses.
+4. **leaders** — leaders, admissions, and surrender.
+5. **ceasefire** — the ceasefire, diplomacy, and foreign roles.
+
+## When a fact-checker and the Wikipedia sentence disagree
+
+An attributed sentence ("Pakistan said") is not the page stating the claim.
+A sentence the page calls false is not the page stating the claim.
+A fact-check marked `disputed` is in neither the true group nor the false group.
+Only `stated as fact` opens a longevity episode. This is the working rule for the
+5 November pass. The meeting did not finalize it.
+
+## What counts as a true claim
+
+A true claim needs a quote, stored before anyone searches Wikipedia, from either:
+
+- both governments' own statements, or
+- two international wires.
+
+Reuters returned HTTP 401 and AP returned HTTP 403 on 5 November 2026. The draft
+`true_claims_2026-11-05.json` uses BBC News and The Guardian instead, and it says
+so. That is two international newsrooms, not two wires. A row with one source
+stays out of the comparison. `user_verified` is false.
