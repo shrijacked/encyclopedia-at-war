@@ -15,8 +15,9 @@ ROOT = Path(__file__).resolve().parents[2]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from src.citations import extract_urls
 from src.config import CORPUS_DIR, RAW
-from src.runs.hindi_overlap import EN_TITLE, HI_TITLE, cited_overlap
+from src.runs.hindi_overlap import EN_TITLE, HI_TITLE, cited_overlap, english_text_at
 from src.sentences import plain_sentences
 
 OUT = CORPUS_DIR / "hiur_independence_2026-11-05.json"
@@ -35,6 +36,31 @@ def near_copy_split(new_sentences: list[str], first_sentences: list[str]) -> dic
         if best >= 0.9:
             edited += 1
     return {"edited_copy": edited, "new_wording": len(new_sentences) - edited}
+
+
+def turnover_rows(revisions: list[dict], threshold: int = 20) -> list[dict]:
+    """Edits that add or remove more than `threshold` sentences."""
+    from src.sentences import plain_sentences
+
+    rows = []
+    previous = None
+    for revision in revisions:
+        text = revision.get("content")
+        if not text:
+            continue
+        current = set(plain_sentences(text))
+        if previous is not None:
+            gone = len(previous - current)
+            added = len(current - previous)
+            if gone > threshold or added > threshold:
+                rows.append({
+                    "timestamp": revision.get("timestamp"),
+                    "kept": len(previous & current),
+                    "gone": gone,
+                    "added": added,
+                })
+        previous = current
+    return rows
 
 
 def sentence_share(path: Path) -> dict:
@@ -61,6 +87,20 @@ def main() -> None:
         overlap = cited_overlap(path, english, edition)
         print(f"sentences {edition}", flush=True)
         share = sentence_share(path)
+        if edition == "hi":
+            page = json.loads(path.read_text(encoding="utf-8"))
+            revisions = [rev for rev in page.get("revisions") or [] if rev.get("content")]
+            turnover = turnover_rows(revisions)
+            for row in turnover:
+                rev = next(item for item in revisions if item.get("timestamp") == row["timestamp"])
+                en_ts, en_text = english_text_at(english, row["timestamp"])
+                hindi_sites = set(extract_urls(rev.get("content") or ""))
+                english_sites = set(extract_urls(en_text))
+                row["shared_sites_with_english"] = len(hindi_sites & english_sites)
+                row["hindi_sites"] = len(hindi_sites)
+                row["english_sites"] = len(english_sites)
+                row["english_revision_timestamp"] = en_ts
+            share["turnover"] = turnover
         if overlap.get("page_domains") == 0:
             overlap["first_save_citations"] = 0
             overlap["note"] = "The first save had no citations, so the source overlap says nothing."

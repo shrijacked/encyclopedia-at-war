@@ -26,7 +26,49 @@
         "wording": {
           "edited_copy": 1,
           "new_wording": 232
-        }
+        },
+        "turnover": [
+          {
+            "timestamp": "2025-05-12T14:34:20Z",
+            "kept": 226,
+            "gone": 25,
+            "added": 33,
+            "shared_sites_with_english": 91,
+            "hindi_sites": 91,
+            "english_sites": 92,
+            "english_revision_timestamp": "2025-05-12T14:22:28Z"
+          },
+          {
+            "timestamp": "2025-05-12T14:58:33Z",
+            "kept": 201,
+            "gone": 58,
+            "added": 58,
+            "shared_sites_with_english": 91,
+            "hindi_sites": 91,
+            "english_sites": 92,
+            "english_revision_timestamp": "2025-05-12T14:53:27Z"
+          },
+          {
+            "timestamp": "2025-05-12T15:04:11Z",
+            "kept": 235,
+            "gone": 24,
+            "added": 24,
+            "shared_sites_with_english": 91,
+            "hindi_sites": 91,
+            "english_sites": 92,
+            "english_revision_timestamp": "2025-05-12T14:53:27Z"
+          },
+          {
+            "timestamp": "2025-05-12T15:11:24Z",
+            "kept": 225,
+            "gone": 34,
+            "added": 34,
+            "shared_sites_with_english": 91,
+            "hindi_sites": 91,
+            "english_sites": 92,
+            "english_revision_timestamp": "2025-05-12T14:53:27Z"
+          }
+        ]
       }
     },
     {
