@@ -60,6 +60,18 @@ def test_missing_text_does_not_close_an_open_sentence():
     assert episodes[0]["returned"] is False
 
 
+def test_a_heading_and_a_footnote_label_are_not_wording():
+    headed = "== 8 मई ==\nभारत ने कहा कि हमले हुए।"
+    assert plain_sentences(headed) == ["भारत ने कहा कि हमले हुए।"]
+    labelled = "[ख] भारत ने कहा कि यह कार्रवाई थी।"
+    plain = "भारत ने कहा कि यह कार्रवाई थी।"
+    assert plain_sentences(labelled) == plain_sentences(plain)
+    with_mark = "The strike happened.[a] Then it ended."
+    without = "The strike happened. Then it ended."
+    assert plain_sentences(with_mark) == plain_sentences(without)
+    assert plain_sentences("See [[Karachi|the port]] today.") == ["see the port today."]
+
+
 def test_an_urdu_full_stop_ends_a_sentence():
     rows = plain_sentences("پہلا جملہ یہاں ختم ہوتا ہے۔ دوسرا جملہ بھی مکمل ہے۔")
     assert rows == ["پہلا جملہ یہاں ختم ہوتا ہے۔", "دوسرا جملہ بھی مکمل ہے۔"]

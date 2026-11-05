@@ -26,6 +26,7 @@ def plain_sentences(wikitext: str | None) -> list[str]:
     """
     if wikitext is None:
         return []
+    wikitext = re.sub(r"^=+[^=\n]+=+\s*$", "", wikitext, flags=re.M)
     code = mwparserfromhell.parse(wikitext)
     for tag in list(code.filter_tags()):
         if str(tag.tag).strip().lower() == "ref":
@@ -41,6 +42,7 @@ def plain_sentences(wikitext: str | None) -> list[str]:
             except ValueError:
                 pass
     text = code.strip_code(normalize=True, collapse=True)
+    text = re.sub(r"\[\s*[^\]\s]{1,3}\s*\]", " ", text)
     text = re.sub(r"\s+", " ", text).strip()
     if not text:
         return []
