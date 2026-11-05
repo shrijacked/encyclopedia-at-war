@@ -154,6 +154,21 @@ def removal_kind(removed_at: str | None, revisions: list[dict], tags: dict) -> s
     return "edit"
 
 
+def claims_wider_than(episodes: list[dict], limit: int = 3) -> list[str]:
+    """Claim ids whose search words land on more than `limit` different sentences.
+
+    A missing holding sentence is not counted. The last save of a page can look
+    narrow while the history is not.
+    """
+    seen: dict[str, set] = {}
+    for episode in episodes:
+        sentence = episode.get("holding_sentence")
+        if not sentence:
+            continue
+        seen.setdefault(episode.get("line_id"), set()).add(sentence)
+    return sorted(line_id for line_id, sentences in seen.items() if len(sentences) > limit)
+
+
 def dedupe_by_sentence(rows: list[dict]) -> list[dict]:
     """One row per sentence episode. Untimed rows are dropped."""
     seen = set()

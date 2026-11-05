@@ -78,108 +78,43 @@
     }
   ],
   "true": {
-    "n": 44,
-    "n_removed": 44,
+    "n": 20,
+    "n_removed": 20,
     "status": "descriptive",
-    "median_seconds": 15762.0
+    "median_seconds": 53657.0
   },
   "true_unchanged_seconds": [
-    23018.0,
     5014.0,
-    79519.0,
     1104.0,
     15762.0,
     1689.0,
     234430.0,
     145.0,
-    42424.0,
-    152.0,
-    5181632.0,
-    4868873.0
+    152.0
   ],
   "true_unchanged": {
-    "n": 12,
-    "n_removed": 12,
-    "status": "descriptive",
-    "median_seconds": 15762.0
+    "n": 7,
+    "n_removed": 7,
+    "status": "counts_only",
+    "median_seconds": null
   },
   "true_unchanged_timed_of": {
-    "timed": 12,
-    "episodes": 51
+    "timed": 7,
+    "stated_removed": 20,
+    "tracked": 25
   },
+  "contested_unchanged_seconds": [],
+  "contested_unchanged": {
+    "n": 0,
+    "status": "counts_only",
+    "median_seconds": null,
+    "n_removed": 0
+  },
+  "contested_note": "Contested quotes were fetched. The words match more than 3 sentences, so they are not timed.",
+  "dropped_as_too_wide": [
+    "T01"
+  ],
   "true_episodes": [
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-06T21:01:41Z",
-      "removed_at": "2025-05-06T21:09:25Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "revert"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-06T21:10:24Z",
-      "removed_at": "2025-05-06T22:42:56Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-07T05:00:08Z",
-      "removed_at": "2025-05-07T05:02:54Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
-      "unchanged_seconds": 23018.0,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-07T05:26:56Z",
-      "removed_at": "2025-05-07T06:33:29Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
-      "unchanged_seconds": 23018.0,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-07T09:24:14Z",
-      "removed_at": "2025-05-07T09:32:36Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
-      "unchanged_seconds": 23018.0,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-07T09:34:12Z",
-      "removed_at": "2025-05-07T09:36:27Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
-      "unchanged_seconds": 23018.0,
-      "removal_kind": "edit"
-    },
     {
       "line_id": "T04",
       "edition": "en",
@@ -205,66 +140,6 @@
       "removal_kind": "edit"
     },
     {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-07T10:15:41Z",
-      "removed_at": "2025-05-07T10:45:34Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
-      "unchanged_seconds": 79519.0,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-07T11:31:04Z",
-      "removed_at": "2025-05-07T11:32:08Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
-      "unchanged_seconds": 79519.0,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-07T11:38:49Z",
-      "removed_at": "2025-05-07T11:59:28Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
-      "unchanged_seconds": 79519.0,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-07T12:05:06Z",
-      "removed_at": "2025-05-07T12:20:30Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
-      "unchanged_seconds": 79519.0,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-07T12:21:55Z",
-      "removed_at": "2025-05-07T12:23:32Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
-      "unchanged_seconds": 79519.0,
-      "removal_kind": "edit"
-    },
-    {
       "line_id": "T03",
       "edition": "en",
       "page": "2025 India–Pakistan conflict",
@@ -272,30 +147,6 @@
       "removed_at": "2025-05-08T07:12:26Z",
       "censored": false,
       "event_type": "strikes",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-08T11:56:12Z",
-      "removed_at": "2025-05-08T11:58:03Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-05-08T12:58:20Z",
-      "removed_at": "2025-05-08T18:28:04Z",
-      "censored": false,
-      "event_type": "pahalgam",
       "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
@@ -349,30 +200,6 @@
       "removal_kind": "edit"
     },
     {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-12-08T02:32:31Z",
-      "removed_at": "2025-12-08T16:44:15Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "revert"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 India–Pakistan conflict",
-      "inserted_at": "2025-12-08T16:47:06Z",
-      "removed_at": "2025-12-08T22:39:40Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "revert"
-    },
-    {
       "line_id": "T10",
       "edition": "en",
       "page": "2025 India–Pakistan conflict",
@@ -395,66 +222,6 @@
       "holding_sentence": "during a press briefing, pakistan once again denied carrying out missile and drone strikes on indian military installations and proposed a neutral third-party investigation into the 2025 pahalgam attack, which it claimed was ignored by india.",
       "unchanged_seconds": null,
       "removal_kind": "open"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 Pahalgam attack",
-      "inserted_at": "2025-04-22T14:58:14Z",
-      "removed_at": "2025-04-22T17:14:41Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 Pahalgam attack",
-      "inserted_at": "2025-04-22T17:27:43Z",
-      "removed_at": "2025-04-22T17:37:40Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 Pahalgam attack",
-      "inserted_at": "2025-04-22T17:39:07Z",
-      "removed_at": "2025-04-22T18:23:58Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 Pahalgam attack",
-      "inserted_at": "2025-04-23T01:29:01Z",
-      "removed_at": "2025-04-23T03:15:27Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 Pahalgam attack",
-      "inserted_at": "2025-04-23T04:57:40Z",
-      "removed_at": "2025-04-23T16:37:02Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "edit"
     },
     {
       "line_id": "T03",
@@ -488,30 +255,6 @@
       "removed_at": "2025-04-25T12:53:56Z",
       "censored": false,
       "event_type": "strikes",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 Pahalgam attack",
-      "inserted_at": "2025-04-25T13:13:13Z",
-      "removed_at": "2025-04-25T13:41:19Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 Pahalgam attack",
-      "inserted_at": "2025-04-26T03:28:57Z",
-      "removed_at": "2025-04-26T08:56:08Z",
-      "censored": false,
-      "event_type": "pahalgam",
       "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
@@ -565,18 +308,6 @@
       "removal_kind": "edit"
     },
     {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 Pahalgam attack",
-      "inserted_at": "2025-05-12T12:54:28Z",
-      "removed_at": "2025-05-13T07:08:38Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": "<noinclude> the 2025 pahalgam attack was an attack on tourists by five armed militants near pahalgam in the indian-administered jammu and kashmir in which 26 civilians were killed on 22 april 2025.",
-      "unchanged_seconds": 42424.0,
-      "removal_kind": "edit"
-    },
-    {
       "line_id": "T02",
       "edition": "en",
       "page": "2025 Pahalgam attack",
@@ -586,18 +317,6 @@
       "event_type": "pahalgam",
       "holding_sentence": "however, trf later denied involvement in the attack and blamed indian cyber-intelligence for false claim reports.",
       "unchanged_seconds": 152.0,
-      "removal_kind": "edit"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 Pahalgam attack",
-      "inserted_at": "2025-07-25T11:18:52Z",
-      "removed_at": "2025-07-25T16:27:26Z",
-      "censored": false,
-      "event_type": "pahalgam",
-      "holding_sentence": "<noinclude> the 2025 pahalgam attack was a terrorist attack on tourists by five armed terrorists near pahalgam in indian-administered jammu and kashmir in which 26 civilians were killed on 22 april 2025.",
-      "unchanged_seconds": 5181632.0,
       "removal_kind": "edit"
     },
     {
@@ -647,18 +366,6 @@
       "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "revert"
-    },
-    {
-      "line_id": "T01",
-      "edition": "en",
-      "page": "2025 Pahalgam attack",
-      "inserted_at": "2025-08-17T10:58:13Z",
-      "removed_at": null,
-      "censored": true,
-      "event_type": "pahalgam",
-      "holding_sentence": "the 2025 pahalgam attack was a terrorist attack on tourists by armed terrorists near pahalgam in india's jammu and kashmir in which 26 civilians were killed on 22 april 2025.",
-      "unchanged_seconds": 4868873.0,
-      "removal_kind": "open"
     },
     {
       "line_id": "T02",
@@ -707,22 +414,9 @@
       "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "open"
-    },
-    {
-      "line_id": "T01",
-      "edition": "hi",
-      "page": "पहलगाम हमला 2025",
-      "inserted_at": "2025-04-24T10:26:55Z",
-      "removed_at": null,
-      "censored": true,
-      "event_type": "pahalgam",
-      "holding_sentence": null,
-      "unchanged_seconds": null,
-      "removal_kind": "open"
     }
   ],
   "true_by_claim": {
-    "T01": 26,
     "T04": 5,
     "T02": 9,
     "T03": 7,
@@ -757,17 +451,17 @@
       }
     },
     "true": {
-      "pahalgam": {
-        "episodes": 35,
-        "revert": 4,
-        "edit": 27,
-        "open": 4
-      },
       "strikes": {
         "episodes": 13,
         "revert": 2,
         "edit": 8,
         "open": 3
+      },
+      "pahalgam": {
+        "episodes": 9,
+        "revert": 1,
+        "edit": 6,
+        "open": 2
       },
       "ceasefire": {
         "episodes": 3,

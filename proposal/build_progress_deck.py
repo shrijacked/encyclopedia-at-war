@@ -1071,13 +1071,20 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
     if longevity and longevity.get("false_unchanged_seconds") is not None:
         shown = ", ".join(f"{value:.0f}" for value in longevity["false_unchanged_seconds"]) or "not measured"
         base = (longevity.get("baseline_unchanged") or longevity.get("baseline") or {}).get("median_seconds")
-        true_med = (longevity.get("true_unchanged") or {}).get("median_seconds")
+        true_block = longevity.get("true_unchanged") or {}
+        true_med = true_block.get("median_seconds")
         timed = (longevity.get("true_unchanged_timed_of") or {}).get("timed", 0)
-        base_text = f"{round(base / 60)} minutes" if base else "unmeasured"
-        true_text = f"{round(true_med / 60)} minutes" if true_med else "unmeasured"
+        base_text = f"{round(base / 60)} min" if base else "unmeasured"
+        if true_block.get("status") == "counts_only" or not true_med:
+            true_shown = ", ".join(f"{value:.0f}" for value in (longevity.get("true_unchanged_seconds") or [])) or "none"
+            true_text = f"{true_shown} s over {timed} sentences"
+        else:
+            true_text = f"median {round(true_med / 60)} min over {timed} sentences"
+        contested_note = longevity.get("contested_note") or "No contested-but-confirmed claim has been added yet."
         long_lines = [
-            f"Same clock, how long the sentence stayed unchanged: false {shown} seconds. True draft: median {true_text} over {timed} sentences. Other sentences added that day: median {base_text}.",
-            "Not a test: the false group has 4. The true claims are unsigned background facts. No contested-but-confirmed claim has been added yet.",
+            f"Unchanged. False: {shown} s. True draft: {true_text}. Same-day others: {base_text}.",
+            f"Not a test. False group is 4. {contested_note}",
+            "Karachi was a revert. The JF-17 line was one revert and two edits. That is a count, not a test.",
         ]
     else:
         long_lines = ["The longevity comparison has not been written into the data file yet."]
@@ -1134,6 +1141,12 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         view_lines = ["The view and edit counts are not in the pilot file."]
 
     views_title = "Hindi pages: far fewer readers and edits, not fewer edits per reader."
+    longevity_title = "How long a false sentence and a correct sentence stayed."
+    old_longevity = _slide_has(deck, "How long a false sentence stayed up.")
+    if old_longevity is not None:
+        for shape in deck.slides[old_longevity].shapes:
+            if shape.has_text_frame and shape.text_frame.text.startswith("How long a false sentence stayed up."):
+                _replace_run_text(shape, longevity_title)
     old_views = _slide_has(deck, "Hindi was opened, and barely edited.")
     if old_views is not None:
         for shape in deck.slides[old_views].shapes:
@@ -1151,7 +1164,7 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         (
             "Two of the 25 were stated as fact.",
             "HOW LONG",
-            "How long a false sentence stayed up.",
+            longevity_title,
             long_lines,
             ROOT / "figures/tales/longevity.png",
         ),
@@ -1203,16 +1216,16 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
                 "Do not compare it with 77.0. That was a different set of pages. "
                 "Most pairs start in the lead, so the event-type bars are a thin slice."
             ),
-            "How long a false sentence stayed up.": (
-                "The true median is descriptive, and the false group has 4 episodes. "
+            "How long a false sentence and a correct sentence stayed.": (
+                "The true numbers are a count, and the false group has 4 episodes. "
                 "Nothing here says false news lasts shorter. "
-                "The true claims are an unsigned draft of background facts. "
-                "No contested-but-confirmed claim has been added yet."
+                "Contested quotes were fetched. If the search words match more than 3 sentences, they are not timed. "
+                "Karachi was a revert. The JF-17 line was one revert and two edits."
             ),
             "Whose news, one kind of event at a time.": (
                 "This chart is labelled sites against unknown sites. "
                 "It does not show Indian against Pakistani outlets. "
-                "Those counts are held for review. No cell meets the publication rule."
+                "Those counts are held for review. Read the caption for how many cells meet the rule."
             ),
             "Hindi pages: far fewer readers and edits, not fewer edits per reader.": (
                 "Read the views per edit. The Hindi war page is about the same as English. "

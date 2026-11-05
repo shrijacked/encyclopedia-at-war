@@ -18,7 +18,7 @@
     {
       "claim_id": "T01",
       "event_type": "pahalgam",
-      "in_comparison": true,
+      "in_comparison": false,
       "proposition": "On 22 April 2025, 26 people were killed in a militant attack on tourists in Pahalgam.",
       "patterns": [
         [
@@ -34,7 +34,7 @@
           "killed"
         ]
       ],
-      "note": "Both outlets give 26. The BBC split, 25 Indians and one Nepali, is not required for this sentence.",
+      "note": "Search words match more than 3 sentences across the history; too broad to time one sentence.",
       "sources": [
         {
           "outlet": "BBC News",

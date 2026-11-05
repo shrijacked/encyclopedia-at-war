@@ -76,6 +76,19 @@ def test_too_broad_is_more_than_three_sentences():
     assert too_broad([["four"]], text) is False
 
 
+def test_a_claim_that_lands_on_more_than_three_sentences_is_too_wide():
+    from src.longevity import claims_wider_than
+
+    episodes = [
+        {"line_id": "T01", "holding_sentence": f"sentence {i}"}
+        for i in range(4)
+    ]
+    episodes.append({"line_id": "T02", "holding_sentence": "one"})
+    episodes.append({"line_id": "T02", "holding_sentence": "one"})
+    episodes.append({"line_id": "T03", "holding_sentence": None})
+    assert claims_wider_than(episodes) == ["T01"]
+
+
 def test_dedupe_keeps_one_row_per_sentence_and_drops_untimed():
     rows = [
         {"page": "War", "holding_sentence": "the port.", "unchanged_seconds": 39},

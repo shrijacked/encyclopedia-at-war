@@ -23,6 +23,7 @@ import matplotlib.pyplot as plt
 from src.config import CLAIMS_DIR, FOCUS_PAGES, RAW
 from src.longevity import (
     counts_or_median,
+    claims_wider_than,
     dedupe_by_sentence,
     duration_seconds,
     holding_sentence,
@@ -89,7 +90,7 @@ def _track(statements: list[dict]) -> list[dict]:
                         "censored": True,
                         "left_censored": ts == first,
                         "event_type": row.get("event_type"),
-                        "group": "true",
+                        "group": row.get("group") or "true",
                     }
                 elif not asserted and prev[lid] and key in open_ep:
                     ep = open_ep.pop(key)
@@ -167,6 +168,20 @@ def main() -> None:
                 "line_id": row["claim_id"],
                 "patterns": row["patterns"],
                 "event_type": row["event_type"],
+                "group": "true",
+            }
+        )
+    contested_path = CLAIMS_DIR / "contested_claims_2026-11-06.json"
+    contested_file = json.loads(contested_path.read_text()) if contested_path.exists() else {"claims": []}
+    for row in contested_file.get("claims") or []:
+        if not row.get("in_comparison"):
+            continue
+        statements.append(
+            {
+                "line_id": row["claim_id"],
+                "patterns": row["patterns"],
+                "event_type": row["event_type"],
+                "group": "contested",
             }
         )
     for edition, title in (("en", "2025 India–Pakistan conflict"), ("en", "2025 Pahalgam attack")):
@@ -179,10 +194,14 @@ def main() -> None:
                 row["in_comparison"] = False
                 row["note"] = "Search words match more than 3 sentences; too broad to time one sentence."
     TRUE_CLAIMS.write_text(json.dumps(true_file, indent=2, ensure_ascii=False) + "\n")
-    statements = [row for row in statements if any(item["claim_id"] == row["line_id"] and item.get("in_comparison", True) for item in true_file["claims"])]
+    still_in = {
+        item["claim_id"]
+        for item in true_file["claims"]
+        if item.get("in_comparison")
+    }
     statements = [
         row for row in statements
-        if next(item for item in true_file["claims"] if item["claim_id"] == row["line_id"]).get("in_comparison")
+        if row.get("group") == "contested" or row["line_id"] in still_in
     ]
     print(f"scanning {len(statements)} true claims", flush=True)
     true_eps = _track(statements)
@@ -208,6 +227,8 @@ def main() -> None:
 
     pattern_map = {item["line_id"]: item["patterns"] for item in _FALSE_STATEMENTS}
     claim_patterns = {row["claim_id"]: row["patterns"] for row in true_file["claims"]}
+    for row in contested_file.get("claims") or []:
+        claim_patterns[row["claim_id"]] = row["patterns"]
     lifetimes = sentences["episodes"]
     def texts_at(edition: str, title: str, stamps: set[str]) -> dict[str, str]:
         found: dict[str, str] = {}
@@ -262,6 +283,29 @@ def main() -> None:
         tag_cache.setdefault(key, page_tags(*key))
         ep["removal_kind"] = removal_kind(ep.get("removed_at"), revision_cache[key], tag_cache[key])
 
+    wide = set(claims_wider_than(true_eps))
+    if wide:
+        for row in true_file["claims"]:
+            if row["claim_id"] in wide:
+                row["in_comparison"] = False
+                row["note"] = "Search words match more than 3 sentences across the history; too broad to time one sentence."
+        TRUE_CLAIMS.write_text(json.dumps(true_file, indent=2, ensure_ascii=False) + "\n")
+        for row in contested_file.get("claims") or []:
+            if row["claim_id"] in wide:
+                row["in_comparison"] = False
+                row["note"] = "Search words match more than 3 sentences across the history; too broad to time one sentence."
+        if contested_path.exists():
+            contested_path.write_text(json.dumps(contested_file, indent=2, ensure_ascii=False) + "\n")
+        true_eps = [ep for ep in true_eps if ep["line_id"] not in wide]
+    background = [ep for ep in true_eps if ep.get("group") != "contested"]
+    contested_eps = [ep for ep in true_eps if ep.get("group") == "contested"]
+    stated_true = [
+        duration_seconds(ep["inserted_at"], ep["removed_at"])
+        for ep in background if ep.get("removed_at")
+    ]
+    true_summary = counts_or_median(stated_true, verified=False)
+    true_eps = background
+
     matched_seconds: list[float] = []
     for row in false_rows:
         needles = [term for group in pattern_map.get(row["line_id"], []) for term in group]
@@ -274,6 +318,14 @@ def main() -> None:
     by_type = removal_by_type(false_rows, true_eps, type_of)
     true_unique = dedupe_by_sentence(true_eps)
     true_unchanged_seconds = [row["unchanged_seconds"] for row in true_unique]
+    contested_unique = dedupe_by_sentence(contested_eps)
+    contested_seconds = [row["unchanged_seconds"] for row in contested_unique]
+    if contested_seconds:
+        contested_note = "Contested draft, unsigned. These quotes were fetched and the sentences were timed."
+    elif contested_file.get("claims"):
+        contested_note = "Contested quotes were fetched. The words match more than 3 sentences, so they are not timed."
+    else:
+        contested_note = "No contested-but-confirmed claim has been added yet."
     verdict = {
         "h2d": "inconclusive",
         "reason": (
@@ -296,7 +348,17 @@ def main() -> None:
         "true": true_summary,
         "true_unchanged_seconds": true_unchanged_seconds,
         "true_unchanged": counts_or_median(true_unchanged_seconds, verified=False),
-        "true_unchanged_timed_of": {"timed": len(true_unique), "episodes": len(true_eps)},
+        "true_unchanged_timed_of": {
+            "timed": len(true_unchanged_seconds),
+            "stated_removed": true_summary["n"],
+            "tracked": len(true_eps),
+        },
+        "contested_unchanged_seconds": contested_seconds,
+        "contested_unchanged": counts_or_median(contested_seconds, verified=False) if contested_seconds else {
+            "n": 0, "status": "counts_only", "median_seconds": None, "n_removed": 0,
+        },
+        "contested_note": contested_note,
+        "dropped_as_too_wide": sorted(wide),
         "true_episodes": [
             {key: ep.get(key) for key in ("line_id", "edition", "page", "inserted_at", "removed_at", "censored", "event_type", "holding_sentence", "unchanged_seconds", "removal_kind")}
             for ep in true_eps

@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "proposal" / "tales_of_two_sides.pptx"
 TITLES = (
     "Undo lines, without country colours.",
-    "How long a false sentence stayed up.",
+    "How long a false sentence and a correct sentence stayed.",
     "Whose news, one kind of event at a time.",
     "Hindi pages: far fewer readers and edits, not fewer edits per reader.",
 )
@@ -61,7 +61,11 @@ def test_feedback_patch_is_idempotent_and_keeps_bold(tmp_path: Path):
     for title in TITLES:
         assert blob.count(title) == 1
     assert "views per edit" in blob
-    assert "No contested-but-confirmed claim has been added yet" in blob
+    assert "How long a false sentence and a correct sentence stayed." in blob
+    assert "How long a false sentence stayed up." not in blob
+    assert "Karachi was a revert. The JF-17 line was one revert and two edits." in blob
+    assert "14 Pakistani" not in blob
+    assert "29 Indian" not in blob
     assert "0 contested facts" not in blob
     assert "and 1 were" not in blob
     assert "rewording of the pasted text" in blob
