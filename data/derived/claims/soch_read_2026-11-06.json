@@ -1,0 +1,635 @@
+{
+  "what_this_is": "Soch Fact Check articles dated 22 April to 30 June 2025, read from the page. A video or a picture is not searched. user_verified is false. This is not part of the signed 23 October set.",
+  "user_verified": false,
+  "n": 34,
+  "n_statement": 13,
+  "n_artifact": 20,
+  "n_own_report": 1,
+  "n_unread": 0,
+  "n_searched": 12,
+  "n_episodes": 0,
+  "rows": [
+    {
+      "title": "India sent Israeli Harop drones to Pakistan, debris analysis finds",
+      "quote": "",
+      "http": 200,
+      "falsity_scope": "own_report",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The article has no Claim line. It is Soch's own reporting, not a false sentence.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/india-sent-israeli-harop-drones-to-pakistan-debris-analysis-finds/",
+      "published": "2025-05-12",
+      "line_id": "S01"
+    },
+    {
+      "title": "Fake video of DG ISPR’s speech on Operation Sindoor going viral",
+      "quote": "Amid the ongoing military escalation between India and Pakistan, DG ISPR Lieutenant General Ahmed Sharif Chaudhry confirmed the loss of two JF-17 aircraft in a press conference held on the night of 8 May.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/fake-video-of-dg-isprs-speech-on-operation-sindoor-going-viral/",
+      "published": "2025-05-08",
+      "line_id": "S02"
+    },
+    {
+      "title": "Footage of Shehbaz Sharif accepting Pakistan’s defeat to India is AI-generated",
+      "quote": "PM Shehbaz Sharif has admitted defeat to India, saying Pakistan faced a “lack of resources” and “political isolation”. He laments no support from friendly or powerful countries, apart from Türkiye, and expresses fear that “Pakistan may end up being taken over by the enemy”.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/footage-of-shehbaz-sharif-accepting-pakistan-defeat-to-india-is-ai-generated-war-2025/",
+      "published": "2025-06-27",
+      "line_id": "S03"
+    },
+    {
+      "title": "False claim PM Shehbaz Sharif ‘hospitalised’ before military escalation with India",
+      "quote": "Pakistani Prime Minister Shehbaz Sharif was hospitalised for haemorrhoids ahead of a major escalation with India and fears of an all-out war, according to a leaked confidential letter from his office. Another notice from the Ministry of Information and Broadcasting shows that channels and media outlets were warned against publicising any information related to Sharif’s medical condition, the army chief’s location or military resignations; offenders would be dealt with strictly under the national security act. Moreover, Dawn published a news report titled, “Piles Diagnosis Sparks PM Health Speculation: Information Blackout Raises Concerns.”",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_india",
+      "event_type": "leaders",
+      "patterns": [
+        [
+          "shehbaz",
+          "hospitalised"
+        ],
+        [
+          "shehbaz",
+          "hemorrhoids"
+        ]
+      ],
+      "duplicate_of": null,
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/false-claim-pakistan-pm-shehbaz-sharif-hospitalised-military-escalation-india/",
+      "published": "2025-05-31",
+      "line_id": "S04"
+    },
+    {
+      "title": "Video shows ‘major destruction’ at LoC after Pakistan attacked India?",
+      "quote": "Footage shows severe destruction across the Line of Control (LoC) after Pakistan attacked India in May 2025.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/video-shows-major-destruction-at-line-of-control-loc-after-pakistan-attacked-india-may-2025/",
+      "published": "2025-05-31",
+      "line_id": "S05"
+    },
+    {
+      "title": "Beirut explosion video from 2020 falsely linked to India-Pakistan conflict",
+      "quote": "Footage shows a massive explosion that occurred at the Gujarat airbase in India after it was targeted by Pakistan during the recent conflict between the neighboring countries.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/beirut-explosion-video-from-2020-falsely-linked-to-india-pakistan-conflict/",
+      "published": "2025-05-31",
+      "line_id": "S06"
+    },
+    {
+      "title": "Footage falsely links Ayesha Farooq to the India-Pakistan conflict",
+      "quote": "A video shows Pakistan’s war-ready pilot, Ayesha Farooq, who shot down an Indian Rafale jet amid the recent military confrontation between India and Pakistan.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/footage-falsely-links-ayesha-farooq-to-the-india-pakistan-conflict/",
+      "published": "2025-05-31",
+      "line_id": "S07"
+    },
+    {
+      "title": "Viral letter claiming AVM Aurangzeb Ahmed’s termination is satire",
+      "quote": "According to a notice issued by the Ministry of Defence (MoD) on 14 May 2025, Air Vice Marshal Aurangzeb Ahmed has been terminated.",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_india",
+      "event_type": "leaders",
+      "patterns": [
+        [
+          "aurangzeb",
+          "terminated"
+        ]
+      ],
+      "duplicate_of": null,
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/viral-letter-claiming-avm-aurangzeb-ahmeds-termination-is-satire/",
+      "published": "2025-05-30",
+      "line_id": "S08"
+    },
+    {
+      "title": "Gaza bombardment video falsely shared as Indian attack on Sialkot",
+      "quote": "Al Jazeera broadcast a video showing the Indian Army’s bombardment of Sialkot in Pakistan’s Punjab province.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/gaza-palestine-bombardment-video-falsely-shared-as-india-attack-on-sialkot-pakistan/",
+      "published": "2025-05-26",
+      "line_id": "S09"
+    },
+    {
+      "title": "Trump did not mock Pakistan over Indus Waters Treaty dispute",
+      "quote": "US President Donald Trump mocked Pakistan after India announced plans to suspend the Indus Waters Treaty.",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_india",
+      "event_type": "ceasefire",
+      "patterns": [
+        [
+          "trump",
+          "mocked",
+          "indus"
+        ]
+      ],
+      "duplicate_of": null,
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/trump-did-not-mock-pakistan-over-indus-waters-treaty-dispute/",
+      "published": "2025-05-16",
+      "line_id": "S10"
+    },
+    {
+      "title": "Video does not show Rafale jet shot down by Pakistan near LoC",
+      "quote": "A video shows a Rafale fighter jet of the Indian Air Force ablaze after it was shot down by Pakistan near the Line of Control (LoC), in the Poonch district of Indian-administered Jammu and Kashmir.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/video-does-not-show-rafale-jet-shot-down-by-pakistan-near-loc/",
+      "published": "2025-05-16",
+      "line_id": "S11"
+    },
+    {
+      "title": "This video of fire near Nur Khan Airbase is not from India’s May 2025 attack",
+      "quote": "A video shows a fire at the PAF’s Nur Khan Airbase in Rawalpindi after India launched missile attacks across Pakistan’s eastern region.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/this-video-of-fire-near-rawalpindi-nur-khan-airbase-is-not-from-india-may-2025-attack-pakistan/",
+      "published": "2025-05-10",
+      "line_id": "S12"
+    },
+    {
+      "title": "No drone attack on Islamabad’s Faisal Mosque, contrary to viral reports",
+      "quote": "India carried out a drone attack on Faisal Mosque in Pakistan’s capital, Islamabad.",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_india",
+      "event_type": "strikes",
+      "patterns": [
+        [
+          "faisal mosque",
+          "drone"
+        ]
+      ],
+      "duplicate_of": null,
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/no-drone-attack-on-islamabad-faisal-mosque-contrary-to-viral-reports-india-pakistan-escalation/",
+      "published": "2025-05-09",
+      "line_id": "S13"
+    },
+    {
+      "title": "Footage falsely shared as Pakistanis leaving India in droves",
+      "quote": "A viral video shows Pakistanis leaving India in large numbers.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/footage-falsely-shared-as-pakistanis-leaving-india-in-droves/",
+      "published": "2025-05-09",
+      "line_id": "S14"
+    },
+    {
+      "title": "India did not attack Karachi port",
+      "quote": "India attacked Karachi Port on 8 May. Following the attack, the Karachi Port Trust (KPT) authorities admitted suffering major losses.",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_india",
+      "event_type": "strikes",
+      "patterns": [
+        [
+          "attacked karachi port"
+        ],
+        [
+          "karachi port",
+          "admitted"
+        ]
+      ],
+      "duplicate_of": "L020",
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/india-did-not-attack-karachi-port/",
+      "published": "2025-05-09",
+      "line_id": "S15"
+    },
+    {
+      "title": "2023 airstrikes in Palestine passed off as India’s attack on Pakistan’s Bahawalpur",
+      "quote": "Plumes of smoke can be seen in a video depicting India’s airstrikes in Bahawalpur, Pakistan.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/2023-airstrikes-in-gaza-palestine-passed-off-as-india-attack-2025-on-pakistan-bahawalpur/",
+      "published": "2025-05-09",
+      "line_id": "S16"
+    },
+    {
+      "title": "Khawaja Asif’s remarks on Indian fighter jets misrepresented",
+      "quote": "In response to a question from CNN’s Becky Anderson, Defence Minister Khawaja Asif said he saw the proof of three Indian fighter jets shot down by Pakistan on social media.",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_india",
+      "event_type": "air_war",
+      "patterns": [
+        [
+          "khawaja asif",
+          "three indian"
+        ]
+      ],
+      "duplicate_of": null,
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/khawaja-asifs-remarks-on-indian-fighter-jets-misrepresented-pakistan-india/",
+      "published": "2025-05-08",
+      "line_id": "S17"
+    },
+    {
+      "title": "Did the US President warn Pakistan against attacking India?",
+      "quote": "A video shows US President Donald Trump threatening to destroy Pakistan if it attacked India.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/did-the-us-president-warn-pakistan-against-attacking-india/",
+      "published": "2025-05-08",
+      "line_id": "S18"
+    },
+    {
+      "title": "General MVS Kumar arrested after accusing India of orchestrating Pahalgam attack?",
+      "quote": "Indian Army’s Vice Chief of Staff was removed from his post and arrested after saying that the Pahalgam attack was orchestrated by India.",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_pakistan",
+      "event_type": "pahalgam",
+      "patterns": [
+        [
+          "orchestrated by india"
+        ]
+      ],
+      "duplicate_of": null,
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/general-mvs-kumar-arrested-after-accusing-india-of-orchestrating-pahalgam-attack/",
+      "published": "2025-05-08",
+      "line_id": "S19"
+    },
+    {
+      "title": "Deputy Commissioner Lahore did not issue evacuation notification",
+      "quote": "The Deputy Commissioner of Lahore, Syed Musa, issued an emergency public notification for evacuating parts of Lahore, alleging a “security incident around Wagah Border.” The apparent notification spread on WhatsApp in the wake of drone attacks from India the morning of 8 May 2025.",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_india",
+      "event_type": "strikes",
+      "patterns": [
+        [
+          "wagah",
+          "evacuat"
+        ]
+      ],
+      "duplicate_of": null,
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/deputy-commissioner-lahore-did-not-issue-evacuation-notification/",
+      "published": "2025-05-08",
+      "line_id": "S20"
+    },
+    {
+      "title": "Viral clip of gunfire across LoC predates India’s 7 May attack on Pakistan",
+      "quote": "A video shows an intense exchange of gunfire across the Line of Control in Kashmir as India attacked multiple locations in Pakistan.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/viral-clip-of-gunfire-across-loc-kashmir-predates-indias-7-may-attack-on-pakistan-leepa-valley/",
+      "published": "2025-05-07",
+      "line_id": "S21"
+    },
+    {
+      "title": "Fabricated audio added over BBC broadcast about alleged KORAL use",
+      "quote": "During a bulletin, BBC suggested that Pakistan may possess Turkey’s KORAL electronic warfare system.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/fabricated-audio-added-over-bbc-broadcast-about-alleged-koral-use/",
+      "published": "2025-05-07",
+      "line_id": "S22"
+    },
+    {
+      "title": "Indian Army incapable of fighting a war against Pakistan?",
+      "quote": "A video shows Indian Army officials walking out of a meeting after saying they are “not capable of fighting a war against Pakistan.”",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/indian-army-incapable-of-fighting-a-war-against-pakistan/",
+      "published": "2025-05-07",
+      "line_id": "S23"
+    },
+    {
+      "title": "Video of destroyed ‘Indian Rafale jet’ is AI-generated",
+      "quote": "A video depicts an Indian Rafale jet after it was struck down by Pakistan.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/video-of-indian-rafale-jet-destroyed-is-ai-generated/",
+      "published": "2025-05-07",
+      "line_id": "S24"
+    },
+    {
+      "title": "False claims about China’s actions after Pahalgam attack debunked",
+      "quote": "China initiated a war with India, ordering its military to seize control of Ladakh.",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_pakistan",
+      "event_type": "ceasefire",
+      "patterns": [
+        [
+          "ladakh",
+          "seize"
+        ]
+      ],
+      "duplicate_of": null,
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/false-claims-about-chinas-actions-after-pahalgam-attack-debunked/",
+      "published": "2025-04-30",
+      "line_id": "S25"
+    },
+    {
+      "title": "PTI protest video falsely linked to the recent India-Pakistan clashes",
+      "quote": "A video shows Pakistani checkposts in flames after they were attacked by the Indian Army along the Line of Control (LoC). This occurred amid rising tensions between India and Pakistan following the terrorist attack in Pahalgam.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/pti-protest-video-falsely-linked-to-the-recent-india-pakistan-clashes/",
+      "published": "2025-04-30",
+      "line_id": "S26"
+    },
+    {
+      "title": "Old video of border skirmishes resurfaces in the aftermath of the Pahalgam attack",
+      "quote": "A video showing heavy artillery exchange between India and Pakistan, in the Tatta Pani sector along the Line of Control (LoC), has emerged online. The skirmish was reported amid the rise in diplomatic tensions between the two countries, following the militant attack on tourists in Pahalgam, in Indian-administered Jammu and Kashmir.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/old-video-of-border-skirmishes-resurfaces-in-the-aftermath-of-the-pahalgam-attack/",
+      "published": "2025-04-29",
+      "line_id": "S27"
+    },
+    {
+      "title": "Letter reports mass resignations within Pakistan Army?",
+      "quote": "In the wake of the Pahalgam attack, personnel within the Pakistan armed forces have sent in a mass number of requests for resignation.",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_india",
+      "event_type": "leaders",
+      "patterns": [
+        [
+          "resignation",
+          "pakistan"
+        ]
+      ],
+      "duplicate_of": null,
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/letter-reports-mass-resignations-within-pakistan-army/",
+      "published": "2025-04-29",
+      "line_id": "S28"
+    },
+    {
+      "title": "Viral video misattributed to Pahalgam victim",
+      "quote": "A video circulating widely on social media claims to show the final moments of Indian naval officer Lieutenant Vinay Narwal and his wife before Narwal was killed in the Pahalgam attack on 23 April.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/viral-video-misattributed-to-pahalgam-victim/",
+      "published": "2025-04-28",
+      "line_id": "S29"
+    },
+    {
+      "title": "Pakistan did not shoot down Indian jet in Bahawalpur after Pahalgam attack",
+      "quote": "Pakistan has shot down an Indian Sukhoi jet near Bahawalpur for violating the Line of Control (LoC).",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_pakistan",
+      "event_type": "air_war",
+      "patterns": [
+        [
+          "sukhoi",
+          "bahawalpur"
+        ]
+      ],
+      "duplicate_of": null,
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/pakistan-did-not-shoot-down-indian-jet-in-bahawalpur-after-pahalgam-kashmir-attack-loc/",
+      "published": "2025-04-30",
+      "line_id": "S30"
+    },
+    {
+      "title": "No, Pakistan did not admit to taking part in the Pulwama terror attack",
+      "quote": "Pakistan admits to playing a role in the Pulwama terror attack of 2019 amid Pahalgam heat, with Air Vice Marshal Aurangzeb Ahmed calling it Pakistan’s “tactical brilliance”.",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_india",
+      "event_type": "pahalgam",
+      "patterns": [
+        [
+          "pulwama",
+          "aurangzeb"
+        ]
+      ],
+      "duplicate_of": null,
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/no-pakistan-did-not-admit-to-taking-part-in-the-pulwama-terror-attack/",
+      "published": "2025-06-20",
+      "line_id": "S31"
+    },
+    {
+      "title": "Image does not show Indian jet shot down by Pakistan Air Force",
+      "quote": "An image shows an Indian jet shot down by the Pakistan Air Force (PAF) after India launched overnight airstrikes on 7 May, hitting different locations in Pakistan.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/image-does-not-show-indian-jet-shot-down-by-pakistan-air-force/",
+      "published": "2025-05-31",
+      "line_id": "S32"
+    },
+    {
+      "title": "Indian pilot Shivangi Singh landed in Pakistan?",
+      "quote": "A video shows Indian Air Force pilot Shivangi Singh landing in the city of Kotli in Pakistan-administered Kashmir.",
+      "http": 200,
+      "falsity_scope": "artifact",
+      "valence": null,
+      "event_type": null,
+      "patterns": [],
+      "duplicate_of": null,
+      "search": false,
+      "note": "The claim is a video, image, or audio. It is not a sentence to time.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/indian-pilot-shivangi-singh-landed-in-pakistan/",
+      "published": "2025-05-31",
+      "line_id": "S33"
+    },
+    {
+      "title": "Indian outlets falsely claim Pakistan Army plane caught fire at Lahore Airport",
+      "quote": "The Lahore Airport was shut down after a “massive” blaze erupted when a tyre of an incoming Pakistan Army aeroplane caught fire. A slightly different version states that it was caused by a blast from the missile battery of air defence systems.",
+      "http": 200,
+      "falsity_scope": "statement",
+      "valence": "pro_india",
+      "event_type": "strikes",
+      "patterns": [
+        [
+          "lahore airport",
+          "fire"
+        ],
+        [
+          "lahore",
+          "aeroplane",
+          "fire"
+        ]
+      ],
+      "duplicate_of": null,
+      "search": true,
+      "note": "The quote is the Claim line. user_verified is false.",
+      "user_verified": false,
+      "url": "https://www.sochfactcheck.com/indian-outlets-falsely-claim-pakistan-army-plane-caught-fire-at-lahore-airport/",
+      "published": "2025-04-30",
+      "line_id": "S34"
+    }
+  ],
+  "episodes": []
+}
