@@ -1076,8 +1076,12 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         timed = (longevity.get("true_unchanged_timed_of") or {}).get("timed", 0)
         base_text = f"{round(base / 60)} min" if base else "unmeasured"
         if true_block.get("status") == "counts_only" or not true_med:
-            true_shown = ", ".join(f"{value:.0f}" for value in (longevity.get("true_unchanged_seconds") or [])) or "none"
-            true_text = f"{true_shown} s over {timed} sentences"
+            values = longevity.get("true_unchanged_seconds") or []
+            if len(values) > 4:
+                true_text = f"{timed} sentences, {min(values):.0f} s to {max(values):.0f} s"
+            else:
+                true_shown = ", ".join(f"{value:.0f}" for value in values) or "none"
+                true_text = f"{true_shown} s over {timed} sentences"
         else:
             true_text = f"median {round(true_med / 60)} min over {timed} sentences"
         contested_note = longevity.get("contested_note") or "No contested-but-confirmed claim has been added yet."
@@ -1195,7 +1199,8 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
                     body = shape
                     break
             if body is not None:
-                _fill_frame(body, lines, 16, space_after=8)
+                size = 14 if title == longevity_title else 16
+                _fill_frame(body, lines, size, space_after=4 if size == 14 else 8)
         else:
             at = _slide_has(deck, anchor)
             if at is None:
@@ -1217,6 +1222,7 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
                 "Most pairs start in the lead, so the event-type bars are a thin slice."
             ),
             "How long a false sentence and a correct sentence stayed.": (
+                "The seven true sentences run from 145 seconds to 234,430 seconds. "
                 "The true numbers are a count, and the false group has 4 episodes. "
                 "Nothing here says false news lasts shorter. "
                 "Contested quotes were fetched. If the search words match more than 3 sentences, they are not timed. "

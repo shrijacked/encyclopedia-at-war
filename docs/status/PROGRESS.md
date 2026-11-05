@@ -25,21 +25,21 @@ Record: `docs/updates/PROF-FEEDBACK-2026-11-05.md`. Review: `docs/audits/2026-11
 - [x] t3 Event types, the disagreement rule, and the true-claim sourcing rule. 25 of 25 assigned.
 - [x] t4 True-claim draft. 10 comparison rows, each with a BBC quote and a Guardian quote. Reuters 401, AP 403.
 - [x] t5 Sentence lifetimes rebuilt after headings and footnote labels were stripped.
-- [x] t6 Longevity figure shows the true group. 12 unique sentences, descriptive median 263 minutes. Four false episodes remain 39, 208, 53, and 48 seconds. Not a test.
+- [x] t6 Longevity figure shows the true group. T01 was dropped because "pahalgam" and "26" match more than 3 sentences. 7 true sentences remain, 145 seconds to 234,430 seconds. Four false episodes remain 39, 208, 53, and 48 seconds. Not a test.
 - [x] t7 Section types. Hindi headings drafted. Urdu headings stored and not typed.
-- [x] t8 Sourcing chart shows labelled against unknown. No cell published. The exact-website query for dawn.com returned no item, so the lookup was removed and the sweep was not run. Country counts are unchanged.
+- [x] t8 Sourcing chart shows labelled against unknown. All stored Hindi and Urdu dumps are counted. 2 of 10 Hindi and Urdu cells meet the rule. Country counts stay off the slide.
 - [x] t9 Undo lines are distinct pairs. 231 pairs, 41.4 per 1,000 edits. English war page: 157 pairs from 190 events.
 - [x] t10 Hindi first save still 91 of 91. On 12 May, four large edits reworded sections and the cited sites stayed 91. Urdu first save had no citations, so the source overlap says nothing.
 - [x] t11 Deck patched to 20 slides. A second run added nothing. `build()` was not used.
 - [x] t12 Render attempted. LibreOffice.app is not on this machine (the `soffice` shim points at it). PowerPoint automation did not return. Text was measured against the boxes and the two long captions were shortened.
-- [x] t13 Tests: 120 passed. Review note: `docs/audits/2026-11-05-review.md`.
+- [x] t13 Tests: 145 passed on 6 November 2026. Review note: `docs/audits/2026-11-06-review.md`.
 
 ## Show on Monday or Tuesday
 
 All of this is an unsigned draft except the signed 23 October false episodes.
 
-1. On the unchanged-sentence clock, the four false episodes lasted 39, 208, 53, and 48 seconds. The true draft median is 263 minutes over 12 sentences. Other sentences added the same day had a median of 47 minutes. Not a test. No contested-but-confirmed claim has been added. Seven true claims remain, and they are background facts.
-2. No event-type cell is published. The chart shows labelled sites against unknown sites. Country counts stay off the slide.
+1. On the unchanged-sentence clock, the four false episodes lasted 39, 208, 53, and 48 seconds. The true draft is 7 sentences, from 145 seconds to 234,430 seconds. Other sentences added the same day had a median of 47 minutes. Not a test. Contested quotes for the aircraft losses and Nur Khan were fetched. Their search words match more than 3 sentences, so they are not timed.
+2. 2 of 10 Hindi and Urdu cells meet the publication rule. The chart shows labelled sites against unknown sites. Country counts stay off the slide.
 3. 231 editor pairs on the six pages, 41.4 per 1,000 edits, counted the same way as the Pope Francis page (58.8). The 62-page core's 77.0 is a different set of pages.
 4. The Hindi first save still matches the English sources, 91 of 91. On 12 May, a few edits reworded most sentences, one section at a time, and the cited sites stayed the same 91. The Urdu page started with no citations.
 
@@ -204,3 +204,4 @@ All lock/modify recommendations in `docs/status/PILOT-REPORT.md` are **endorsed 
 - 2026-10-12: removed the superseded deck builder (`proposal/build_slides.py`), its speaker script, the August beamer sources, the compiled RQ-map handout, and the simulated `figures/projections/` images. Current deck is `proposal/build_progress_deck.py` → `proposal/research_proposal_slides.pptx`.
 - 2026-11-05, corrected the same day: the longevity comparison uses the unchanged-sentence clock. Four false episodes last 39, 208, 53, and 48 seconds. The same-day median is 47 minutes. Seven true claims remain in the draft. H2d inconclusive. The six-page revert rate is 231 distinct pairs, 41.4 per 1,000 edits. The English war page is 157 pairs from 190 events. 77.0 uses 740 signed edges on 9,610 edits of the 62-page core (`rq1_v2.json`), not the 687 lines in the camp graph. Those are different graphs. Slides 6 and 8 were not changed. Wikidata's link index did not resolve dawn.com, so the domain sweep was not run. `user_verified` is false on every new file.
 - 2026-11-05, second correction: each true sentence is timed once. 12 sentences, descriptive median 263 minutes (15,762 seconds). False group still 4. Removals: strikes 1 revert (Karachi); air war 1 revert and 2 edits (JF-17). Hindi turnover on 12 May kept 91 shared sites. The exact-website query for dawn.com returned no item, and the lookup was deleted. `user_verified` is false.
+- 2026-11-06: the 34 Soch articles were read. 20 are videos or pictures and were not searched. 12 sentences were searched. None was stated as fact on the six pages, apart from the Karachi line already in the signed set. Hindi and Urdu words for the other 23 statements are not on the stored pages. Two quotes each were fetched for Anil Chauhan's aircraft-loss remarks and for the Nur Khan strike. Those search words match more than 3 sentences, so they are not timed. T01 was dropped for the same reason. Seven true sentences remain. All stored Hindi and Urdu dumps were counted: 2 of 10 cells meet the publication rule. Country counts stay off the slide. `user_verified` is false. LibreOffice did not install (`brew install --cask libreoffice` failed because `/Applications/LibreOffice.app` was not there), so the slides were not opened as images. Slide 14 text was shortened to the 1.45-inch box.
