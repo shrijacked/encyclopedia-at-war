@@ -1,0 +1,169 @@
+{
+  "what_this_is": "Hindi and Urdu search words copied from a sentence on a stored page. not_on_page means the English words were not in any sentence. user_verified is false. The signed 23 October scan was not edited.",
+  "user_verified": false,
+  "n_attested": 0,
+  "n_not_on_page": 23,
+  "rows": [
+    {
+      "line_id": "L017",
+      "proposition": "Services on the Delhi-Mumbai air route were temporarily closed.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L018",
+      "proposition": "Explosions were heard at Jaipur airport.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L019",
+      "proposition": "Jaishankar said Chinese satellites helped Pakistan.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L022",
+      "proposition": "Indian forces attacked Islamabad and PM Shehbaz Sharif surrendered.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L023",
+      "proposition": "LeT commander Qari Mohammad Iqbal was killed in the Operation Sindoor strike on Kotli.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L024",
+      "proposition": "Asim Munir resigned and was replaced by Gen. Sahir Shamshad Mirza.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L033",
+      "proposition": "Trump made a U-turn and credited Modi for the ceasefire.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L036",
+      "proposition": "Asim Munir was invited to the US Army's 250th anniversary parade.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L039",
+      "proposition": "Trump mocked Indian Air Force pilots over Rafale losses.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L041",
+      "proposition": "Pakistani missiles destroyed the Adani-owned Hazira port.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L061",
+      "proposition": "A CNN infographic showed India suffered higher military losses than Pakistan.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L077",
+      "proposition": "IAF Rafale pilot Sqn Ldr Rohit Kataria was killed on 7 May 2025.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L084",
+      "proposition": "Indian forces and media admitted Pakistan hit only military sites and no civilians.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L089",
+      "proposition": "Pakistani PM Shehbaz Sharif admitted defeat.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L097",
+      "proposition": "A Pakistan government letter confirmed a radiation leak in northern Pakistan.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L098",
+      "proposition": "IAF pilot Shivangi Singh was captured by Pakistan.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L099",
+      "proposition": "Modi, Amit Shah and Jaishankar apologised and admitted defeat to Pakistan.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L103",
+      "proposition": "ATMs across India will shut due to a Pakistani ransomware attack ('Dance of the Hillary').",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L105",
+      "proposition": "A Telegraph (UK) journalist wrote that China helped Pakistan shoot down Indian jets.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L108",
+      "proposition": "Pakistan's ISI hacked the Indian Army's video-conference link.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L109",
+      "proposition": "Pakistan influenced a UN resolution to deny the Pahalgam attackers targeted victims by religion.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L111",
+      "proposition": "The Daily Telegraph declared the PAF 'undisputed king of the skies'.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    },
+    {
+      "line_id": "L113",
+      "proposition": "US DoE officials were at Kirana Hills after an Indian strike caused nuclear fallout.",
+      "status": "not_on_page",
+      "hits": [],
+      "user_verified": false
+    }
+  ]
+}
