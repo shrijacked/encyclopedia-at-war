@@ -1003,6 +1003,18 @@ def _comma(value: int) -> str:
     return f"{value:,}"
 
 
+def _hindi_wording_line() -> str:
+    data = _load_json(ROOT / "data/derived/corpus/hiur_independence_2026-11-05.json")
+    if not data:
+        return "The later Hindi wording has not been counted yet."
+    hindi = next(row for row in data["pages"] if row["overlap"]["edition"] == "hi")
+    wording = hindi["sentences"].get("wording") or {}
+    return (
+        f"After the first save, {wording.get('new_wording', '?')} sentences were new wording "
+        f"and {wording.get('edited_copy', '?')} were small edits of the pasted text. Unverified draft."
+    )
+
+
 def fix_feedback_slides(path: Path = OUT) -> Path:
     """Patch the 5 November slides in place. A second run adds nothing.
 
@@ -1057,24 +1069,15 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
     hi_views = _views_pair("hi", "2025 भारत-पाकिस्तान संघर्ष")
     en_views = _views_pair("en", "2025 India–Pakistan conflict")
 
-    if longevity and longevity.get("false"):
-        seconds = [row.get("seconds") for row in longevity.get("false_episodes") or [] if row.get("seconds") is not None]
-        shown = ", ".join(f"{value:.0f}" for value in seconds) + " seconds" if seconds else "an untimed stretch"
-        base = (longevity.get("baseline") or {}).get("median_seconds")
-        base_line = (
-            f"Other sentences added the same day had a median of {round(base / 60)} minutes. That median is descriptive."
-            if base else "The same-day baseline has no median."
-        )
-        ranks = longevity.get("false_percentiles") or []
-        low = min((row["percentile"] for row in ranks if row.get("percentile") is not None), default=None)
-        high = max((row["percentile"] for row in ranks if row.get("percentile") is not None), default=None)
-        rank_line = (
-            f"Between {low:.0%} and {high:.0%} of those other sentences were gone in that time or less."
-            if low is not None else ""
-        )
+    if longevity and longevity.get("false_unchanged_seconds") is not None:
+        shown = ", ".join(f"{value:.0f}" for value in longevity["false_unchanged_seconds"]) or "not measured"
+        base = (longevity.get("baseline_unchanged") or longevity.get("baseline") or {}).get("median_seconds")
+        minutes = round(base / 60) if base else None
+        minute_text = f"{minutes} minutes" if minutes is not None else "an unmeasured time"
+        contested = (longevity.get("true_contested") or {}).get("n", 0)
         long_lines = [
-            f"Four false episodes lasted {shown}. The true-claim draft has {longevity['true']['n']} episodes. A test needs 10 false ones, so this is a count.",
-            (base_line + " " + rank_line).strip() + " Unverified draft.",
+            f"On the same clock, how long the sentence stayed unchanged: false {shown} seconds; other sentences added the same day, median {minute_text}. Not a test: the false group has 4.",
+            f"The true claims are a draft of background facts and {contested} contested facts later confirmed. Not signed.",
         ]
     else:
         long_lines = ["The longevity comparison has not been written into the data file yet."]
@@ -1097,11 +1100,11 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
 
     if reverts:
         unassigned = (reverts.get("by_event_type") or {}).get("unassigned", 0)
+        pairs = reverts.get("distinct_pairs", reverts.get("ties"))
         revert_lines = [
-            f"On these six pages, {reverts['ties']} undo lines. {reverts['ties_per_1000_edits']} per 1,000 edits.",
-            f"{unassigned} of them start in the lead or in a section that is not one event. Urdu sections are not typed.",
-            f"Pope Francis: {reverts['comparison']['pope_francis_per_1000']} per 1,000 edits. The 62-page war core was 77.0.",
-            f"Editors with an undo line on more than one page: {reverts['cross_page_editors']}. One colour. Unverified draft.",
+            f"{pairs} pairs of editors undid each other on these six pages, {reverts['ties_per_1000_edits']} per 1,000 edits. The Pope Francis page, counted the same way: {reverts['comparison']['pope_francis_per_1000']}.",
+            "These six pages are not the 62-page core, so its 77.0 is not compared here.",
+            f"{unassigned} pairs start in the lead or in a section that is not one event. Urdu sections are not typed. Editors on more than one page: {reverts['cross_page_editors']}.",
         ]
     else:
         revert_lines = ["The undo-by-event count has not been written into the data file yet."]
@@ -1193,11 +1196,31 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         placed = deck.slides[_slide_has(deck, title)]
         if image.exists():
             _swap_picture(placed, Inches(0.9), Inches(3.15), Inches(11.5), Inches(3.55), image)
-        _notes(
-            placed,
-            "Unverified draft. Read the sentences. Do not add a conclusion the file does not support.",
-            donor=deck.slides[questions],
-        )
+        spoken = {
+            "Undo lines, without country colours.": (
+                "These are pairs of editors, not every revert. The rate is  "
+                "pairs per thousand edits, the same unit as the Pope Francis page. "
+                "Do not compare it with 77.0. That was a different set of pages. "
+                "Most pairs start in the lead, so the event-type bars are a thin slice."
+            ),
+            "How long a false sentence stayed up.": (
+                "Both groups are timed by how long the sentence stayed unchanged. "
+                "The false group has four episodes, so this is not a test. "
+                "The true claims are an unsigned draft of background facts. "
+                "Do not say false news lasts shorter as a result."
+            ),
+            "Whose news, one kind of event at a time.": (
+                "This chart is labelled sites against unknown sites. "
+                "It does not show Indian against Pakistani outlets. "
+                "Those counts are held for review. No cell meets the publication rule."
+            ),
+            "Hindi pages: far fewer readers and edits, not fewer edits per reader.": (
+                "Read the views per edit. The Hindi war page is about the same as English. "
+                "This does not say Hindi was edited by fewer people. "
+                "It is a pilot count, and ordinary Hindi pages are still missing."
+            ),
+        }
+        _notes(placed, spoken.get(title, "Unverified draft."), donor=deck.slides[questions])
 
     hindi = _slide_has(deck, "The Hindi page about the war was created")
     if hindi is not None:
@@ -1211,8 +1234,8 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
                 [
                     "The Hindi page about the war was created on 12 May, two days after the fighting stopped. The first save was already 124,693 bytes. 26 edits came after that.",
                     "That first save cited 91 websites. All 91 were already on the English page 27 minutes earlier. It is not tagged as Wikipedia's translation tool.",
-                    "By the last save, 234 of 265 sentences were worded differently from that first save. A changed sentence counts as new. Unverified draft.",
-                    "The Urdu page was created on 7 May, during the fighting, at 1,472 bytes. Its first save cited none of the 30 sites then on the English page. No tag file is stored for that save.",
+                    _hindi_wording_line(),
+                    "The Urdu page started on 7 May at 1,472 bytes, with no citations, and grew during the fighting.",
                     "Where Hindi or Urdu mentions Karachi, the sentence says Pakistan claimed that drones were sent toward the city. That is not the admission about the port.",
                 ],
                 16,
