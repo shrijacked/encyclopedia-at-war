@@ -1007,8 +1007,7 @@ def _hindi_wording_line() -> str:
     data = _load_json(ROOT / "data/derived/corpus/hiur_independence_2026-11-05.json")
     if not data:
         return "The later Hindi wording has not been counted yet."
-    hindi = next(row for row in data["pages"] if row["overlap"]["edition"] == "hi")
-    wording = hindi["sentences"].get("wording") or {}
+    next(row for row in data["pages"] if row["overlap"]["edition"] == "hi")
     return (
         "On 12 May, a few edits reworded most sentences, one section at a time. "
         "The cited sites stayed the same 91 as English. That is rewording of the pasted text, not new sources. Unverified draft."
