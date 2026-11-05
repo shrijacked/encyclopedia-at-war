@@ -243,25 +243,57 @@ def main() -> None:
     print(json.dumps({"cells": len(cells), "published_any": published_any, "unknown_domains": len(unknown_domains)}, indent=2))
 
 
+def cell_gate_rows(cells: list[dict]) -> list[dict]:
+    """Labelled and unknown counts only. No country split, so a chart cannot show one."""
+    rows = []
+    for cell in cells:
+        if cell.get("edition") not in {"hi", "ur"}:
+            continue
+        counts = cell.get("counts") or {}
+        labelled = counts.get("own", 0) + counts.get("other", 0) + counts.get("international", 0)
+        unknown = counts.get("unknown", 0)
+        total = labelled + unknown
+        rows.append({
+            "edition": cell["edition"],
+            "event_type": cell["event_type"],
+            "n_labelled": labelled,
+            "n_unknown": unknown,
+            "unknown_share": (unknown / total) if total else None,
+            "published": cell.get("published"),
+        })
+    return rows
+
+
 def _figure(cells: list[dict]) -> None:
     FIGURE.parent.mkdir(parents=True, exist_ok=True)
+    rows = cell_gate_rows(cells)
+    met = sum(1 for row in rows if row["published"])
+    title = (
+        f"Cited websites first added during the war. {met} cells meet the publication rule."
+        if met else
+        "Cited websites first added during the war. No cell meets the publication rule."
+    )
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.8), sharey=True)
-    for ax, edition, title in zip(axes, ("hi", "ur"), ("Hindi, paired with India", "Urdu, paired with Pakistan")):
-        own, other = [], []
-        labels = []
+    for ax, edition, panel in zip(axes, ("hi", "ur"), ("Hindi", "Urdu")):
+        labels, labelled, unknown = [], [], []
         for event_id in EVENT_ORDER:
-            cell = next((c for c in cells if c["edition"] == edition and c["event_type"] == event_id), None)
+            row = next((item for item in rows if item["edition"] == edition and item["event_type"] == event_id), None)
             labels.append(event_id)
-            own.append((cell or {}).get("counts", {}).get("own", 0))
-            other.append((cell or {}).get("counts", {}).get("other", 0))
-        positions = range(len(labels))
-        ax.bar(positions, own, color="#1B3A5F", label="Own side")
-        ax.bar(positions, other, bottom=own, color="#8E3B2E", label="Other side")
-        ax.set_xticks(list(positions))
+            labelled.append((row or {}).get("n_labelled") or 0)
+            unknown.append((row or {}).get("n_unknown") or 0)
+        positions = list(range(len(labels)))
+        ax.bar([p - 0.18 for p in positions], labelled, width=0.35, color="#1B3A5F", label="Labelled")
+        ax.bar([p + 0.18 for p in positions], unknown, width=0.35, color="#5E5850", label="Unknown")
+        for pos, lab, unk in zip(positions, labelled, unknown):
+            total = lab + unk
+            if total:
+                ax.text(pos, max(lab, unk), f"{unk / total:.0%}", ha="center", va="bottom", fontsize=8)
+        ax.set_xlabel("The publication rule is an unknown share under 20%.")
+        ax.set_xticks(positions)
         ax.set_xticklabels(labels, rotation=30, ha="right")
-        ax.set_title(title)
+        ax.set_title(panel)
         ax.legend(frameon=False)
-    fig.suptitle("Added references by event type. Grey cells in the file are counts, not a published table.")
+    fig.suptitle(title)
     fig.tight_layout()
     fig.savefig(FIGURE, dpi=140)
     plt.close(fig)

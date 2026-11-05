@@ -67,6 +67,23 @@ def test_hindi_pairs_with_india_and_english_is_not_a_side():
     assert side_relation("hi", "UNK") == "unknown"
 
 
+def test_the_gate_chart_rows_have_no_country_split():
+    from src.runs.sourcing_by_type import cell_gate_rows
+
+    rows = cell_gate_rows([
+        {"edition": "ur", "event_type": "unassigned", "counts": {"own": 14, "other": 29, "international": 38, "unknown": 29}, "published": False},
+    ])
+    assert rows == [{
+        "edition": "ur",
+        "event_type": "unassigned",
+        "n_labelled": 81,
+        "n_unknown": 29,
+        "unknown_share": 29 / 110,
+        "published": False,
+    }]
+    assert "own" not in rows[0]
+
+
 def test_a_cell_under_twenty_labelled_refs_is_not_published():
     assert cell_is_published(19, 0) is False
     assert cell_is_published(20, 4) is True
