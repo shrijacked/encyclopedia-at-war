@@ -269,6 +269,76 @@ def _cctld(domain: str) -> str | None:
     return CCTLD.get(parts[-1])
 
 
+def wikidata_country(domain: str, get=None) -> dict:
+    """Country of a news site from Wikidata's action API.
+
+    `exturlusage` finds the item. The item counts only when its official
+    website (P856) contains the domain. Country is P17, then P495.
+    Q668 is India, Q843 is Pakistan, and any other country is INTL.
+    """
+    import requests
+
+    from src.config import USER_AGENT
+
+    if get is None:
+        get = requests.get
+    headers = {"User-Agent": USER_AGENT}
+    found = get(
+        "https://www.wikidata.org/w/api.php",
+        params={
+            "action": "query",
+            "list": "exturlusage",
+            "euquery": domain,
+            "eunamespace": 0,
+            "eulimit": 1,
+            "format": "json",
+        },
+        headers=headers,
+        timeout=20,
+    )
+    if found.status_code != 200:
+        return {"domain": domain, "status": found.status_code}
+    hits = (found.json().get("query") or {}).get("exturlusage") or []
+    if not hits:
+        return {"domain": domain, "status": "no_entity"}
+    qid = hits[0].get("title")
+    entity = get(
+        "https://www.wikidata.org/w/api.php",
+        params={"action": "wbgetentities", "ids": qid, "props": "claims", "format": "json"},
+        headers=headers,
+        timeout=20,
+    )
+    if entity.status_code != 200:
+        return {"domain": domain, "qid": qid, "status": entity.status_code}
+    claims = ((entity.json().get("entities") or {}).get(qid) or {}).get("claims") or {}
+    websites = []
+    for row in claims.get("P856") or []:
+        value = ((row.get("mainsnak") or {}).get("datavalue") or {}).get("value")
+        if isinstance(value, str):
+            websites.append(value.lower())
+    if not any(domain in site for site in websites):
+        return {"domain": domain, "qid": qid, "status": "website_mismatch"}
+    country = None
+    for prop in ("P17", "P495"):
+        for row in claims.get(prop) or []:
+            country = (((row.get("mainsnak") or {}).get("datavalue") or {}).get("value") or {}).get("id")
+            if country:
+                break
+        if country:
+            break
+    if not country:
+        return {"domain": domain, "qid": qid, "status": "no_country"}
+    label = {"Q668": "IN", "Q843": "PK"}.get(country, "INTL")
+    return {
+        "domain": domain,
+        "qid": qid,
+        "country_qid": country,
+        "label": label,
+        "status": "ok",
+        "source": f"https://www.wikidata.org/wiki/{qid}",
+    }
+
+
 def label_country(domain: str, extra: dict | None = None) -> str:
     """Hand table, then a dot-bounded parent, then non-outlets, then a country-code ending.
 
