@@ -1,5 +1,5 @@
 {
-  "what_this_is": "Revert ties by the section the undone text started in. No country colours. Editor ids only. The map file was not rewritten. user_verified is false.",
+  "what_this_is": "Distinct editor pairs by the section the undone text started in. An edits_in_window count is every revision inside 22 April to 30 June. The rate uses pairs, summed across pages, so it matches the Pope Francis count. No country colours. The editor map was not rewritten. user_verified is false.",
   "user_verified": false,
   "focus_pages": [
     {
@@ -7,12 +7,13 @@
       "page": "2025 India\u2013Pakistan conflict",
       "detector": "tag",
       "edits_in_window": 3340,
-      "ties": 190,
+      "events": 190,
+      "distinct_pairs": 157,
       "by_event_type": {
-        "unassigned": 135,
-        "pahalgam": 12,
-        "strikes": 32,
-        "air_war": 10,
+        "unassigned": 115,
+        "pahalgam": 10,
+        "strikes": 23,
+        "air_war": 8,
         "ceasefire": 1
       }
     },
@@ -21,11 +22,11 @@
       "page": "2025 Pahalgam attack",
       "detector": "tag",
       "edits_in_window": 1831,
-      "ties": 67,
+      "events": 67,
+      "distinct_pairs": 59,
       "by_event_type": {
-        "unassigned": 63,
-        "pahalgam": 3,
-        "ceasefire": 1
+        "unassigned": 56,
+        "pahalgam": 3
       }
     },
     {
@@ -33,7 +34,8 @@
       "page": "2025 \u092d\u093e\u0930\u0924-\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0938\u0902\u0918\u0930\u094d\u0937",
       "detector": "tag",
       "edits_in_window": 18,
-      "ties": 0,
+      "events": 0,
+      "distinct_pairs": 0,
       "by_event_type": {}
     },
     {
@@ -41,10 +43,11 @@
       "page": "\u092a\u0939\u0932\u0917\u093e\u092e \u0939\u092e\u0932\u093e 2025",
       "detector": "sha1_identity_multi",
       "edits_in_window": 90,
-      "ties": 18,
+      "events": 18,
+      "distinct_pairs": 13,
       "by_event_type": {
         "pahalgam": 2,
-        "unassigned": 16
+        "unassigned": 11
       }
     },
     {
@@ -52,7 +55,8 @@
       "page": "\u067e\u0627\u06a9 \u0628\u06be\u0627\u0631\u062a \u062a\u0646\u0627\u0632\u0639 2025\u0621",
       "detector": "sha1_identity_multi",
       "edits_in_window": 281,
-      "ties": 2,
+      "events": 2,
+      "distinct_pairs": 2,
       "by_event_type": {
         "unassigned": 2
       }
@@ -62,19 +66,22 @@
       "page": "\u067e\u06c1\u0644\u06af\u0627\u0645 \u062d\u0645\u0644\u06c1 2025\u0621",
       "detector": "sha1_identity_multi",
       "edits_in_window": 14,
-      "ties": 0,
+      "events": 0,
+      "distinct_pairs": 0,
       "by_event_type": {}
     }
   ],
-  "ties": 277,
+  "events": 277,
+  "distinct_pairs": 231,
+  "ties": 231,
   "edits_in_window": 5574,
-  "ties_per_1000_edits": 49.7,
+  "ties_per_1000_edits": 41.4,
   "by_event_type": {
-    "unassigned": 216,
-    "pahalgam": 17,
-    "strikes": 32,
-    "air_war": 10,
-    "ceasefire": 2
+    "unassigned": 184,
+    "pahalgam": 15,
+    "strikes": 23,
+    "air_war": 8,
+    "ceasefire": 1
   },
   "cross_page_editors": 10,
   "page_links_through_shared_editors": {
@@ -84,7 +91,7 @@
   "comparison": {
     "pope_francis_per_1000": 58.8,
     "published_62_page_war_core_per_1000": 77.0,
-    "these_six_pages_per_1000": 49.7,
-    "note": "77.0 is the published 62-page core. The six-page rate is a different set."
+    "these_six_pages_per_1000": 41.4,
+    "note": "77.0 is the 62-page core, a different set of pages, so it is not compared with the six-page rate. Both rates count distinct editor pairs."
   }
 }

@@ -39,6 +39,12 @@ POPE = DERIVED / "rq1_v2" / "baseline_pope.json"
 PUBLISHED_WAR_PER_1000 = 77.0
 
 
+def revert_counts(edges: list[dict]) -> dict:
+    """Events are reverts. Pairs are distinct (reverter, reverted) editor pairs."""
+    pairs = {(edge.get("reverter"), edge.get("reverted")) for edge in edges}
+    return {"events": len(edges), "pairs": len(pairs)}
+
+
 def _tags(edition: str, title: str) -> dict[int, list[str]] | None:
     path = RAW / f"tags__{edition}__{title}.json"
     if not path.exists():
@@ -53,6 +59,7 @@ def main() -> None:
     pages = []
     by_type: Counter = Counter()
     ties = 0
+    events = 0
     edits = 0
     for edition, title in FOCUS_PAGES:
         print(f"reverts {edition} {title}", flush=True)
@@ -97,16 +104,22 @@ def main() -> None:
             if edge.get("reverter") == edge.get("reverted"):
                 continue
             kept.append(edge)
+        counted = revert_counts(kept)
         counts: Counter = Counter()
+        seen_pairs: set[tuple] = set()
         for edge in kept:
+            pair = (edge.get("reverter"), edge.get("reverted"))
             event_id = section_of.get(edge.get("rev_id"), "unassigned")
-            counts[event_id] += 1
-            by_type[event_id] += 1
-            for name in (edge.get("reverter"), edge.get("reverted")):
+            if pair not in seen_pairs:
+                seen_pairs.add(pair)
+                counts[event_id] += 1
+                by_type[event_id] += 1
+            for name in pair:
                 code = editor_map.get(name)
                 if code:
                     editor_pages[code].add(f"{edition}:{title}")
-        ties += len(kept)
+        ties += counted["pairs"]
+        events += counted["events"]
         edits += n_edits
         pages.append(
             {
@@ -114,7 +127,8 @@ def main() -> None:
                 "page": title,
                 "detector": detector,
                 "edits_in_window": n_edits,
-                "ties": len(kept),
+                "events": counted["events"],
+                "distinct_pairs": counted["pairs"],
                 "by_event_type": dict(counts),
             }
         )
@@ -129,12 +143,16 @@ def main() -> None:
     rate = round(1000 * ties / edits, 1) if edits else None
     payload = {
         "what_this_is": (
-            "Revert ties by the section the undone text started in. No country "
-            "colours. Editor ids only. The map file was not rewritten. "
+            "Distinct editor pairs by the section the undone text started in. "
+            "An edits_in_window count is every revision inside 22 April to 30 June. "
+            "The rate uses pairs, summed across pages, so it matches the Pope Francis "
+            "count. No country colours. The editor map was not rewritten. "
             "user_verified is false."
         ),
         "user_verified": False,
         "focus_pages": pages,
+        "events": events,
+        "distinct_pairs": ties,
         "ties": ties,
         "edits_in_window": edits,
         "ties_per_1000_edits": rate,
@@ -145,7 +163,10 @@ def main() -> None:
             "pope_francis_per_1000": pope.get("revert_ties_per_1000_edits"),
             "published_62_page_war_core_per_1000": PUBLISHED_WAR_PER_1000,
             "these_six_pages_per_1000": rate,
-            "note": "77.0 is the published 62-page core. The six-page rate is a different set.",
+            "note": (
+                "77.0 is the 62-page core, a different set of pages, so it is not "
+                "compared with the six-page rate. Both rates count distinct editor pairs."
+            ),
         },
     }
     OUT.write_text(json.dumps(payload, indent=2) + "\n")
@@ -159,11 +180,11 @@ def _figure(by_type: Counter, rate, pope_rate) -> None:
     values = [by_type.get(label, 0) for label in labels]
     fig, ax = plt.subplots(figsize=(9.5, 4.6))
     ax.bar(labels, values, color="#1B3A5F")
-    ax.set_ylabel("Revert ties")
-    ax.set_title(
-        f"Undo lines by event type, one colour. "
-        f"These six pages: {rate} ties per 1,000 edits. "
-        f"Pope Francis: {pope_rate}. The 62-page war core was {PUBLISHED_WAR_PER_1000}."
+    ax.set_ylabel("Editor pairs")
+    ax.set_title("Undo lines by event type, one colour.")
+    ax.set_xlabel(
+        f"These six pages: {rate} pairs per 1,000 edits. Pope Francis, counted the same way: {pope_rate}.\n"
+        f"The 62-page core ({PUBLISHED_WAR_PER_1000}) is a different set of pages, so it is not compared here."
     )
     fig.tight_layout()
     fig.savefig(FIGURE, dpi=140)
