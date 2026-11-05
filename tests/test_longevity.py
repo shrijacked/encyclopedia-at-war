@@ -1,10 +1,12 @@
 from src.longevity import (
     counts_or_median,
+    dedupe_by_sentence,
     holding_sentence,
     in_longevity_group,
     matched_baseline,
     median_diff_interval,
     percentile_rank,
+    removal_by_type,
     removal_kind,
     too_broad,
     unchanged_seconds,
@@ -72,6 +74,25 @@ def test_too_broad_is_more_than_three_sentences():
     text = "One port here. Two port here. Three port here. Four port here."
     assert too_broad([["port"]], text) is True
     assert too_broad([["four"]], text) is False
+
+
+def test_dedupe_keeps_one_row_per_sentence_and_drops_untimed():
+    rows = [
+        {"page": "War", "holding_sentence": "the port.", "unchanged_seconds": 39},
+        {"page": "War", "holding_sentence": "the port.", "unchanged_seconds": 39},
+        {"page": "War", "holding_sentence": "other.", "unchanged_seconds": None},
+    ]
+    assert dedupe_by_sentence(rows) == [rows[0]]
+
+
+def test_removal_table_keeps_false_and_true_apart():
+    found = removal_by_type(
+        [{"line_id": "L020", "removal_kind": "revert"}],
+        [{"line_id": "T01", "event_type": "strikes", "removal_kind": "edit"}],
+        {"L020": "strikes"},
+    )
+    assert found["false"]["strikes"] == {"episodes": 1, "revert": 1, "edit": 0, "open": 0}
+    assert found["true"]["strikes"] == {"episodes": 1, "revert": 0, "edit": 1, "open": 0}
 
 
 def test_removal_kind_is_revert_edit_or_open():

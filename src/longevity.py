@@ -154,6 +154,34 @@ def removal_kind(removed_at: str | None, revisions: list[dict], tags: dict) -> s
     return "edit"
 
 
+def dedupe_by_sentence(rows: list[dict]) -> list[dict]:
+    """One row per sentence episode. Untimed rows are dropped."""
+    seen = set()
+    kept = []
+    for row in rows:
+        seconds = row.get("unchanged_seconds")
+        if seconds is None:
+            continue
+        key = (row.get("page"), row.get("holding_sentence"), seconds)
+        if key in seen:
+            continue
+        seen.add(key)
+        kept.append(row)
+    return kept
+
+
+def removal_by_type(false_rows: list[dict], true_rows: list[dict], type_of: dict) -> dict:
+    """False and true episodes stay in separate cells."""
+    out = {"false": {}, "true": {}}
+    for group, rows in (("false", false_rows), ("true", true_rows)):
+        for row in rows:
+            event = row.get("event_type") or type_of.get(row.get("line_id"), "unassigned")
+            cell = out[group].setdefault(event, {"episodes": 0, "revert": 0, "edit": 0, "open": 0})
+            cell["episodes"] += 1
+            cell[row.get("removal_kind") or "open"] += 1
+    return out
+
+
 def in_longevity_group(falsity_scope: str | None) -> str | None:
     """Disputed and artifact rows are in neither group."""
     if falsity_scope == "statement":

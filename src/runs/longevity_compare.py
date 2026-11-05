@@ -23,10 +23,11 @@ import matplotlib.pyplot as plt
 from src.config import CLAIMS_DIR, FOCUS_PAGES, RAW
 from src.longevity import (
     counts_or_median,
+    dedupe_by_sentence,
     duration_seconds,
     holding_sentence,
     matched_baseline,
-    percentile_rank,
+    removal_by_type,
     removal_kind,
     too_broad,
     unchanged_seconds,
@@ -122,10 +123,12 @@ def _false_episodes() -> list[dict]:
     return rows
 
 
-def _figure(unchanged_false: list[float], baseline_median: float | None, stated_false: list[float]) -> None:
+def _figure(unchanged_false, baseline_median, stated_false, unchanged_true, stated_true) -> None:
     FIGURE.parent.mkdir(parents=True, exist_ok=True)
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.6))
     left, right = axes
+    if unchanged_true:
+        left.scatter(unchanged_true, [1.15] * len(unchanged_true), s=36, color="#5E5850", zorder=2, label=f"True draft (n={len(unchanged_true)})")
     if unchanged_false:
         left.scatter(unchanged_false, [1] * len(unchanged_false), s=50, color="#8E3B2E", zorder=3, label="False")
     if baseline_median:
@@ -134,13 +137,16 @@ def _figure(unchanged_false: list[float], baseline_median: float | None, stated_
     left.set_yticks([])
     left.set_xlabel("Seconds the sentence stayed unchanged")
     left.set_title("Same clock")
-    left.legend(frameon=False)
+    left.legend(frameon=False, fontsize=8)
+    if stated_true:
+        right.scatter(stated_true, [1.15] * len(stated_true), s=36, color="#5E5850", label=f"True draft (n={len(stated_true)})")
     if stated_false:
         right.scatter(stated_false, [1] * len(stated_false), s=50, color="#8E3B2E", label="False, stated as fact")
     right.set_xscale("log")
     right.set_yticks([])
     right.set_xlabel("Seconds stated as fact. Secondary. No baseline.")
     right.set_title("Different clock")
+    right.legend(frameon=False, fontsize=8)
     fig.suptitle("Counts, not a test. The false group has 4 episodes.")
     fig.tight_layout()
     fig.savefig(FIGURE, dpi=140)
@@ -249,6 +255,7 @@ def main() -> None:
     for ep in true_eps:
         text = text_at_page.get((ep["edition"], ep["page"]), {}).get(ep["inserted_at"], "")
         sentence = holding_sentence(text, claim_patterns.get(ep["line_id"], []))
+        ep["holding_sentence"] = sentence
         ep["unchanged_seconds"] = unchanged_seconds(sentence, ep["page"], ep["inserted_at"], lifetimes) if sentence else None
         key = (ep["edition"], ep["page"])
         revision_cache.setdefault(key, page_revisions(*key))
@@ -263,13 +270,10 @@ def main() -> None:
     baseline_summary = counts_or_median(matched_seconds, verified=False) if matched_seconds else {
         "n": 0, "status": "counts_only", "median_seconds": None, "n_removed": 0
     }
-    by_type: dict[str, dict] = {}
     type_of = {item["line_id"]: item["event_type"] for item in json.loads((ROOT / "data/derived/claims/event_types_2026-11-05.json").read_text())["assignments"]}
-    for row in list(false_rows) + list(true_eps):
-        event = row.get("event_type") or type_of.get(row["line_id"], "unassigned")
-        cell = by_type.setdefault(event, {"episodes": 0, "revert": 0, "edit": 0, "open": 0})
-        cell["episodes"] += 1
-        cell[row.get("removal_kind") or "open"] += 1
+    by_type = removal_by_type(false_rows, true_eps, type_of)
+    true_unique = dedupe_by_sentence(true_eps)
+    true_unchanged_seconds = [row["unchanged_seconds"] for row in true_unique]
     verdict = {
         "h2d": "inconclusive",
         "reason": (
@@ -290,8 +294,11 @@ def main() -> None:
         "false": false_summary,
         "false_episodes": false_rows,
         "true": true_summary,
+        "true_unchanged_seconds": true_unchanged_seconds,
+        "true_unchanged": counts_or_median(true_unchanged_seconds, verified=False),
+        "true_unchanged_timed_of": {"timed": len(true_unique), "episodes": len(true_eps)},
         "true_episodes": [
-            {key: ep.get(key) for key in ("line_id", "edition", "page", "inserted_at", "removed_at", "censored", "event_type", "unchanged_seconds", "removal_kind")}
+            {key: ep.get(key) for key in ("line_id", "edition", "page", "inserted_at", "removed_at", "censored", "event_type", "holding_sentence", "unchanged_seconds", "removal_kind")}
             for ep in true_eps
         ],
         "true_by_claim": dict(Counter(ep["line_id"] for ep in true_eps)),
@@ -302,7 +309,13 @@ def main() -> None:
         "figure": str(FIGURE.relative_to(ROOT)),
     }
     OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
-    _figure(unchanged_false, baseline_summary.get("median_seconds"), stated_false)
+    _figure(
+        unchanged_false,
+        baseline_summary.get("median_seconds"),
+        stated_false,
+        true_unchanged_seconds,
+        stated_true,
+    )
     print(json.dumps({"false": false_summary, "true": true_summary, "baseline_n": baseline_summary["n"], "verdict": verdict["h2d"]}, indent=2))
 
 

@@ -83,6 +83,30 @@
     "status": "descriptive",
     "median_seconds": 15762.0
   },
+  "true_unchanged_seconds": [
+    23018.0,
+    5014.0,
+    79519.0,
+    1104.0,
+    15762.0,
+    1689.0,
+    234430.0,
+    145.0,
+    42424.0,
+    152.0,
+    5181632.0,
+    4868873.0
+  ],
+  "true_unchanged": {
+    "n": 12,
+    "n_removed": 12,
+    "status": "descriptive",
+    "median_seconds": 15762.0
+  },
+  "true_unchanged_timed_of": {
+    "timed": 12,
+    "episodes": 51
+  },
   "true_episodes": [
     {
       "line_id": "T01",
@@ -92,6 +116,7 @@
       "removed_at": "2025-05-06T21:09:25Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "revert"
     },
@@ -103,6 +128,7 @@
       "removed_at": "2025-05-06T22:42:56Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -114,6 +140,7 @@
       "removed_at": "2025-05-07T05:02:54Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
       "unchanged_seconds": 23018.0,
       "removal_kind": "edit"
     },
@@ -125,6 +152,7 @@
       "removed_at": "2025-05-07T06:33:29Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
       "unchanged_seconds": 23018.0,
       "removal_kind": "edit"
     },
@@ -136,6 +164,7 @@
       "removed_at": "2025-05-07T09:32:36Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
       "unchanged_seconds": 23018.0,
       "removal_kind": "edit"
     },
@@ -147,6 +176,7 @@
       "removed_at": "2025-05-07T09:36:27Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
       "unchanged_seconds": 23018.0,
       "removal_kind": "edit"
     },
@@ -158,6 +188,7 @@
       "removed_at": "2025-05-07T09:36:48Z",
       "censored": false,
       "event_type": "strikes",
+      "holding_sentence": "india expelled pakistani diplomats, suspended visas for pakistanis, and suspended the indus waters treaty.",
       "unchanged_seconds": 5014.0,
       "removal_kind": "edit"
     },
@@ -169,6 +200,7 @@
       "removed_at": "2025-05-07T10:11:32Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -180,6 +212,7 @@
       "removed_at": "2025-05-07T10:45:34Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
       "unchanged_seconds": 79519.0,
       "removal_kind": "edit"
     },
@@ -191,6 +224,7 @@
       "removed_at": "2025-05-07T11:32:08Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
       "unchanged_seconds": 79519.0,
       "removal_kind": "edit"
     },
@@ -202,6 +236,7 @@
       "removed_at": "2025-05-07T11:59:28Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
       "unchanged_seconds": 79519.0,
       "removal_kind": "edit"
     },
@@ -213,6 +248,7 @@
       "removed_at": "2025-05-07T12:20:30Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
       "unchanged_seconds": 79519.0,
       "removal_kind": "edit"
     },
@@ -224,6 +260,7 @@
       "removed_at": "2025-05-07T12:23:32Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "on 22 april 2025, an attack in pahalgam, indian-administered kashmir, killed 26 civilians and was claimed by the resistance front, an offshoot of lashkar-e-taiba.",
       "unchanged_seconds": 79519.0,
       "removal_kind": "edit"
     },
@@ -235,6 +272,7 @@
       "removed_at": "2025-05-08T07:12:26Z",
       "censored": false,
       "event_type": "strikes",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -246,6 +284,7 @@
       "removed_at": "2025-05-08T11:58:03Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -257,6 +296,7 @@
       "removed_at": "2025-05-08T18:28:04Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -268,6 +308,7 @@
       "removed_at": "2025-05-10T15:02:10Z",
       "censored": false,
       "event_type": "ceasefire",
+      "holding_sentence": "on the morning of 10 may 2025, united states president donald trump announced that india and pakistan had agreed to a \"full and immediate ceasefire\" following u.s.-mediated talks overnight.",
       "unchanged_seconds": 1104.0,
       "removal_kind": "edit"
     },
@@ -279,6 +320,7 @@
       "removed_at": "2025-05-10T21:19:29Z",
       "censored": false,
       "event_type": "ceasefire",
+      "holding_sentence": "indian foreign secretary vikram misri and pakistan's foreign minister ishaq dar confirmed that a ceasefire had been agreed upon between india and pakistan mediated by the united states, effective from 5:00 p.m.",
       "unchanged_seconds": 15762.0,
       "removal_kind": "edit"
     },
@@ -290,6 +332,7 @@
       "removed_at": "2025-06-23T12:43:42Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -301,6 +344,7 @@
       "removed_at": "2025-10-29T11:33:59Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "during a press briefing, pakistan once again denied carrying out missile and drone strikes on indian military installations and proposed a neutral third-party investigation into the 2025 pahalgam attack, which it claimed was ignored by india.",
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -312,6 +356,7 @@
       "removed_at": "2025-12-08T16:44:15Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "revert"
     },
@@ -323,6 +368,7 @@
       "removed_at": "2025-12-08T22:39:40Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "revert"
     },
@@ -334,6 +380,7 @@
       "removed_at": "2026-03-18T21:39:01Z",
       "censored": false,
       "event_type": "ceasefire",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -345,6 +392,7 @@
       "removed_at": null,
       "censored": true,
       "event_type": "pahalgam",
+      "holding_sentence": "during a press briefing, pakistan once again denied carrying out missile and drone strikes on indian military installations and proposed a neutral third-party investigation into the 2025 pahalgam attack, which it claimed was ignored by india.",
       "unchanged_seconds": null,
       "removal_kind": "open"
     },
@@ -356,6 +404,7 @@
       "removed_at": "2025-04-22T17:14:41Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -367,6 +416,7 @@
       "removed_at": "2025-04-22T17:37:40Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -378,6 +428,7 @@
       "removed_at": "2025-04-22T18:23:58Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -389,6 +440,7 @@
       "removed_at": "2025-04-23T03:15:27Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -400,6 +452,7 @@
       "removed_at": "2025-04-23T16:37:02Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -411,6 +464,7 @@
       "removed_at": "2025-04-24T07:50:04Z",
       "censored": false,
       "event_type": "strikes",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -422,6 +476,7 @@
       "removed_at": "2025-04-24T07:50:04Z",
       "censored": false,
       "event_type": "strikes",
+      "holding_sentence": "the secretary further announced the closure of attari–wagah border and a ban on the travel of all pakistani nationals to india under the saarc visa exemption scheme, with all previously issued visas deemed cancelled.",
       "unchanged_seconds": 1689.0,
       "removal_kind": "edit"
     },
@@ -433,6 +488,7 @@
       "removed_at": "2025-04-25T12:53:56Z",
       "censored": false,
       "event_type": "strikes",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -444,6 +500,7 @@
       "removed_at": "2025-04-25T13:41:19Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -455,6 +512,7 @@
       "removed_at": "2025-04-26T08:56:08Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -466,6 +524,7 @@
       "removed_at": "2025-04-26T08:56:08Z",
       "censored": false,
       "event_type": "strikes",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -477,6 +536,7 @@
       "removed_at": "2025-04-27T01:12:05Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -488,6 +548,7 @@
       "removed_at": "2025-04-29T14:17:41Z",
       "censored": false,
       "event_type": "strikes",
+      "holding_sentence": "india accused pakistan of supporting cross-border terrorism and suspended the indus waters treaty, expelled pakistani diplomats, and closed borders.",
       "unchanged_seconds": 234430.0,
       "removal_kind": "edit"
     },
@@ -499,6 +560,7 @@
       "removed_at": "2025-04-29T14:17:41Z",
       "censored": false,
       "event_type": "strikes",
+      "holding_sentence": "on the night of 23rd april, the foreign secretary of india in a special press briefing, announced after a meeting with the ccs that it was decided to suspend the indus water treaty with pakistan with immediate effect.",
       "unchanged_seconds": 145.0,
       "removal_kind": "edit"
     },
@@ -510,6 +572,7 @@
       "removed_at": "2025-05-13T07:08:38Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "<noinclude> the 2025 pahalgam attack was an attack on tourists by five armed militants near pahalgam in the indian-administered jammu and kashmir in which 26 civilians were killed on 22 april 2025.",
       "unchanged_seconds": 42424.0,
       "removal_kind": "edit"
     },
@@ -521,6 +584,7 @@
       "removed_at": "2025-05-13T07:08:38Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "however, trf later denied involvement in the attack and blamed indian cyber-intelligence for false claim reports.",
       "unchanged_seconds": 152.0,
       "removal_kind": "edit"
     },
@@ -532,6 +596,7 @@
       "removed_at": "2025-07-25T16:27:26Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "<noinclude> the 2025 pahalgam attack was a terrorist attack on tourists by five armed terrorists near pahalgam in indian-administered jammu and kashmir in which 26 civilians were killed on 22 april 2025.",
       "unchanged_seconds": 5181632.0,
       "removal_kind": "edit"
     },
@@ -543,6 +608,7 @@
       "removed_at": "2025-07-25T16:27:26Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "after a few days, trf denied its involvement in the attack.",
       "unchanged_seconds": null,
       "removal_kind": "edit"
     },
@@ -554,6 +620,7 @@
       "removed_at": "2026-07-02T10:28:17Z",
       "censored": false,
       "event_type": "pahalgam",
+      "holding_sentence": "after a few days, trf denied its involvement in the attack.",
       "unchanged_seconds": null,
       "removal_kind": "revert"
     },
@@ -565,6 +632,7 @@
       "removed_at": "2026-07-02T10:28:17Z",
       "censored": false,
       "event_type": "strikes",
+      "holding_sentence": "the attack intensified tensions between india and pakistan as india accused pakistan of supporting cross-border terrorism and suspended the indus waters treaty, expelled pakistani diplomats and closed borders.",
       "unchanged_seconds": null,
       "removal_kind": "revert"
     },
@@ -576,6 +644,7 @@
       "removed_at": "2026-07-02T10:28:17Z",
       "censored": false,
       "event_type": "strikes",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "revert"
     },
@@ -587,6 +656,7 @@
       "removed_at": null,
       "censored": true,
       "event_type": "pahalgam",
+      "holding_sentence": "the 2025 pahalgam attack was a terrorist attack on tourists by armed terrorists near pahalgam in india's jammu and kashmir in which 26 civilians were killed on 22 april 2025.",
       "unchanged_seconds": 4868873.0,
       "removal_kind": "open"
     },
@@ -598,6 +668,7 @@
       "removed_at": null,
       "censored": true,
       "event_type": "pahalgam",
+      "holding_sentence": "after a few days, trf denied its involvement in the attack.",
       "unchanged_seconds": null,
       "removal_kind": "open"
     },
@@ -609,6 +680,7 @@
       "removed_at": null,
       "censored": true,
       "event_type": "strikes",
+      "holding_sentence": "the attack intensified tensions between india and pakistan as india accused pakistan of supporting cross-border terrorism and suspended the indus waters treaty, expelled pakistani diplomats and closed borders.",
       "unchanged_seconds": null,
       "removal_kind": "open"
     },
@@ -620,6 +692,7 @@
       "removed_at": null,
       "censored": true,
       "event_type": "strikes",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "open"
     },
@@ -631,6 +704,7 @@
       "removed_at": null,
       "censored": true,
       "event_type": "strikes",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "open"
     },
@@ -642,6 +716,7 @@
       "removed_at": null,
       "censored": true,
       "event_type": "pahalgam",
+      "holding_sentence": null,
       "unchanged_seconds": null,
       "removal_kind": "open"
     }
@@ -667,29 +742,39 @@
     "median_seconds": 2808.0
   },
   "by_event_type": {
-    "strikes": {
-      "episodes": 14,
-      "revert": 3,
-      "edit": 8,
-      "open": 3
+    "false": {
+      "strikes": {
+        "episodes": 1,
+        "revert": 1,
+        "edit": 0,
+        "open": 0
+      },
+      "air_war": {
+        "episodes": 3,
+        "revert": 1,
+        "edit": 2,
+        "open": 0
+      }
     },
-    "air_war": {
-      "episodes": 3,
-      "revert": 1,
-      "edit": 2,
-      "open": 0
-    },
-    "pahalgam": {
-      "episodes": 35,
-      "revert": 4,
-      "edit": 27,
-      "open": 4
-    },
-    "ceasefire": {
-      "episodes": 3,
-      "revert": 0,
-      "edit": 3,
-      "open": 0
+    "true": {
+      "pahalgam": {
+        "episodes": 35,
+        "revert": 4,
+        "edit": 27,
+        "open": 4
+      },
+      "strikes": {
+        "episodes": 13,
+        "revert": 2,
+        "edit": 8,
+        "open": 3
+      },
+      "ceasefire": {
+        "episodes": 3,
+        "revert": 0,
+        "edit": 3,
+        "open": 0
+      }
     }
   },
   "verdict": {
