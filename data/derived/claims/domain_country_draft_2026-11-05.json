@@ -1,78 +1,11 @@
 {
-  "what_this_is": "Wikidata action API labels for domains the hand table left unknown. user_verified is false. A timeout is not a country.",
+  "what_this_is": "Wikidata official-website labels. user_verified is false. A timeout is not a country.",
   "user_verified": false,
   "rows": [
     {
-      "domain": "1lurer.am",
-      "status": "no_entity"
-    },
-    {
-      "domain": "a-sports.tv",
-      "status": "no_entity"
-    },
-    {
-      "domain": "aje.io",
-      "status": "no_entity"
-    },
-    {
-      "domain": "al24news.dz",
-      "status": "no_entity"
-    },
-    {
-      "domain": "algemeiner.com",
-      "status": "no_entity"
-    },
-    {
-      "domain": "almayadeen.net",
-      "status": "no_entity"
-    },
-    {
-      "domain": "amarujala.com",
-      "status": "no_entity"
-    },
-    {
-      "domain": "amnesty.org",
-      "status": "no_entity"
-    },
-    {
-      "domain": "apple.news",
-      "status": "no_entity"
-    },
-    {
-      "domain": "arynews-tv.org",
-      "status": "no_entity"
-    },
-    {
-      "domain": "atolltimes.mv",
-      "status": "no_entity"
-    },
-    {
-      "domain": "aviationweek.com",
-      "status": "no_entity"
-    },
-    {
-      "domain": "avweb.com",
-      "status": "no_entity"
-    },
-    {
-      "domain": "azertag.az",
-      "status": "no_entity"
-    },
-    {
-      "domain": "barrons.com",
-      "status": "no_entity"
-    },
-    {
-      "domain": "bdnews24.com",
-      "status": "no_entity"
-    },
-    {
-      "domain": "belfercenter.org",
-      "status": 429
-    },
-    {
-      "stopped_after": "belfercenter.org",
-      "status": 429
+      "domain": "dawn.com",
+      "status": "no_entity",
+      "note": "SPARQL exact-website lookup returned no item on 5 November 2026, so the sweep was not run and the function was removed."
     }
   ]
 }

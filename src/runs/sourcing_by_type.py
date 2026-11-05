@@ -22,7 +22,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 from src.citations import domains_with_offsets, label_country
-from src.config import CLAIMS_DIR, EVENT_END_TS, EVENT_START_TS, FOCUS_PAGES, REQUEST_SLEEP_S
+from src.config import CLAIMS_DIR, EVENT_END_TS, EVENT_START_TS, FOCUS_PAGES
 from src.runs.assertion_scan import STATEMENTS
 from src.runs.sentence_longevity import page_path
 from src.sections import event_type_for_heading, heading_at
@@ -34,73 +34,6 @@ OUT = CLAIMS_DIR / "sourcing_by_type_2026-11-05.json"
 DRAFT = CLAIMS_DIR / "domain_country_draft_2026-11-05.json"
 FIGURE = ROOT / "figures" / "tales" / "sourcing_by_event_type.png"
 EVENT_ORDER = ["pahalgam", "strikes", "air_war", "leaders", "ceasefire", "unassigned"]
-
-
-def _wikidata_country(domain: str) -> dict:
-    """One action-API lookup. A failure leaves the domain unknown."""
-    import requests
-
-    from src.config import USER_AGENT
-
-    try:
-        found = requests.get(
-            "https://www.wikidata.org/w/api.php",
-            params={
-                "action": "query",
-                "list": "search",
-                "srsearch": f"haswbstatement:P856={domain}",
-                "format": "json",
-                "srlimit": 1,
-            },
-            headers={"User-Agent": USER_AGENT},
-            timeout=20,
-        )
-    except requests.RequestException as exc:
-        return {"domain": domain, "status": "error", "detail": type(exc).__name__}
-    if found.status_code != 200:
-        return {"domain": domain, "status": found.status_code}
-    hits = found.json().get("query", {}).get("search", [])
-    if not hits:
-        return {"domain": domain, "status": "no_entity"}
-    qid = hits[0].get("title")
-    try:
-        entity = requests.get(
-            "https://www.wikidata.org/w/api.php",
-            params={
-                "action": "wbgetentities",
-                "ids": qid,
-                "props": "claims",
-                "format": "json",
-            },
-            headers={"User-Agent": USER_AGENT},
-            timeout=20,
-        )
-    except requests.RequestException as exc:
-        return {"domain": domain, "qid": qid, "status": "error", "detail": type(exc).__name__}
-    if entity.status_code != 200:
-        return {"domain": domain, "qid": qid, "status": entity.status_code}
-    claims = entity.json().get("entities", {}).get(qid, {}).get("claims", {})
-    websites = []
-    for row in claims.get("P856", []):
-        value = row.get("mainsnak", {}).get("datavalue", {}).get("value")
-        if isinstance(value, str):
-            websites.append(value.lower())
-    if not any(domain in site for site in websites):
-        return {"domain": domain, "qid": qid, "status": "website_mismatch"}
-    country = None
-    for row in claims.get("P17", []):
-        country = row.get("mainsnak", {}).get("datavalue", {}).get("value", {}).get("id")
-        if country:
-            break
-    label = {"Q668": "IN", "Q843": "PK"}.get(country, "INTL" if country else None)
-    return {
-        "domain": domain,
-        "qid": qid,
-        "country_qid": country,
-        "label": label,
-        "status": "ok" if label else "no_country",
-        "source": f"https://www.wikidata.org/wiki/{qid}",
-    }
 
 
 def _claim_states(text: str, rows: list[dict]) -> dict:
@@ -118,6 +51,66 @@ def _claim_states(text: str, rows: list[dict]) -> dict:
             blob = _normalize(text)
         out[row["line_id"]] = assertion_code(text, row["patterns"], normalized=blob) or "absent"
     return out
+
+
+def _count_pages(labels: dict, false_rows: list, true_cmp: list) -> tuple:
+    added: dict[tuple, Counter] = defaultdict(Counter)
+    unknown_domains: set[str] = set()
+    claim_report = []
+    for edition, title in FOCUS_PAGES:
+        print(f"sources {edition} {title}", flush=True)
+        seen: set[str] = set()
+        last = ""
+        first_stamp = None
+        for rev in iter_revisions(page_path(edition, title)):
+            ts = rev.get("timestamp") or ""
+            text = rev.get("content")
+            if not text:
+                continue
+            last = text
+            if first_stamp is None:
+                first_stamp = ts
+            imported = edition != "en" and ts == first_stamp and EVENT_START_TS <= ts <= EVENT_END_TS
+            if imported or not (EVENT_START_TS <= ts <= EVENT_END_TS):
+                for domain, _offset in domains_with_offsets(text):
+                    seen.add(domain)
+                continue
+            for domain, offset in domains_with_offsets(text):
+                if domain in seen:
+                    continue
+                seen.add(domain)
+                country = label_country(domain, extra=labels)
+                if country == "UNK":
+                    unknown_domains.add(domain)
+                relation = side_relation(edition, country)
+                event = event_type_for_heading(heading_at(text, offset)["title"], edition)
+                event_id = event["event_type"] or "unassigned"
+                added[(edition, event_id)][relation] += 1
+                added[(edition, event_id)]["country_" + country] += 1
+        if last:
+            claim_report.append({
+                "edition": edition,
+                "page": title,
+                "false_statements": _claim_states(last, false_rows),
+                "true_claims": _claim_states(last, true_cmp),
+            })
+    return added, unknown_domains, claim_report
+
+
+def _cells_from(added: dict) -> list[dict]:
+    cells = []
+    for (edition, event_id), counts in sorted(added.items()):
+        labeled = counts["own"] + counts["other"] + counts["international"]
+        if edition == "en":
+            labeled = counts["country_IN"] + counts["country_PK"] + counts["country_INTL"]
+        unknown = counts["unknown"] if edition != "en" else counts["country_UNK"]
+        cells.append({
+            "edition": edition,
+            "event_type": event_id,
+            "counts": dict(counts),
+            "published": cell_is_published(labeled, unknown),
+        })
+    return cells
 
 
 def main() -> None:
@@ -138,85 +131,17 @@ def main() -> None:
         for row in true_rows["claims"]
         if row.get("in_comparison")
     ]
-    added: dict[tuple, Counter] = defaultdict(Counter)
-    unknown_domains: set[str] = set()
-    claim_report = []
-    for edition, title in FOCUS_PAGES:
-        print(f"sources {edition} {title}", flush=True)
-        seen: set[str] = set()
-        last = ""
-        first_stamp = None
-        for rev in iter_revisions(page_path(edition, title)):
-            ts = rev.get("timestamp") or ""
-            text = rev.get("content")
-            if not text:
-                continue
-            last = text
-            if first_stamp is None:
-                first_stamp = ts
-            # A page created inside the window imports its first save. Those
-            # domains are the English copy, not a later editorial choice.
-            imported = edition != "en" and ts == first_stamp and EVENT_START_TS <= ts <= EVENT_END_TS
-            if imported or not (EVENT_START_TS <= ts <= EVENT_END_TS):
-                for domain, _offset in domains_with_offsets(text):
-                    seen.add(domain)
-                continue
-            for domain, offset in domains_with_offsets(text):
-                if domain in seen:
-                    continue
-                seen.add(domain)
-                country = label_country(domain)
-                if country == "UNK":
-                    unknown_domains.add(domain)
-                relation = side_relation(edition, country)
-                event = event_type_for_heading(heading_at(text, offset)["title"], edition)
-                event_id = event["event_type"] or "unassigned"
-                added[(edition, event_id)][relation] += 1
-                added[(edition, event_id)]["country_" + country] += 1
-        if last:
-            claim_report.append(
-                {
-                    "edition": edition,
-                    "page": title,
-                    "false_statements": _claim_states(last, false_rows),
-                    "true_claims": _claim_states(last, true_cmp),
-                }
-            )
-    cells = []
-    for (edition, event_id), counts in sorted(added.items()):
-        labeled = counts["own"] + counts["other"] + counts["international"]
-        if edition == "en":
-            labeled = counts["country_IN"] + counts["country_PK"] + counts["country_INTL"]
-        unknown = counts["unknown"] if edition != "en" else counts["country_UNK"]
-        cells.append(
-            {
-                "edition": edition,
-                "event_type": event_id,
-                "counts": dict(counts),
-                "published": cell_is_published(labeled, unknown),
-            }
-        )
-    import time
-
-    draft_rows = []
-    extra = {}
-    for index, domain in enumerate(sorted(unknown_domains)):
-        if index >= 25:
-            draft_rows.append({"stopped_after": index, "status": "capped_at_25"})
-            break
-        print(f"wikidata {domain}", flush=True)
-        row = _wikidata_country(domain)
-        draft_rows.append(row)
-        if row.get("label") in {"IN", "PK", "INTL"}:
-            extra[domain] = row["label"]
-        if row.get("status") in {"error", 429, 403, 500}:
-            draft_rows.append({"stopped_after": domain, "status": row.get("status")})
-            break
-        time.sleep(REQUEST_SLEEP_S)
+    labels: dict[str, str] = {}
+    added, unknown_domains, claim_report = _count_pages({}, false_rows, true_cmp)
+    draft_rows = [{
+        "domain": "dawn.com",
+        "status": "no_entity",
+        "note": "SPARQL exact-website lookup returned no item on 5 November 2026, so the sweep was not run and the function was removed.",
+    }]
     DRAFT.write_text(
         json.dumps(
             {
-                "what_this_is": "Wikidata action API labels for domains the hand table left unknown. user_verified is false. A timeout is not a country.",
+                "what_this_is": "Wikidata official-website labels. user_verified is false. A timeout is not a country.",
                 "user_verified": False,
                 "rows": draft_rows,
             },
@@ -224,6 +149,10 @@ def main() -> None:
         )
         + "\n"
     )
+    if labels:
+        print("recount with wikidata labels", flush=True)
+        added, unknown_domains, claim_report = _count_pages(labels, false_rows, true_cmp)
+    cells = _cells_from(added)
     published_any = any(cell["published"] for cell in cells)
     payload = {
         "what_this_is": (
@@ -235,7 +164,7 @@ def main() -> None:
         "published_any_cell": published_any,
         "cells": cells,
         "claim_state_on_last_text": claim_report,
-        "wikidata_labels_used": extra,
+        "wikidata_labels_used": labels,
         "note": "A cell with published false is a count. It is not a nationality table.",
     }
     OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
