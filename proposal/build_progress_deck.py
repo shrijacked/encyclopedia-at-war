@@ -1047,7 +1047,7 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
     )
     _fill_frame(
         footer,
-        ["Questions 1 and 3 are read together, and so are 2 and 4. The Hindi reading gap is a finding, not a fifth question."],
+        ["Questions 1 and 3 are read together, and so are 2 and 4. How often Hindi pages were read and edited is reported as a finding, not a fifth question."],
         14,
     )
 
@@ -1081,10 +1081,16 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
 
     if sourcing:
         published = sourcing.get("published_any_cell")
+        gate_rows = []
+        try:
+            from src.runs.sourcing_by_type import cell_gate_rows
+            gate_rows = cell_gate_rows(sourcing.get("cells") or [])
+        except Exception:
+            gate_rows = []
+        met = sum(1 for row in gate_rows if row.get("published"))
         source_lines = [
-            "Added during the war, inside a section. Hindi pairs with India. Urdu pairs with Pakistan. English is not a same-country claim.",
-            ("At least one cell clears the gate." if published else "No cell is under 20% unknown with 20 labelled references. Counts only. Not a nationality table.")
-            + " Unverified draft.",
+            "Cited websites, counted the first time each was added during the war. Hindi pairs with India, Urdu with Pakistan.",
+            f"{met} of {len(gate_rows)} cells meet the publication rule (under 20% unknown, at least 20 labelled). Country counts are held for review.",
         ]
     else:
         source_lines = ["The event-type source count has not been written into the data file yet."]
@@ -1100,14 +1106,36 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
     else:
         revert_lines = ["The undo-by-event count has not been written into the data file yet."]
 
-    if hi_views and en_views:
+    def _per_edit(edition: str, title: str) -> int | None:
+        import csv
+
+        path = ROOT / "data/derived/pilot/pilot_pageview_edit.csv"
+        if not path.exists():
+            return None
+        with path.open(encoding="utf-8") as handle:
+            for row in csv.DictReader(handle):
+                if row["edition"] == edition and row["title"] == title and row.get("pageviews_per_edit"):
+                    return round(float(row["pageviews_per_edit"]))
+        return None
+
+    war_hi, war_en = _per_edit("hi", "2025 भारत-पाकिस्तान संघर्ष"), _per_edit("en", "2025 India–Pakistan conflict")
+    pah_hi, pah_en = _per_edit("hi", "पहलगाम हमला 2025"), _per_edit("en", "2025 Pahalgam attack")
+    ind_hi, ind_en = _per_edit("hi", "सिंधु जल समझौता"), _per_edit("en", "Indus Waters Treaty")
+    if None not in (war_hi, war_en, pah_hi, pah_en, ind_hi, ind_en, hi_views, en_views):
         view_lines = [
-            f"The Hindi war page was opened {_comma(hi_views[0])} times and edited {_comma(hi_views[1])} times.",
-            f"The English war page was opened {_comma(en_views[0])} times and edited {_comma(en_views[1])} times.",
-            "Hindi was not read more than English. It was edited by far fewer people. This is a count from the pilot file, not a test.",
+            f"Hindi war page: {_comma(hi_views[0])} views and {_comma(hi_views[1])} edits, {war_hi} views per edit. English: {war_en} views per edit.",
+            f"Pahalgam: Hindi {pah_hi} views per edit, English {pah_en}. Indus Waters: Hindi {ind_hi}, English {ind_en}.",
+            "A pilot count, not a test. The comparison to ordinary Hindi pages is still missing.",
         ]
     else:
         view_lines = ["The view and edit counts are not in the pilot file."]
+
+    views_title = "Hindi pages: far fewer readers and edits, not fewer edits per reader."
+    old_views = _slide_has(deck, "Hindi was opened, and barely edited.")
+    if old_views is not None:
+        for shape in deck.slides[old_views].shapes:
+            if shape.has_text_frame and shape.text_frame.text.startswith("Hindi was opened"):
+                _replace_run_text(shape, views_title)
 
     specs = [
         (
@@ -1134,9 +1162,9 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         (
             "The Hindi page and the Urdu page are not the same kind of page.",
             "A FINDING",
-            "Hindi was opened, and barely edited.",
+            views_title,
             view_lines,
-            ROOT / "figures/deck/views_four_pages.png",
+            ROOT / "figures/tales/views_per_edit.png",
         ),
     ]
     for anchor, label, title, lines, image in specs:

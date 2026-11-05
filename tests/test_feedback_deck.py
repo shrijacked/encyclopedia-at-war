@@ -11,7 +11,7 @@ TITLES = (
     "Undo lines, without country colours.",
     "How long a false sentence stayed up.",
     "Whose news, one kind of event at a time.",
-    "Hindi was opened, and barely edited.",
+    "Hindi pages: far fewer readers and edits, not fewer edits per reader.",
 )
 
 
@@ -55,11 +55,15 @@ def test_feedback_patch_is_idempotent_and_keeps_bold(tmp_path: Path):
 
     after = Presentation(dest)
     blob = "\n".join(_texts(after))
-    expected = start_count if already == len(TITLES) else start_count + (len(TITLES) - already)
+    # The current deck already has the four slides. A renamed title must not add a fifth.
+    expected = start_count if start_count >= 20 else start_count + (len(TITLES) - already)
     assert len(after.slides) == expected
     for title in TITLES:
         assert blob.count(title) == 1
-    assert "not a fifth question" in blob
+    assert "views per edit" in blob
+    assert "barely edited" not in blob
+    assert "fewer people" not in blob
+    assert "reported as a finding, not a fifth question" in blob
     assert "how long did a correct sentence stay" in blob
     assert _bold_runs(after.slides[0]) == cover_bold
     fighting_after = next(
