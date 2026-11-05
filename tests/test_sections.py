@@ -86,6 +86,17 @@ def test_the_gate_chart_rows_have_no_country_split():
     assert "own" not in rows[0]
 
 
+def test_stored_hindi_and_urdu_pages_are_counted_and_other_english_pages_are_not():
+    from src.runs.sourcing_by_type import source_pages
+
+    pages = source_pages()
+    assert ("en", "2025 India–Pakistan conflict") in pages
+    assert ("hi", "नरेन्द्र मोदी") in pages
+    assert ("en", "Dassault Rafale") not in pages
+    assert sum(1 for edition, _title in pages if edition == "hi") > 2
+    assert sum(1 for edition, _title in pages if edition == "ur") > 2
+
+
 def test_a_cell_under_twenty_labelled_refs_is_not_published():
     assert cell_is_published(19, 0) is False
     assert cell_is_published(20, 4) is True

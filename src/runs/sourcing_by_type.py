@@ -53,11 +53,37 @@ def _claim_states(text: str, rows: list[dict]) -> dict:
     return out
 
 
+def source_pages() -> list[tuple[str, str]]:
+    """English focus pages, plus every Hindi and Urdu dump already stored.
+
+    Other English pages are not added. A dump that is already in the focus
+    list is not counted twice.
+    """
+    from src.config import RAW
+
+    pages = list(FOCUS_PAGES)
+    seen = set(pages)
+    for path in sorted(RAW.glob("*.json")):
+        name = path.name
+        if name.startswith(("tags__", "talk", "protection__", "user")):
+            continue
+        edition = name.split("__", 1)[0]
+        if edition not in {"hi", "ur"}:
+            continue
+        title = name.split("__", 1)[1][: -len(".json")]
+        key = (edition, title)
+        if key in seen:
+            continue
+        seen.add(key)
+        pages.append(key)
+    return pages
+
+
 def _count_pages(labels: dict, false_rows: list, true_cmp: list) -> tuple:
     added: dict[tuple, Counter] = defaultdict(Counter)
     unknown_domains: set[str] = set()
     claim_report = []
-    for edition, title in FOCUS_PAGES:
+    for edition, title in source_pages():
         print(f"sources {edition} {title}", flush=True)
         seen: set[str] = set()
         last = ""
