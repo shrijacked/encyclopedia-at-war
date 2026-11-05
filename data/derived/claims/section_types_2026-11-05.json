@@ -1,5 +1,5 @@
 {
-  "what_this_is": "Heading to event type. A keyword draft for English. Hindi is not translated. Urdu is flagged for a reader. user_verified is false.",
+  "what_this_is": "Heading to event type. English and Hindi are drafts. The Urdu list is an unsigned draft. user_verified is false.",
   "user_verified": false,
   "pages": [
     {
@@ -722,183 +722,183 @@
       "lead": {
         "event_type": null,
         "needs_reader": true,
-        "note": "Urdu heading. Not classified."
+        "note": "Urdu heading. Not in the draft."
       },
       "headings": [
         {
           "title": "پس منظر",
           "level": 2,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "pahalgam",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "واقعات",
           "level": 2,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "strikes",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "7 مئی",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "strikes",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "8 مئی",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "strikes",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "9 مئی",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "strikes",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "10 مئی",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "strikes",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "11 مئی",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "strikes",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "12 مئی",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "strikes",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "خسائر",
           "level": 2,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "strikes",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "بھارت",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "strikes",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "پاکستان",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "strikes",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "فضائی جھڑپیں",
           "level": 2,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "air_war",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "تجزیہ",
           "level": 2,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "air_war",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "اثر",
           "level": 2,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "strikes",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "جنگ بندی",
           "level": 2,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "ceasefire",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "معاہدہ",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "ceasefire",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "مبینہ جوہری کشیدگی",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "strikes",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "خلاف ورزیوں کے الزامات",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "ceasefire",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "رد عمل",
           "level": 2,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "leaders",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "شریک فریق",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "leaders",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "مافوق القومی ادارے",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "ceasefire",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "بین الاقوامی",
           "level": 3,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "ceasefire",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "حواشی",
           "level": 2,
           "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "needs_reader": false,
+          "note": "Notes, references, or see-also. Unsigned draft."
         },
         {
           "title": "حوالہ جات",
           "level": 2,
           "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "needs_reader": false,
+          "note": "Notes, references, or see-also. Unsigned draft."
         },
         {
           "title": "بیرونی روابط",
           "level": 2,
           "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "needs_reader": false,
+          "note": "Notes, references, or see-also. Unsigned draft."
         }
       ]
     },
@@ -909,36 +909,36 @@
       "lead": {
         "event_type": null,
         "needs_reader": true,
-        "note": "Urdu heading. Not classified."
+        "note": "Urdu heading. Not in the draft."
       },
       "headings": [
         {
           "title": "حملہ",
           "level": 2,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "pahalgam",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "جانی نقصانات",
           "level": 2,
-          "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "event_type": "pahalgam",
+          "needs_reader": false,
+          "note": "Urdu heading draft. user_verified is false."
         },
         {
           "title": "مزید دیکھیے",
           "level": 2,
           "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "needs_reader": false,
+          "note": "Notes, references, or see-also. Unsigned draft."
         },
         {
           "title": "حوالہ جات",
           "level": 2,
           "event_type": null,
-          "needs_reader": true,
-          "note": "Urdu heading. Not classified."
+          "needs_reader": false,
+          "note": "Notes, references, or see-also. Unsigned draft."
         }
       ]
     }

@@ -33,12 +33,14 @@ def test_a_renamed_heading_returns_the_new_name():
     assert heading_at(new, offset)["title"] == "Operation Sindoor"
 
 
-def test_a_hindi_ceasefire_heading_is_drafted_and_urdu_is_not():
+def test_a_hindi_ceasefire_heading_is_drafted_and_urdu_uses_its_draft():
     assert event_type_for_heading("संघर्ष विराम", "hi")["event_type"] == "ceasefire"
     assert event_type_for_heading("7 May", "en")["event_type"] == "strikes"
-    found = event_type_for_heading("جنگ بندی", "ur")
-    assert found["event_type"] is None
-    assert found["needs_reader"] is True
+    assert event_type_for_heading("فضائی جھڑپیں", "ur")["event_type"] == "air_war"
+    assert event_type_for_heading("جنگ بندی", "ur")["event_type"] == "ceasefire"
+    references = event_type_for_heading("حوالہ جات", "ur")
+    assert references["event_type"] is None
+    assert references["needs_reader"] is False
 
 
 def test_urdu_headings_are_not_classified():

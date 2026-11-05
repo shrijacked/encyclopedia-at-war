@@ -1,6 +1,6 @@
 """Headings on the six focus pages, and a keyword event type.
 
-Urdu headings are stored and not classified. user_verified is false.
+The Urdu list is an unsigned draft. user_verified is false.
 """
 
 from __future__ import annotations
@@ -53,8 +53,8 @@ def main() -> None:
         )
     payload = {
         "what_this_is": (
-            "Heading to event type. A keyword draft for English. Hindi is not "
-            "translated. Urdu is flagged for a reader. user_verified is false."
+            "Heading to event type. English and Hindi are drafts. "
+            "The Urdu list is an unsigned draft. user_verified is false."
         ),
         "user_verified": False,
         "pages": pages,

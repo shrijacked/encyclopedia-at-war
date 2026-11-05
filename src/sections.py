@@ -1,7 +1,7 @@
 """Which section of a Wikipedia page a character offset sits in.
 
 Text before the first heading is the lead. A nested heading replaces the
-parent for the text under it. Urdu headings are not classified here.
+parent for the text under it. The Urdu list is an unsigned draft.
 """
 
 from __future__ import annotations
@@ -39,6 +39,36 @@ _HI_DRAFT = {
     "प्रतिक्रिया": "leaders",
 }
 
+# Exact Urdu headings on the war page and the Pahalgam page. Unsigned draft.
+# Notes, references, and see-also are left untyped.
+_UR_SKIP = {"حواشی", "حوالہ جات", "بیرونی روابط", "مزید دیکھیے"}
+_UR_DRAFT = {
+    "پس منظر": "pahalgam",
+    "واقعات": "strikes",
+    "7 مئی": "strikes",
+    "8 مئی": "strikes",
+    "9 مئی": "strikes",
+    "10 مئی": "strikes",
+    "11 مئی": "strikes",
+    "12 مئی": "strikes",
+    "خسائر": "strikes",
+    "بھارت": "strikes",
+    "پاکستان": "strikes",
+    "فضائی جھڑپیں": "air_war",
+    "تجزیہ": "air_war",
+    "اثر": "strikes",
+    "جنگ بندی": "ceasefire",
+    "معاہدہ": "ceasefire",
+    "مبینہ جوہری کشیدگی": "strikes",
+    "خلاف ورزیوں کے الزامات": "ceasefire",
+    "رد عمل": "leaders",
+    "شریک فریق": "leaders",
+    "مافوق القومی ادارے": "ceasefire",
+    "بین الاقوامی": "ceasefire",
+    "حملہ": "pahalgam",
+    "جانی نقصانات": "pahalgam",
+}
+
 # First match wins. The lead is not in this list.
 _HEADING_RULES = (
     ("air_war", ("aircraft", "aviation", "aerial", "air force", "drone")),
@@ -66,13 +96,25 @@ def heading_at(wikitext: str, offset: int) -> dict:
 
 
 def event_type_for_heading(title: str, edition: str) -> dict:
-    """English keywords, plus an explicit Hindi list. Urdu is not classified.
+    """English keywords, plus explicit Hindi and Urdu lists.
 
-    The Hindi list is a draft of headings that were read. It is not a
-    general translator. Urdu stays untyped until a reader signs it.
+    Both lists are drafts. user_verified is false. An Urdu heading that is
+    not in the list still needs a reader.
     """
     if edition == "ur":
-        return {"event_type": None, "needs_reader": True, "note": "Urdu heading. Not classified."}
+        if title in _UR_SKIP:
+            return {
+                "event_type": None,
+                "needs_reader": False,
+                "note": "Notes, references, or see-also. Unsigned draft.",
+            }
+        if title in _UR_DRAFT:
+            return {
+                "event_type": _UR_DRAFT[title],
+                "needs_reader": False,
+                "note": "Urdu heading draft. user_verified is false.",
+            }
+        return {"event_type": None, "needs_reader": True, "note": "Urdu heading. Not in the draft."}
     if edition == "hi" and title in _HI_DRAFT:
         return {
             "event_type": _HI_DRAFT[title],
