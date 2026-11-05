@@ -61,6 +61,10 @@ def test_feedback_patch_is_idempotent_and_keeps_bold(tmp_path: Path):
     for title in TITLES:
         assert blob.count(title) == 1
     assert "views per edit" in blob
+    assert "No contested-but-confirmed claim has been added yet" in blob
+    assert "0 contested facts" not in blob
+    assert "and 1 were" not in blob
+    assert "rewording of the pasted text" in blob
     assert "barely edited" not in blob
     assert "fewer people" not in blob
     assert "reported as a finding, not a fifth question" in blob

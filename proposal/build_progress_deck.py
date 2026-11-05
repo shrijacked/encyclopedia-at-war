@@ -1010,8 +1010,8 @@ def _hindi_wording_line() -> str:
     hindi = next(row for row in data["pages"] if row["overlap"]["edition"] == "hi")
     wording = hindi["sentences"].get("wording") or {}
     return (
-        f"After the first save, {wording.get('new_wording', '?')} sentences were new wording "
-        f"and {wording.get('edited_copy', '?')} were small edits of the pasted text. Unverified draft."
+        "On 12 May, a few edits reworded most sentences, one section at a time. "
+        "The cited sites stayed the same 91 as English. That is rewording of the pasted text, not new sources. Unverified draft."
     )
 
 
@@ -1072,12 +1072,13 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
     if longevity and longevity.get("false_unchanged_seconds") is not None:
         shown = ", ".join(f"{value:.0f}" for value in longevity["false_unchanged_seconds"]) or "not measured"
         base = (longevity.get("baseline_unchanged") or longevity.get("baseline") or {}).get("median_seconds")
-        minutes = round(base / 60) if base else None
-        minute_text = f"{minutes} minutes" if minutes is not None else "an unmeasured time"
-        contested = (longevity.get("true_contested") or {}).get("n", 0)
+        true_med = (longevity.get("true_unchanged") or {}).get("median_seconds")
+        timed = (longevity.get("true_unchanged_timed_of") or {}).get("timed", 0)
+        base_text = f"{round(base / 60)} minutes" if base else "unmeasured"
+        true_text = f"{round(true_med / 60)} minutes" if true_med else "unmeasured"
         long_lines = [
-            f"On the same clock, how long the sentence stayed unchanged: false {shown} seconds; other sentences added the same day, median {minute_text}. Not a test: the false group has 4.",
-            f"The true claims are a draft of background facts and {contested} contested facts later confirmed. Not signed.",
+            f"Same clock, how long the sentence stayed unchanged: false {shown} seconds. True draft: median {true_text} over {timed} sentences. Other sentences added that day: median {base_text}.",
+            "Not a test: the false group has 4. The true claims are unsigned background facts. No contested-but-confirmed claim has been added yet.",
         ]
     else:
         long_lines = ["The longevity comparison has not been written into the data file yet."]
@@ -1198,16 +1199,16 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
             _swap_picture(placed, Inches(0.9), Inches(3.15), Inches(11.5), Inches(3.55), image)
         spoken = {
             "Undo lines, without country colours.": (
-                "These are pairs of editors, not every revert. The rate is  "
+                "These are pairs of editors, not every revert. The rate is "
                 "pairs per thousand edits, the same unit as the Pope Francis page. "
                 "Do not compare it with 77.0. That was a different set of pages. "
                 "Most pairs start in the lead, so the event-type bars are a thin slice."
             ),
             "How long a false sentence stayed up.": (
-                "Both groups are timed by how long the sentence stayed unchanged. "
-                "The false group has four episodes, so this is not a test. "
+                "The true median is descriptive, and the false group has 4 episodes. "
+                "Nothing here says false news lasts shorter. "
                 "The true claims are an unsigned draft of background facts. "
-                "Do not say false news lasts shorter as a result."
+                "No contested-but-confirmed claim has been added yet."
             ),
             "Whose news, one kind of event at a time.": (
                 "This chart is labelled sites against unknown sites. "
