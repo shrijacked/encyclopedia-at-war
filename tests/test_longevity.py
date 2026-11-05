@@ -1,9 +1,13 @@
 from src.longevity import (
     counts_or_median,
+    holding_sentence,
     in_longevity_group,
     matched_baseline,
     median_diff_interval,
     percentile_rank,
+    removal_kind,
+    too_broad,
+    unchanged_seconds,
 )
 
 
@@ -15,9 +19,12 @@ def test_a_group_under_ten_is_counts_only():
 
 
 def test_kaplan_meier_median_of_ten_observed_times():
-    result = counts_or_median([10.0] * 10, [True] * 10)
-    assert result["status"] == "tested"
+    result = counts_or_median([10.0] * 10, [True] * 10, verified=True)
+    assert result["status"] == "km_median"
     assert result["median_seconds"] == 10.0
+    draft = counts_or_median([10.0] * 10, [True] * 10, verified=False)
+    assert draft["status"] == "descriptive"
+    assert "tested" not in draft["status"]
 
 
 def test_percentile_rank_puts_a_short_sentence_low():
@@ -40,6 +47,44 @@ def test_disputed_rows_are_in_neither_group():
     assert in_longevity_group("true") == "true"
     assert in_longevity_group("disputed") is None
     assert in_longevity_group("artifact") is None
+
+
+def test_one_sentence_holds_the_claim_and_two_do_not():
+    text = "The port was badly damaged. The sky was clear."
+    assert holding_sentence(text, [["port", "damaged"]]) == "the port was badly damaged."
+    assert holding_sentence(text, [["the"]]) is None
+
+
+def test_unchanged_seconds_uses_the_open_sentence():
+    lifetimes = [{
+        "sentence": "the port was badly damaged.",
+        "page": "War",
+        "inserted_at": "2025-05-09T07:00:00Z",
+        "removed_at": "2025-05-09T07:10:00Z",
+    }]
+    assert unchanged_seconds(
+        "the port was badly damaged.", "War", "2025-05-09T07:05:00Z", lifetimes
+    ) == 600
+    assert unchanged_seconds("missing.", "War", "2025-05-09T07:05:00Z", lifetimes) is None
+
+
+def test_too_broad_is_more_than_three_sentences():
+    text = "One port here. Two port here. Three port here. Four port here."
+    assert too_broad([["port"]], text) is True
+    assert too_broad([["four"]], text) is False
+
+
+def test_removal_kind_is_revert_edit_or_open():
+    revisions = [
+        {"timestamp": "2025-05-09T07:00:00Z", "revid": 1, "sha1": "aaa"},
+        {"timestamp": "2025-05-09T07:01:00Z", "revid": 2, "sha1": "bbb"},
+        {"timestamp": "2025-05-09T07:02:00Z", "revid": 3, "sha1": "aaa"},
+        {"timestamp": "2025-05-09T07:03:00Z", "revid": 4, "sha1": "ccc"},
+    ]
+    tags = {3: ["mw-undo"], 4: ["wikieditor"]}
+    assert removal_kind(None, revisions, tags) == "open"
+    assert removal_kind("2025-05-09T07:02:00Z", revisions, tags) == "revert"
+    assert removal_kind("2025-05-09T07:03:00Z", revisions, tags) == "edit"
 
 
 def test_baseline_is_the_same_page_and_the_same_day_and_skips_the_claim_words():

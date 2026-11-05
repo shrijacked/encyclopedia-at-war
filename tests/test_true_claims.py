@@ -25,8 +25,11 @@ def test_every_comparison_claim_has_two_fetched_quotes():
     payload = json.loads(TRUE_CLAIMS.read_text())
     assert payload["user_verified"] is False
     comparison = [row for row in payload["claims"] if row["in_comparison"]]
-    assert len(comparison) >= 10
-    assert {row["event_type"] for row in comparison} == TYPES
+    dropped = [row for row in payload["claims"] if not row["in_comparison"]]
+    assert dropped
+    assert all("too broad" in row["note"] for row in dropped)
+    assert {row["event_type"] for row in comparison} <= TYPES
+    assert {row["event_type"] for row in payload["claims"]} == TYPES
     for row in comparison:
         assert row["patterns"]
         assert len(row["sources"]) >= 2

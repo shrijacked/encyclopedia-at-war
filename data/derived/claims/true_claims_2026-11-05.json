@@ -3,8 +3,16 @@
   "user_verified": false,
   "sourcing_rule": "Both governments' statements, or two international wires, with the quote stored. Reuters returned 401 and AP returned 403, so no wire quote was available. The comparison rows use BBC News and The Guardian instead. That is two international newsrooms, not two wires. It is a deviation.",
   "blocked": [
-    {"outlet": "Reuters", "url": "https://www.reuters.com/world/india/how-militants-attacked-tourists-kashmirs-pahalgam-indias-response-2025-04-23/", "http_status": 401},
-    {"outlet": "AP", "url": "https://apnews.com/article/pakistan-india-latest-1e25123fb9b13be4accc9cac0fe670d3", "http_status": 403}
+    {
+      "outlet": "Reuters",
+      "url": "https://www.reuters.com/world/india/how-militants-attacked-tourists-kashmirs-pahalgam-indias-response-2025-04-23/",
+      "http_status": 401
+    },
+    {
+      "outlet": "AP",
+      "url": "https://apnews.com/article/pakistan-india-latest-1e25123fb9b13be4accc9cac0fe670d3",
+      "http_status": 403
+    }
   ],
   "claims": [
     {
@@ -12,11 +20,36 @@
       "event_type": "pahalgam",
       "in_comparison": true,
       "proposition": "On 22 April 2025, 26 people were killed in a militant attack on tourists in Pahalgam.",
-      "patterns": [["pahalgam", "26"], ["26 people", "pahalgam"], ["26 tourists", "killed"]],
+      "patterns": [
+        [
+          "pahalgam",
+          "26"
+        ],
+        [
+          "26 people",
+          "pahalgam"
+        ],
+        [
+          "26 tourists",
+          "killed"
+        ]
+      ],
       "note": "Both outlets give 26. The BBC split, 25 Indians and one Nepali, is not required for this sentence.",
       "sources": [
-        {"outlet": "BBC News", "url": "https://www.bbc.com/news/articles/cj6868pdpw4o", "http_status": 200, "fetched": "2026-11-05", "quote": "The 22 April attack by a group of militants saw 26 people killed, with survivors saying the militants were singling out Hindu men."},
-        {"outlet": "The Guardian", "url": "https://www.theguardian.com/world/2025/apr/23/indian-security-forces-hunt-militants-after-tourists-killed-in-kashmir-attack", "http_status": 200, "fetched": "2026-11-05", "quote": "India has closed a key land border with Pakistan, cancelled a water-sharing treaty and barred Pakistan’s citizens from entering under a visa exemption scheme after Tuesday’s attack by Islamic militants in Kashmir that killed 26 tourists."}
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cj6868pdpw4o",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "The 22 April attack by a group of militants saw 26 people killed, with survivors saying the militants were singling out Hindu men."
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2025/apr/23/indian-security-forces-hunt-militants-after-tourists-killed-in-kashmir-attack",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "India has closed a key land border with Pakistan, cancelled a water-sharing treaty and barred Pakistan’s citizens from entering under a visa exemption scheme after Tuesday’s attack by Islamic militants in Kashmir that killed 26 tourists."
+        }
       ]
     },
     {
@@ -24,11 +57,35 @@
       "event_type": "pahalgam",
       "in_comparison": true,
       "proposition": "Pakistan denied involvement in the 22 April Pahalgam attack.",
-      "patterns": [["denied", "involvement"], ["denied", "pahalgam"], ["islamabad has strongly denied"]],
+      "patterns": [
+        [
+          "denied",
+          "involvement"
+        ],
+        [
+          "denied",
+          "pahalgam"
+        ],
+        [
+          "islamabad has strongly denied"
+        ]
+      ],
       "note": "This is a true report of a denial. It is not a finding about who carried out the attack.",
       "sources": [
-        {"outlet": "BBC News", "url": "https://www.bbc.com/news/articles/cj6868pdpw4o", "http_status": 200, "fetched": "2026-11-05", "quote": "But Pakistan, which has denied any involvement in that attack, described the strikes as \"unprovoked\", with Prime Minister Shehbaz Sharif saying the \"heinous act of aggression will not go unpunished\"."},
-        {"outlet": "The Guardian", "url": "https://www.theguardian.com/world/2025/apr/23/indian-security-forces-hunt-militants-after-tourists-killed-in-kashmir-attack", "http_status": 200, "fetched": "2026-11-05", "quote": "Pakistan has denied involvement in the attack and said its prime minister, Shehbaz Sharif, would chair a national security committee meeting on Thursday to respond."}
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cj6868pdpw4o",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "But Pakistan, which has denied any involvement in that attack, described the strikes as \"unprovoked\", with Prime Minister Shehbaz Sharif saying the \"heinous act of aggression will not go unpunished\"."
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2025/apr/23/indian-security-forces-hunt-militants-after-tourists-killed-in-kashmir-attack",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "Pakistan has denied involvement in the attack and said its prime minister, Shehbaz Sharif, would chair a national security committee meeting on Thursday to respond."
+        }
       ]
     },
     {
@@ -36,11 +93,35 @@
       "event_type": "strikes",
       "in_comparison": true,
       "proposition": "After the 22 April attack, India closed a land border crossing with Pakistan.",
-      "patterns": [["closed", "border"], ["border", "closed"], ["closing border"]],
+      "patterns": [
+        [
+          "closed",
+          "border"
+        ],
+        [
+          "border",
+          "closed"
+        ],
+        [
+          "closing border"
+        ]
+      ],
       "note": "The Guardian names a land border. The BBC says border crossings were closed. The sentence uses the shared part.",
       "sources": [
-        {"outlet": "The Guardian", "url": "https://www.theguardian.com/world/2025/apr/23/indian-security-forces-hunt-militants-after-tourists-killed-in-kashmir-attack", "http_status": 200, "fetched": "2026-11-05", "quote": "India has closed a key land border with Pakistan, cancelled a water-sharing treaty and barred Pakistan’s citizens from entering under a visa exemption scheme after Tuesday’s attack by Islamic militants in Kashmir that killed 26 tourists."},
-        {"outlet": "BBC News", "url": "https://www.bbc.com/news/articles/cj6868pdpw4o", "http_status": 200, "fetched": "2026-11-05", "quote": "In the two weeks since, both sides had taken tit-for-tat measures against each other - including expelling diplomats, suspending visas and closing border crossings."}
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2025/apr/23/indian-security-forces-hunt-militants-after-tourists-killed-in-kashmir-attack",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "India has closed a key land border with Pakistan, cancelled a water-sharing treaty and barred Pakistan’s citizens from entering under a visa exemption scheme after Tuesday’s attack by Islamic militants in Kashmir that killed 26 tourists."
+        },
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cj6868pdpw4o",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "In the two weeks since, both sides had taken tit-for-tat measures against each other - including expelling diplomats, suspending visas and closing border crossings."
+        }
       ]
     },
     {
@@ -48,47 +129,148 @@
       "event_type": "strikes",
       "in_comparison": true,
       "proposition": "After the 22 April attack, India suspended the Indus Waters Treaty.",
-      "patterns": [["indus", "suspend"], ["suspending the indus"], ["water treaty", "suspend"], ["indus waters treaty", "suspended"]],
+      "patterns": [
+        [
+          "indus",
+          "suspend"
+        ],
+        [
+          "suspending the indus"
+        ],
+        [
+          "water treaty",
+          "suspend"
+        ],
+        [
+          "indus waters treaty",
+          "suspended"
+        ]
+      ],
       "note": "The Guardian quotes the foreign secretary on the Indus treaty. The BBC reports the suspension of a water treaty in Modi's later speech. Same act.",
       "sources": [
-        {"outlet": "The Guardian", "url": "https://www.theguardian.com/world/2025/apr/23/indian-security-forces-hunt-militants-after-tourists-killed-in-kashmir-attack", "http_status": 200, "fetched": "2026-11-05", "quote": "Misri said India was suspending the Indus water treaty “until Pakistan credibly and irrevocably abjures its support for cross-border terrorism”."},
-        {"outlet": "BBC News", "url": "https://www.bbc.com/news/articles/cm26760pj13o", "http_status": 200, "fetched": "2026-11-05", "quote": "\"Water and blood cannot flow together,\" Modi added, this time referring to the suspension of a water treaty between India and Pakistan."}
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2025/apr/23/indian-security-forces-hunt-militants-after-tourists-killed-in-kashmir-attack",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "Misri said India was suspending the Indus water treaty “until Pakistan credibly and irrevocably abjures its support for cross-border terrorism”."
+        },
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cm26760pj13o",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "\"Water and blood cannot flow together,\" Modi added, this time referring to the suspension of a water treaty between India and Pakistan."
+        }
       ]
     },
     {
       "claim_id": "T05",
       "event_type": "strikes",
-      "in_comparison": true,
+      "in_comparison": false,
       "proposition": "On 7 May 2025 India carried out strikes in Pakistan and in Pakistan-administered Kashmir.",
-      "patterns": [["operation sindoor"], ["7 may", "pakistan"], ["strikes", "pakistan-administered"]],
-      "note": "India's count of nine sites and Pakistan's count of six are not in this sentence. Both outlets say the strikes happened.",
+      "patterns": [
+        [
+          "operation sindoor"
+        ],
+        [
+          "7 may",
+          "pakistan"
+        ],
+        [
+          "strikes",
+          "pakistan-administered"
+        ]
+      ],
+      "note": "Search words match more than 3 sentences; too broad to time one sentence.",
       "sources": [
-        {"outlet": "BBC News", "url": "https://www.bbc.com/news/articles/cm26760pj13o", "http_status": 200, "fetched": "2026-11-05", "quote": "On 7 May, India reported striking nine targets inside Pakistan and Pakistan-administered Kashmir in response to the 22 April deadly militant attack in the picturesque Pahalgam valley."},
-        {"outlet": "The Guardian", "url": "https://www.theguardian.com/world/2025/may/12/india-paused-military-action-pakistan-narendra-modi", "http_status": 200, "fetched": "2026-11-05", "quote": "India launched its attack first on Pakistan on Wednesday in retaliation for a deadly militant attack in April in Indian-administered Kashmir, which it blamed on Pakistan-backed terror groups."}
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cm26760pj13o",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "On 7 May, India reported striking nine targets inside Pakistan and Pakistan-administered Kashmir in response to the 22 April deadly militant attack in the picturesque Pahalgam valley."
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2025/may/12/india-paused-military-action-pakistan-narendra-modi",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "India launched its attack first on Pakistan on Wednesday in retaliation for a deadly militant attack in April in Indian-administered Kashmir, which it blamed on Pakistan-backed terror groups."
+        }
       ]
     },
     {
       "claim_id": "T06",
       "event_type": "air_war",
-      "in_comparison": true,
+      "in_comparison": false,
       "proposition": "During the May 2025 fighting, both sides struck the other's military bases.",
-      "patterns": [["military bases"], ["air force bases"], ["airfields"]],
-      "note": "The BBC says both nations said they had struck the rival's military bases. The Guardian narrates missiles at bases and airfields. Aircraft shoot-downs stay out: India had not confirmed Pakistan's claim.",
+      "patterns": [
+        [
+          "military bases"
+        ],
+        [
+          "air force bases"
+        ],
+        [
+          "airfields"
+        ]
+      ],
+      "note": "Search words match more than 3 sentences; too broad to time one sentence.",
       "sources": [
-        {"outlet": "BBC News", "url": "https://www.bbc.com/news/articles/cm26760pj13o", "http_status": 200, "fetched": "2026-11-05", "quote": "As the conflict escalated, both nations said they had struck the rival's military bases."},
-        {"outlet": "The Guardian", "url": "https://www.theguardian.com/world/2025/may/12/india-paused-military-action-pakistan-narendra-modi", "http_status": 200, "fetched": "2026-11-05", "quote": "In his first address since attacks began between India and Pakistan – culminating in both sides launching missiles at each other’s key military bases and airfields on Saturday – the Indian prime minister said he was “monitoring every step of Pakistan”."}
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cm26760pj13o",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "As the conflict escalated, both nations said they had struck the rival's military bases."
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2025/may/12/india-paused-military-action-pakistan-narendra-modi",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "In his first address since attacks began between India and Pakistan – culminating in both sides launching missiles at each other’s key military bases and airfields on Saturday – the Indian prime minister said he was “monitoring every step of Pakistan”."
+        }
       ]
     },
     {
       "claim_id": "T07",
       "event_type": "ceasefire",
-      "in_comparison": true,
+      "in_comparison": false,
       "proposition": "On 10 May 2025 India and Pakistan agreed to a ceasefire.",
-      "patterns": [["agreed", "ceasefire"], ["ceasefire", "10 may"], ["us-brokered ceasefire"], ["immediate ceasefire"]],
-      "note": "The Guardian article is dated 10 May 2025 and calls it Saturday. The BBC says a US-brokered ceasefire was announced that weekend.",
+      "patterns": [
+        [
+          "agreed",
+          "ceasefire"
+        ],
+        [
+          "ceasefire",
+          "10 may"
+        ],
+        [
+          "us-brokered ceasefire"
+        ],
+        [
+          "immediate ceasefire"
+        ]
+      ],
+      "note": "Search words match more than 3 sentences; too broad to time one sentence.",
       "sources": [
-        {"outlet": "The Guardian", "url": "https://www.theguardian.com/world/2025/may/10/india-pakistan-immediate-us-mediated-ceasefire", "http_status": 200, "fetched": "2026-11-05", "quote": "India and Pakistan have agreed to a US-mediated ceasefire with immediate effect, though its longevity was thrown into question after reports of cross-border shelling and explosions in Indian-administered Kashmir just hours after it was announced."},
-        {"outlet": "BBC News", "url": "https://www.bbc.com/news/articles/cm26760pj13o", "http_status": 200, "fetched": "2026-11-05", "quote": "The US-brokered ceasefire agreed between the nuclear-armed neighbours at the weekend appears to have held so far."}
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2025/may/10/india-pakistan-immediate-us-mediated-ceasefire",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "India and Pakistan have agreed to a US-mediated ceasefire with immediate effect, though its longevity was thrown into question after reports of cross-border shelling and explosions in Indian-administered Kashmir just hours after it was announced."
+        },
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cm26760pj13o",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "The US-brokered ceasefire agreed between the nuclear-armed neighbours at the weekend appears to have held so far."
+        }
       ]
     },
     {
@@ -96,11 +278,34 @@
       "event_type": "leaders",
       "in_comparison": true,
       "proposition": "After the ceasefire, Narendra Modi said India would answer another attack with a strong response.",
-      "patterns": [["modi", "strong response"], ["not an era of terror"], ["retaliate on its own terms"]],
+      "patterns": [
+        [
+          "modi",
+          "strong response"
+        ],
+        [
+          "not an era of terror"
+        ],
+        [
+          "retaliate on its own terms"
+        ]
+      ],
       "note": "Both outlets are reporting the 12 May speech. The words are not identical. The proposition is the shared point.",
       "sources": [
-        {"outlet": "BBC News", "url": "https://www.bbc.com/news/articles/cm26760pj13o", "http_status": 200, "fetched": "2026-11-05", "quote": "\"If another terrorist attack against India is carried out, a strong response will be given,\" Modi said in his speech on Monday."},
-        {"outlet": "The Guardian", "url": "https://www.theguardian.com/world/2025/may/12/india-paused-military-action-pakistan-narendra-modi", "http_status": 200, "fetched": "2026-11-05", "quote": "Narendra Modi has said India has only “paused” its military action against Pakistan and would “retaliate on its own terms” to any attacks, after a ceasefire brought escalating hostilities between the two countries to a standstill at the weekend."}
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cm26760pj13o",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "\"If another terrorist attack against India is carried out, a strong response will be given,\" Modi said in his speech on Monday."
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2025/may/12/india-paused-military-action-pakistan-narendra-modi",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "Narendra Modi has said India has only “paused” its military action against Pakistan and would “retaliate on its own terms” to any attacks, after a ceasefire brought escalating hostilities between the two countries to a standstill at the weekend."
+        }
       ]
     },
     {
@@ -108,11 +313,34 @@
       "event_type": "strikes",
       "in_comparison": true,
       "proposition": "After the 22 April attack, India suspended visas for Pakistani citizens.",
-      "patterns": [["visa", "suspend"], ["suspending visas"], ["visa exemption"]],
+      "patterns": [
+        [
+          "visa",
+          "suspend"
+        ],
+        [
+          "suspending visas"
+        ],
+        [
+          "visa exemption"
+        ]
+      ],
       "note": "The Guardian says a visa exemption scheme was barred. The BBC says visas were suspended.",
       "sources": [
-        {"outlet": "The Guardian", "url": "https://www.theguardian.com/world/2025/apr/23/indian-security-forces-hunt-militants-after-tourists-killed-in-kashmir-attack", "http_status": 200, "fetched": "2026-11-05", "quote": "India has closed a key land border with Pakistan, cancelled a water-sharing treaty and barred Pakistan’s citizens from entering under a visa exemption scheme after Tuesday’s attack by Islamic militants in Kashmir that killed 26 tourists."},
-        {"outlet": "BBC News", "url": "https://www.bbc.com/news/articles/cj6868pdpw4o", "http_status": 200, "fetched": "2026-11-05", "quote": "In the two weeks since, both sides had taken tit-for-tat measures against each other - including expelling diplomats, suspending visas and closing border crossings."}
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2025/apr/23/indian-security-forces-hunt-militants-after-tourists-killed-in-kashmir-attack",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "India has closed a key land border with Pakistan, cancelled a water-sharing treaty and barred Pakistan’s citizens from entering under a visa exemption scheme after Tuesday’s attack by Islamic militants in Kashmir that killed 26 tourists."
+        },
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cj6868pdpw4o",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "In the two weeks since, both sides had taken tit-for-tat measures against each other - including expelling diplomats, suspending visas and closing border crossings."
+        }
       ]
     },
     {
@@ -120,11 +348,36 @@
       "event_type": "ceasefire",
       "in_comparison": true,
       "proposition": "The 10 May 2025 ceasefire was brokered with the United States.",
-      "patterns": [["us-brokered", "ceasefire"], ["mediated", "united states", "ceasefire"], ["us-mediated ceasefire"]],
+      "patterns": [
+        [
+          "us-brokered",
+          "ceasefire"
+        ],
+        [
+          "mediated",
+          "united states",
+          "ceasefire"
+        ],
+        [
+          "us-mediated ceasefire"
+        ]
+      ],
       "note": "Who asked for the ceasefire is disputed and is not this sentence. Both outlets say the United States was the broker.",
       "sources": [
-        {"outlet": "The Guardian", "url": "https://www.theguardian.com/world/2025/may/10/india-pakistan-immediate-us-mediated-ceasefire", "http_status": 200, "fetched": "2026-11-05", "quote": "India and Pakistan have agreed to a US-mediated ceasefire with immediate effect, though its longevity was thrown into question after reports of cross-border shelling and explosions in Indian-administered Kashmir just hours after it was announced."},
-        {"outlet": "BBC News", "url": "https://www.bbc.com/news/articles/cm26760pj13o", "http_status": 200, "fetched": "2026-11-05", "quote": "The US-brokered ceasefire agreed between the nuclear-armed neighbours at the weekend appears to have held so far."}
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2025/may/10/india-pakistan-immediate-us-mediated-ceasefire",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "India and Pakistan have agreed to a US-mediated ceasefire with immediate effect, though its longevity was thrown into question after reports of cross-border shelling and explosions in Indian-administered Kashmir just hours after it was announced."
+        },
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/cm26760pj13o",
+          "http_status": 200,
+          "fetched": "2026-11-05",
+          "quote": "The US-brokered ceasefire agreed between the nuclear-armed neighbours at the weekend appears to have held so far."
+        }
       ]
     }
   ]

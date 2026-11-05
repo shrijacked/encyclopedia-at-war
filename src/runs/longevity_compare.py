@@ -24,9 +24,12 @@ from src.config import CLAIMS_DIR, FOCUS_PAGES, RAW
 from src.longevity import (
     counts_or_median,
     duration_seconds,
+    holding_sentence,
     matched_baseline,
-    median_diff_interval,
     percentile_rank,
+    removal_kind,
+    too_broad,
+    unchanged_seconds,
 )
 from src.match import _normalize, assertion_code, pattern_groups
 from src.runs.assertion_scan import STATEMENTS as _FALSE_STATEMENTS
@@ -119,34 +122,26 @@ def _false_episodes() -> list[dict]:
     return rows
 
 
-def _figure(false_rows: list[dict], true_summary: dict, baseline_median: float | None) -> None:
+def _figure(unchanged_false: list[float], baseline_median: float | None, stated_false: list[float]) -> None:
     FIGURE.parent.mkdir(parents=True, exist_ok=True)
-    fig, ax = plt.subplots(figsize=(10.5, 5.2))
-    seconds = [row["seconds"] for row in false_rows if row.get("seconds")]
-    if seconds:
-        ax.scatter(
-            seconds,
-            [1] * len(seconds),
-            s=60,
-            color="#8E3B2E",
-            zorder=3,
-            label=f"False, stated as fact (n={len(seconds)})",
-        )
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4.6))
+    left, right = axes
+    if unchanged_false:
+        left.scatter(unchanged_false, [1] * len(unchanged_false), s=50, color="#8E3B2E", zorder=3, label="False")
     if baseline_median:
-        ax.axvline(baseline_median, color="#1B3A5F", linewidth=2, label="Baseline median, not a test")
-    if true_summary.get("median_seconds"):
-        ax.axvline(
-            true_summary["median_seconds"],
-            color="#5E5850",
-            linewidth=2,
-            linestyle="--",
-            label="True-claim median, not a test against the false group",
-        )
-    ax.set_xscale("log")
-    ax.set_yticks([])
-    ax.set_xlabel("Seconds the sentence stayed stated as fact")
-    ax.set_title("False episodes against other sentences. Counts only: the false group is under 10.")
-    ax.legend(frameon=False, loc="upper right")
+        left.axvline(baseline_median, color="#1B3A5F", label="Other sentences, median")
+    left.set_xscale("log")
+    left.set_yticks([])
+    left.set_xlabel("Seconds the sentence stayed unchanged")
+    left.set_title("Same clock")
+    left.legend(frameon=False)
+    if stated_false:
+        right.scatter(stated_false, [1] * len(stated_false), s=50, color="#8E3B2E", label="False, stated as fact")
+    right.set_xscale("log")
+    right.set_yticks([])
+    right.set_xlabel("Seconds stated as fact. Secondary. No baseline.")
+    right.set_title("Different clock")
+    fig.suptitle("Counts, not a test. The false group has 4 episodes.")
     fig.tight_layout()
     fig.savefig(FIGURE, dpi=140)
     plt.close(fig)
@@ -168,22 +163,30 @@ def main() -> None:
                 "event_type": row["event_type"],
             }
         )
+    for edition, title in (("en", "2025 India–Pakistan conflict"), ("en", "2025 Pahalgam attack")):
+        last = ""
+        for rev in iter_revisions(page_path(edition, title)):
+            if rev.get("content"):
+                last = rev["content"]
+        for row in true_file["claims"]:
+            if row.get("in_comparison") and too_broad(row["patterns"], last):
+                row["in_comparison"] = False
+                row["note"] = "Search words match more than 3 sentences; too broad to time one sentence."
+    TRUE_CLAIMS.write_text(json.dumps(true_file, indent=2, ensure_ascii=False) + "\n")
+    statements = [row for row in statements if any(item["claim_id"] == row["line_id"] and item.get("in_comparison", True) for item in true_file["claims"])]
+    statements = [
+        row for row in statements
+        if next(item for item in true_file["claims"] if item["claim_id"] == row["line_id"]).get("in_comparison")
+    ]
     print(f"scanning {len(statements)} true claims", flush=True)
     true_eps = _track(statements)
-    true_durations = []
-    true_events = []
-    for ep in true_eps:
-        end = ep["removed_at"] or "2026-09-01T00:00:00Z"
-        true_durations.append(duration_seconds(ep["inserted_at"], end) or 0)
-        true_events.append(ep["removed_at"] is not None)
-    true_summary = counts_or_median(true_durations, true_events)
-    true_observed = [
+    stated_true = [
         duration_seconds(ep["inserted_at"], ep["removed_at"])
-        for ep in true_eps
-        if ep["removed_at"]
+        for ep in true_eps if ep.get("removed_at")
     ]
-    false_seconds = [row["seconds"] for row in false_rows if row.get("seconds") is not None]
-    false_summary = counts_or_median(false_seconds)
+    stated_false = [row["seconds"] for row in false_rows if row.get("seconds") is not None]
+    false_summary = counts_or_median(stated_false, verified=True)
+    true_summary = counts_or_median(stated_true, verified=False)
 
     sentences = json.loads(SENTENCES.read_text())
     baseline_pool = []
@@ -197,59 +200,109 @@ def main() -> None:
         ep["seconds"] = seconds
         baseline_pool.append(ep)
 
-    placements = []
+    pattern_map = {item["line_id"]: item["patterns"] for item in _FALSE_STATEMENTS}
+    claim_patterns = {row["claim_id"]: row["patterns"] for row in true_file["claims"]}
+    lifetimes = sentences["episodes"]
+    def texts_at(edition: str, title: str, stamps: set[str]) -> dict[str, str]:
+        found: dict[str, str] = {}
+        current = ""
+        for rev in iter_revisions(page_path(edition, title)):
+            if rev.get("content"):
+                current = rev["content"]
+            ts = rev.get("timestamp") or ""
+            if ts in stamps:
+                found[ts] = current
+            if len(found) == len(stamps):
+                break
+        return found
+
+    def page_revisions(edition: str, title: str) -> list[dict]:
+        return [
+            {"timestamp": rev.get("timestamp"), "revid": rev.get("revid"), "sha1": rev.get("sha1")}
+            for rev in iter_revisions(page_path(edition, title))
+        ]
+
+    def page_tags(edition: str, title: str) -> dict:
+        path = ROOT / "data/raw" / f"tags__{edition}__{title}.json"
+        if not path.exists():
+            return {}
+        return json.loads(path.read_text())
+
+    revision_cache: dict[tuple[str, str], list[dict]] = {}
+    tag_cache: dict[tuple[str, str], dict] = {}
+    wanted: dict[tuple[str, str], set[str]] = {}
+    for row in list(false_rows) + list(true_eps):
+        wanted.setdefault((row["edition"], row["page"]), set()).add(row["inserted_at"])
+    text_at_page = {key: texts_at(*key, stamps) for key, stamps in wanted.items()}
+    unchanged_false = []
+    for row in false_rows:
+        text = text_at_page.get((row["edition"], row["page"]), {}).get(row["inserted_at"], "")
+        sentence = holding_sentence(text, pattern_map.get(row["line_id"], []))
+        row["holding_sentence"] = sentence
+        row["unchanged_seconds"] = unchanged_seconds(sentence, row["page"], row["inserted_at"], lifetimes) if sentence else None
+        if row["unchanged_seconds"] is not None:
+            unchanged_false.append(row["unchanged_seconds"])
+        key = (row["edition"], row["page"])
+        revision_cache.setdefault(key, page_revisions(*key))
+        tag_cache.setdefault(key, page_tags(*key))
+        row["removal_kind"] = removal_kind(row.get("removed_at"), revision_cache[key], tag_cache[key])
+    for ep in true_eps:
+        text = text_at_page.get((ep["edition"], ep["page"]), {}).get(ep["inserted_at"], "")
+        sentence = holding_sentence(text, claim_patterns.get(ep["line_id"], []))
+        ep["unchanged_seconds"] = unchanged_seconds(sentence, ep["page"], ep["inserted_at"], lifetimes) if sentence else None
+        key = (ep["edition"], ep["page"])
+        revision_cache.setdefault(key, page_revisions(*key))
+        tag_cache.setdefault(key, page_tags(*key))
+        ep["removal_kind"] = removal_kind(ep.get("removed_at"), revision_cache[key], tag_cache[key])
+
     matched_seconds: list[float] = []
     for row in false_rows:
-        # The signed scan does not store the pattern. Match on the page and the day.
-        pattern_map = {item["line_id"]: item["patterns"] for item in _FALSE_STATEMENTS}
         needles = [term for group in pattern_map.get(row["line_id"], []) for term in group]
         matched = matched_baseline(baseline_pool, row["inserted_at"], row["page"], needles)
-        sample = [ep["seconds"] for ep in matched]
-        matched_seconds.extend(sample)
-        placements.append(
-            {
-                "line_id": row["line_id"],
-                "seconds": row["seconds"],
-                "n_baseline": len(sample),
-                "percentile": percentile_rank(row["seconds"], sample) if row.get("seconds") is not None else None,
-            }
-        )
-    baseline_summary = counts_or_median(matched_seconds) if matched_seconds else {
+        matched_seconds.extend(ep["seconds"] for ep in matched)
+    baseline_summary = counts_or_median(matched_seconds, verified=False) if matched_seconds else {
         "n": 0, "status": "counts_only", "median_seconds": None, "n_removed": 0
     }
+    by_type: dict[str, dict] = {}
+    type_of = {item["line_id"]: item["event_type"] for item in json.loads((ROOT / "data/derived/claims/event_types_2026-11-05.json").read_text())["assignments"]}
+    for row in list(false_rows) + list(true_eps):
+        event = row.get("event_type") or type_of.get(row["line_id"], "unassigned")
+        cell = by_type.setdefault(event, {"episodes": 0, "revert": 0, "edit": 0, "open": 0})
+        cell["episodes"] += 1
+        cell[row.get("removal_kind") or "open"] += 1
     verdict = {
         "h2d": "inconclusive",
         "reason": (
-            "The false group has "
-            f"{false_summary['n']} removed episodes and the true group has "
-            f"{true_summary['n']}. A median test needs 10 in each. This is a count."
+            f"The false group has {false_summary['n']} episodes on the stated-as-fact clock "
+            f"and {len(unchanged_false)} on the unchanged clock. A median test needs 10. This is a count."
         ),
+        "confound": "The true claims are background facts. Contested facts later confirmed are a separate group, and only when two quotes were fetched.",
     }
-    if false_summary["status"] == "tested" and true_summary["status"] == "tested":
-        interval = median_diff_interval(false_seconds, true_observed)
-        verdict = {"h2d": "tested", "interval_false_minus_true": interval}
     payload = {
         "what_this_is": (
-            "False episodes are the signed 23 October scan. True episodes are an "
-            "unsigned draft. The baseline is other sentences, not verified truth. "
+            "The headline clock is how long the sentence stayed unchanged. "
+            "Stated-as-fact is secondary and has no baseline. True episodes are an unsigned draft. "
             "user_verified is false."
         ),
         "user_verified": False,
+        "false_stated_as_fact": false_summary,
+        "false_unchanged_seconds": unchanged_false,
         "false": false_summary,
         "false_episodes": false_rows,
         "true": true_summary,
         "true_episodes": [
-            {key: ep[key] for key in ("line_id", "edition", "page", "inserted_at", "removed_at", "censored", "event_type")}
+            {key: ep.get(key) for key in ("line_id", "edition", "page", "inserted_at", "removed_at", "censored", "event_type", "unchanged_seconds", "removal_kind")}
             for ep in true_eps
         ],
         "true_by_claim": dict(Counter(ep["line_id"] for ep in true_eps)),
+        "baseline_unchanged": baseline_summary,
         "baseline": baseline_summary,
-        "false_percentiles": placements,
+        "by_event_type": by_type,
         "verdict": verdict,
         "figure": str(FIGURE.relative_to(ROOT)),
     }
     OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
-    _figure(false_rows, true_summary, baseline_summary.get("median_seconds"))
+    _figure(unchanged_false, baseline_summary.get("median_seconds"), stated_false)
     print(json.dumps({"false": false_summary, "true": true_summary, "baseline_n": baseline_summary["n"], "verdict": verdict["h2d"]}, indent=2))
 
 

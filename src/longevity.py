@@ -20,7 +20,7 @@ def duration_seconds(inserted_at: str | None, removed_at: str | None) -> float |
     return (parse_ts(removed_at) - parse_ts(inserted_at)).total_seconds()
 
 
-def counts_or_median(durations: list[float], events: list[bool] | None = None) -> dict:
+def counts_or_median(durations: list[float], events: list[bool] | None = None, verified: bool = False) -> dict:
     """Kaplan–Meier median when the group has 10 or more rows. Otherwise counts.
 
     `events` is True when the sentence was removed. A missing list means every
@@ -46,7 +46,7 @@ def counts_or_median(durations: list[float], events: list[bool] | None = None) -
         status = "counts_only"
     else:
         median_out = float(median)
-        status = "tested"
+        status = "km_median" if verified else "descriptive"
     return {"n": n, "n_removed": sum(1 for flag in events if flag), "status": status, "median_seconds": median_out}
 
 
@@ -91,6 +91,67 @@ def matched_baseline(episodes: list[dict], inserted_at: str, page: str, needles:
             continue
         kept.append(ep)
     return kept
+
+
+def holding_sentence(text: str, patterns: list) -> str | None:
+    """The one plain sentence that contains a whole pattern group.
+
+    Two matching sentences means the words do not pick out one sentence.
+    """
+    from src.sentences import plain_sentences
+
+    sentences = plain_sentences(text)
+    hits = []
+    for sentence in sentences:
+        if any(all(term.lower() in sentence for term in group) for group in patterns):
+            hits.append(sentence)
+    if len(hits) == 1:
+        return hits[0]
+    return None
+
+
+def unchanged_seconds(sentence: str, page: str, inserted_at: str, lifetimes: list[dict]) -> float | None:
+    """How long that exact sentence stayed, from the episode open at inserted_at."""
+    moment = parse_ts(inserted_at)
+    for episode in lifetimes:
+        if episode.get("page") != page or episode.get("sentence") != sentence:
+            continue
+        start = parse_ts(episode["inserted_at"])
+        end = episode.get("removed_at")
+        if start <= moment and (end is None or moment < parse_ts(end)):
+            return duration_seconds(episode["inserted_at"], end)
+    return None
+
+
+def too_broad(patterns: list, last_text: str) -> bool:
+    """True when the patterns match more than three sentences."""
+    from src.sentences import plain_sentences
+
+    hits = 0
+    for sentence in plain_sentences(last_text):
+        if any(all(term.lower() in sentence for term in group) for group in patterns):
+            hits += 1
+    return hits > 3
+
+
+def removal_kind(removed_at: str | None, revisions: list[dict], tags: dict) -> str:
+    """How the claim left: a revert, an ordinary edit, or still open."""
+    from src.preprocess import REVERTING_TAGS
+
+    if not removed_at:
+        return "open"
+    seen: set[str] = set()
+    for revision in revisions:
+        sha = revision.get("sha1")
+        if revision.get("timestamp") == removed_at:
+            revid = revision.get("revid")
+            mark = set(tags.get(revid) or tags.get(str(revid)) or [])
+            if mark & REVERTING_TAGS or (sha and sha in seen):
+                return "revert"
+            return "edit"
+        if sha:
+            seen.add(sha)
+    return "edit"
 
 
 def in_longevity_group(falsity_scope: str | None) -> str | None:
