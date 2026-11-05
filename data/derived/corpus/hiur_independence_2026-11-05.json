@@ -21,8 +21,12 @@
       "sentences": {
         "sentences_on_first_save": 251,
         "sentences_on_last_save": 265,
-        "sentences_on_last_that_were_not_on_first": 234,
-        "share_of_last_added_after_first": 0.883
+        "sentences_on_last_that_were_not_on_first": 233,
+        "share_of_last_added_after_first": 0.879,
+        "wording": {
+          "edited_copy": 1,
+          "new_wording": 232
+        }
       }
     },
     {
@@ -39,13 +43,19 @@
         "page_domains": 0,
         "english_domains": 30,
         "shared_domains": 0,
-        "jaccard": 0.0
+        "jaccard": 0.0,
+        "first_save_citations": 0,
+        "note": "The first save had no citations, so the source overlap says nothing."
       },
       "sentences": {
         "sentences_on_first_save": 8,
         "sentences_on_last_save": 235,
         "sentences_on_last_that_were_not_on_first": 235,
-        "share_of_last_added_after_first": 1.0
+        "share_of_last_added_after_first": 1.0,
+        "wording": {
+          "edited_copy": 0,
+          "new_wording": 235
+        }
       }
     }
   ]
