@@ -45,6 +45,8 @@ something is significant.
 | **RQ4 dependency** | translation provenance + insertion lag | provenance known for the compared pages | descriptive: imported vs locally added | hi/ur grew independently, low overlap | provenance unknown |
 | **RQ5 observation** | views next to edits, reported as counts | none — this is not a hypothesis test after 23 Oct | no support/refute rule | — | always an observation until a baseline of ≥ 15 non-conflict topics exists. No baseline computed. |
 
+**Amendment, 5 November 2026 (H2d).** The headline comparison uses how long the sentence stayed unchanged, because it is the only clock with a same-day baseline. Stated-as-fact stays as a secondary clock for false against true. This was changed after the first look at the data, and is recorded here for that reason. The minimum of 10 per group is unchanged.
+
 **Analyses we will NOT run** (to bound the forking paths): no editor-level national
 labels; no significance mining over alternative community-detection resolutions; no
 survival claim on unverified matches; no H3c matrix while UNK ≥ 20%; no demographic
