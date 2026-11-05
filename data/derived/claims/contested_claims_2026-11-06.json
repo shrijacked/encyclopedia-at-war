@@ -1,0 +1,88 @@
+{
+  "what_this_is": "Contested sentences later confirmed, each with two fetched quotes. user_verified is false. A claim with one quote is left out.",
+  "user_verified": false,
+  "blocked": [
+    {
+      "outlet": "Reuters",
+      "http_status": 401,
+      "note": "The 31 May Chauhan story did not load."
+    },
+    {
+      "outlet": "Radio Pakistan",
+      "http_status": "connection_error",
+      "note": "The 10 May ISPR briefing did not connect."
+    },
+    {
+      "outlet": "NDTV",
+      "http_status": 403,
+      "note": "The Sharif speech page refused the connection."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "event_type": "air_war",
+      "proposition": "On 31 May 2025 Anil Chauhan said India had lost aircraft in the May fighting and did not give a number.",
+      "patterns": [
+        [
+          "chauhan",
+          "fighter jets"
+        ],
+        [
+          "chauhan",
+          "jet being down"
+        ]
+      ],
+      "in_comparison": true,
+      "sources": [
+        {
+          "outlet": "CNN",
+          "url": "https://www.cnn.com/2025/05/31/asia/india-pakistan-kashmir-conflict-jets-intl",
+          "http_status": 200,
+          "fetched": "2026-11-06",
+          "quote": "India's military has acknowledged for the first time that an unspecified number of its fighter jets were shot down during strikes on Pakistani-controlled territory amid intense fighting between the neighbors in early May."
+        },
+        {
+          "outlet": "Scroll",
+          "url": "https://scroll.in/latest/1083017/what-is-important-is-not-the-jet-being-down-but-why-they-were-being-down-indian-military-chief",
+          "http_status": 200,
+          "fetched": "2026-11-06",
+          "quote": "In comments viewed by some as an acknowledgement of the Indian Air Force having lost aircraft during Operation Sindoor, Chief of Defence Staff General Anil Chauhan on Saturday told Bloomberg that what was important was not the jet being down, but why they were being down."
+        }
+      ],
+      "user_verified": false
+    },
+    {
+      "claim_id": "C02",
+      "event_type": "strikes",
+      "proposition": "Pakistan's prime minister said an Indian missile hit Nur Khan airbase on the night of 9-10 May 2025.",
+      "patterns": [
+        [
+          "nur khan",
+          "missile"
+        ],
+        [
+          "nur khan airbase"
+        ]
+      ],
+      "in_comparison": true,
+      "sources": [
+        {
+          "outlet": "Mid-day",
+          "url": "https://www.mid-day.com/news/india-news/article/after-series-of-denials-pakistan-pm-shehbaz-sharif-admits-indias-missiles-hit-nur-khan-airbase-23545092",
+          "http_status": 200,
+          "fetched": "2026-11-06",
+          "quote": "Shehbaz Sharif admitted that India's ballistic missiles hit Nur Khan Airbase and other sites on May 10, a rare acknowledgement that contradicts Pakistan's usual stance of denial when it comes to Indian military action."
+        },
+        {
+          "outlet": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/sharif-admits-nur-khan-base-was-struck-munir-rang-me-up-at-2-30am/articleshow/121241652.cms",
+          "http_status": 200,
+          "fetched": "2026-11-06",
+          "quote": "One missile hit the Nur Khan airbase and some others have hit other areas, Sharif said."
+        }
+      ],
+      "user_verified": false
+    }
+  ]
+}
