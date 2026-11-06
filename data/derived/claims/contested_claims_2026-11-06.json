@@ -1,6 +1,10 @@
 {
   "what_this_is": "Contested sentences later confirmed, each with two fetched quotes. user_verified is false. A claim with one quote is left out.",
   "user_verified": false,
+  "source_limit": {
+    "C01": "CNN and Scroll both describe one Bloomberg interview. They are not two independent interviews.",
+    "C02": "Mid-day and The Times of India are quoting Shehbaz Sharif. They are not Pakistani primary sources."
+  },
   "blocked": [
     {
       "outlet": "Reuters",
@@ -16,6 +20,18 @@
       "outlet": "NDTV",
       "http_status": 403,
       "note": "The Sharif speech page refused the connection."
+    },
+    {
+      "outlet": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2025-05-31/india-s-top-general-says-fighter-jets-were-lost-in-pakistan-clash",
+      "http_status": 403,
+      "note": "Tried once on 6 November 2026. Not used."
+    },
+    {
+      "outlet": "Dawn",
+      "url": "https://www.dawn.com/news/1911000/shehbaz-confirms-nur-khan-hit",
+      "http_status": 403,
+      "note": "Tried once on 6 November 2026. The page did not load, so it was not used."
     }
   ],
   "claims": [
@@ -25,12 +41,11 @@
       "proposition": "On 31 May 2025 Anil Chauhan said India had lost aircraft in the May fighting and did not give a number.",
       "patterns": [
         [
-          "chauhan",
-          "fighter jets"
+          "jet being down"
         ],
         [
-          "chauhan",
-          "jet being down"
+          "unspecified number",
+          "fighter jets"
         ]
       ],
       "in_comparison": true,
@@ -58,11 +73,10 @@
       "proposition": "Pakistan's prime minister said an Indian missile hit Nur Khan airbase on the night of 9-10 May 2025.",
       "patterns": [
         [
-          "nur khan",
-          "missile"
+          "one missile hit the nur khan"
         ],
         [
-          "nur khan airbase"
+          "missiles hit nur khan airbase"
         ]
       ],
       "in_comparison": true,

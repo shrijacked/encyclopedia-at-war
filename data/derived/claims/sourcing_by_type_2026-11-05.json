@@ -157,8 +157,8 @@
       "counts": {
         "unknown": 1,
         "country_UNK": 1,
-        "international": 4,
-        "country_INTL": 4
+        "international": 2,
+        "country_INTL": 2
       },
       "published": false
     },
@@ -201,16 +201,16 @@
       "edition": "ur",
       "event_type": "strikes",
       "counts": {
-        "own": 6,
-        "country_PK": 6,
-        "international": 15,
-        "country_INTL": 15,
-        "non_outlet": 4,
-        "country_NON_OUTLET": 4,
-        "other": 13,
-        "country_IN": 13,
-        "unknown": 16,
-        "country_UNK": 16
+        "own": 4,
+        "country_PK": 4,
+        "international": 7,
+        "country_INTL": 7,
+        "non_outlet": 3,
+        "country_NON_OUTLET": 3,
+        "other": 9,
+        "country_IN": 9,
+        "unknown": 7,
+        "country_UNK": 7
       },
       "published": false
     },
@@ -218,16 +218,16 @@
       "edition": "ur",
       "event_type": "unassigned",
       "counts": {
-        "own": 12,
-        "country_PK": 12,
-        "international": 13,
-        "country_INTL": 13,
-        "unknown": 12,
-        "country_UNK": 12,
-        "other": 17,
-        "country_IN": 17,
-        "non_outlet": 3,
-        "country_NON_OUTLET": 3
+        "own": 14,
+        "country_PK": 14,
+        "international": 23,
+        "country_INTL": 23,
+        "unknown": 21,
+        "country_UNK": 21,
+        "other": 21,
+        "country_IN": 21,
+        "non_outlet": 4,
+        "country_NON_OUTLET": 4
       },
       "published": false
     }
@@ -264,7 +264,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "attributed",
         "T02": "asserted",
         "T03": "attributed",
         "T04": "attributed",
@@ -304,7 +303,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "asserted",
         "T02": "asserted",
         "T03": "asserted",
         "T04": "asserted",
@@ -344,7 +342,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "attributed",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -384,7 +381,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "asserted",
         "T02": "absent",
         "T03": "absent",
         "T04": "asserted",
@@ -424,7 +420,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "denied",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -464,7 +459,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "denied",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -504,7 +498,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "denied",
         "T02": "absent",
         "T03": "absent",
         "T04": "attributed",
@@ -544,7 +537,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -584,7 +576,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -624,7 +615,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -664,7 +654,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -704,7 +693,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -744,7 +732,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -784,7 +771,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -824,7 +810,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -864,7 +849,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -904,7 +888,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -944,7 +927,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -984,7 +966,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1024,7 +1005,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1064,7 +1044,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1104,7 +1083,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1144,7 +1122,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1184,7 +1161,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1224,7 +1200,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1264,7 +1239,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1304,7 +1278,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1344,7 +1317,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1384,7 +1356,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1424,7 +1395,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1464,7 +1434,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1504,7 +1473,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1544,7 +1512,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1584,7 +1551,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1624,7 +1590,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1664,7 +1629,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1704,7 +1668,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1744,7 +1707,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1784,7 +1746,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1824,7 +1785,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1864,7 +1824,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1904,7 +1863,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1944,7 +1902,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -1984,7 +1941,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2024,7 +1980,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2064,7 +2019,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2104,7 +2058,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2144,7 +2097,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2184,7 +2136,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2224,7 +2175,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2264,7 +2214,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2304,7 +2253,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2344,7 +2292,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2384,7 +2331,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2424,7 +2370,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2464,7 +2409,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2504,7 +2448,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2544,7 +2487,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2584,7 +2526,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2624,7 +2565,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2664,7 +2604,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2704,7 +2643,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2744,7 +2682,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2784,7 +2721,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2824,7 +2760,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2864,7 +2799,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2904,7 +2838,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2944,7 +2877,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -2984,7 +2916,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -3024,7 +2955,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -3064,7 +2994,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -3104,7 +3033,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -3144,7 +3072,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -3184,7 +3111,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -3224,7 +3150,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -3264,7 +3189,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",
@@ -3304,7 +3228,6 @@
         "L113": "absent"
       },
       "true_claims": {
-        "T01": "absent",
         "T02": "absent",
         "T03": "absent",
         "T04": "absent",

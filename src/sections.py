@@ -41,7 +41,10 @@ _HI_DRAFT = {
 
 # Exact Urdu headings on the war page and the Pahalgam page. Unsigned draft.
 # Notes, references, and see-also are left untyped.
-_UR_SKIP = {"حواشی", "حوالہ جات", "بیرونی روابط", "مزید دیکھیے"}
+_UR_SKIP = {
+    "حواشی", "حوالہ جات", "بیرونی روابط", "مزید دیکھیے",
+    "تجزیہ", "اثر", "خسائر", "بھارت", "پاکستان",
+}
 _UR_DRAFT = {
     "پس منظر": "pahalgam",
     "واقعات": "strikes",
@@ -51,12 +54,7 @@ _UR_DRAFT = {
     "10 مئی": "strikes",
     "11 مئی": "strikes",
     "12 مئی": "strikes",
-    "خسائر": "strikes",
-    "بھارت": "strikes",
-    "پاکستان": "strikes",
     "فضائی جھڑپیں": "air_war",
-    "تجزیہ": "air_war",
-    "اثر": "strikes",
     "جنگ بندی": "ceasefire",
     "معاہدہ": "ceasefire",
     "مبینہ جوہری کشیدگی": "strikes",

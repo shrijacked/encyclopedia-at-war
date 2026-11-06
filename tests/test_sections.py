@@ -37,6 +37,7 @@ def test_a_hindi_ceasefire_heading_is_drafted_and_urdu_uses_its_draft():
     assert event_type_for_heading("संघर्ष विराम", "hi")["event_type"] == "ceasefire"
     assert event_type_for_heading("7 May", "en")["event_type"] == "strikes"
     assert event_type_for_heading("فضائی جھڑپیں", "ur")["event_type"] == "air_war"
+    assert event_type_for_heading("تجزیہ", "ur")["event_type"] is None
     assert event_type_for_heading("جنگ بندی", "ur")["event_type"] == "ceasefire"
     references = event_type_for_heading("حوالہ جات", "ur")
     assert references["event_type"] is None

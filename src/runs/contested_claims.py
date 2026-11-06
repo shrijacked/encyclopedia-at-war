@@ -40,7 +40,7 @@ def main() -> None:
         "C01",
         "air_war",
         "On 31 May 2025 Anil Chauhan said India had lost aircraft in the May fighting and did not give a number.",
-        [["chauhan", "fighter jets"], ["chauhan", "jet being down"]],
+        [["jet being down"], ["unspecified number", "fighter jets"]],
         [
             {
                 "outlet": "CNN",
@@ -70,7 +70,7 @@ def main() -> None:
         "C02",
         "strikes",
         "Pakistan's prime minister said an Indian missile hit Nur Khan airbase on the night of 9-10 May 2025.",
-        [["nur khan", "missile"], ["nur khan airbase"]],
+        [["one missile hit the nur khan"], ["missiles hit nur khan airbase"]],
         [
             {
                 "outlet": "Mid-day",
@@ -99,10 +99,26 @@ def main() -> None:
             "user_verified is false. A claim with one quote is left out."
         ),
         "user_verified": False,
+        "source_limit": {
+            "C01": "CNN and Scroll both describe one Bloomberg interview. They are not two independent interviews.",
+            "C02": "Mid-day and The Times of India are quoting Shehbaz Sharif. They are not Pakistani primary sources.",
+        },
         "blocked": [
             {"outlet": "Reuters", "http_status": 401, "note": "The 31 May Chauhan story did not load."},
             {"outlet": "Radio Pakistan", "http_status": "connection_error", "note": "The 10 May ISPR briefing did not connect."},
             {"outlet": "NDTV", "http_status": 403, "note": "The Sharif speech page refused the connection."},
+            {
+                "outlet": "Bloomberg",
+                "url": "https://www.bloomberg.com/news/articles/2025-05-31/india-s-top-general-says-fighter-jets-were-lost-in-pakistan-clash",
+                "http_status": 403,
+                "note": "Tried once on 6 November 2026. Not used.",
+            },
+            {
+                "outlet": "Dawn",
+                "url": "https://www.dawn.com/news/1911000/shehbaz-confirms-nur-khan-hit",
+                "http_status": 403,
+                "note": "Tried once on 6 November 2026. The page did not load, so it was not used.",
+            },
         ],
         "claims": claims,
     }

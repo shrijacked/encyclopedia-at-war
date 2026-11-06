@@ -1,5 +1,5 @@
 {
-  "what_this_is": "Hindi and Urdu search words copied from a sentence on a stored page. not_on_page means the English words were not in any sentence. user_verified is false. The signed 23 October scan was not edited.",
+  "what_this_is": "Hindi and Urdu search words copied from a sentence on a stored page. A non-Latin spelling is kept only when a wikilink or a parenthetical in that dump already pairs it with the English name. not_on_page means neither the English words nor such a spelling was in a sentence. A one-word pattern is not a longevity episode. user_verified is false. The signed 23 October scan was not edited.",
   "user_verified": false,
   "n_attested": 0,
   "n_not_on_page": 23,

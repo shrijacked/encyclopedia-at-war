@@ -110,10 +110,8 @@
     "median_seconds": null,
     "n_removed": 0
   },
-  "contested_note": "Contested quotes were fetched. The words match more than 3 sentences, so they are not timed.",
-  "dropped_as_too_wide": [
-    "T01"
-  ],
+  "contested_note": "Contested quotes were fetched. The quote-specific words were not stated as one sentence on these pages, so they are not timed.",
+  "dropped_as_too_wide": [],
   "true_episodes": [
     {
       "line_id": "T04",

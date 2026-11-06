@@ -784,23 +784,23 @@
         {
           "title": "خسائر",
           "level": 2,
-          "event_type": "strikes",
+          "event_type": null,
           "needs_reader": false,
-          "note": "Urdu heading draft. user_verified is false."
+          "note": "Notes, references, or see-also. Unsigned draft."
         },
         {
           "title": "بھارت",
           "level": 3,
-          "event_type": "strikes",
+          "event_type": null,
           "needs_reader": false,
-          "note": "Urdu heading draft. user_verified is false."
+          "note": "Notes, references, or see-also. Unsigned draft."
         },
         {
           "title": "پاکستان",
           "level": 3,
-          "event_type": "strikes",
+          "event_type": null,
           "needs_reader": false,
-          "note": "Urdu heading draft. user_verified is false."
+          "note": "Notes, references, or see-also. Unsigned draft."
         },
         {
           "title": "فضائی جھڑپیں",
@@ -812,16 +812,16 @@
         {
           "title": "تجزیہ",
           "level": 2,
-          "event_type": "air_war",
+          "event_type": null,
           "needs_reader": false,
-          "note": "Urdu heading draft. user_verified is false."
+          "note": "Notes, references, or see-also. Unsigned draft."
         },
         {
           "title": "اثر",
           "level": 2,
-          "event_type": "strikes",
+          "event_type": null,
           "needs_reader": false,
-          "note": "Urdu heading draft. user_verified is false."
+          "note": "Notes, references, or see-also. Unsigned draft."
         },
         {
           "title": "جنگ بندی",

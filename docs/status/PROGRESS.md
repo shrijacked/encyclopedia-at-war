@@ -12,7 +12,7 @@
 - Talk replies are the other network. 29 signed replies, p = 0.82, power = 0. The verdict is inconclusive.
 - The Hindi war page's first save cites the same 91 sites as the English page 27 minutes earlier. It is not tagged as Wikipedia's translation tool. 26 edits came after.
 - Citation count is links added during the war, inside references. 29% of news sites still have no country, so the nationality table stays unpublished. Wikidata's query service timed out.
-- Soch Fact Check added 34 in-window pages. The titles are listed and have not been read, so they are not part of the 25. AFP returned HTTP 403.
+- Soch Fact Check added 34 in-window pages. On 6 November the articles were read: 20 are videos or pictures, 12 sentences were searched, and none was a new stated-as-fact episode. They are not part of the signed 25. AFP returned HTTP 403.
 - A planted sentence check is not a recall estimate and is not on the slides. Hindi and Urdu patterns for the two English episodes found no copy.
 - Comparison page, Death and funeral of Pope Francis, same length of time: 1,242 edits, 73 revert ties. One page, not the 62-page war set.
 
@@ -25,21 +25,21 @@ Record: `docs/updates/PROF-FEEDBACK-2026-11-05.md`. Review: `docs/audits/2026-11
 - [x] t3 Event types, the disagreement rule, and the true-claim sourcing rule. 25 of 25 assigned.
 - [x] t4 True-claim draft. 10 comparison rows, each with a BBC quote and a Guardian quote. Reuters 401, AP 403.
 - [x] t5 Sentence lifetimes rebuilt after headings and footnote labels were stripped.
-- [x] t6 Longevity figure shows the true group. T01 was dropped because "pahalgam" and "26" match more than 3 sentences. 7 true sentences remain, 145 seconds to 234,430 seconds. Four false episodes remain 39, 208, 53, and 48 seconds. Not a test.
-- [x] t7 Section types. Hindi headings drafted. Urdu headings stored and not typed.
-- [x] t8 Sourcing chart shows labelled against unknown. All stored Hindi and Urdu dumps are counted. 2 of 10 Hindi and Urdu cells meet the rule. Country counts stay off the slide.
+- [x] t6 Longevity figure shows the true group. T01 was dropped because "pahalgam" and "26" match more than 3 sentences. Seven unsigned background sentences remain. Four are under 30 minutes. The middle one is 28 minutes. One lasted about 65 hours. Four false episodes remain 39, 208, 53, and 48 seconds. Not a test.
+- [x] t7 Section types. Hindi headings drafted. Urdu has an unsigned draft. Analysis, effect, casualties, India, and Pakistan are left untyped.
+- [x] t8 Sourcing chart shows labelled against unknown. All stored Hindi and Urdu dumps are counted. 1 event-type cell meets the rule. The lead is not counted as an event. Country counts stay off the slide.
 - [x] t9 Undo lines are distinct pairs. 231 pairs, 41.4 per 1,000 edits. English war page: 157 pairs from 190 events.
 - [x] t10 Hindi first save still 91 of 91. On 12 May, four large edits reworded sections and the cited sites stayed 91. Urdu first save had no citations, so the source overlap says nothing.
 - [x] t11 Deck patched to 20 slides. A second run added nothing. `build()` was not used.
-- [x] t12 Render attempted. LibreOffice.app is not on this machine (the `soffice` shim points at it). PowerPoint automation did not return. Text was measured against the boxes and the two long captions were shortened.
+- [x] t12 LibreOffice did not install. The slides were not opened as images. Text was measured against the boxes.
 - [x] t13 Tests: 145 passed on 6 November 2026. Review note: `docs/audits/2026-11-06-review.md`.
 
 ## Show on Monday or Tuesday
 
 All of this is an unsigned draft except the signed 23 October false episodes.
 
-1. On the unchanged-sentence clock, the four false episodes lasted 39, 208, 53, and 48 seconds. The true draft is 7 sentences, from 145 seconds to 234,430 seconds. Other sentences added the same day had a median of 47 minutes. Not a test. Contested quotes for the aircraft losses and Nur Khan were fetched. Their search words match more than 3 sentences, so they are not timed.
-2. 2 of 10 Hindi and Urdu cells meet the publication rule. The chart shows labelled sites against unknown sites. Country counts stay off the slide.
+1. On the unchanged-sentence clock, the four false episodes lasted 39, 208, 53, and 48 seconds. The true draft is seven unsigned background facts. Four lasted under 30 minutes. The middle one is 28 minutes. One lasted about 65 hours. Other sentences added the same day had a median of 47 minutes. Not a test. Contested quotes were fetched. The quote-specific words were not stated as one sentence on these pages, so they are not timed.
+2. 1 event-type cell meets the publication rule. The lead and leftover sections are not an event type. The chart shows labelled sites against unknown sites. Country counts stay off the slide.
 3. 231 editor pairs on the six pages, 41.4 per 1,000 edits, counted the same way as the Pope Francis page (58.8). The 62-page core's 77.0 is a different set of pages.
 4. The Hindi first save still matches the English sources, 91 of 91. On 12 May, a few edits reworded most sentences, one section at a time, and the cited sites stayed the same 91. The Urdu page started with no citations.
 

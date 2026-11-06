@@ -8,6 +8,7 @@ user_verified stays false.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -48,6 +49,51 @@ NEEDLES = {
     "L111": [["king of the skies"]],
     "L113": [["kirana", "fallout"], ["kirana", "department of energy"]],
 }
+
+# Latin names only. A Hindi or Urdu spelling is kept when a wikilink or a
+# parenthetical in a stored page already pairs it with one of these names.
+NAMES = {
+    "L017": ["delhi", "mumbai"],
+    "L018": ["jaipur"],
+    "L019": ["jaishankar"],
+    "L022": ["shehbaz", "sharif", "islamabad"],
+    "L023": ["qari", "iqbal", "kotli"],
+    "L024": ["munir", "mirza"],
+    "L033": ["trump"],
+    "L036": ["munir"],
+    "L039": ["rafale"],
+    "L041": ["hazira", "adani"],
+    "L077": ["kataria"],
+    "L089": ["shehbaz"],
+    "L098": ["shivangi"],
+    "L099": ["jaishankar"],
+    "L109": ["pahalgam"],
+    "L113": ["kirana"],
+}
+_WIKILINK = re.compile(r"\[\[([^\]|#]+?)(?:\|([^\]]+))?\]\]")
+_PAREN = re.compile(r"(\S+)\s*\(\s*([A-Za-z][^)]{1,40})\)")
+
+
+def attested_spellings(text: str, latin: str) -> set[str]:
+    """Non-Latin spellings already paired with `latin` in this text."""
+    found = set()
+    needle = latin.lower()
+    for match in _WIKILINK.finditer(text or ""):
+        target = match.group(1)
+        label = (match.group(2) or "").strip()
+        visible = label or target.strip()
+        blob = f"{target} {label}".lower()
+        if needle not in blob:
+            continue
+        if any(ch in visible for ch in "|={}<>") or len(visible) > 30:
+            continue
+        if any(ord(ch) > 127 for ch in visible):
+            found.add(visible)
+    for match in _PAREN.finditer(text or ""):
+        word, latin_bit = match.group(1), match.group(2)
+        if needle in latin_bit.lower() and any(ord(ch) > 127 for ch in word):
+            found.add(word)
+    return found
 
 
 def first_attested(revisions: list[dict], groups: list[list[str]]) -> dict | None:
@@ -90,6 +136,8 @@ def search_page(edition: str, title: str, path: Path) -> list[dict]:
     """One pass. A line is recorded once, at the first sentence that holds a group."""
     remaining = set(NEEDLES)
     hits = []
+    last_text = ""
+    last_stamp = ""
     for revision in iter_revisions(path):
         if not remaining:
             break
@@ -97,6 +145,8 @@ def search_page(edition: str, title: str, path: Path) -> list[dict]:
         if not text:
             continue
         lowered = text.lower()
+        last_text = text
+        last_stamp = revision.get("timestamp")
         due = []
         for line_id in remaining:
             groups = [group for group in NEEDLES[line_id] if all(term in lowered for term in group)]
@@ -107,6 +157,8 @@ def search_page(edition: str, title: str, path: Path) -> list[dict]:
         sentences = [(sentence, sentence.lower()) for sentence in plain_sentences(text)]
         found_now = []
         for line_id, groups in due:
+            if line_id not in remaining:
+                continue
             for sentence, sentence_lower in sentences:
                 matched = next((group for group in groups if all(term in sentence_lower for term in group)), None)
                 if matched is None:
@@ -125,6 +177,47 @@ def search_page(edition: str, title: str, path: Path) -> list[dict]:
                 )
                 break
         remaining.difference_update(found_now)
+    if remaining and last_text:
+        spell_hits = _script_hits(edition, title, last_text, last_stamp, remaining)
+        for hit in spell_hits:
+            remaining.discard(hit["line_id"])
+            hits.append(hit)
+    return hits
+
+
+def _script_hits(edition: str, title: str, text: str, stamp: str, remaining: set) -> list[dict]:
+    """Spellings from the last save only. The history is not scanned for script."""
+    due = []
+    for line_id in remaining:
+        spellings = set()
+        for latin in NAMES.get(line_id, []):
+            if latin not in text.lower():
+                continue
+            spellings.update(attested_spellings(text, latin))
+        if spellings:
+            due.append((line_id, spellings))
+    if not due:
+        return []
+    sentences = [(sentence, sentence.lower()) for sentence in plain_sentences(text)]
+    hits = []
+    for line_id, spellings in due:
+        for sentence, sentence_lower in sentences:
+            spelling = next((item for item in spellings if item in sentence or item.lower() in sentence_lower), None)
+            if spelling is None:
+                continue
+            hits.append(
+                {
+                    "line_id": line_id,
+                    "edition": edition,
+                    "page": title,
+                    "patterns": [[spelling]],
+                    "sentence": scrub(sentence),
+                    "timestamp": stamp,
+                    "one_word": len(spelling.split()) == 1,
+                    "user_verified": False,
+                }
+            )
+            break
     return hits
 
 
@@ -151,7 +244,10 @@ def main() -> None:
     payload = {
         "what_this_is": (
             "Hindi and Urdu search words copied from a sentence on a stored page. "
-            "not_on_page means the English words were not in any sentence. "
+            "A non-Latin spelling is kept only when a wikilink or a parenthetical "
+            "in that dump already pairs it with the English name. "
+            "not_on_page means neither the English words nor such a spelling was in a sentence. "
+            "A one-word pattern is not a longevity episode. "
             "user_verified is false. The signed 23 October scan was not edited."
         ),
         "user_verified": False,

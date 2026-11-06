@@ -320,10 +320,13 @@ def main() -> None:
     true_unchanged_seconds = [row["unchanged_seconds"] for row in true_unique]
     contested_unique = dedupe_by_sentence(contested_eps)
     contested_seconds = [row["unchanged_seconds"] for row in contested_unique]
+    contested_ids = {row["claim_id"] for row in contested_file.get("claims") or []}
     if contested_seconds:
         contested_note = "Contested draft, unsigned. These quotes were fetched and the sentences were timed."
+    elif wide & contested_ids:
+        contested_note = "Contested quotes were fetched. The page mentions them too often to time one sentence."
     elif contested_file.get("claims"):
-        contested_note = "Contested quotes were fetched. The words match more than 3 sentences, so they are not timed."
+        contested_note = "Contested quotes were fetched. The quote-specific words were not stated as one sentence on these pages, so they are not timed."
     else:
         contested_note = "No contested-but-confirmed claim has been added yet."
     verdict = {

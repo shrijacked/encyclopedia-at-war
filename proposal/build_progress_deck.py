@@ -1075,23 +1075,43 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         true_med = true_block.get("median_seconds")
         timed = (longevity.get("true_unchanged_timed_of") or {}).get("timed", 0)
         base_text = f"{round(base / 60)} min" if base else "unmeasured"
+        values = list(longevity.get("true_unchanged_seconds") or [])
         if true_block.get("status") == "counts_only" or not true_med:
-            values = longevity.get("true_unchanged_seconds") or []
-            if len(values) > 4:
-                true_text = f"{timed} sentences, {min(values):.0f} s to {max(values):.0f} s"
+            ordered = sorted(values)
+            if len(ordered) >= 5:
+                middle = ordered[len(ordered) // 2]
+                under_30 = sum(1 for value in ordered if value < 30 * 60)
+                long_hours = round(max(ordered) / 3600)
+                true_text = (
+                    f"{len(ordered)} unsigned background facts, not the Karachi or JF-17 kind. "
+                    f"{under_30} under 30 minutes. The middle one is {round(middle / 60)} minutes. "
+                    f"One lasted about {long_hours} hours."
+                )
+            elif ordered:
+                true_shown = ", ".join(f"{value:.0f}" for value in ordered)
+                true_text = f"{true_shown} s over {timed} sentences. Unsigned background facts."
             else:
-                true_shown = ", ".join(f"{value:.0f}" for value in values) or "none"
-                true_text = f"{true_shown} s over {timed} sentences"
+                true_text = "no timed sentence"
         else:
-            true_text = f"median {round(true_med / 60)} min over {timed} sentences"
+            true_text = f"median {round(true_med / 60)} min over {timed} sentences. Unsigned background facts."
         contested_note = longevity.get("contested_note") or "No contested-but-confirmed claim has been added yet."
+        second_list = ", ".join(f"{value:.0f}" for value in sorted(values)) or "none"
+        longevity_spoken = (
+            f"The seven seconds are {second_list}. "
+            "These are unsigned background facts, not the Karachi or JF-17 sentences. "
+            "Nothing here says false news lasts shorter. "
+            f"{contested_note} "
+            "Karachi was a revert. The JF-17 line was one revert and two edits."
+        )
         long_lines = [
-            f"Unchanged. False: {shown} s. True draft: {true_text}. Same-day others: {base_text}.",
+            f"Unchanged. False: {shown} s. Same-day others: {base_text}.",
+            f"True draft: {true_text}",
             f"Not a test. False group is 4. {contested_note}",
             "Karachi was a revert. The JF-17 line was one revert and two edits. That is a count, not a test.",
         ]
     else:
         long_lines = ["The longevity comparison has not been written into the data file yet."]
+        longevity_spoken = long_lines[0]
 
     if sourcing:
         published = sourcing.get("published_any_cell")
@@ -1101,10 +1121,17 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
             gate_rows = cell_gate_rows(sourcing.get("cells") or [])
         except Exception:
             gate_rows = []
-        met = sum(1 for row in gate_rows if row.get("published"))
+        event_rows = [row for row in gate_rows if row.get("event_type") != "unassigned"]
+        met_event = sum(1 for row in event_rows if row.get("published"))
+        cell_word = "cell" if met_event == 1 else "cells"
+        verb = "meets" if met_event == 1 else "meet"
         source_lines = [
             "Cited websites, counted the first time each was added during the war. Hindi pairs with India, Urdu with Pakistan.",
-            f"{met} of {len(gate_rows)} cells meet the publication rule (under 20% unknown, at least 20 labelled). Country counts are held for review.",
+            (
+                f"{met_event} event-type {cell_word} {verb} the publication rule. "
+                "The lead and leftover sections are not an event type. "
+                "Country counts stay off the slide."
+            ),
         ]
     else:
         source_lines = ["The event-type source count has not been written into the data file yet."]
@@ -1115,7 +1142,7 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         revert_lines = [
             f"{pairs} pairs of editors undid each other on these six pages, {reverts['ties_per_1000_edits']} per 1,000 edits. The Pope Francis page, counted the same way: {reverts['comparison']['pope_francis_per_1000']}.",
             "These six pages are not the 62-page core, so its 77.0 is not compared here.",
-            f"{unassigned} pairs start in the lead or in a section that is not one event. Urdu sections are not typed. Editors on more than one page: {reverts['cross_page_editors']}.",
+            f"{unassigned} pairs start in the lead or in a section that is not one event. Urdu headings outside the draft are not typed. Editors on more than one page: {reverts['cross_page_editors']}.",
         ]
     else:
         revert_lines = ["The undo-by-event count has not been written into the data file yet."]
@@ -1221,13 +1248,7 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
                 "Do not compare it with 77.0. That was a different set of pages. "
                 "Most pairs start in the lead, so the event-type bars are a thin slice."
             ),
-            "How long a false sentence and a correct sentence stayed.": (
-                "The seven true sentences run from 145 seconds to 234,430 seconds. "
-                "The true numbers are a count, and the false group has 4 episodes. "
-                "Nothing here says false news lasts shorter. "
-                "Contested quotes were fetched. If the search words match more than 3 sentences, they are not timed. "
-                "Karachi was a revert. The JF-17 line was one revert and two edits."
-            ),
+            "How long a false sentence and a correct sentence stayed.": longevity_spoken,
             "Whose news, one kind of event at a time.": (
                 "This chart is labelled sites against unknown sites. "
                 "It does not show Indian against Pakistani outlets. "
