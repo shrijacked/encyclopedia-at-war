@@ -1098,15 +1098,20 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         second_list = ", ".join(f"{value:.0f}" for value in sorted(values)) or "none"
         longevity_spoken = (
             f"The seven seconds are {second_list}. "
+            "False lasting shorter is the hypothesis. Vosoughi measured speed and reach, not lifespan. "
             "These are unsigned background facts, not the Karachi or JF-17 sentences. "
-            "Nothing here says false news lasts shorter. "
+            "The room did not sign the disagreement rule. "
             f"{contested_note} "
             "Karachi was a revert. The JF-17 line was one revert and two edits."
         )
+        from src.longevity import descriptive_middle
+        false_middle = descriptive_middle(list(longevity["false_unchanged_seconds"]))
+        true_middle = descriptive_middle(values)
+        true_minutes = round(true_middle / 60) if true_middle else 0
         long_lines = [
-            f"Unchanged. False: {shown} s. Same-day others: {base_text}. Not a test. False group is 4.",
-            f"True draft: {true_text}",
-            "Karachi was a revert. The JF-17 line was one revert and two edits. Contested quotes were fetched and were not stated as one sentence.",
+            f"False median {false_middle:g} seconds, n={len(longevity['false_unchanged_seconds'])}. True median {true_minutes} minutes, n={len(values)}. Not a test. Both groups are under 10.",
+            "The true sentences are unsigned background facts, not the Karachi or JF-17 kind.",
+            "Karachi was a revert. The JF-17 line was one revert and two edits. Hindi and Urdu have no stated-as-fact false episode to split.",
         ]
     else:
         long_lines = ["The longevity comparison has not been written into the data file yet."]
@@ -1124,13 +1129,24 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         met_event = sum(1 for row in event_rows if row.get("published"))
         cell_word = "cell" if met_event == 1 else "cells"
         verb = "meets" if met_event == 1 else "meet"
-        source_lines = [
-            "Cited websites, counted the first time each was added during the war. Hindi pairs with India, Urdu with Pakistan.",
+        from src.runs.sourcing_by_type import own_other_rows
+        pahalgam = next(
             (
-                f"{met_event} event-type {cell_word} {verb} the publication rule. "
-                "The lead and leftover sections are not an event type. "
-                "Country counts stay off the slide."
+                row for row in own_other_rows(sourcing.get("cells") or [])
+                if row["edition"] == "hi" and row["event_type"] == "pahalgam"
             ),
+            None,
+        )
+        if pahalgam:
+            split = (
+                f"Hindi Pahalgam meets the rule: {pahalgam['own']} own, {pahalgam['other']} other, "
+                f"{pahalgam['international']} international, {pahalgam['unknown']} unknown."
+            )
+        else:
+            split = f"{met_event} event-type {cell_word} {verb} the publication rule."
+        source_lines = [
+            "Unsigned labels. Not a nationality finding. Hindi pairs with India, Urdu with Pakistan.",
+            f"{split} Do not read this as Hindi avoids Pakistani newspapers.",
         ]
     else:
         source_lines = ["The event-type source count has not been written into the data file yet."]
@@ -1203,7 +1219,7 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
             "WHOSE NEWS",
             "Whose news, one kind of event at a time.",
             source_lines,
-            ROOT / "figures/tales/sourcing_by_event_type.png",
+            ROOT / "figures/tales/sourcing_own_other.png",
         ),
         (
             "The Hindi page and the Urdu page are not the same kind of page.",
@@ -1249,9 +1265,10 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
             ),
             "How long a false sentence and a correct sentence stayed.": longevity_spoken,
             "Whose news, one kind of event at a time.": (
-                "This chart is labelled sites against unknown sites. "
-                "It does not show Indian against Pakistani outlets. "
-                "Those counts are held for review. Read the caption for how many cells meet the rule."
+                "This chart is own, other, international, and unknown. "
+                "The labels are unsigned. "
+                "Do not read this as Hindi avoids Pakistani newspapers. "
+                "English is not on this chart."
             ),
             "Hindi pages: far fewer readers and edits, not fewer edits per reader.": (
                 "Read the views per edit. The Hindi war page is about the same as English. "
@@ -1294,9 +1311,10 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         body,
         [
             "The title is Tales of Two Sides.",
-            "What we can say: people undid each other's edits, and two false sentences were stated as fact and gone within a day.",
-            "What is drafted, and not signed: how those false sentences compare with correct ones, whose news each kind of event cites, and the Hindi and Urdu pages.",
-            "What we cannot say: that the editors split into two national sides.",
+            "Coloring the dots does not make two camps.",
+            "False median 50.5 seconds, n=4. True median 28 minutes, n=7. Not a test.",
+            "The Hindi war page began as a copy of English sources. Per reader it was not edited less than English.",
+            "Hindi and Urdu sourcing by event type is on the chart. The labels are unsigned. It is not a nationality result.",
         ],
         18,
         space_after=8,

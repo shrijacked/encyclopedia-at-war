@@ -24,6 +24,7 @@ from src.config import CLAIMS_DIR, FOCUS_PAGES, RAW
 from src.longevity import (
     counts_or_median,
     claims_wider_than,
+    descriptive_middle,
     dedupe_by_sentence,
     duration_seconds,
     holding_sentence,
@@ -124,7 +125,7 @@ def _false_episodes() -> list[dict]:
     return rows
 
 
-def _figure(unchanged_false, baseline_median, stated_false, unchanged_true, stated_true) -> None:
+def _figure(unchanged_false, baseline_median, stated_false, unchanged_true, stated_true, false_middle=None, true_middle=None) -> None:
     FIGURE.parent.mkdir(parents=True, exist_ok=True)
     fig, axes = plt.subplots(1, 2, figsize=(11, 4.6))
     left, right = axes
@@ -132,6 +133,10 @@ def _figure(unchanged_false, baseline_median, stated_false, unchanged_true, stat
         left.scatter(unchanged_true, [1.15] * len(unchanged_true), s=36, color="#5E5850", zorder=2, label=f"True draft (n={len(unchanged_true)})")
     if unchanged_false:
         left.scatter(unchanged_false, [1] * len(unchanged_false), s=50, color="#8E3B2E", zorder=3, label="False")
+    if false_middle:
+        left.axvline(false_middle, color="#8E3B2E", linestyle="--", label=f"False median, n={len(unchanged_false)}")
+    if true_middle:
+        left.axvline(true_middle, color="#5E5850", linestyle="--", label=f"True median, n={len(unchanged_true)}")
     if baseline_median:
         left.axvline(baseline_median, color="#1B3A5F", label="Other sentences, median")
     left.set_xscale("log")
@@ -148,7 +153,7 @@ def _figure(unchanged_false, baseline_median, stated_false, unchanged_true, stat
     right.set_xlabel("Seconds stated as fact. Secondary. No baseline.")
     right.set_title("Different clock")
     right.legend(frameon=False, fontsize=8)
-    fig.suptitle("Counts, not a test. The false group has 4 episodes.")
+    fig.suptitle("Descriptive medians. Not a test. Both groups are under 10.")
     fig.tight_layout()
     fig.savefig(FIGURE, dpi=140)
     plt.close(fig)
@@ -346,6 +351,8 @@ def main() -> None:
         "user_verified": False,
         "false_stated_as_fact": false_summary,
         "false_unchanged_seconds": unchanged_false,
+        "descriptive_false_middle_seconds": descriptive_middle(unchanged_false),
+        "descriptive_true_middle_seconds": descriptive_middle(true_unchanged_seconds),
         "false": false_summary,
         "false_episodes": false_rows,
         "true": true_summary,
@@ -380,6 +387,8 @@ def main() -> None:
         stated_false,
         true_unchanged_seconds,
         stated_true,
+        descriptive_middle(unchanged_false),
+        descriptive_middle(true_unchanged_seconds),
     )
     print(json.dumps({"false": false_summary, "true": true_summary, "baseline_n": baseline_summary["n"], "verdict": verdict["h2d"]}, indent=2))
 

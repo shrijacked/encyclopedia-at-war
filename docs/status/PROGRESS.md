@@ -31,15 +31,15 @@ Record: `docs/updates/PROF-FEEDBACK-2026-11-05.md`. Review: `docs/audits/2026-11
 - [x] t9 Undo lines are distinct pairs. 231 pairs, 41.4 per 1,000 edits. English war page: 157 pairs from 190 events.
 - [x] t10 Hindi first save still 91 of 91. On 12 May, four large edits reworded sections and the cited sites stayed 91. Urdu first save had no citations, so the source overlap says nothing.
 - [x] t11 Deck patched to 20 slides. A second run added nothing. `build()` was not used.
-- [x] t12 LibreOffice did not install. The slides were not opened as images. Text was measured against the boxes.
+- [x] t12 LibreOffice 26.8.2 installed after the broken cask was removed. Slides 5, 10, 14, 15, 16, 18, and 20 were opened as images. The captions fit.
 - [x] t13 Tests: 145 passed on 6 November 2026. Review note: `docs/audits/2026-11-06-review.md`.
 
 ## Show on Monday or Tuesday
 
 All of this is an unsigned draft except the signed 23 October false episodes.
 
-1. On the unchanged-sentence clock, the four false episodes lasted 39, 208, 53, and 48 seconds. The true draft is seven unsigned background facts. Four lasted under 30 minutes. The middle one is 28 minutes. One lasted about 65 hours. Other sentences added the same day had a median of 47 minutes. Not a test. Contested quotes were fetched. The quote-specific words were not stated as one sentence on these pages, so they are not timed.
-2. 1 event-type cell meets the publication rule. The lead and leftover sections are not an event type. The chart shows labelled sites against unknown sites. Country counts stay off the slide.
+1. False median 50.5 seconds, n=4. True median 28 minutes, n=7. Not a test. Both groups are under 10. The true sentences are unsigned background facts, not the Karachi or JF-17 kind. Karachi was a revert. The JF-17 line was one revert and two edits. Hindi and Urdu have no stated-as-fact false episode to split.
+2. The Hindi and Urdu chart shows own, other, international, and unknown for each event type. Hindi Pahalgam meets the rule: 14 own, 0 other, 8 international, 5 unknown. The labels are unsigned. Do not read this as Hindi avoids Pakistani newspapers.
 3. 231 editor pairs on the six pages, 41.4 per 1,000 edits, counted the same way as the Pope Francis page (58.8). The 62-page core's 77.0 is a different set of pages.
 4. The Hindi first save still matches the English sources, 91 of 91. On 12 May, a few edits reworded most sentences, one section at a time, and the cited sites stayed the same 91. The Urdu page started with no citations.
 

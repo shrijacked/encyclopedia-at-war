@@ -474,5 +474,7 @@
     "reason": "The false group has 4 episodes on the stated-as-fact clock and 4 on the unchanged clock. A median test needs 10. This is a count.",
     "confound": "The true claims are background facts. Contested facts later confirmed are a separate group, and only when two quotes were fetched."
   },
-  "figure": "figures/tales/longevity.png"
+  "figure": "figures/tales/longevity.png",
+  "descriptive_false_middle_seconds": 50.5,
+  "descriptive_true_middle_seconds": 1689.0
 }

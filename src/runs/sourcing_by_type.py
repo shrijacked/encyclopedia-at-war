@@ -33,6 +33,7 @@ from src.match import assertion_code, pattern_groups
 OUT = CLAIMS_DIR / "sourcing_by_type_2026-11-05.json"
 DRAFT = CLAIMS_DIR / "domain_country_draft_2026-11-05.json"
 FIGURE = ROOT / "figures" / "tales" / "sourcing_by_event_type.png"
+OWN_FIGURE = ROOT / "figures" / "tales" / "sourcing_own_other.png"
 EVENT_ORDER = ["pahalgam", "strikes", "air_war", "leaders", "ceasefire", "unassigned"]
 
 
@@ -195,6 +196,7 @@ def main() -> None:
     }
     OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
     _figure(cells)
+    _own_other_figure(cells)
     print(json.dumps({"cells": len(cells), "published_any": published_any, "unknown_domains": len(unknown_domains)}, indent=2))
 
 
@@ -217,6 +219,58 @@ def cell_gate_rows(cells: list[dict]) -> list[dict]:
             "published": cell.get("published"),
         })
     return rows
+
+
+def own_other_rows(cells: list[dict]) -> list[dict]:
+    """Own, other, international, and unknown. English is left out."""
+    rows = []
+    for cell in cells:
+        if cell.get("edition") not in {"hi", "ur"}:
+            continue
+        counts = cell.get("counts") or {}
+        rows.append({
+            "edition": cell["edition"],
+            "event_type": cell["event_type"],
+            "own": counts.get("own", 0),
+            "other": counts.get("other", 0),
+            "international": counts.get("international", 0),
+            "unknown": counts.get("unknown", 0),
+            "published": bool(cell.get("published")),
+        })
+    return rows
+
+
+def _own_other_figure(cells: list[dict]) -> None:
+    """Unsigned same-country and cross-country counts. Not a nationality finding."""
+    OWN_FIGURE.parent.mkdir(parents=True, exist_ok=True)
+    rows = own_other_rows(cells)
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4.8), sharey=True)
+    series = (
+        ("own", "#1B3A5F", -0.3),
+        ("other", "#8E3B2E", -0.1),
+        ("international", "#2F6F4E", 0.1),
+        ("unknown", "#5E5850", 0.3),
+    )
+    for ax, edition, panel in zip(axes, ("hi", "ur"), ("Hindi", "Urdu")):
+        labels = []
+        buckets = {name: [] for name, _color, _shift in series}
+        for event_id in EVENT_ORDER:
+            row = next((item for item in rows if item["edition"] == edition and item["event_type"] == event_id), None)
+            mark = "*" if row and row["published"] else ""
+            labels.append(f"{event_id}{mark}")
+            for name, _color, _shift in series:
+                buckets[name].append((row or {}).get(name) or 0)
+        positions = list(range(len(labels)))
+        for name, color, shift in series:
+            ax.bar([p + shift for p in positions], buckets[name], width=0.18, color=color, label=name)
+        ax.set_xticks(positions)
+        ax.set_xticklabels(labels, rotation=30, ha="right")
+        ax.set_title(panel)
+        ax.legend(frameon=False, fontsize=8)
+    fig.suptitle("Unsigned labels. Not a nationality finding. A star meets the publication rule.")
+    fig.tight_layout()
+    fig.savefig(OWN_FIGURE, dpi=140)
+    plt.close(fig)
 
 
 def _figure(cells: list[dict]) -> None:

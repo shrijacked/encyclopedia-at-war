@@ -154,6 +154,22 @@ def removal_kind(removed_at: str | None, revisions: list[dict], tags: dict) -> s
     return "edit"
 
 
+def descriptive_middle(values: list[float]) -> float | None:
+    """Middle of the observed times. Even counts use the average of the two middle values.
+
+    This is a description of the list. It is not a hypothesis test.
+    """
+    ordered = sorted(values)
+    count = len(ordered)
+    if count == 0:
+        return None
+    if count % 2 == 1:
+        return float(ordered[count // 2])
+    left = ordered[count // 2 - 1]
+    right = ordered[count // 2]
+    return (left + right) / 2
+
+
 def claims_wider_than(episodes: list[dict], limit: int = 3) -> list[str]:
     """Claim ids whose search words land on more than `limit` different sentences.
 

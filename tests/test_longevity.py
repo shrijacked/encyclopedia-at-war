@@ -76,6 +76,13 @@ def test_too_broad_is_more_than_three_sentences():
     assert too_broad([["four"]], text) is False
 
 
+def test_the_middle_of_the_false_times_is_50_5_and_the_true_middle_is_1689():
+    from src.longevity import descriptive_middle
+
+    assert descriptive_middle([39, 48, 53, 208]) == 50.5
+    assert descriptive_middle([145, 152, 1104, 1689, 5014, 15762, 234430]) == 1689
+
+
 def test_a_claim_that_lands_on_more_than_three_sentences_is_too_wide():
     from src.longevity import claims_wider_than
 
