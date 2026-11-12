@@ -514,10 +514,10 @@ def _replace_run_text(shape, new_text: str) -> None:
                 return
 
 
-def _fill_frame(shape, blocks, size, space_after=10):
+def _fill_frame(shape, blocks, size, space_after=10, spacing=1.05):
     shape.text_frame.clear()
     shape.text_frame.word_wrap = True
-    _write(shape.text_frame, blocks, size, INK, space_after=space_after, spacing=1.05)
+    _write(shape.text_frame, blocks, size, INK, space_after=space_after, spacing=spacing)
 
 
 NOTES_PICTURE = """This slide is only the picture where nobody is colored. Read it like this.
@@ -651,7 +651,7 @@ SIGN_TITLE = "What points toward India means."
 def explain_country_sign(path: Path = OUT) -> Path:
     """Put the 23-and-1 rule on its own slide, just after the sentence that uses it."""
     deck = Presentation(path)
-    if _slide_has(deck, SIGN_TITLE) is None:
+    if _slide_has(deck, SIGN_TITLE) is None and _slide_has(deck, "How to read these pictures.") is None:
         before = _slide_has(deck, "What those 8 lines are")
         if before is None:
             raise SystemExit("Could not find the slide that counts the 8 lines.")
@@ -786,7 +786,7 @@ def fix_network_slides(path: Path = OUT) -> Path:
     """New revert graph: 585 people, 687 lines, 16 labelled lines. Still inconclusive."""
     deck = Presentation(path)
     people = _slide_has(deck, "Each dot is a person.")
-    sign = _slide_has(deck, "What points toward India means.")
+    sign = _slide_has(deck, "How to read these pictures.") or _slide_has(deck, "What points toward India means.")
     lines = _slide_has(deck, "What those 16 lines are.") or _slide_has(deck, "What those 8 lines are.")
     colored = _slide_has(deck, "What changes if we color the dots by country.")
     if None in (people, sign, lines, colored):
@@ -873,7 +873,7 @@ def fix_network_slides(path: Path = OUT) -> Path:
 
 def _patch_claim_list(deck) -> None:
     """Record the 6 November Soch read. Does not change the signed count of 25."""
-    listed = _slide_has(deck, "The 113 lines came off fact-check pages")
+    listed = _slide_has(deck, "113 copied lines. 25 of them are false sentences.")
     if listed is None:
         raise SystemExit("Could not find the claim-list slide.")
     slide = deck.slides[listed]
@@ -881,17 +881,18 @@ def _patch_claim_list(deck) -> None:
         if not shape.has_text_frame:
             continue
         text = shape.text_frame.text
-        if text.startswith("The 113 lines came off"):
+        if text.startswith("The 113 lines came off") or text.startswith("We copied these lines because"):
             _fill_frame(
                 shape,
                 [
-                    "The 113 lines came off fact-check pages. Some are a relative's quote. Some are about a recycled video. Some are the same claim printed twice.",
+                    "We copied these lines because fact-checkers had already written, during the fighting, what a viral report said. The pages are from Alt News, BOOM, and DFRAC, three Indian newsrooms, between 22 April and 30 June 2025. A BOOM line is the page's short claim sentence. An Alt News or DFRAC line is the paragraph that says what was claimed. We left out the wrap-up that starts with 'to sum up.'",
+                    "113 is every line we copied. It is not 113 claims. Some are a relative's quote. Some are a recycled video. Some are the same claim printed twice.",
                     "After reading each line, 25 are false sentences that could appear in an encyclopedia article. Ten make India look right. Thirteen make Pakistan look right. Two flatter neither side.",
-                    "Alt News, BOOM, and DFRAC are Indian. PIB's videos were not watched. Soch Fact Check, in Pakistan, published 34 pages in the same weeks. 20 are videos or pictures and were not searched. 12 sentences were searched. None was stated as fact on these pages, so they are not part of the 25. AFP returned HTTP 403.",
+                    "PIB's videos were not watched. Soch Fact Check, in Pakistan, published 34 pages in the same weeks. 20 are videos or pictures and were not searched. 12 sentences were searched. None was stated as fact on these pages, so they are not part of the 25. AFP returned HTTP 403.",
                     "This list can tell us what these outlets debunked. It cannot, by itself, tell the full story of what each side claimed.",
                 ],
-                16,
-                space_after=8,
+                15,
+                space_after=6,
             )
     _notes(
         slide,
@@ -1143,10 +1144,18 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         false_middle = descriptive_middle(list(longevity["false_unchanged_seconds"]))
         true_middle = descriptive_middle(values)
         true_minutes = round(true_middle / 60) if true_middle else 0
+        same_day_minutes = round(base / 60) if base else None
+        same_day_line = (
+            f"Blue line: other sentences from the same day, middle {same_day_minutes} minutes. Those sentences are not called true."
+            if same_day_minutes else
+            "Blue line: other sentences from the same day. Those sentences are not called true."
+        )
         long_lines = [
+            "We wrote down how many seconds each sentence stayed unchanged, then took the middle of that list. That middle is the median. Both groups are under 10, so this is not a test.",
             f"False median {false_middle:g} seconds. Two sentences, four clocks. True median {true_minutes} minutes, n={len(values)}. Not a test. This does not say false news lasts shorter.",
-            "The true sentences are unsigned background facts, not the Karachi or JF-17 kind. The disagreement rule is not signed.",
-            "Karachi was a revert. The JF-17 line was one revert and two edits. Hindi and Urdu have no stated-as-fact false episode to split.",
+            "The true sentences are unsigned background facts, not the Karachi or JF-17 kind. The disagreement rule is not signed. Karachi was a revert. The JF-17 line was one revert and two edits. Hindi and Urdu have no stated-as-fact false episode to split.",
+            "Left picture. The bottom axis is seconds the sentence stayed unchanged. The scale jumps by tens, so a minute and a day can sit on one line. There is no up-and-down measure. The dots are lifted so they do not cover each other. Red dashed line: false middle. Grey dashed line: true middle. " + same_day_line,
+            "Right picture. A different clock: seconds the page stated the sentence as fact. No blue line. The height of a dot means nothing.",
         ]
     else:
         long_lines = ["The longevity comparison has not been written into the data file yet."]
@@ -1180,8 +1189,9 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         else:
             split = f"{met_event} event-type {cell_word} {verb} the publication rule."
         source_lines = [
-            "Unsigned labels. Not a nationality finding. Hindi pairs with India, Urdu with Pakistan.",
-            f"{split} Do not read this as Hindi avoids Pakistani newspapers.",
+            "Along the bottom are the kinds of event: Pahalgam, strikes, air war, leaders, ceasefire. The lead is not on this chart. Up the side is how many news sites were cited.",
+            "Blue is own: a Hindi page with an Indian news site, or an Urdu page with a Pakistani news site. Red is the other side. Green is international. Grey is a site whose country we do not know. The labels are unsigned. This is not a nationality finding.",
+            f"{split} The star marks that cell. The 0 is written on the chart. Do not read this as Hindi avoids Pakistani newspapers. English is not on this chart.",
         ]
     else:
         source_lines = ["The event-type source count has not been written into the data file yet."]
@@ -1190,9 +1200,10 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         unassigned = (reverts.get("by_event_type") or {}).get("unassigned", 0)
         pairs = reverts.get("distinct_pairs", reverts.get("ties"))
         revert_lines = [
-            f"{pairs} pairs of editors undid each other on these six pages, {reverts['ties_per_1000_edits']} per 1,000 edits. The Pope Francis page, counted the same way: {reverts['comparison']['pope_francis_per_1000']}.",
-            "These six pages are not the 62-page core, so its 77.0 is not compared here.",
-            f"{unassigned} pairs start in the lead or in a section that is not one event. Urdu headings outside the draft are not typed. Editors on more than one page: {reverts['cross_page_editors']}.",
+            "Read the picture from the bottom, then up. Along the bottom are the kinds of event: Pahalgam, strikes, air war, leaders, ceasefire, and the lead. The lead is not one event. Up the side is how many pairs of editors undid each other.",
+            "A pair is two people who each undid the other's edit. The bar is not a friendship, and it is not a false sentence being corrected.",
+            f"{pairs} pairs on these six pages, {reverts['ties_per_1000_edits']} per 1,000 edits. The Pope Francis page, counted the same way, is {reverts['comparison']['pope_francis_per_1000']}. The number 77.0 is a different set of pages, so it is not compared here.",
+            f"The tall bar is the lead: {unassigned} pairs. Most undos do not sit in one kind of event. Urdu headings outside the draft are not typed. Editors on more than one page: {reverts['cross_page_editors']}.",
             "These bars are editor pairs, not a claim corrected or reverted. That split is only the two English sentences. Hindi and Urdu have none.",
         ]
     else:
@@ -1282,8 +1293,16 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
                     body = shape
                     break
             if body is not None:
-                size = 14 if title in {longevity_title, "Undo lines, without country colours."} else 16
-                _fill_frame(body, lines, size, space_after=4 if size == 14 else 8)
+                if title in {
+                    "Undo lines, without country colours.",
+                    longevity_title,
+                    "Whose news, one kind of event at a time.",
+                }:
+                    _fill_frame(body, lines, 13, space_after=2, spacing=1.0)
+                    body.top = Inches(1.42)
+                    body.height = Inches(2.55)
+                else:
+                    _fill_frame(body, lines, 16, space_after=8)
         else:
             at = _slide_has(deck, anchor)
             if at is None:
@@ -1296,7 +1315,14 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
             _append_and_move(deck, at + 1)
         placed = deck.slides[_slide_has(deck, title)]
         if image.exists():
-            _swap_picture(placed, Inches(0.9), Inches(3.15), Inches(11.5), Inches(3.55), image)
+            if title in {
+                "Undo lines, without country colours.",
+                longevity_title,
+                "Whose news, one kind of event at a time.",
+            }:
+                _swap_picture(placed, Inches(0.55), Inches(4.05), Inches(12.2), Inches(2.9), image)
+            else:
+                _swap_picture(placed, Inches(0.9), Inches(3.15), Inches(11.5), Inches(3.55), image)
         spoken = {
             "Undo lines, without country colours.": (
                 "These are pairs of editors, not every revert. The rate is "
@@ -1371,6 +1397,40 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         for shape in slide.shapes:
             if shape.has_text_frame and "27 October 2026" in shape.text_frame.text:
                 _replace_run_text(shape, shape.text_frame.text.replace("27 October 2026", "12 November 2026"))
+
+    sign = _slide_has(deck, "How to read these pictures.") or _slide_has(deck, "What points toward India means.")
+    if sign is not None:
+        for shape in deck.slides[sign].shapes:
+            if shape.has_text_frame and shape.text_frame.text.startswith("What points toward India means."):
+                _replace_run_text(shape, "How to read these pictures.")
+        sign_body = _shape_startswith(
+            deck.slides[sign],
+            (
+                "This does not mean 45 people are Indian",
+                "The picture you just saw is people.",
+            ),
+        )
+        if sign_body is not None:
+            _fill_frame(
+                sign_body,
+                [
+                    "The picture you just saw is people. Each dot is one person. A line means one person undid the other person's edit. The line is not a friendship, and the dots are not colored by country.",
+                    "The colored picture, two slides on, is the same people. Grey means no sign. Blue means the sign points toward India. The one rust dot points toward Pakistan. Blue is not a nationality. Color does not make two camps. Almost every dot stays grey.",
+                    "The count between those pictures is lines, not people. A line is counted only when both people have a sign. 16 lines pass. 2 join an India sign to the Pakistan sign. The grey bar is the random guess. We saw 2. p = 0.33 and power = 0 mean too few to decide.",
+                    "A reply is not that line. On the talk page, a reply means one person answered another person. It is not an undo. 29 replies join two people who have a sign. That count is also too weak to call an echo chamber.",
+                    "A sign is not a nationality. We do not know anyone's country, or where they live. Wikipedia does not list a country for an editor. The only mark we can see is which other language Wikipedias they also edit. A sign counts only after at least 5 edits. One stray edit does not count.",
+                    "It points toward India when those 5 edits are on Hindi, Bengali, Tamil, Telugu, Marathi, Malayalam, Kannada, Gujarati, Odia, Sanskrit, Nepali, or Assamese, and the person does not also have 5 edits on a Pakistani-language Wikipedia. It points toward Pakistan when those 5 edits are on Urdu, Punjabi, Sindhi, or Pashto, and not also 5 on an Indian-language Wikipedia.",
+                    "We looked up all 585 people. 46 have a sign: 45 toward India, 1 toward Pakistan. The other 539 have no sign.",
+                ],
+                14,
+                space_after=3,
+                spacing=1.0,
+            )
+            _notes(
+                deck.slides[sign],
+                "Dots are people. A line is an undo, not a friendship. A reply on the talk page is an answer, not an undo. "
+                "A sign is not a nationality. 45 toward India, 1 toward Pakistan, 539 with no sign.",
+            )
 
     closing = _slide_has(deck, "Where the paper stands.")
     if closing is None:
