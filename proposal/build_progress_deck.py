@@ -1018,12 +1018,16 @@ def _hindi_wording_line() -> str:
 
 
 
+def _debug_notes_state(deck, run_id: str) -> None:
+
+
 def fix_feedback_slides(path: Path = OUT) -> Path:
     """Patch the 5 November slides in place. A second run adds nothing.
 
     Does not call build(), so bold set in PowerPoint on the other slides stays.
     """
     deck = Presentation(path)
+    _debug_notes_state(deck, "pre-patch")
     questions = _slide_has(deck, "What we are asking.")
     if questions is None:
         raise SystemExit("Could not find the questions slide.")
@@ -1101,6 +1105,7 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         contested_note = longevity.get("contested_note") or "No contested-but-confirmed claim has been added yet."
         second_list = ", ".join(f"{value:.0f}" for value in sorted(values)) or "none"
         longevity_spoken = (
+            "This does not say false news lasts shorter. Not a test. "
             f"The seven seconds are {second_list}. "
             "False lasting shorter is the hypothesis. Vosoughi measured speed and reach, not lifespan. "
             "These are unsigned background facts, not the Karachi or JF-17 sentences. "
@@ -1302,9 +1307,12 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
                 space_after=6,
             )
 
-    news = _slide_has(deck, "We listed the news sites.")
+    news = _slide_has(deck, "Two counts of news sites. They are not the same count.")
+    if news is None:
+        news = _slide_has(deck, "We listed the news sites.")
     if news is not None:
-        for shape in deck.slides[news].shapes:
+        news_slide = deck.slides[news]
+        for shape in news_slide.shapes:
             if not shape.has_text_frame:
                 continue
             text = shape.text_frame.text
@@ -1321,6 +1329,12 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
                     16,
                     space_after=8,
                 )
+        _notes(
+            news_slide,
+            "The 29 percent figure is the older whole-set count. That count is not the event-type chart. "
+            "Do not say the event-type chart is unpublished. "
+            "Do not read 14 own and 0 other as Hindi avoids Pakistani newspapers.",
+        )
     for slide in deck.slides:
         for shape in slide.shapes:
             if shape.has_text_frame and "27 October 2026" in shape.text_frame.text:
@@ -1347,7 +1361,14 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         18,
         space_after=8,
     )
+    _notes(
+        deck.slides[closing],
+        "Coloring the dots does not make two camps. The two medians are not a test. "
+        "The Hindi war page began as a copy of English sources, and per reader it was not edited less. "
+        "The sourcing chart is unsigned. It is not a nationality result. I do not give country counts.",
+    )
     _renumber(deck)
+    _debug_notes_state(deck, "post-patch")
     deck.save(path)
     return path
 

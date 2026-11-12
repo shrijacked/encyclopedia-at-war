@@ -96,3 +96,14 @@ def test_feedback_patch_is_idempotent_and_keeps_bold(tmp_path: Path):
         if shape.has_text_frame and shape.text_frame.text.startswith("On 22 April")
     )
     assert fighting_after == fighting
+    notes = []
+    for slide in after.slides:
+        frame = slide.notes_slide.notes_text_frame if slide.has_notes_slide else None
+        notes.append(frame.text if frame is not None else "")
+    note_blob = "\n".join(notes)
+    assert "does not say false news lasts shorter" in note_blob
+    assert "table stays unpublished" not in note_blob
+    assert "not the event-type chart" in note_blob
+    assert "One sentence we can say" not in note_blob
+    assert "I do not give country counts" in note_blob
+    assert "Do not read this as Hindi avoids Pakistani newspapers" in note_blob
