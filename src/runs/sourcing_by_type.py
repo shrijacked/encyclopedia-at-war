@@ -263,6 +263,9 @@ def _own_other_figure(cells: list[dict]) -> None:
         positions = list(range(len(labels)))
         for name, color, shift in series:
             ax.bar([p + shift for p in positions], buckets[name], width=0.18, color=color, label=name)
+        for index, height in enumerate(buckets["other"]):
+            if height == 0 and labels[index].endswith("*"):
+                ax.text(index - 0.1, 0.45, "0", ha="center", va="bottom", fontsize=8, color="#8E3B2E")
         ax.set_xticks(positions)
         ax.set_xticklabels(labels, rotation=30, ha="right")
         ax.set_title(panel)

@@ -323,7 +323,7 @@ SLIDES = [
         "label": "THE QUESTIONS",
         "title": "What we are asking.",
         "items": [
-            "On the English pages, when one person undoes another's edit, do those fights stay inside one country, or do they cross between India and Pakistan?",
+            "On the English pages, when one person undoes another's edit, do those fights stay inside one editing sign, or do they cross between an India sign and a Pakistan sign?",
             "After a fact-checker said a sentence was false, how long did the page keep stating that sentence as if it were true?",
             "Which country's news sites does each language cite?",
             "Are the Hindi and Urdu pages their own writing, or a translation of the English page?",
@@ -1037,6 +1037,13 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
     questions = _slide_has(deck, "What we are asking.")
     if questions is None:
         raise SystemExit("Could not find the questions slide.")
+    q1 = _shape_startswith(
+        deck.slides[questions],
+        (
+            "On the English pages, when one person undoes another's edit, do those fights stay inside one country",
+            "On the English pages, when one person undoes another's edit, do those fights stay inside one editing sign",
+        ),
+    )
     q2 = _shape_startswith(
         deck.slides[questions],
         (
@@ -1058,8 +1065,13 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
             "Questions 1 and 3 are read together",
         ),
     )
-    if q2 is None or q3 is None or footer is None:
+    if q1 is None or q2 is None or q3 is None or footer is None:
         raise SystemExit("Could not find the question sentences to patch.")
+    _fill_frame(
+        q1,
+        ["On the English pages, when one person undoes another's edit, do those fights stay inside one editing sign, or do they cross between an India sign and a Pakistan sign?"],
+        18,
+    )
     _fill_frame(
         q2,
         ["After a fact-checker said a sentence was false, how long did the page keep stating it, and how long did a correct sentence stay?"],
@@ -1132,8 +1144,8 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         true_middle = descriptive_middle(values)
         true_minutes = round(true_middle / 60) if true_middle else 0
         long_lines = [
-            f"False median {false_middle:g} seconds, n={len(longevity['false_unchanged_seconds'])}. True median {true_minutes} minutes, n={len(values)}. Not a test. This does not say false news lasts shorter.",
-            "The true sentences are unsigned background facts, not the Karachi or JF-17 kind.",
+            f"False median {false_middle:g} seconds. Two sentences, four clocks. True median {true_minutes} minutes, n={len(values)}. Not a test. This does not say false news lasts shorter.",
+            "The true sentences are unsigned background facts, not the Karachi or JF-17 kind. The disagreement rule is not signed.",
             "Karachi was a revert. The JF-17 line was one revert and two edits. Hindi and Urdu have no stated-as-fact false episode to split.",
         ]
     else:
@@ -1181,6 +1193,7 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
             f"{pairs} pairs of editors undid each other on these six pages, {reverts['ties_per_1000_edits']} per 1,000 edits. The Pope Francis page, counted the same way: {reverts['comparison']['pope_francis_per_1000']}.",
             "These six pages are not the 62-page core, so its 77.0 is not compared here.",
             f"{unassigned} pairs start in the lead or in a section that is not one event. Urdu headings outside the draft are not typed. Editors on more than one page: {reverts['cross_page_editors']}.",
+            "These bars are editor pairs, not a claim corrected or reverted. That split is only the two English sentences. Hindi and Urdu have none.",
         ]
     else:
         revert_lines = ["The undo-by-event count has not been written into the data file yet."]
@@ -1373,7 +1386,7 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         [
             "The title is Tales of Two Sides.",
             "Coloring the dots does not make two camps.",
-            "False median 50.5 seconds, n=4. True median 28 minutes, n=7. Not a test.",
+            "False median 50.5 seconds. Two sentences, four clocks. True median 28 minutes, n=7. Not a test.",
             "The Hindi war page began as a copy of English sources. Per reader it was not edited less than English.",
             "Hindi and Urdu sourcing by event type is on the chart. The labels are unsigned. It is not a nationality result.",
         ],

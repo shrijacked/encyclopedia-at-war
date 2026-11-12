@@ -118,3 +118,8 @@ def test_feedback_patch_is_idempotent_and_keeps_bold(tmp_path: Path):
     assert "same-day median" in note_blob
     assert "Those sentences are not called true" in note_blob
     assert "edited less per reader" in note_blob
+    assert "inside one country" not in blob
+    assert "one editing sign" in blob
+    assert "Two sentences, four clocks" in blob
+    assert "The disagreement rule is not signed" in blob
+    assert "not a claim corrected or reverted" in blob
