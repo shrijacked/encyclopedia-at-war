@@ -254,7 +254,7 @@ def _own_other_figure(cells: list[dict]) -> None:
     for ax, edition, panel in zip(axes, ("hi", "ur"), ("Hindi", "Urdu")):
         labels = []
         buckets = {name: [] for name, _color, _shift in series}
-        for event_id in EVENT_ORDER:
+        for event_id in [item for item in EVENT_ORDER if item != "unassigned"]:
             row = next((item for item in rows if item["edition"] == edition and item["event_type"] == event_id), None)
             mark = "*" if row and row["published"] else ""
             labels.append(f"{event_id}{mark}")
@@ -267,7 +267,7 @@ def _own_other_figure(cells: list[dict]) -> None:
         ax.set_xticklabels(labels, rotation=30, ha="right")
         ax.set_title(panel)
         ax.legend(frameon=False, fontsize=8)
-    fig.suptitle("Unsigned labels. Not a nationality finding. A star meets the publication rule.")
+    fig.suptitle("Unsigned labels. Not a nationality finding. The lead is not plotted. A star meets the rule.")
     fig.tight_layout()
     fig.savefig(OWN_FIGURE, dpi=140)
     plt.close(fig)

@@ -150,7 +150,7 @@ def cover(slide, spec, number, total):
     body = _box(slide, Inches(0.85), Inches(3.95), Inches(10.6), Inches(2.2))
     _write(body, spec["body"].split("\n\n"), 22, CREAM, space_after=12, spacing=1.05)
     foot = _box(slide, Inches(0.85), Inches(6.85), Inches(10), Inches(0.28))
-    _write(foot, ["Plaksha  ·  Social Computing  ·  27 October 2026"], 14, RGBColor(0xC8, 0xB6, 0xA0), space_after=0)
+    _write(foot, ["Plaksha  ·  Social Computing  ·  12 November 2026"], 14, RGBColor(0xC8, 0xB6, 0xA0), space_after=0)
     _notes(slide, spec["notes"])
 
 
@@ -925,15 +925,15 @@ def fix_citation_slide(path: Path = OUT) -> Path:
                 shape,
                 [
                     "A news site counts only if it was added between 22 April and 30 June, and only if the link sits in a reference. An archive link counts as the original site, not as the archive.",
-                    "On that count, 29% of the news sites still have no country. We publish a nationality table only when the unknown share is under 20%. It is not.",
-                    "Wikidata's country lookup did not answer, so those sites stay unknown. We will not guess a country. We will not say that Hindi avoids Pakistani newspapers, or that Urdu avoids Indian ones.",
+                    "The older whole-set count still has 29% with no country. That count is not the event-type chart.",
+                    "The event-type chart is unsigned. One Hindi cell is under 20% unknown. Do not read 14 own and 0 other as Hindi avoids Pakistani newspapers.",
                 ],
                 18,
                 space_after=10,
             )
     _notes(
         slide,
-        "The old count, where more than half the sites had no country, is retired. This is a new count: links added during the war. 29% are still unknown, so the table stays unpublished.",
+        "The 29% figure is the older whole-set count. It is not the event-type chart. Do not read 14 own and 0 other as Hindi avoids Pakistani newspapers.",
         donor=deck.slides[5],
     )
     deck.save(path)
@@ -1012,6 +1012,10 @@ def _hindi_wording_line() -> str:
         "On 12 May, a few edits reworded most sentences, one section at a time. "
         "The cited sites stayed the same 91 as English. That is rewording of the pasted text, not new sources. Unverified draft."
     )
+
+
+
+
 
 
 def fix_feedback_slides(path: Path = OUT) -> Path:
@@ -1109,7 +1113,7 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         true_middle = descriptive_middle(values)
         true_minutes = round(true_middle / 60) if true_middle else 0
         long_lines = [
-            f"False median {false_middle:g} seconds, n={len(longevity['false_unchanged_seconds'])}. True median {true_minutes} minutes, n={len(values)}. Not a test. Both groups are under 10.",
+            f"False median {false_middle:g} seconds, n={len(longevity['false_unchanged_seconds'])}. True median {true_minutes} minutes, n={len(values)}. Not a test. This does not say false news lasts shorter.",
             "The true sentences are unsigned background facts, not the Karachi or JF-17 kind.",
             "Karachi was a revert. The JF-17 line was one revert and two edits. Hindi and Urdu have no stated-as-fact false episode to split.",
         ]
@@ -1297,6 +1301,30 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
                 16,
                 space_after=6,
             )
+
+    news = _slide_has(deck, "We listed the news sites.")
+    if news is not None:
+        for shape in deck.slides[news].shapes:
+            if not shape.has_text_frame:
+                continue
+            text = shape.text_frame.text
+            if text.startswith("We listed the news sites."):
+                _replace_run_text(shape, "Two counts of news sites. They are not the same count.")
+            if text.startswith("A news site counts only"):
+                _fill_frame(
+                    shape,
+                    [
+                        "A news site counts only if it was added between 22 April and 30 June, and only if the link sits in a reference.",
+                        "The older whole-set count still has 29% with no country. That count is not the event-type chart.",
+                        "The event-type chart is unsigned. One Hindi cell is under 20% unknown. Do not read 14 own and 0 other as Hindi avoids Pakistani newspapers.",
+                    ],
+                    16,
+                    space_after=8,
+                )
+    for slide in deck.slides:
+        for shape in slide.shapes:
+            if shape.has_text_frame and "27 October 2026" in shape.text_frame.text:
+                _replace_run_text(shape, shape.text_frame.text.replace("27 October 2026", "12 November 2026"))
 
     closing = _slide_has(deck, "Where the paper stands.")
     if closing is None:

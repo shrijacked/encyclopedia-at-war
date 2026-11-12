@@ -67,6 +67,10 @@ def test_feedback_patch_is_idempotent_and_keeps_bold(tmp_path: Path):
     assert "28 minutes" in blob
     assert "50.5 seconds" in blob
     assert "Not a test" in blob
+    assert "does not say false news lasts shorter" in blob
+    assert "12 November 2026" in blob
+    assert "27 October 2026" not in blob
+    assert "That count is not the event-type chart" in blob
     assert "Do not read this as Hindi avoids Pakistani newspapers" in blob
     assert "14 own, 0 other" in blob
     assert "Coloring the dots does not make two camps" in blob
