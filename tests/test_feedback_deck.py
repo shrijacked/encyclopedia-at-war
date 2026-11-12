@@ -11,7 +11,7 @@ TITLES = (
     "Undo lines, without country colours.",
     "How long a false sentence and a correct sentence stayed.",
     "Whose news, one kind of event at a time.",
-    "Hindi pages: far fewer readers and edits, not fewer edits per reader.",
+    "Hindi pages had fewer readers. Edits per reader are not one result.",
 )
 
 
@@ -114,3 +114,7 @@ def test_feedback_patch_is_idempotent_and_keeps_bold(tmp_path: Path):
     assert "20 are videos or pictures" in blob
     assert "None was stated as fact" in blob
     assert "AFP returned HTTP 403" in blob
+    assert "not fewer edits per reader" not in blob
+    assert "same-day median" in note_blob
+    assert "Those sentences are not called true" in note_blob
+    assert "edited less per reader" in note_blob

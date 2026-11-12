@@ -1110,8 +1110,16 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
             true_text = f"median {round(true_med / 60)} min over {timed} sentences. Unsigned background facts."
         contested_note = longevity.get("contested_note") or "No contested-but-confirmed claim has been added yet."
         second_list = ", ".join(f"{value:.0f}" for value in sorted(values)) or "none"
+        base_n = (longevity.get("baseline_unchanged") or {}).get("n")
+        same_day = ""
+        if base and base_n:
+            same_day = (
+                f"The blue line is the same-day median, {round(base / 60)} minutes, n={base_n}. "
+                "Those sentences are not called true. "
+            )
         longevity_spoken = (
             "This does not say false news lasts shorter. Not a test. "
+            f"{same_day}"
             f"The seven seconds are {second_list}. "
             "False lasting shorter is the hypothesis. Vosoughi measured speed and reach, not lifespan. "
             "These are unsigned background facts, not the Karachi or JF-17 sentences. "
@@ -1201,17 +1209,22 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
     else:
         view_lines = ["The view and edit counts are not in the pilot file."]
 
-    views_title = "Hindi pages: far fewer readers and edits, not fewer edits per reader."
+    views_title = "Hindi pages had fewer readers. Edits per reader are not one result."
     longevity_title = "How long a false sentence and a correct sentence stayed."
     old_longevity = _slide_has(deck, "How long a false sentence stayed up.")
     if old_longevity is not None:
         for shape in deck.slides[old_longevity].shapes:
             if shape.has_text_frame and shape.text_frame.text.startswith("How long a false sentence stayed up."):
                 _replace_run_text(shape, longevity_title)
-    old_views = _slide_has(deck, "Hindi was opened, and barely edited.")
-    if old_views is not None:
+    for old_views_title in (
+        "Hindi was opened, and barely edited.",
+        "Hindi pages: far fewer readers and edits, not fewer edits per reader.",
+    ):
+        old_views = _slide_has(deck, old_views_title)
+        if old_views is None:
+            continue
         for shape in deck.slides[old_views].shapes:
-            if shape.has_text_frame and shape.text_frame.text.startswith("Hindi was opened"):
+            if shape.has_text_frame and shape.text_frame.text.startswith(old_views_title[:24]):
                 _replace_run_text(shape, views_title)
 
     specs = [
@@ -1285,10 +1298,10 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
                 "Do not read this as Hindi avoids Pakistani newspapers. "
                 "English is not on this chart."
             ),
-            "Hindi pages: far fewer readers and edits, not fewer edits per reader.": (
-                "Read the views per edit. The Hindi war page is about the same as English. "
-                "This does not say Hindi was edited by fewer people. "
-                "It is a pilot count, and ordinary Hindi pages are still missing."
+            views_title: (
+                "Read the three rows. The war page is about the same as English. "
+                "Indus Waters has more views per edit than English, so that page was edited less per reader. "
+                "Ordinary Hindi pages are still missing. This is a pilot count."
             ),
         }
         _notes(placed, spoken.get(title, "Unverified draft."), donor=deck.slides[questions])

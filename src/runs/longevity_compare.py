@@ -138,7 +138,7 @@ def _figure(unchanged_false, baseline_median, stated_false, unchanged_true, stat
     if true_middle:
         left.axvline(true_middle, color="#5E5850", linestyle="--", label=f"True median, n={len(unchanged_true)}")
     if baseline_median:
-        left.axvline(baseline_median, color="#1B3A5F", label="Other sentences, median")
+        left.axvline(baseline_median, color="#1B3A5F", label="Same-day, not called true")
     left.set_xscale("log")
     left.set_yticks([])
     left.set_xlabel("Seconds the sentence stayed unchanged")
