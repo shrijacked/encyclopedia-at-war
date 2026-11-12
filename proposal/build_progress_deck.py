@@ -1104,10 +1104,9 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
             "Karachi was a revert. The JF-17 line was one revert and two edits."
         )
         long_lines = [
-            f"Unchanged. False: {shown} s. Same-day others: {base_text}.",
+            f"Unchanged. False: {shown} s. Same-day others: {base_text}. Not a test. False group is 4.",
             f"True draft: {true_text}",
-            f"Not a test. False group is 4. {contested_note}",
-            "Karachi was a revert. The JF-17 line was one revert and two edits. That is a count, not a test.",
+            "Karachi was a revert. The JF-17 line was one revert and two edits. Contested quotes were fetched and were not stated as one sentence.",
         ]
     else:
         long_lines = ["The longevity comparison has not been written into the data file yet."]
@@ -1222,11 +1221,11 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
                 if not shape.has_text_frame:
                     continue
                 text = shape.text_frame.text
-                if text and title not in text and "Tales of Two Sides" not in text and not text[:2].isdigit():
+                if text and title not in text and "Tales of Two Sides" not in text and not (len(text) < 20 and text[:2].isdigit()):
                     body = shape
                     break
             if body is not None:
-                size = 14 if title == longevity_title else 16
+                size = 14 if title in {longevity_title, "Undo lines, without country colours."} else 16
                 _fill_frame(body, lines, size, space_after=4 if size == 14 else 8)
         else:
             at = _slide_has(deck, anchor)

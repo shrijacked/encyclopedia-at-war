@@ -65,6 +65,8 @@ def test_feedback_patch_is_idempotent_and_keeps_bold(tmp_path: Path):
     assert "How long a false sentence stayed up." not in blob
     assert "Karachi was a revert. The JF-17 line was one revert and two edits." in blob
     assert "28 minutes" in blob
+    assert "Urdu headings outside the draft are not typed" in blob
+    assert "Urdu sections are not typed" not in blob
     assert "background facts" in blob
     assert "145 s to 234430" not in blob
     assert "14 Indian" not in blob
