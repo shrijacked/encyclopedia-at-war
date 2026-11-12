@@ -107,3 +107,10 @@ def test_feedback_patch_is_idempotent_and_keeps_bold(tmp_path: Path):
     assert "One sentence we can say" not in note_blob
     assert "I do not give country counts" in note_blob
     assert "Do not read this as Hindi avoids Pakistani newspapers" in note_blob
+    assert "have not been read" not in blob
+    assert "no Pakistani fact-checker" not in blob
+    assert "no Pakistani fact-checker" not in note_blob
+    assert "12 sentences were searched" in blob
+    assert "20 are videos or pictures" in blob
+    assert "None was stated as fact" in blob
+    assert "AFP returned HTTP 403" in blob

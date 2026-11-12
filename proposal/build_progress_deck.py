@@ -366,12 +366,14 @@ SLIDES = [
         "body": (
             "The 113 lines came off fact-check pages. Some are a relative's quote. Some are about a recycled video. Some are the same claim printed twice.\n\n"
             "After reading each line, 25 are false sentences that could appear in an encyclopedia article. Ten make India look right. Thirteen make Pakistan look right. Two flatter neither side.\n\n"
-            "The newsrooms are Alt News, BOOM, and DFRAC. All three are Indian. PIB, an Indian government site, is a fourth source, but many of its checks are short videos and we have not watched them. No Pakistani fact-checker is in the list.\n\n"
+            "Alt News, BOOM, and DFRAC are Indian. PIB's videos were not watched. Soch Fact Check, in Pakistan, published 34 pages in the same weeks. 20 are videos or pictures and were not searched. 12 sentences were searched. None was stated as fact on these pages, so they are not part of the 25. AFP returned HTTP 403.\n\n"
             "This list can tell us what these outlets debunked. It cannot, by itself, tell the full story of what each side claimed."
         ),
         "notes": (
             "113 is not the number of claims. 25 is. "
-            "Then the limit: Indian fact-checkers, videos we did not watch, and no Pakistani fact-checker."
+            "Soch published 34 pages. 20 are videos or pictures and were not searched. "
+            "12 sentences were searched. None was stated as fact, so they are not part of the 25. "
+            "PIB's videos were not watched. AFP returned HTTP 403."
         ),
     },
     {
@@ -869,9 +871,8 @@ def fix_network_slides(path: Path = OUT) -> Path:
     return path
 
 
-def fix_claim_slides(path: Path = OUT) -> Path:
-    """Soch census and the rewording check. Does not change the signed count of 25."""
-    deck = Presentation(path)
+def _patch_claim_list(deck) -> None:
+    """Record the 6 November Soch read. Does not change the signed count of 25."""
     listed = _slide_has(deck, "The 113 lines came off fact-check pages")
     if listed is None:
         raise SystemExit("Could not find the claim-list slide.")
@@ -886,12 +887,25 @@ def fix_claim_slides(path: Path = OUT) -> Path:
                 [
                     "The 113 lines came off fact-check pages. Some are a relative's quote. Some are about a recycled video. Some are the same claim printed twice.",
                     "After reading each line, 25 are false sentences that could appear in an encyclopedia article. Ten make India look right. Thirteen make Pakistan look right. Two flatter neither side.",
-                    "Alt News, BOOM, and DFRAC are Indian. PIB's videos were not watched. Soch Fact Check, in Pakistan, published 34 pages in the same weeks. Those pages are listed, and the articles have not been read, so they are not part of the 25. AFP's site refused the connection.",
+                    "Alt News, BOOM, and DFRAC are Indian. PIB's videos were not watched. Soch Fact Check, in Pakistan, published 34 pages in the same weeks. 20 are videos or pictures and were not searched. 12 sentences were searched. None was stated as fact on these pages, so they are not part of the 25. AFP returned HTTP 403.",
                     "This list can tell us what these outlets debunked. It cannot, by itself, tell the full story of what each side claimed.",
                 ],
                 16,
                 space_after=8,
             )
+    _notes(
+        slide,
+        "113 is not the number of claims. 25 is. "
+        "Soch published 34 pages. 20 are videos or pictures and were not searched. "
+        "12 sentences were searched. None was stated as fact, so they are not part of the 25. "
+        "PIB's videos were not watched. AFP returned HTTP 403.",
+    )
+
+
+def fix_claim_slides(path: Path = OUT) -> Path:
+    """Soch census and the rewording check. Does not change the signed count of 25."""
+    deck = Presentation(path)
+    _patch_claim_list(deck)
     found = _slide_has(deck, "None of the 25 sentences is still written as fact")
     if found is not None:
         for shape in deck.slides[found].shapes:
@@ -1014,20 +1028,12 @@ def _hindi_wording_line() -> str:
     )
 
 
-
-
-
-
-def _debug_notes_state(deck, run_id: str) -> None:
-
-
 def fix_feedback_slides(path: Path = OUT) -> Path:
     """Patch the 5 November slides in place. A second run adds nothing.
 
     Does not call build(), so bold set in PowerPoint on the other slides stays.
     """
     deck = Presentation(path)
-    _debug_notes_state(deck, "pre-patch")
     questions = _slide_has(deck, "What we are asking.")
     if questions is None:
         raise SystemExit("Could not find the questions slide.")
@@ -1367,8 +1373,8 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         "The Hindi war page began as a copy of English sources, and per reader it was not edited less. "
         "The sourcing chart is unsigned. It is not a nationality result. I do not give country counts.",
     )
+    _patch_claim_list(deck)
     _renumber(deck)
-    _debug_notes_state(deck, "post-patch")
     deck.save(path)
     return path
 
