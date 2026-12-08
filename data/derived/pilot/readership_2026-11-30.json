@@ -1,0 +1,219 @@
+{
+  "what_this_is": "Views and edits for seven topics already stored in the pilot files. The ranking is not a national camp. A row with fewer than 20 edits is a thin count. user_verified is false.",
+  "user_verified": false,
+  "camp_claim": false,
+  "thin_edit_rule": 20,
+  "note": "The edition with the most views is not the same topic to topic. Pahalgam: English above Hindi. Indian Air Force: English above Hindi. Pakistan Air Force: Urdu views above Hindi views. Hindi edits are 9, so that views-per-edit ratio is a thin count.",
+  "topics": [
+    {
+      "name": "War",
+      "rows": [
+        {
+          "edition": "en",
+          "title": "2025 India–Pakistan conflict",
+          "views": 1082150,
+          "edits": 3923,
+          "views_per_edit": 275.84756563854194,
+          "thin_count": false
+        },
+        {
+          "edition": "hi",
+          "title": "2025 भारत-पाकिस्तान संघर्ष",
+          "views": 7222,
+          "edits": 27,
+          "views_per_edit": 267.48148148148147,
+          "thin_count": false
+        },
+        {
+          "edition": "ur",
+          "title": "پاک بھارت تنازع 2025ء",
+          "views": 4404,
+          "edits": 298,
+          "views_per_edit": 14.778523489932885,
+          "thin_count": false
+        }
+      ],
+      "most_views_edition": "en"
+    },
+    {
+      "name": "Pahalgam",
+      "rows": [
+        {
+          "edition": "en",
+          "title": "2025 Pahalgam attack",
+          "views": 2326691,
+          "edits": 2161,
+          "views_per_edit": 1076.6732993984267,
+          "thin_count": false
+        },
+        {
+          "edition": "hi",
+          "title": "पहलगाम हमला 2025",
+          "views": 46371,
+          "edits": 93,
+          "views_per_edit": 498.61290322580646,
+          "thin_count": false
+        },
+        {
+          "edition": "ur",
+          "title": "پہلگام حملہ 2025ء",
+          "views": 271,
+          "edits": 17,
+          "views_per_edit": 15.941176470588236,
+          "thin_count": true
+        }
+      ],
+      "most_views_edition": "en"
+    },
+    {
+      "name": "Indus",
+      "rows": [
+        {
+          "edition": "en",
+          "title": "Indus Waters Treaty",
+          "views": 1025521,
+          "edits": 1515,
+          "views_per_edit": 676.9115511551155,
+          "thin_count": false
+        },
+        {
+          "edition": "hi",
+          "title": "सिंधु जल समझौता",
+          "views": 143053,
+          "edits": 81,
+          "views_per_edit": 1766.0864197530864,
+          "thin_count": false
+        },
+        {
+          "edition": "ur",
+          "title": "سندھ طاس معاہدہ",
+          "views": 25535,
+          "edits": 46,
+          "views_per_edit": 555.1086956521739,
+          "thin_count": false
+        }
+      ],
+      "most_views_edition": "en"
+    },
+    {
+      "name": "Rafale",
+      "rows": [
+        {
+          "edition": "en",
+          "title": "Dassault Rafale",
+          "views": 971148,
+          "edits": 7611,
+          "views_per_edit": 127.59795033504139,
+          "thin_count": false
+        },
+        {
+          "edition": "hi",
+          "title": "डसॉल्ट राफेल",
+          "views": 10365,
+          "edits": 59,
+          "views_per_edit": 175.67796610169492,
+          "thin_count": false
+        },
+        {
+          "edition": "ur",
+          "title": "داسو رافال",
+          "views": 457,
+          "edits": 37,
+          "views_per_edit": 12.35135135135135,
+          "thin_count": false
+        }
+      ],
+      "most_views_edition": "en"
+    },
+    {
+      "name": "BrahMos",
+      "rows": [
+        {
+          "edition": "en",
+          "title": "BrahMos",
+          "views": 569176,
+          "edits": 2657,
+          "views_per_edit": 214.21753857734288,
+          "thin_count": false
+        },
+        {
+          "edition": "hi",
+          "title": "ब्रह्मोस प्रक्षेपास्त्र",
+          "views": 19552,
+          "edits": 83,
+          "views_per_edit": 235.56626506024097,
+          "thin_count": false
+        },
+        {
+          "edition": "ur",
+          "title": "براہموس میزائل",
+          "views": 528,
+          "edits": 61,
+          "views_per_edit": 8.655737704918034,
+          "thin_count": false
+        }
+      ],
+      "most_views_edition": "en"
+    },
+    {
+      "name": "Indian Air Force",
+      "rows": [
+        {
+          "edition": "en",
+          "title": "Indian Air Force",
+          "views": 579099,
+          "edits": 7530,
+          "views_per_edit": 76.90557768924303,
+          "thin_count": false
+        },
+        {
+          "edition": "hi",
+          "title": "भारतीय वायुसेना",
+          "views": 10763,
+          "edits": 240,
+          "views_per_edit": 44.84583333333333,
+          "thin_count": false
+        },
+        {
+          "edition": "ur",
+          "title": "بھارتی فضائیہ",
+          "views": 167,
+          "edits": 28,
+          "views_per_edit": 5.964285714285714,
+          "thin_count": false
+        }
+      ],
+      "most_views_edition": "en"
+    },
+    {
+      "name": "Pakistan Air Force",
+      "rows": [
+        {
+          "edition": "en",
+          "title": "Pakistan Air Force",
+          "views": 492500,
+          "edits": 6982,
+          "views_per_edit": 70.53852764250931,
+          "thin_count": false
+        },
+        {
+          "edition": "hi",
+          "title": "पाकिस्तान वायुसेना",
+          "views": 1490,
+          "edits": 9,
+          "views_per_edit": 165.55555555555554,
+          "thin_count": true
+        },
+        {
+          "edition": "ur",
+          "title": "پاک فضائیہ",
+          "views": 1883,
+          "edits": 119,
+          "views_per_edit": 15.823529411764707,
+          "thin_count": false
+        }
+      ],
+      "most_views_edition": "en"
+    }
+  ]
+}

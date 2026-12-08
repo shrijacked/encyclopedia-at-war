@@ -12,18 +12,45 @@ PAGEVIEWS = (
 )
 
 
-def fetch_pageviews(edition: str, title: str, start: str, end: str) -> int | dict:
+def _pageview_url(edition: str, title: str, start: str, end: str) -> str:
     project = {"en": "en.wikipedia", "hi": "hi.wikipedia", "ur": "ur.wikipedia"}[edition]
     article = quote(title.replace(" ", "_"), safe="")
-    start_n = start.replace("-", "")
-    end_n = end.replace("-", "")
-    url = PAGEVIEWS.format(project=project, article=article, start=start_n, end=end_n)
+    return PAGEVIEWS.format(
+        project=project,
+        article=article,
+        start=start.replace("-", ""),
+        end=end.replace("-", ""),
+    )
+
+
+def _pageview_items(edition: str, title: str, start: str, end: str) -> list[dict] | dict:
+    url = _pageview_url(edition, title, start, end)
     try:
         data = get_json(url)
     except Exception as exc:
         return {"edition": edition, "title": title, "error": str(exc), "views": None}
-    items = data.get("items") or []
+    return data.get("items") or []
+
+
+def fetch_pageviews(edition: str, title: str, start: str, end: str) -> int | dict:
+    items = _pageview_items(edition, title, start, end)
+    if isinstance(items, dict):
+        return items
     return sum(i.get("views", 0) for i in items)
+
+
+def daily_pageviews(edition: str, title: str, start: str, end: str) -> list[dict] | dict:
+    """One row per UTC day. A failure is the error dict, not a guessed count."""
+    items = _pageview_items(edition, title, start, end)
+    if isinstance(items, dict):
+        return items
+    rows = []
+    for item in items:
+        stamp = str(item.get("timestamp") or "")
+        if len(stamp) < 8:
+            continue
+        rows.append({"day": f"{stamp[:4]}-{stamp[4:6]}-{stamp[6:8]}", "views": item.get("views")})
+    return rows
 
 
 def ratios(rows: list[dict]) -> list[dict]:

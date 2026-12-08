@@ -1,0 +1,54 @@
+{
+  "what_this_is": "Unsigned reading of who each timed true sentence flatters. Not part of the signed 25. user_verified is false.",
+  "user_verified": false,
+  "n": 7,
+  "counts": {
+    "india": 1,
+    "pakistan": 1,
+    "neither": 5
+  },
+  "rows": [
+    {
+      "line_id": "T04",
+      "unchanged_seconds": 5014.0,
+      "side": "neither",
+      "sentence": "india expelled pakistani diplomats, suspended visas for pakistanis, and suspended the indus waters treaty."
+    },
+    {
+      "line_id": "T10",
+      "unchanged_seconds": 1104.0,
+      "side": "neither",
+      "sentence": "trump announced that india and pakistan had agreed to a ceasefire."
+    },
+    {
+      "line_id": "T10",
+      "unchanged_seconds": 15762.0,
+      "side": "neither",
+      "sentence": "both foreign ministers confirmed a ceasefire."
+    },
+    {
+      "line_id": "T09",
+      "unchanged_seconds": 1689.0,
+      "side": "neither",
+      "sentence": "the attari border was closed and pakistani visas were cancelled."
+    },
+    {
+      "line_id": "T04",
+      "unchanged_seconds": 145.0,
+      "side": "neither",
+      "sentence": "india suspends the indus waters treaty."
+    },
+    {
+      "line_id": "T03",
+      "unchanged_seconds": 234430.0,
+      "side": "india",
+      "sentence": "india accused pakistan of supporting cross-border terrorism."
+    },
+    {
+      "line_id": "T02",
+      "unchanged_seconds": 152.0,
+      "side": "pakistan",
+      "sentence": "trf denied the attack and blamed indian cyber-intelligence."
+    }
+  ]
+}

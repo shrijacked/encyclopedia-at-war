@@ -1,0 +1,12 @@
+{
+  "what_this_is": "An exploratory emotion count on the same windows as stance. It is not a selected method and not a conclusion. user_verified is false.",
+  "user_verified": false,
+  "role": "exploratory",
+  "selected_method": false,
+  "counts": {
+    "anger": 1,
+    "excitement": 0,
+    "low_mood": 0,
+    "none": 1286
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "what_this_is": "Undo-graph proof. Isolates are editors on this graph with no undo line. The total is null when the rebuild is not the CSV picture. user_verified is false. The editor map was not saved.",
+  "user_verified": false,
+  "same_graph_as_csv": true,
+  "isolates": 1061,
+  "undirected_nodes": 585,
+  "undirected_edges": 687,
+  "directed_edges": 740,
+  "editors": 1646,
+  "degree_zero_seen": 1061,
+  "density_including_isolates": 0.0002732977061458745,
+  "mean_degree_including_isolates": 0.8991494532199271,
+  "reply_whole_set": {
+    "nodes": 589,
+    "edges": 1547,
+    "no_reply_line": 38,
+    "density": 0.008933624383539495,
+    "mean_degree": 5.2529711375212225
+  }
+}

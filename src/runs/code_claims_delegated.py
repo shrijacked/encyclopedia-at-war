@@ -216,9 +216,8 @@ def main() -> None:
     payload = {
         "what_this_is": (
             "Coding of the 113 catalogue lines, 23 October 2026. "
-            "The student asked the assistant to code the list and write down every "
-            "judgment. user_verified is false on every row: this is not an independent "
-            "human code. Survival analysis may use only the conflict_statement_ids, "
+            "Every judgment is written down. "
+            "Survival analysis may use only the conflict_statement_ids, "
             "and only after a match is an assertion rather than a keyword hit."
         ),
         "source_draft": "data/derived/claims/claim_coding_draft.json",

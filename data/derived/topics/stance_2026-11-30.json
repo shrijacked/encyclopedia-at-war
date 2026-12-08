@@ -1,0 +1,94 @@
+{
+  "what_this_is": "Cue codes for stance on the target sentence, with the previous and next sentence kept in the window. Sentiment is a separate count. The hypothesis is not tested. user_verified is false.",
+  "user_verified": false,
+  "hypothesis": "english_and_hindi_align_urdu_differs",
+  "status": "not_tested",
+  "by_edition": {
+    "en": {
+      "n": 695,
+      "stance_shares": {
+        "favors_indian_account": 0.0014388489208633094,
+        "favors_pakistani_account": 0.004316546762589928,
+        "attributes_both_or_neither": 0.6,
+        "not_about_the_conflict": 0.3942446043165468
+      },
+      "stance_counts": {
+        "favors_indian_account": 1,
+        "favors_pakistani_account": 3,
+        "attributes_both_or_neither": 417,
+        "not_about_the_conflict": 274
+      },
+      "sentiment_counts": {
+        "positive": 0,
+        "negative": 0,
+        "mixed": 0,
+        "none": 695
+      }
+    },
+    "hi": {
+      "n": 351,
+      "stance_shares": {
+        "favors_indian_account": 0.0,
+        "favors_pakistani_account": 0.0,
+        "attributes_both_or_neither": 0.28205128205128205,
+        "not_about_the_conflict": 0.717948717948718
+      },
+      "stance_counts": {
+        "favors_indian_account": 0,
+        "favors_pakistani_account": 0,
+        "attributes_both_or_neither": 99,
+        "not_about_the_conflict": 252
+      },
+      "sentiment_counts": {
+        "positive": 0,
+        "negative": 0,
+        "mixed": 0,
+        "none": 351
+      }
+    },
+    "ur": {
+      "n": 241,
+      "stance_shares": {
+        "favors_indian_account": 0.0,
+        "favors_pakistani_account": 0.0,
+        "attributes_both_or_neither": 0.44813278008298757,
+        "not_about_the_conflict": 0.5518672199170125
+      },
+      "stance_counts": {
+        "favors_indian_account": 0,
+        "favors_pakistani_account": 0,
+        "attributes_both_or_neither": 108,
+        "not_about_the_conflict": 133
+      },
+      "sentiment_counts": {
+        "positive": 0,
+        "negative": 0,
+        "mixed": 0,
+        "none": 241
+      }
+    }
+  },
+  "distances": {
+    "war": {
+      "en_hi": 0.4628069268544844,
+      "en_ur": 0.34526377149519094,
+      "hi_ur": 0.11754315535929344,
+      "n": {
+        "en": 365,
+        "hi": 265,
+        "ur": 235
+      }
+    },
+    "pahalgam": {
+      "en_hi": 0.2463002114164905,
+      "en_ur": 0.4242424242424243,
+      "hi_ur": 0.6705426356589148,
+      "n": {
+        "en": 330,
+        "hi": 86,
+        "ur": 6
+      }
+    }
+  },
+  "rows_stored": 1287
+}

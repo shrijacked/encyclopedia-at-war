@@ -1,0 +1,175 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{flushend}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\graphicspath{{../../figures/tales/}}
+\font\devafont="Kohinoor Devanagari" at 10pt
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\begin{document}
+
+\title{Tales of Two Sides}
+
+\author{\IEEEauthorblockN{Shrijak Kumar}
+\IEEEauthorblockA{\textit{Social Computing}\\
+\textit{Plaksha University}}}
+
+\maketitle
+
+\begin{abstract}
+\emergencystretch=3em
+Fact-checked false sentences rarely became Wikipedia prose during the May 2025 India-Pakistan war, and the Hindi and Urdu pages have separate editorial histories. On the English conflict page, two of those sentences were written as fact: Pakistani authorities had admitted heavy damage at Karachi Port, and Pakistan's DG ISPR had admitted the loss of two JF-17s. I only searched English wording, so that count is an English-page result. There are not enough stored country signs to test a camp. The Hindi war page was opened on 12 May 2025, the Urdu page on 7 May 2025, and the Pahalgam pages end at 330 English sentences, 86 Hindi sentences, and 6 Urdu sentences.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Wikipedia, editors, fact-checking, Hindi, Urdu
+\end{IEEEkeywords}
+
+\section{Introduction}
+Gunmen attacked tourists in Pahalgam on 22 April 2025. The English Wikipedia lead dates the strikes to 7 May 2025 and the ceasefire to 10 May 2025. For those few weeks the war had to be written up by whoever edited the pages, in English, Hindi, and Urdu.
+
+Wikipedia's own rule says an article does not take a side~\cite{npov}. I am citing the rule the editors are held to. I am not claiming that a reader experiences the pages as neutral. The people in the study are the editors, and in the data each person is a code. I left Reddit and X alone. Age and city are not in the Wikimedia records I used, and I did not guess them.
+
+Four questions organized the work. When one editor undoes another's save on the English pages, do those ties stay inside one stored country sign? Once a fact-checked false sentence is stated as fact, how long does it stay? Whose news is cited on the Hindi and Urdu pages? And are those pages their own writing, or a paste from English?
+
+\section{Related Work}
+Editor networks have been used before on Wikipedia while news is breaking. Keegan, Gergle, and Contractor studied that collaboration on English pages from before 2015~\cite{keegan}. Twyman, Keegan, and Shaw did a similar reading of one contested event, again in English~\cite{twyman}. Yasseri, Spoerri, Graham, and Kert\'{e}sz ranked topics by how often editors revert each other across languages, from a snapshot rather than from a war as it happened~\cite{yasseri}. What I did is smaller. One war, undo lines and talk replies, and a country color only where a sign was already stored.
+
+Rogers and Sendijarevi\'{c} asked whether the Srebrenica articles read as neutral or as national, one language edition at a time~\cite{rogers}. That was their study. Mine is about the editors of this war. Dammak and Lemmerich counted activity and reverts during another war, in three languages, without a list of fact-checked sentences~\cite{dammak}.
+
+Two nearby clocks should not be mixed in with mine. Shi, Yu, Romero, and Horv\'{a}t measured how long retracted papers remain cited on Wikipedia~\cite{shi}. The method is related and the object is different. Kumar, West, and Leskovec found that most Wikipedia hoaxes were caught quickly~\cite{kumar}. They counted hoax articles, not two sentences inside a war article. Vosoughi, Roy, and Aral measured how far and how fast news travelled on Twitter~\cite{vosoughi}. I am not measuring travel from reader to reader. I measured how long a sentence stayed on a page.
+
+\section{Data}
+I used the public revision histories. Page views run from 22 April 2025 through 30 June 2025. The claim list I am willing to stand behind has 25 false statements about the conflict: 10 that flatter India, 13 that flatter Pakistan, and 2 that flatter neither. All 25 come from Alt News or BOOM. DFRAC is in the larger pile of fact-check pages I collected, and none of these 25 is a DFRAC line. The outlets decided what to check. This is not a census of both sides.
+
+Only two of the 25 show up on the English conflict page stated as fact. L020 is the Karachi Port sentence. L038 is the JF-17 sentence. I searched with English wording, so a Hindi or Urdu sentence that never uses those words never enters the count. I also looked for Hindi and Urdu copies of these two episodes and did not find them. That look is not a recall test. It does mean I have no false sentence stated as fact on the Hindi or Urdu pages.
+
+\section{Method}
+An undo line is one editor undoing another editor's save. A reply line is one editor answering another on the talk page. I used a country sign only where one was already stored. I did not look up new countries. A false sentence counts when the page states it as fact. If the page denies it, or only quotes it, I did not count it.
+
+For the Hindi and Urdu war pages I compared creation time, the overlap of cited sites, whether Wikipedia had marked the page with its Content Translation tag, and how many sentences were on the first save and the last. A sentence on the last save counts as new wording when it shares less than 0.9 of its characters with every sentence on the first save. That is a measure of how much the wording changed. It does not tell me who wrote the page.
+
+\begin{figure*}[!t]
+\centering
+\begin{tikzpicture}[
+  node distance=3.5mm,
+  box/.style={draw, align=center, font=\footnotesize,
+              text width=26mm, minimum height=12mm, inner sep=2pt},
+  sidebox/.style={draw, align=center, font=\footnotesize,
+              text width=30mm, minimum height=12mm, inner sep=2pt},
+  arr/.style={-{Stealth[length=2mm]}, semithick}
+]
+\node[box] (a) {Signed\\ fact-check\\ sentences};
+\node[box, right=of a] (b) {English\\ revision text};
+\node[box, right=of b] (c) {Stated-as-fact\\ filter};
+\node[box, right=of c] (d) {The two\\ sentences};
+\node[sidebox, right=7mm of d] (e) {Three language\\ histories};
+\draw[arr] (a) -- (b);
+\draw[arr] (b) -- (c);
+\draw[arr] (c) -- (d);
+\end{tikzpicture}
+\caption{The signed fact-check sentences, the English revision text, the stated-as-fact filter, the two sentences, and the three language histories were run. The histories sit beside that path. A camp test, embeddings, Cox regression, a 300-article crawl, and Gephi were not run.}
+\label{fig:flow}
+\end{figure*}
+
+Fig.~\ref{fig:flow} is the path I ran.
+
+\section{Results}
+
+\subsection{Two Statements}
+L020, the Karachi sentence, went in once and lasted 39~seconds. It did not come back. L038, the JF-17 sentence, is the same wording put in three times, for 208, 53, and 48~seconds, and the same string returned after it had been taken out. Each one was removed on the day it was inserted. The middle of those four times is 50.5~seconds. Three of the four are the JF-17 sentence, so I do not have four independent cases. Four episodes is too small for a test. The plot labels that middle as a median. I did not run one. L020 and L038 are both coded as flattering India, while 13 of the 25 false statements flatter Pakistan, so I am not reading the short times as the encyclopedia taking a side.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{longevity.png}
+\caption{Two statements are drawn here, three of the four clocks are the same sentence, and the figure is not a test.}
+\label{fig:long}
+\end{figure*}
+
+Fig.~\ref{fig:long} is those times. Where the plot says median, read it as the middle of a short list.
+
+\subsection{Camps}
+The undo picture has 585 editors and 687 lines. Forty-five signs point to India and one points to Pakistan, and only 16 lines join two signed editors. Power is 0. The replies are a separate picture: 551 editors, 1,547 lines, 40 signs toward India and 2 toward Pakistan, and power 0 again. With that imbalance the signs cannot detect a camp. I also have another revert export, 1,646 editors and 740 signed edges. The edges are defined differently, so I left that export out of this count rather than merging the two.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{revert_ties.png}
+\caption{The signs cannot detect a camp, and the power is 0.}
+\label{fig:ties}
+\end{figure*}
+
+Fig.~\ref{fig:ties} is that picture. The left panel has no country color. The right panel colors a stored sign.
+
+\subsection{Three Histories}
+The Hindi war page was created on 12 May 2025, after the ceasefire on 10 May 2025. A clock on that page is not editing during the fighting. The first save shares 91 of 91 cited sites with the English page from about half an hour earlier. The Content Translation tag is false. The last save has 265 sentences. 233 of them were not on the first save, and 232 of those fail a 0.9 string match. That is a rewrite. It does not prove the page was written independently of English.
+
+The Urdu war page was created on 7 May 2025. The first save has 8 sentences and 0 citations. The last save has 235 sentences. The empty first save says nothing about sources.
+
+On the last save, the Pahalgam pages have 330 English sentences, 86 Hindi sentences, and 6 Urdu sentences.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{language_pages.png}
+\caption{The three pages have different dates and sizes, and a copied source list is not proof of independent writing.}
+\label{fig:pages}
+\end{figure*}
+
+Fig.~\ref{fig:pages} is those three pages. They are not the same size.
+
+\section{Tried and Not a Result}
+I have not hand-checked the work in this section. It uses the war page and the Pahalgam page in English, Hindi, and Urdu, and I am reporting it so the dead ends are on the record.
+
+Seven ordinary sentences that were not on the fact-check list have a middle of 28~minutes. I have not verified them line by line, and I did not pair them with the false sentences, so they are not a comparison.
+
+I fit a topic model on single sentences, one language at a time. It did not pull the pages apart into themes. English keeps returning Pakistan, India, attack, and Kashmir. Hindi and Urdu come back full of grammar words. I left negation in the text on purpose, and {\devafont नहीं} is still in the Hindi list, so that part of the preprocessing did what I asked. I would not name a theme off these lists.
+
+Stance was a list of English cues, read on a sentence together with the sentence before it and the one after it, with the label taken from the sentence in the middle. The list hit 4 of 695 English sentences: 1 leaning to an Indian account and 3 to a Pakistani account. It hit no Hindi sentence and no Urdu sentence, which is what you would expect from an English list. Sentiment and emotion were separate word lists, and both were too small to measure anything. I had a hypothesis that English and Hindi would line up while Urdu differed. I never tested it.
+
+I also followed five claims through later saves of the English conflict page, L020, L038, T04, T10, and T02, to see whether the same wording came back. That is not how far a sentence travelled. The search was too wide anyway. T04 also catches an Air India sentence, and T02 catches denials that merely sit near ``Pahalgam.'' I did not compute embeddings. I am not treating those searches as a result.
+
+\section{What This Does Not Show}
+I would not read the view counts as an effect of language. English is ahead on every topic I stored, and I have no baseline of ordinary pages in the same weeks to compare them with. The one thin row worth naming is the Pakistan Air Force page: 1,883 Urdu views, 1,490 Hindi views, and only 9 Hindi edits. I have not named an editor, and I have not inferred anyone's age or city. I also have no citation table by country. Too many of the news sites still have no country attached, and a table with that many blanks would be a guess.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{readership.png}
+\caption{These are the stored view counts, English is ahead on every topic, and the Pakistan Air Force Hindi row has 9 edits.}
+\label{fig:views}
+\end{figure*}
+
+Fig.~\ref{fig:views} is those counts.
+
+\section{Ethics}
+The revisions I used are public. Editors stay as codes. A country sign on a Wikipedia account is not a nationality, and I did not treat it as one. What I describe are edits and sentences. I am not accusing a country.
+
+\section{Conclusion}
+The four questions did not come out even, and I don't think they were going to.
+
+I cannot say whether editors split into camps. The undo graph has 585 people and 687 lines, the replies have 551 people and 1,547 lines, and almost every stored sign points one way. Power is 0 on both.
+
+I can say that fact-checked false sentences rarely got onto the English conflict page as fact. The two that did, Karachi and the JF-17 line, were gone the day they were written. The JF-17 wording was put back twice in the same hour and taken down again. Half a minute to a few minutes, on four clocks that are really two sentences, is a description. It is not a test, and it is not evidence that the encyclopedia took India's side or Pakistan's.
+
+The Hindi and Urdu war pages do have separate histories. Hindi opened on 12 May, after the ceasefire, from the same 91 cited sites as English, and was then rewritten. Urdu opened on 7 May with eight sentences and no citations. The Pahalgam pages are not the same article in three languages either. Whose newspapers they cite is still open, because I do not know the country of enough outlets to print the table.
+
+\raggedend
+\begin{thebibliography}{9}
+\bibitem{npov} Wikipedia, ``Wikipedia:Neutral point of view.'' [Online]. Available: \url{https://en.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view}
+\bibitem{keegan} Keegan, Gergle, and Contractor, ``Staying in the Loop: Wikipedia's Breaking News Collaborations,'' WikiSym, 2012.
+\bibitem{twyman} Twyman, Keegan, and Shaw, ``Black Lives Matter in Wikipedia,'' in Proc. CSCW, 2017.
+\bibitem{yasseri} Yasseri, Spoerri, Graham, and Kert\'{e}sz, ``The Most Controversial Topics in Wikipedia,'' Global Wikipedia, 2014, arXiv:1305.5566.
+\bibitem{rogers} R. Rogers and E. Sendijarevi\'{c}, ``Neutral or national point of view? Srebrenica across language versions,'' Wikipedia Academy, 2012.
+\bibitem{dammak} Dammak and Lemmerich, ``Effects of the Russo-Ukrainian War on ua/ru/en Wikipedia editor activity,'' Wiki Workshop, 2023.
+\bibitem{shi} Shi, Yu, Romero, and Horv\'{a}t, ``Persistence of Retracted Papers on Wikipedia,'' arXiv:2509.18403, 2025.
+\bibitem{kumar} S. Kumar, R. West, and J. Leskovec, ``Disinformation on the Web: Impact, Characteristics, and Detection of Wikipedia Hoaxes,'' in Proc. WWW, 2016, doi: 10.1145/2872427.2883085.
+\bibitem{vosoughi} S. Vosoughi, D. Roy, and S. Aral, ``The spread of true and false news online,'' Science, vol.~359, issue 6380, 2018, doi: 10.1126/science.aap9559.
+\end{thebibliography}
+
+\end{document}

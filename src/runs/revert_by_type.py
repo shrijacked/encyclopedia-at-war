@@ -174,6 +174,68 @@ def main() -> None:
     print(json.dumps({"ties": ties, "per_1000": rate, "cross_page_editors": len(cross)}, indent=2))
 
 
+def unassigned_headings() -> dict:
+    """Heading of each unassigned pair. Does not save the editor map."""
+    headings: Counter = Counter()
+    pairs = 0
+    for edition, title in FOCUS_PAGES:
+        tags = _tags(edition, title)
+        meta = []
+        prev = None
+        section_of: dict[int, str] = {}
+        heading_of: dict[int, str] = {}
+        for rev in iter_revisions(page_path(edition, title)):
+            ts = rev.get("timestamp") or ""
+            text = rev.get("content")
+            revid = rev.get("revid")
+            meta.append(
+                {
+                    "revid": revid,
+                    "user": rev.get("user"),
+                    "timestamp": ts,
+                    "sha1": rev.get("sha1"),
+                }
+            )
+            if text is not None and prev is not None and revid is not None:
+                offset = first_diff_offset(prev, text)
+                heading = heading_at(prev, offset)["title"] or "Lead"
+                kind = event_type_for_heading(heading, edition)
+                section_of[int(revid)] = kind["event_type"] or "unassigned"
+                heading_of[int(revid)] = heading
+            if text is not None:
+                prev = text
+        if tags is not None:
+            edges = tag_based_reverts(meta, tags)
+        else:
+            edges = sha1_identity_reverts_multi(meta)
+        seen: set[tuple] = set()
+        for edge in edges:
+            if not (EVENT_START_TS <= (edge.get("timestamp") or "") <= EVENT_END_TS):
+                continue
+            if looks_like_bot_name(edge.get("reverter")) or looks_like_bot_name(edge.get("reverted")):
+                continue
+            if edge.get("reverter") == edge.get("reverted"):
+                continue
+            pair = (edge.get("reverter"), edge.get("reverted"), title)
+            if pair in seen:
+                continue
+            seen.add(pair)
+            if section_of.get(edge.get("rev_id"), "unassigned") != "unassigned":
+                continue
+            headings[heading_of.get(edge.get("rev_id"), "Lead")] += 1
+            pairs += 1
+    rows = [{"title": title, "n": count} for title, count in headings.most_common()]
+    return {
+        "what_this_is": (
+            "Headings of undo pairs the event-type rules left unassigned. "
+            "A heading is named only when this count includes it. user_verified is false."
+        ),
+        "user_verified": False,
+        "unassigned_pairs": pairs,
+        "headings": rows,
+    }
+
+
 def _figure(by_type: Counter, rate, pope_rate) -> None:
     FIGURE.parent.mkdir(parents=True, exist_ok=True)
     labels = ["pahalgam", "strikes", "air_war", "leaders", "ceasefire", "unassigned"]
@@ -192,4 +254,10 @@ def _figure(by_type: Counter, rate, pope_rate) -> None:
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 1 and sys.argv[1] == "headings":
+        payload = unassigned_headings()
+        path = DERIVED / "rq1_v2" / "unassigned_headings_2026-11-19.json"
+        path.write_text(json.dumps(payload, indent=2) + "\n")
+        print(json.dumps({"pairs": payload["unassigned_pairs"], "headings": payload["headings"][:8]}, indent=2))
+    else:
+        main()

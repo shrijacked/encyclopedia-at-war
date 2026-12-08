@@ -1,9 +1,10 @@
+import json
 import shutil
 from pathlib import Path
 
 from pptx import Presentation
 
-from proposal.build_progress_deck import fix_feedback_slides
+from proposal.build_progress_deck import fix_feedback_slides, fix_meeting_slides
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "proposal" / "tales_of_two_sides.pptx"
@@ -121,5 +122,105 @@ def test_feedback_patch_is_idempotent_and_keeps_bold(tmp_path: Path):
     assert "inside one country" not in blob
     assert "one editing sign" in blob
     assert "Two sentences, four clocks" in blob
-    assert "The disagreement rule is not signed" in blob
+    assert "The rule on the count slide is the rule used here." in blob
+    assert "The disagreement rule is not signed" not in blob
     assert "not a claim corrected or reverted" in blob
+
+
+def test_meeting_patch_is_idempotent_and_keeps_signed_numbers(tmp_path: Path):
+    dest = tmp_path / "deck.pptx"
+    shutil.copy(SOURCE, dest)
+    before = Presentation(dest)
+    cover_bold = _bold_runs(before.slides[0])
+    before_blob = "\n".join(_texts(before))
+    new_titles = (
+        "Where the page and the fact-checker meet.",
+        "Five things this work can say.",
+    )
+    extra = 0 if "Five things this work can say." in before_blob else 1
+    start_count = len(before.slides)
+
+    fix_meeting_slides(dest)
+    fix_meeting_slides(dest)
+
+    after = Presentation(dest)
+    blob = "\n".join(_texts(after))
+    assert len(after.slides) == start_count + extra
+    for title in new_titles:
+        assert blob.count(title) == 1
+    assert "113 lines, and where the sources agree." not in blob
+    assert "50.5 seconds" in blob
+    assert "50.5 minutes" not in blob
+    assert "28 minutes" in blob
+    assert "Not a test" in blob
+    assert "remained presented as facts" not in blob
+    assert "25 of 25" not in blob
+    assert "2 of 25" in blob
+    assert "13 flatter Pakistan" in blob
+    assert "10 flatter India" in blob
+    assert "not how far it travelled" in blob
+    assert "That is not an agreement" in blob
+    assert "23 of the 25 have no Wikipedia sentence" in blob
+    assert "11 disputed lines are inconclusive" in blob
+    assert "1 flatters India, 1 flatters Pakistan, 5 flatter neither" in blob
+    assert "Unsigned" in blob
+    assert "drawn in Gephi" not in blob
+    assert "1646" in blob and "740" in blob
+    proof_path = ROOT / "data/derived/rq1_v2/revert_isolates_2026-11-19.json"
+    if proof_path.exists():
+        proof = json.loads(proof_path.read_text())
+        if proof.get("same_graph_as_csv"):
+            assert str(proof["isolates"]) in blob
+            assert "drawn as grey dots beside the panel" in blob
+            assert "No isolate total is given." not in blob
+        else:
+            assert proof["isolates"] is None
+            assert "No isolate total is given." in blob
+    assert _bold_runs(after.slides[0]) == cover_bold
+    notes = []
+    for slide in after.slides:
+        frame = slide.notes_slide.notes_text_frame if slide.has_notes_slide else None
+        notes.append(frame.text if frame is not None else "")
+    note_blob = "\n".join(notes)
+    assert "Gephi was not used" in note_blob
+    assert "sided against India" in note_blob
+    assert "not how far it travelled" in note_blob
+
+
+def test_gap_patch_keeps_the_day_count_and_one_rule(tmp_path: Path):
+    from proposal.build_progress_deck import fix_gap_slides
+
+    dest = tmp_path / "deck.pptx"
+    shutil.copy(SOURCE, dest)
+    before = Presentation(dest)
+    cover_bold = _bold_runs(before.slides[0])
+    start_count = len(before.slides)
+
+    fix_gap_slides(dest)
+    fix_gap_slides(dest)
+
+    after = Presentation(dest)
+    blob = "\n".join(_texts(after))
+    assert len(after.slides) == start_count
+    assert "not the sentence's reach" in blob
+    assert "Agreement inside the 25 is 0" in blob
+    assert "These 7 are not part of the 25" in blob
+    assert "145 seconds" in blob
+    assert "23 April to 29 April" in blob
+    assert "66,034" in blob
+    assert "no view count of its own" in blob
+    assert "India closes Attari" in blob
+    assert "The disagreement rule is not signed" not in blob
+    assert "The room did not sign the disagreement rule" not in blob
+    assert "The rule on the count slide is the rule used here." in blob
+    assert "50.5 seconds" in blob
+    assert "50.5 minutes" not in blob
+    assert "28 minutes" in blob
+    assert "Not a test" in blob
+    assert "The drawn panel is the largest component" in blob
+    assert _bold_runs(after.slides[0]) == cover_bold
+    note = (ROOT / "figures/tales/revert_ties.md").read_text()
+    assert "The drawn panel is the largest component" in note
+    assert "1,061 with no undo line are drawn as a strip" in note
+    assert "38 with no reply line are drawn as a strip" in note
+    assert "Gephi is not installed" in note

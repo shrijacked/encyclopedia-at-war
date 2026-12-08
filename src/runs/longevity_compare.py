@@ -134,9 +134,9 @@ def _figure(unchanged_false, baseline_median, stated_false, unchanged_true, stat
     if unchanged_false:
         left.scatter(unchanged_false, [1] * len(unchanged_false), s=50, color="#8E3B2E", zorder=3, label="False")
     if false_middle:
-        left.axvline(false_middle, color="#8E3B2E", linestyle="--", label=f"False median, n={len(unchanged_false)}")
+        left.axvline(false_middle, color="#8E3B2E", linestyle="--", label=f"False middle, n={len(unchanged_false)}")
     if true_middle:
-        left.axvline(true_middle, color="#5E5850", linestyle="--", label=f"True median, n={len(unchanged_true)}")
+        left.axvline(true_middle, color="#5E5850", linestyle="--", label=f"True middle, n={len(unchanged_true)}")
     if baseline_median:
         left.axvline(baseline_median, color="#1B3A5F", label="Same-day, not called true")
     left.set_xscale("log")
@@ -153,7 +153,7 @@ def _figure(unchanged_false, baseline_median, stated_false, unchanged_true, stat
     right.set_xlabel("Seconds stated as fact. Secondary. No baseline.")
     right.set_title("Different clock")
     right.legend(frameon=False, fontsize=8)
-    fig.suptitle("Descriptive medians. Not a test. Both groups are under 10.")
+    fig.suptitle("Two statements. Three of the four clocks are one sentence. Not a test.")
     fig.tight_layout()
     fig.savefig(FIGURE, dpi=140)
     plt.close(fig)

@@ -1,0 +1,48 @@
+{
+  "what_this_is": "Statistics of the edged graphs the slides show. rq1_v2.json is copied in a separate block and is not combined with the CSV. user_verified is false. No username is stored.",
+  "user_verified": false,
+  "isolate_total_printed": false,
+  "revert_csv": {
+    "source": "rq1_v2_revert_edges.csv",
+    "nodes": 585,
+    "edges": 687,
+    "components": 95,
+    "largest_component": 354,
+    "density": 0.004021777309448542,
+    "mean_degree": 2.348717948717949,
+    "signs": {
+      "india": 45,
+      "pakistan": 1,
+      "no_sign": 539
+    },
+    "labelled_edges": 16,
+    "labelled_edges_source": "camp_test_v2.json broad_cross_wiki.between_group_test.n_labeled_pairs",
+    "power": 0.0
+  },
+  "reply_csv": {
+    "source": "talk_reply_edges.csv",
+    "nodes": 551,
+    "edges": 1547,
+    "components": 4,
+    "largest_component": 545,
+    "density": 0.010209536380135291,
+    "mean_degree": 5.61524500907441,
+    "signs": {
+      "india": 40,
+      "pakistan": 2,
+      "no_sign": 509
+    },
+    "labelled_edges": 29,
+    "labelled_edges_source": "talk_h1b.json between_group_test.n_labeled_pairs",
+    "power": 0.0,
+    "commenters_with_no_reply_line": 38,
+    "note": "38 people wrote on the talk page and have no reply line. They are not drawn."
+  },
+  "other_revert_file": {
+    "source": "rq1_v2.json revert",
+    "editors": 1646,
+    "signed_edges": 740,
+    "edge_definitions_match_csv": false,
+    "note": "This file is not the picture. It is not subtracted from the CSV. No total of people outside the picture is printed, because the edge definitions are not the same and this file does not list the editor ids."
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "what_this_is": "Views of the page on the UTC day the sentence was inserted. One public number per day. Not the reach of the sentence. user_verified is false.",
+  "user_verified": false,
+  "not_the_sentence_reach": true,
+  "rows": [
+    {
+      "line_id": "L020",
+      "page": "2025 India\u2013Pakistan conflict",
+      "edition": "en",
+      "day": "2025-05-09",
+      "seconds": 39.0,
+      "page_views_that_day": 1798
+    },
+    {
+      "line_id": "L038",
+      "page": "2025 India\u2013Pakistan conflict",
+      "edition": "en",
+      "day": "2025-05-08",
+      "seconds": 208.0,
+      "page_views_that_day": 2247
+    },
+    {
+      "line_id": "L038",
+      "page": "2025 India\u2013Pakistan conflict",
+      "edition": "en",
+      "day": "2025-05-08",
+      "seconds": 53.0,
+      "page_views_that_day": 2247
+    },
+    {
+      "line_id": "L038",
+      "page": "2025 India\u2013Pakistan conflict",
+      "edition": "en",
+      "day": "2025-05-08",
+      "seconds": 48.0,
+      "page_views_that_day": 2247
+    },
+    {
+      "line_id": "T04",
+      "page": "2025 India\u2013Pakistan conflict",
+      "edition": "en",
+      "day": "2025-05-07",
+      "seconds": 5014.0,
+      "page_views_that_day": 8381
+    },
+    {
+      "line_id": "T10",
+      "page": "2025 India\u2013Pakistan conflict",
+      "edition": "en",
+      "day": "2025-05-10",
+      "seconds": 1104.0,
+      "page_views_that_day": 66034
+    },
+    {
+      "line_id": "T10",
+      "page": "2025 India\u2013Pakistan conflict",
+      "edition": "en",
+      "day": "2025-05-10",
+      "seconds": 15762.0,
+      "page_views_that_day": 66034
+    },
+    {
+      "line_id": "T09",
+      "page": "2025 Pahalgam attack",
+      "edition": "en",
+      "day": "2025-04-23",
+      "seconds": 1689.0,
+      "page_views_that_day": 376752
+    },
+    {
+      "line_id": "T03",
+      "page": "2025 Pahalgam attack",
+      "edition": "en",
+      "day": "2025-04-26",
+      "seconds": 234430.0,
+      "page_views_that_day": 106897
+    },
+    {
+      "line_id": "T04",
+      "page": "2025 Pahalgam attack",
+      "edition": "en",
+      "day": "2025-04-23",
+      "seconds": 145.0,
+      "page_views_that_day": 376752
+    },
+    {
+      "line_id": "T02",
+      "page": "2025 Pahalgam attack",
+      "edition": "en",
+      "day": "2025-05-12",
+      "seconds": 152.0,
+      "page_views_that_day": 31815
+    }
+  ]
+}

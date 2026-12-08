@@ -1,0 +1,199 @@
+{
+  "what_this_is": "An exploratory proxy for whether a handful of claims recur in later edits. It compares wordings. It does not measure how far a sentence travelled. user_verified is false.",
+  "user_verified": false,
+  "status": "exploratory",
+  "embeddings": "not_computed",
+  "n_claims": 5,
+  "claim_cap": 5,
+  "thresholds": {
+    "jaccard": 0.5,
+    "cosine": 0.75
+  },
+  "persistence_note": {
+    "false_n": 4,
+    "false_middle_seconds": 50.5,
+    "true_n": 7,
+    "true_middle_seconds": 1689.0,
+    "true_middle_minutes": 28,
+    "status": "counts_only",
+    "note": "These clocks say how long one wording stayed. Both groups are under 10, so this is the middle of a list, not a test. Recurrence across later edits is a different question."
+  },
+  "selected_line_ids": [
+    "L020",
+    "L038",
+    "T04",
+    "T10",
+    "T02"
+  ],
+  "claims": [
+    {
+      "line_id": "L020",
+      "kind": "false",
+      "matched_revisions": 1,
+      "n_versions": 1,
+      "versions": [
+        {
+          "sentence": "on 9 may, pakistani authorities officially admitted that karachi port sustained heavy damage due to india's strikes.",
+          "first_timestamp": "2025-05-09T07:28:56Z",
+          "last_timestamp": "2025-05-09T07:28:56Z",
+          "n_revisions": 1
+        }
+      ],
+      "same_string_returns": [],
+      "similar_pairs": [],
+      "embeddings": "not_computed"
+    },
+    {
+      "line_id": "L038",
+      "kind": "false",
+      "matched_revisions": 9,
+      "n_versions": 1,
+      "versions": [
+        {
+          "sentence": "pakistan's dg ispr admitted the loss of two cac/pac jf-17 thunder aircraft later.",
+          "first_timestamp": "2025-05-08T16:27:06Z",
+          "last_timestamp": "2025-05-08T16:36:06Z",
+          "n_revisions": 9
+        }
+      ],
+      "same_string_returns": [
+        {
+          "sentence": "pakistan's dg ispr admitted the loss of two cac/pac jf-17 thunder aircraft later.",
+          "timestamp": "2025-05-08T16:34:17Z"
+        },
+        {
+          "sentence": "pakistan's dg ispr admitted the loss of two cac/pac jf-17 thunder aircraft later.",
+          "timestamp": "2025-05-08T16:36:06Z"
+        }
+      ],
+      "similar_pairs": [],
+      "embeddings": "not_computed"
+    },
+    {
+      "line_id": "T04",
+      "kind": "true",
+      "matched_revisions": 555,
+      "n_versions": 4,
+      "versions": [
+        {
+          "sentence": "india accused pakistan of backing the attack, prompting diplomatic measures, including expelling diplomats and threatening to suspend the indus waters treaty.",
+          "first_timestamp": "2025-05-06T21:01:41Z",
+          "last_timestamp": "2025-05-07T05:21:06Z",
+          "n_revisions": 331
+        },
+        {
+          "sentence": "india accused pakistan of backing the attack, and expelled pakistani diplomats, suspended visas for pakistanis, and suspended the indus waters treaty.",
+          "first_timestamp": "2025-05-07T05:21:08Z",
+          "last_timestamp": "2025-05-07T08:12:57Z",
+          "n_revisions": 141
+        },
+        {
+          "sentence": "india expelled pakistani diplomats, suspended visas for pakistanis, and suspended the indus waters treaty.",
+          "first_timestamp": "2025-05-07T08:13:14Z",
+          "last_timestamp": "2025-05-07T09:36:27Z",
+          "n_revisions": 38
+        },
+        {
+          "sentence": "air india, indigo, etc.) and suspended trade, considering their suspension of the indus water treaty as an \"act of war\".",
+          "first_timestamp": "2026-05-08T20:47:42Z",
+          "last_timestamp": "2026-08-31T20:51:48Z",
+          "n_revisions": 45
+        }
+      ],
+      "same_string_returns": [
+        {
+          "sentence": "india accused pakistan of backing the attack, prompting diplomatic measures, including expelling diplomats and threatening to suspend the indus waters treaty.",
+          "timestamp": "2025-05-06T21:10:24Z"
+        },
+        {
+          "sentence": "india accused pakistan of backing the attack, prompting diplomatic measures, including expelling diplomats and threatening to suspend the indus waters treaty.",
+          "timestamp": "2025-05-07T03:13:10Z"
+        }
+      ],
+      "similar_pairs": [
+        {
+          "left_timestamp": "2025-05-07T05:21:08Z",
+          "right_timestamp": "2025-05-07T08:13:14Z",
+          "jaccard": 0.722,
+          "cosine": null,
+          "left": "india accused pakistan of backing the attack, and expelled pakistani diplomats, suspended visas for pakistanis, and suspended the indus waters treaty.",
+          "right": "india expelled pakistani diplomats, suspended visas for pakistanis, and suspended the indus waters treaty."
+        }
+      ],
+      "embeddings": "not_computed"
+    },
+    {
+      "line_id": "T10",
+      "kind": "true",
+      "matched_revisions": 53,
+      "n_versions": 3,
+      "versions": [
+        {
+          "sentence": "on the morning of 10 may 2025, united states president donald trump announced that india and pakistan had agreed to a \"full and immediate ceasefire\" following u.s.-mediated talks overnight.",
+          "first_timestamp": "2025-05-10T14:32:31Z",
+          "last_timestamp": "2025-05-10T14:48:32Z",
+          "n_revisions": 6
+        },
+        {
+          "sentence": "on the morning of 10 may 2025 (late noon in both india and pakistan), united states president donald trump announced that india and pakistan had agreed to a \"full and immediate ceasefire\" following u.s.-mediated talks overnight.",
+          "first_timestamp": "2025-05-10T14:50:55Z",
+          "last_timestamp": "2025-05-10T15:02:02Z",
+          "n_revisions": 7
+        },
+        {
+          "sentence": "indian foreign secretary vikram misri and pakistan's foreign minister ishaq dar confirmed that a ceasefire had been agreed upon between india and pakistan mediated by the united states, effective from 5:00 p.m.",
+          "first_timestamp": "2025-05-10T16:56:47Z",
+          "last_timestamp": "2025-05-10T20:54:05Z",
+          "n_revisions": 40
+        }
+      ],
+      "same_string_returns": [],
+      "similar_pairs": [
+        {
+          "left_timestamp": "2025-05-10T14:32:31Z",
+          "right_timestamp": "2025-05-10T14:50:55Z",
+          "jaccard": 0.882,
+          "cosine": null,
+          "left": "on the morning of 10 may 2025, united states president donald trump announced that india and pakistan had agreed to a \"full and immediate ceasefire\" following u.s.-mediated talks overnight.",
+          "right": "on the morning of 10 may 2025 (late noon in both india and pakistan), united states president donald trump announced that india and pakistan had agreed to a \"full and immediate ceasefire\" following u.s.-mediated talks overnight."
+        }
+      ],
+      "embeddings": "not_computed"
+    },
+    {
+      "line_id": "T02",
+      "kind": "true",
+      "matched_revisions": 1376,
+      "n_versions": 4,
+      "versions": [
+        {
+          "sentence": "they stated that their military response was limited to indian posts that had targeted civilian areas and denied involvement in the pahalgam attack, questioning how indian authorities registered an fir and identified suspects within ten minutes.",
+          "first_timestamp": "2025-05-10T08:17:25Z",
+          "last_timestamp": "2025-05-13T13:59:31Z",
+          "n_revisions": 548
+        },
+        {
+          "sentence": "india asserted that the operation was in response to the pahalgam terrorist attack in indian-administered kashmir on 22 april 2025 in which 26 civilians were killed the pahalgam attack intensified tensions between india and pakistan as india accused pakistan of supporting cross-border terrorism, which pakistan denied.",
+          "first_timestamp": "2025-05-20T04:22:48Z",
+          "last_timestamp": "2025-05-20T04:24:09Z",
+          "n_revisions": 2
+        },
+        {
+          "sentence": "the pahalgam attack intensified tensions between india and pakistan as india accused pakistan of supporting cross-border terrorism, which pakistan denied.",
+          "first_timestamp": "2025-05-20T04:31:11Z",
+          "last_timestamp": "2025-05-20T04:40:04Z",
+          "n_revisions": 3
+        },
+        {
+          "sentence": "during a press briefing, pakistan once again denied carrying out missile and drone strikes on indian military installations and proposed a neutral third-party investigation into the 2025 pahalgam attack, which it claimed was ignored by india.",
+          "first_timestamp": "2025-06-07T02:09:34Z",
+          "last_timestamp": "2026-08-31T20:51:48Z",
+          "n_revisions": 823
+        }
+      ],
+      "same_string_returns": [],
+      "similar_pairs": [],
+      "embeddings": "not_computed"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "what_this_is": "Views per edit for three war-related pages. Edits are the revision_count stored in collection_manifest_v2.json, the same field the pilot wrote as edits. A title is skipped when views or that count is missing. user_verified is false.",
+  "user_verified": false,
+  "added": [
+    {
+      "edition": "en",
+      "title": "BrahMos",
+      "views": 569176,
+      "edits": 2657,
+      "event_window_edits": "",
+      "peak_event_day": "",
+      "peak_event_edits": "",
+      "pageviews_error": "",
+      "pageviews_per_edit": 214.21753857734288
+    },
+    {
+      "edition": "hi",
+      "title": "\u092c\u094d\u0930\u0939\u094d\u092e\u094b\u0938 \u092a\u094d\u0930\u0915\u094d\u0937\u0947\u092a\u093e\u0938\u094d\u0924\u094d\u0930",
+      "views": 19552,
+      "edits": 83,
+      "event_window_edits": "",
+      "peak_event_day": "",
+      "peak_event_edits": "",
+      "pageviews_error": "",
+      "pageviews_per_edit": 235.56626506024097
+    },
+    {
+      "edition": "ur",
+      "title": "\u0628\u0631\u0627\u06c1\u0645\u0648\u0633 \u0645\u06cc\u0632\u0627\u0626\u0644",
+      "views": 528,
+      "edits": 61,
+      "event_window_edits": "",
+      "peak_event_day": "",
+      "peak_event_edits": "",
+      "pageviews_error": "",
+      "pageviews_per_edit": 8.655737704918034
+    },
+    {
+      "edition": "en",
+      "title": "Indian Air Force",
+      "views": 579099,
+      "edits": 7530,
+      "event_window_edits": "",
+      "peak_event_day": "",
+      "peak_event_edits": "",
+      "pageviews_error": "",
+      "pageviews_per_edit": 76.90557768924303
+    },
+    {
+      "edition": "hi",
+      "title": "\u092d\u093e\u0930\u0924\u0940\u092f \u0935\u093e\u092f\u0941\u0938\u0947\u0928\u093e",
+      "views": 10763,
+      "edits": 240,
+      "event_window_edits": "",
+      "peak_event_day": "",
+      "peak_event_edits": "",
+      "pageviews_error": "",
+      "pageviews_per_edit": 44.84583333333333
+    },
+    {
+      "edition": "ur",
+      "title": "\u0628\u06be\u0627\u0631\u062a\u06cc \u0641\u0636\u0627\u0626\u06cc\u06c1",
+      "views": 167,
+      "edits": 28,
+      "event_window_edits": "",
+      "peak_event_day": "",
+      "peak_event_edits": "",
+      "pageviews_error": "",
+      "pageviews_per_edit": 5.964285714285714
+    },
+    {
+      "edition": "en",
+      "title": "Pakistan Air Force",
+      "views": 492500,
+      "edits": 6982,
+      "event_window_edits": "",
+      "peak_event_day": "",
+      "peak_event_edits": "",
+      "pageviews_error": "",
+      "pageviews_per_edit": 70.53852764250931
+    },
+    {
+      "edition": "hi",
+      "title": "\u092a\u093e\u0915\u093f\u0938\u094d\u0924\u093e\u0928 \u0935\u093e\u092f\u0941\u0938\u0947\u0928\u093e",
+      "views": 1490,
+      "edits": 9,
+      "event_window_edits": "",
+      "peak_event_day": "",
+      "peak_event_edits": "",
+      "pageviews_error": "",
+      "pageviews_per_edit": 165.55555555555554
+    },
+    {
+      "edition": "ur",
+      "title": "\u067e\u0627\u06a9 \u0641\u0636\u0627\u0626\u06cc\u06c1",
+      "views": 1883,
+      "edits": 119,
+      "event_window_edits": "",
+      "peak_event_day": "",
+      "peak_event_edits": "",
+      "pageviews_error": "",
+      "pageviews_per_edit": 15.823529411764707
+    }
+  ],
+  "skipped": []
+}

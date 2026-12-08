@@ -2,8 +2,8 @@
 
 **Course week:** 7. See the audit correction below — several Week 3–7 gates are NOT met.  
 **Hard rule (student, 2026-09-22):** Do not start the next week until the current week's gate in `docs/design/PROJECT.md` §8 is met.  
-**Updated:** 2026-11-06 (unsigned drafts; the Monday list matches the slides)  
-**Mode this session:** WORK — fix the audit findings
+**Updated:** 2026-11-30 (final pass run; 160 tests passed)  
+**Mode this session:** WORK — the 30 Nov final pass
 
 ## Audit fixes (2026-11-04)
 
@@ -34,7 +34,45 @@ Record: `docs/updates/PROF-FEEDBACK-2026-11-05.md`. Review: `docs/audits/2026-11
 - [x] t12 LibreOffice 26.8.2 installed after the broken cask was removed. Slides 5, 10, 14, 15, 16, 18, and 20 were opened as images. The captions fit.
 - [x] t13 Tests: 145 passed on 6 November 2026. Review note: `docs/audits/2026-11-06-review.md`.
 
+## Feedback queue (19 Nov)
+
+Record: `docs/updates/PROF-FEEDBACK-2026-11-19.md`. The notes do not name the meeting date. This queue dates the day they were received. A box is ticked only after its test and its run. New files stay `user_verified: false`. Do not edit the four signed 23 October files.
+
+The notes say false claims lasted 50.5 minutes, and that 25 sentences remained presented as facts. The repo does not say that. False clocks are 39, 208, 53, and 48 seconds, so the middle is 50.5 seconds. True middle is 28 minutes, n=7. Not a test. The assertion scan found 2 of 25 stated as fact. Do not mix the picture (585 editors, 687 ties; 551 editors, 1,547 replies) with the other revert file (1,646 editors, 740 signed edges).
+
+- [x] m1 Record the notes and those corrections.
+- [x] m2 The 1,061 editors with no undo line and the 38 with no reply line are drawn as grey dots beside the largest components. The reply legend counts the drawn panel only: 503 with no sign, 40 India signs, 2 Pakistan signs. Matplotlib drew the slide. Gephi was not used.
+- [x] m3 Agreement inside the 25 is 0. Agreement inside the 21 keyword hits is 7 denied rows, and those 7 are not part of the 25. The 5 true sentences that flatter neither are named as government measures or the ceasefire.
+- [x] m4 8 May: 2,247 views. 9 May: 1,798. 10 May: 66,034. The Karachi sentence has no view count of its own. The 28 minutes is the unchanged-sentence clock. One Pahalgam row is unchanged for 145 seconds; that episode runs from 23 April to 29 April.
+- [x] m5 Seven view rows, none skipped. Rafale was already in the file: 128 English, 176 Hindi, 12 Urdu. Added BrahMos 214 / 236 / 9, Indian Air Force 77 / 45 / 6, Pakistan Air Force 71 / 166 / 16. Pakistan Air Force in Hindi has 9 edits, so that ratio is a thin count. Not a test.
+- [x] m6 Takeaways slide is before the closing slide. The speaker note says this is not a finding that Wikipedia sided against India.
+- [x] m7 `tests/test_feedback_deck.py` and `tests/test_network_components.py`: 7 passed on 19 November 2026. Unassigned headings, 184 pairs: Lead 117, Analysis 36, Pakistan 12, Casualties 6, Rest of India 4, Impact 3, and six headings with 1. No heading contains terrorism or internal conflict, so those words are not on the slide. Pakistan and Rest of India are labeled as section titles. LibreOffice opened slides 6, 10, 13, and 15. The deck is 22 slides. `build()` was not used.
+
+## Feedback queue (30 Nov)
+
+Record: `docs/updates/PROF-FEEDBACK-2026-11-30.md`. A box is ticked only after its test and its run. New files stay `user_verified: false`. Do not edit the four signed 23 October files. Do not rebuild the revert or reply networks.
+
+The false middle is 50.5 seconds, n=4. The true middle is 28 minutes, n=7. Not a test. Readers, topics, and stance codes are not two camps. Recurrence across edits is not how far a sentence travelled. The Hindi war page is not a translation.
+
+- [x] f1 Record the notes, the corrections, and the out-of-scope list.
+- [x] f2 Readership table from the stored view files. `camp_claim` is false. Edits under 20 are a thin count.
+- [x] f3 Windows for the six focus pages. Negation tokens stay in the text.
+- [x] f4 Manual lead quotes, then per-language term bars and LDA. Labels come from the words.
+- [x] f5 Stance, sentiment, and exploratory emotion. The hypothesis status stays `not_tested`.
+- [x] f6 At most five claims compared across later edits. Persistence stays a separate note. Embeddings were not computed.
+- [x] f7 War and Pahalgam in three columns. `is_translation` is false.
+- [x] f8 Course paper and new slides. Old slides stay. The deck is 27 slides. LibreOffice opened slides 22 through 26. The lines fit.
+- [x] f9 Full test run and the six run modules. A missing page is recorded, not filled in. `.venv/bin/pytest -q`: 160 passed on 30 November 2026. No focus page was missing.
+
 ## Show on Monday or Tuesday
+
+30 November final pass. Unsigned except the signed 23 October false episodes.
+
+1. False middle 50.5 seconds, n=4. True middle 28 minutes, n=7. Not a test. L038 comes back twice as the same string. That is not how far the sentence travelled.
+2. Readers are not two camps. English is ahead on Pahalgam and the Indian Air Force page. On the Pakistan Air Force page, Urdu views are above Hindi, and Hindi has 9 edits, a thin count.
+3. Topics were fit separately. English keeps 3, Hindi 2, Urdu 2. Labels are the words. नहीं is still in the Hindi list.
+4. Stance cues are English. 1 Indian-account cue and 3 Pakistani-account cues in 695 English sentences. Hindi and Urdu side cues are 0. The hypothesis is not tested.
+5. The Hindi war page shares 91 of 91 sites and is not a translation: 232 of the later sentences are new wording. Urdu started on 7 May with 8 sentences and no citations.
 
 All of this is an unsigned draft except the signed 23 October false episodes.
 

@@ -1,0 +1,55 @@
+{
+  "what_this_is": "Headings of undo pairs the event-type rules left unassigned. A heading is named only when this count includes it. user_verified is false.",
+  "user_verified": false,
+  "unassigned_pairs": 184,
+  "headings": [
+    {
+      "title": "Lead",
+      "n": 117
+    },
+    {
+      "title": "Analysis",
+      "n": 36
+    },
+    {
+      "title": "Pakistan",
+      "n": 12
+    },
+    {
+      "title": "Casualties",
+      "n": 6
+    },
+    {
+      "title": "Rest of India",
+      "n": 4
+    },
+    {
+      "title": "Impact",
+      "n": 3
+    },
+    {
+      "title": "False Propaganda and Misleading Claims",
+      "n": 1
+    },
+    {
+      "title": "7 May, 2025",
+      "n": 1
+    },
+    {
+      "title": "Legal status",
+      "n": 1
+    },
+    {
+      "title": "Response",
+      "n": 1
+    },
+    {
+      "title": "See also",
+      "n": 1
+    },
+    {
+      "title": "Responsibility",
+      "n": 1
+    }
+  ]
+}

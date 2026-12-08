@@ -1136,7 +1136,7 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
             f"The seven seconds are {second_list}. "
             "False lasting shorter is the hypothesis. Vosoughi measured speed and reach, not lifespan. "
             "These are unsigned background facts, not the Karachi or JF-17 sentences. "
-            "The room did not sign the disagreement rule. "
+            "The rule on the count slide is the rule used here. A conflict or an inconclusive line stays out. This is not a signed test. "
             f"{contested_note} "
             "Karachi was a revert. The JF-17 line was one revert and two edits."
         )
@@ -1153,7 +1153,7 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
         long_lines = [
             "We wrote down how many seconds each sentence stayed unchanged, then took the middle of that list. That middle is the median. Both groups are under 10, so this is not a test.",
             f"False median {false_middle:g} seconds. Two sentences, four clocks. True median {true_minutes} minutes, n={len(values)}. Not a test. This does not say false news lasts shorter.",
-            "The true sentences are unsigned background facts, not the Karachi or JF-17 kind. The disagreement rule is not signed. Karachi was a revert. The JF-17 line was one revert and two edits. Hindi and Urdu have no stated-as-fact false episode to split.",
+            "The true sentences are unsigned background facts, not the Karachi or JF-17 kind. The rule on the count slide is the rule used here. A conflict or an inconclusive line stays out. This is not a signed test. Karachi was a revert. The JF-17 line was one revert and two edits. Hindi and Urdu have no stated-as-fact false episode to split.",
             "Left picture. The bottom axis is seconds the sentence stayed unchanged. The scale jumps by tens, so a minute and a day can sit on one line. There is no up-and-down measure. The dots are lifted so they do not cover each other. Red dashed line: false middle. Grey dashed line: true middle. " + same_day_line,
             "Right picture. A different clock: seconds the page stated the sentence as fact. No blue line. The height of a dot means nothing.",
         ]
@@ -1461,6 +1461,687 @@ def fix_feedback_slides(path: Path = OUT) -> Path:
     )
     _patch_claim_list(deck)
     _renumber(deck)
+    from proposal.speaker_notes import apply
+    apply(deck)
+    deck.save(path)
+    return path
+
+
+SPREAD = (
+    "These clocks measure how long a sentence stayed, not how far it travelled. "
+    "There is no retweet-like signal. The English conflict page had 1,082,150 views "
+    "in the stored window. That number is the page, not the Karachi sentence or the JF-17 sentence."
+)
+BREAKDOWN_TITLE = "Where the page and the fact-checker meet."
+OLD_BREAKDOWN_TITLE = "113 lines, and where the sources agree."
+RULE_SENTENCE = (
+    "The rule on the count slide is the rule used here. "
+    "A conflict or an inconclusive line stays out. This is not a signed test."
+)
+CLOCK_SENTENCE = (
+    "The 28 minutes is how long the exact sentence stayed unchanged. "
+    "It is not how long the wider episode stayed open. "
+    "One Pahalgam row is unchanged for 145 seconds. "
+    "That row's episode runs from 23 April to 29 April. "
+    "Do not read the left chart as six days."
+)
+TAKEAWAY_TITLE = "Five things this work can say."
+
+
+def _append_paragraph(shape, text: str, size: int = 14) -> None:
+    if text in shape.text_frame.text:
+        return
+    paragraph = shape.text_frame.add_paragraph()
+    paragraph.space_after = Pt(4)
+    paragraph.line_spacing = 1.02
+    _run(paragraph, text, size, False, INK)
+
+
+def _append_note(slide, text: str, donor) -> None:
+    frame = slide.notes_slide.notes_text_frame
+    if frame is None and donor is not None:
+        frame = _ensure_notes_body(slide, donor)
+    if frame is None:
+        return
+    current = frame.text or ""
+    if text in current:
+        return
+    frame.text = (current.rstrip() + "\n" + text).strip()
+
+
+def _signed_breakdown() -> list[str]:
+    coding = json.loads((ROOT / "data/derived/claims/claim_coding_2026-10-23.json").read_text())
+    summary = coding["summary"]
+    scope = summary["scope_among_claims"]
+    conflict = summary["conflict_false_statements"]
+    valence = conflict["by_valence"]
+    hits = json.loads((ROOT / "data/derived/claims/match_review_2026-10-23.json").read_text())
+    counts = hits["verdict_counts"]
+    expected = {
+        "lines": coding["n_lines"] == 113,
+        "not_claims": summary["is_claim_false"] == 22,
+        "claims": summary["is_claim_true"] == 91,
+        "statement": scope["statement"] == 47,
+        "artifact": scope["artifact"] == 33,
+        "disputed": scope["disputed"] == 11,
+        "false": conflict["n"] == 25,
+        "india": valence["pro_india"] == 10,
+        "pakistan": valence["pro_pakistan"] == 13,
+        "neutral": valence["neutral"] == 2,
+        "hits": hits["n_hits"] == 21,
+        "removed": counts["asserted_then_removed"] == 1,
+        "denied": counts["denied"] == 7,
+        "asserted_disputed": counts["asserted_disputed"] == 1,
+        "true_underlying": counts["true_underlying"] == 2,
+        "false_positive": counts["false_positive"] == 8,
+        "attributed": counts["attributed"] == 2,
+    }
+    if not all(expected.values()):
+        raise SystemExit(f"Signed claim summary does not match the slide text: {expected}")
+    agreement = json.loads((ROOT / "data/derived/claims/source_agreement_2026-11-19.json").read_text())
+    side = json.loads((ROOT / "data/derived/claims/true_side_2026-11-19.json").read_text())
+    conflict_cell = agreement["conflict_page_stated_as_fact"]
+    if conflict_cell["n"] != 2 or conflict_cell["line_ids"] != ["L020", "L038"]:
+        raise SystemExit("The conflict cell is not the signed scan.")
+    if agreement["factchecker_false_no_wikipedia_sentence"]["n"] != 23:
+        raise SystemExit("The no-sentence cell is not 23.")
+    if agreement["disputed_inconclusive"]["n"] != 11:
+        raise SystemExit("The inconclusive cell is not 11.")
+    sides = side["counts"]
+    verdicts = counts
+    return [
+        (
+            f"{conflict_cell['n']} conflicts. 2 of 25 were stated as fact. "
+            f"The fact-checker says the line is false, and the page stated it as fact: "
+            f"L020 and L038, {conflict_cell['clocks']} clocks."
+        ),
+        "23 of the 25 have no Wikipedia sentence. That is not an agreement, and it is not a conflict.",
+        "Agreement inside the 25 is 0. The scan recorded a stated sentence or no sentence. It did not record a case where the page and the fact-checker both call the sentence false.",
+        (
+            f"Agreement inside the 21 keyword hits is {verdicts['denied']}. "
+            "The page says the claim is false. These 7 are not part of the 25."
+        ),
+        "11 disputed lines are inconclusive. They are not called true or false.",
+        "22 lines are not a checkable claim. 33 are a recycled picture or video. Those sit outside this table.",
+        (
+            "The 21 keyword hits are not a reading of all 113. "
+            f"Asserted then removed: {verdicts['asserted_then_removed']}. "
+            f"Denied: {verdicts['denied']}. Asserted disputed: {verdicts['asserted_disputed']}. "
+            f"True underlying: {verdicts['true_underlying']}. False positive: {verdicts['false_positive']}. "
+            f"Attributed: {verdicts['attributed']}."
+        ),
+        "The two sentences stated as fact both flattered India. Of the 25 conflict false statements, 10 flatter India, 13 flatter Pakistan, 2 flatter neither.",
+        (
+            f"Of the 7 timed true sentences, {sides['india']} flatters India, "
+            f"{sides['pakistan']} flatters Pakistan, {sides['neither']} flatter neither. Unsigned."
+        ),
+        (
+            "The 5 that flatter neither are government measures or the ceasefire, not a claim that one army won: "
+            "India expels Pakistani diplomats and suspends visas and the Indus treaty. "
+            "India suspends the Indus treaty. "
+            "India closes Attari and cancels Pakistani visas. "
+            "Trump announces a ceasefire. "
+            "Both foreign ministers confirm the ceasefire."
+        ),
+    ]
+
+
+def _network_lines() -> list[str]:
+    report = json.loads((ROOT / "data/derived/rq1_v2/network_components_2026-11-19.json").read_text())
+    if report.get("isolate_total_printed"):
+        raise SystemExit("Refusing to print an isolate total.")
+    left = report["revert_csv"]
+    right = report["reply_csv"]
+    other = report["other_revert_file"]
+    if (left["nodes"], left["edges"], right["nodes"], right["edges"]) != (585, 687, 551, 1547):
+        raise SystemExit("Network JSON is not the picture the room saw.")
+    if other["editors"] != 1646 or other["signed_edges"] != 740 or other["edge_definitions_match_csv"]:
+        raise SystemExit("The other revert file was combined with the picture.")
+    proof_path = ROOT / "data/derived/rq1_v2/revert_isolates_2026-11-19.json"
+    proof = json.loads(proof_path.read_text()) if proof_path.exists() else {}
+    if proof.get("same_graph_as_csv") and proof.get("isolates") is not None:
+        isolate_line = (
+            f"The drawn panel is the largest component. The same graph has {proof['editors']} editors "
+            f"and {proof['directed_edges']} directed lines. {proof['isolates']} edited and have no undo line. "
+            "They are drawn as grey dots beside the panel. "
+            f"With them included, density {proof['density_including_isolates']:.4f}, "
+            f"mean degree {proof['mean_degree_including_isolates']:.2f}."
+        )
+    else:
+        isolate_line = (
+            f"Another file counts {other['editors']} editors and {other['signed_edges']} signed edges. "
+            "That is not this picture. No isolate total is given."
+        )
+    whole = proof.get("reply_whole_set") or {}
+    if whole:
+        reply_note = (
+            f"{whole['no_reply_line']} people wrote on the talk page and have no reply line. They are drawn as grey dots beside the panel. "
+            f"Whole set {whole['nodes']} people, density {whole['density']:.4f}, "
+            f"mean degree {whole['mean_degree']:.2f}."
+        )
+    else:
+        reply_note = right["note"]
+    return [
+        (
+            f"Left: who undid whom. {left['nodes']} editors, {left['edges']} lines. No country color. "
+            f"Largest component {left['largest_component']}, density {left['density']:.4f}, "
+            f"mean degree {left['mean_degree']:.2f}."
+        ),
+        (
+            f"Right: who replied to whom. {right['nodes']} editors, {right['edges']} replies. "
+            "A color is a public sign, not a home address. "
+            f"Largest component {right['largest_component']}, density {right['density']:.4f}, "
+            f"mean degree {right['mean_degree']:.2f}. Country coloring does not show two camps. Power stays 0."
+        ),
+        isolate_line,
+        reply_note,
+    ]
+
+
+def _takeaway_lines() -> list[str]:
+    from src.runs.views_more import shown_topics
+
+    names = ", ".join(row["name"] for row in shown_topics())
+    return [
+        "Coloring editors does not make two camps. Most dots have no country sign.",
+        "Two false sentences were stated as fact and removed within minutes. False middle 50.5 seconds. True middle 28 minutes. Not a test, and not a measure of spread.",
+        "The Hindi war page was created on 12 May after the fighting, with 91 of 91 sites already on the English page. The Urdu page started on 7 May, small, with no citations.",
+        f"Views per edit are not one language result. The figure has {names}. The Hindi war page is about the same as English.",
+        "113 lines became 25 conflict false statements. Disputed and inconclusive lines were not called true or false.",
+    ]
+
+
+def _upsert_prose(deck, title: str, label: str, lines: list[str], at: int, notes: str, size: int = 15) -> None:
+    existing = _slide_has(deck, title)
+    if existing is None:
+        slide = deck.slides.add_slide(deck.slide_layouts[6])
+        _chrome(slide, 1, len(deck.slides), label)
+        _title(slide, title, height=Inches(0.72), size=26)
+        frame = _box(slide, Inches(0.62), Inches(1.55), Inches(12.05), Inches(5.2))
+        _write(frame, lines, size, INK, space_after=6, spacing=1.02)
+        _append_and_move(deck, at)
+        existing = _slide_has(deck, title)
+    else:
+        slide = deck.slides[existing]
+        body = None
+        for shape in slide.shapes:
+            if not shape.has_text_frame:
+                continue
+            text = shape.text_frame.text
+            if not text or title in text or "Tales of Two Sides" in text:
+                continue
+            if len(text) < 24 and text[:2].isdigit():
+                continue
+            body = shape
+            break
+        if body is None:
+            frame = _box(slide, Inches(0.62), Inches(1.55), Inches(12.05), Inches(5.2))
+            _write(frame, lines, size, INK, space_after=6, spacing=1.02)
+        else:
+            _fill_frame(body, lines, size, space_after=5, spacing=1.0)
+    _notes(deck.slides[existing], notes, donor=deck.slides[0])
+
+
+def fix_meeting_slides(path: Path = OUT) -> Path:
+    """Patch the 19 November slides in place. A second run adds nothing.
+
+    Does not call build().
+    """
+    import sys
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    from src.runs.views_more import slide_lines
+
+    deck = Presentation(path)
+    donor = deck.slides[0]
+    for slide in deck.slides:
+        for shape in slide.shapes:
+            if shape.has_text_frame and shape.text_frame.text.startswith(OLD_BREAKDOWN_TITLE):
+                _replace_run_text(shape, BREAKDOWN_TITLE)
+    people = _slide_has(deck, "Each dot is a person.")
+    if people is None:
+        raise SystemExit("Could not find the network picture.")
+    network_lines = _network_lines()
+    for shape in deck.slides[people].shapes:
+        if shape.has_text_frame and (
+            shape.text_frame.text.startswith("A line means one person undid")
+            or shape.text_frame.text.startswith("Left: who undid whom.")
+        ):
+            _fill_frame(shape, network_lines, 12, space_after=1, spacing=1.0)
+            shape.top = Inches(1.42)
+            shape.height = Inches(1.7)
+    _swap_picture(
+        deck.slides[people], Inches(0.4), Inches(3.0), Inches(12.5), Inches(3.85),
+        ROOT / "figures/tales/revert_ties.png",
+    )
+    _notes(
+        deck.slides[people],
+        "Matplotlib drew this slide. Gephi was suggested for a clearer layout. "
+        "Gephi is not installed. Gephi was not used. The file is figures/tales/reply_ties.gexf. "
+        "The drawn panel is the largest component. "
+        "Left is 585 editors and 687 undo lines, not colored. "
+        "Right is 551 editors and 1547 replies. A color is a public sign, not a home address. "
+        + network_lines[2] + " " + network_lines[3],
+        donor=donor,
+    )
+
+    sign = _slide_has(deck, "How to read these pictures.")
+    if sign is not None:
+        for shape in deck.slides[sign].shapes:
+            if shape.has_text_frame and shape.text_frame.text.startswith("The picture you just saw"):
+                parts = [part for part in shape.text_frame.text.split("\n") if part.strip()]
+                parts[0] = (
+                    "The picture you just saw has two sides. Left: each dot is one person, and a line means one person undid the other's edit. Those dots are not colored. "
+                    "Right: a line means one person replied to another. A color there is a public sign, not a home address, and it does not show two camps."
+                )
+                if len(parts) > 1:
+                    parts[1] = (
+                        "The colored undo picture, two slides on, is the undo network only. Grey means no sign. Blue means the sign points toward India. "
+                        "The one rust dot points toward Pakistan. Blue is not a nationality. Color does not make two camps. Almost every dot stays grey."
+                    )
+                _fill_frame(shape, parts, 14, space_after=3, spacing=1.0)
+
+    lines_slide = _slide_has(deck, "What those 16 lines are.")
+    if lines_slide is not None:
+        for shape in deck.slides[lines_slide].shapes:
+            if shape.has_text_frame and shape.text_frame.text.startswith("The previous picture"):
+                parts = [part for part in shape.text_frame.text.split("\n") if part.strip()]
+                parts[0] = (
+                    "The left side of the earlier picture is who undid whom: 585 people and 687 lines, not colored by country. "
+                    "The right side is who replied to whom: 551 people and 1547 lines. A color there is a public sign."
+                )
+                _fill_frame(shape, parts, 15, space_after=4, spacing=1.0)
+            elif shape.has_text_frame and shape.text_frame.text.startswith("The left side of the earlier picture"):
+                parts = [part for part in shape.text_frame.text.split("\n") if part.strip()]
+                _fill_frame(shape, parts, 15, space_after=4, spacing=1.0)
+
+    colored = _slide_has(deck, "What changes if we color the dots by country.")
+    if colored is not None:
+        for shape in deck.slides[colored].shapes:
+            text = shape.text_frame.text if shape.has_text_frame else ""
+            if text.startswith("This is the same picture") or text.startswith("This slide colors the undo"):
+                parts = [part for part in text.split("\n") if part.strip()]
+                parts[0] = "This slide colors the undo network. It is not the reply network."
+                _fill_frame(shape, parts, 16, space_after=6, spacing=1.0)
+
+    listed = _slide_has(deck, "113 copied lines. 25 of them are false sentences.")
+    if listed is None:
+        raise SystemExit("Could not find the 113-line slide.")
+    _upsert_prose(
+        deck,
+        BREAKDOWN_TITLE,
+        "THE COUNT",
+        _signed_breakdown(),
+        listed + 1,
+        "113 lines are not 113 claims. 25 conflict false statements: 10 flatter India, 13 flatter Pakistan, 2 neither. "
+        "11 disputed lines are in neither group. The 21 keyword hits are not a second coding. "
+        "2 of 25 were stated as fact. Both flattered India. That is a count. The fact-checkers are Indian newsrooms.",
+        size=13,
+    )
+
+    longevity = _slide_has(deck, "How long a false sentence and a correct sentence stayed.")
+    if longevity is None:
+        raise SystemExit("Could not find the longevity slide.")
+    for shape in deck.slides[longevity].shapes:
+        if shape.has_text_frame and "False median" in shape.text_frame.text:
+            _append_paragraph(shape, SPREAD, 13)
+    _append_note(deck.slides[longevity], SPREAD, donor)
+
+    views = _slide_has(deck, "Hindi pages had fewer readers. Edits per reader are not one result.")
+    if views is None:
+        raise SystemExit("Could not find the views slide.")
+    view_copy = slide_lines()
+    for shape in deck.slides[views].shapes:
+        if not shape.has_text_frame:
+            continue
+        text = shape.text_frame.text
+        if text.startswith("Hindi war page") or text.startswith("A pilot count, not a test."):
+            _fill_frame(shape, view_copy, 13, space_after=2, spacing=1.0)
+            shape.top = Inches(1.42)
+            shape.height = Inches(2.2)
+    _swap_picture(
+        deck.slides[views], Inches(0.45), Inches(3.7), Inches(12.4), Inches(3.15),
+        ROOT / "figures/tales/views_per_edit.png",
+    )
+    _notes(
+        deck.slides[views],
+        "Read the rows that are actually in the figure. The Hindi war page is about the same as English. "
+        "Indus Waters has more views per edit than English. "
+        "Pakistan Air Force in Hindi has 9 edits, so that ratio is a thin count. "
+        "This is a pilot count, not a test. Do not say Hindi was edited less as a language.",
+        donor=donor,
+    )
+
+    closing = _slide_has(deck, "Where the paper stands.")
+    if closing is None:
+        raise SystemExit("Could not find the closing slide.")
+    _upsert_prose(
+        deck,
+        TAKEAWAY_TITLE,
+        "TAKEAWAYS",
+        _takeaway_lines(),
+        closing,
+        "Do not offer the work as a finding that Wikipedia sided against India. "
+        "The two short sentences flattered India. Thirteen of the 25 false statements flatter Pakistan. "
+        "No nationality result is claimed. "
+        "False middle 50.5 seconds. True middle 28 minutes. Not a test, and not how far it travelled.",
+        size=18,
+    )
+    _renumber(deck)
+    from proposal.speaker_notes import apply
+    apply(deck)
+    deck.save(path)
+    return path
+
+
+def _heading_line(payload: dict) -> str:
+    rows = payload.get("headings") or []
+    lead = next((row["n"] for row in rows if row["title"] == "Lead"), 0)
+    named = [row for row in rows if row["title"] != "Lead"][:5]
+    bits = ", ".join(f"{row['title']} {row['n']}" for row in named)
+    special = [
+        f"{row['title']} {row['n']}"
+        for row in rows
+        if "terror" in row["title"].lower() or "internal conflict" in row["title"].lower()
+    ]
+    line = f"The tall bar is {payload['unassigned_pairs']} pairs. The lead is {lead}."
+    if bits:
+        line += f" Other headings: {bits}."
+    if any(row["title"] in {"Pakistan", "India", "Rest of India"} for row in named):
+        line += " These are section titles, not a country count."
+    if special:
+        line += " " + ". ".join(special) + "."
+    return line + " Most undos do not sit in one kind of event."
+
+
+def _replace_run_containing(deck, needle: str, new: str) -> None:
+    for slide in deck.slides:
+        for shape in slide.shapes:
+            if not shape.has_text_frame or needle not in shape.text_frame.text or new in shape.text_frame.text:
+                continue
+            for paragraph in shape.text_frame.paragraphs:
+                for run in paragraph.runs:
+                    if needle in (run.text or ""):
+                        run.text = new
+
+
+def _replace_phrase(deck, old: str, new: str) -> None:
+    for slide in deck.slides:
+        for shape in slide.shapes:
+            if not shape.has_text_frame or old not in shape.text_frame.text:
+                continue
+            for paragraph in shape.text_frame.paragraphs:
+                for run in paragraph.runs:
+                    if old in (run.text or ""):
+                        run.text = run.text.replace(old, new)
+        if slide.has_notes_slide and slide.notes_slide.notes_text_frame is not None:
+            frame = slide.notes_slide.notes_text_frame
+            if old in (frame.text or ""):
+                frame.text = frame.text.replace(old, new)
+
+
+def fix_gap_slides(path: Path = OUT) -> Path:
+    """Close the five review gaps. A second run adds nothing. Does not call build()."""
+    import sys
+    if str(ROOT) not in sys.path:
+        sys.path.insert(0, str(ROOT))
+    from src.runs.spread_proxy import slide_sentence
+    from src.runs.tales_figure import draw_two_panel, write_note
+
+    report = json.loads((ROOT / "data/derived/rq1_v2/network_components_2026-11-19.json").read_text())
+    draw_two_panel(report)
+    write_note(report)
+    fix_meeting_slides(path)
+    deck = Presentation(path)
+    donor = deck.slides[0]
+    for old in (
+        "The disagreement rule is not signed.",
+        "The room did not sign the disagreement rule.",
+    ):
+        _replace_phrase(deck, old, RULE_SENTENCE)
+    from src.config import EVENT_END, EVENT_START
+    from src.pageviews import daily_pageviews
+
+    spread = json.loads((ROOT / "data/derived/claims/spread_proxy_2026-11-19.json").read_text())
+    daily = daily_pageviews("en", "2025 India–Pakistan conflict", EVENT_START, EVENT_END)
+    may10 = None
+    if isinstance(daily, list):
+        may10 = next((row["views"] for row in daily if row["day"] == "2025-05-10"), None)
+    sentence = slide_sentence(spread, may10)
+    longevity = _slide_has(deck, "How long a false sentence and a correct sentence stayed.")
+    if longevity is None:
+        raise SystemExit("Could not find the longevity slide.")
+    _replace_run_containing(deck, "On 9 May the English conflict page had", sentence)
+    _replace_run_containing(deck, "On 8 May the English conflict page had", sentence)
+    for shape in deck.slides[longevity].shapes:
+        if shape.has_text_frame and "False median" in shape.text_frame.text:
+            if sentence not in shape.text_frame.text:
+                _append_paragraph(shape, sentence, 12)
+            _append_paragraph(shape, CLOCK_SENTENCE, 12)
+    _append_note(deck.slides[longevity], sentence, donor)
+    _append_note(deck.slides[longevity], CLOCK_SENTENCE, donor)
+    headings_path = ROOT / "data/derived/rq1_v2/unassigned_headings_2026-11-19.json"
+    if headings_path.exists():
+        _replace_run_containing(
+            deck,
+            "The tall bar is the lead",
+            _heading_line(json.loads(headings_path.read_text())),
+        )
+        _replace_run_containing(
+            deck,
+            "The tall bar is ",
+            _heading_line(json.loads(headings_path.read_text())),
+        )
+    for shape in deck.slides[longevity].shapes:
+        if shape.has_text_frame and "False median" in shape.text_frame.text:
+            shape.top = Inches(1.35)
+            shape.height = Inches(3.75)
+    _swap_picture(
+        deck.slides[longevity],
+        Inches(0.55), Inches(5.15), Inches(12.2), Inches(1.85),
+        ROOT / "figures/tales/longevity.png",
+    )
+    _swap_picture(
+        deck.slides[_slide_has(deck, "Each dot is a person.")],
+        Inches(0.4), Inches(3.25), Inches(12.5), Inches(3.55),
+        ROOT / "figures/tales/revert_ties.png",
+    )
+    _renumber(deck)
+    deck.save(path)
+    return path
+
+
+def _load(path: Path) -> dict:
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def _finalize_lines() -> list[tuple[str, str, list[str], str]]:
+    """Five slides from the 30 Nov files. A missing file stops the patch."""
+    readers = _load(ROOT / "data/derived/pilot/readership_2026-11-30.json")
+    topics = _load(ROOT / "data/derived/topics/topics_2026-11-30.json")
+    stance = _load(ROOT / "data/derived/topics/stance_2026-11-30.json")
+    emotion = _load(ROOT / "data/derived/topics/emotion_2026-11-30.json")
+    recurrence = _load(ROOT / "data/derived/claims/recurrence_2026-11-30.json")
+    pages = _load(ROOT / "data/derived/corpus/language_differences_2026-11-30.json")
+    independence = _load(ROOT / "data/derived/corpus/hiur_independence_2026-11-05.json")
+    if readers.get("camp_claim") is not False:
+        raise SystemExit("Readership file is missing camp_claim false.")
+    if stance.get("status") != "not_tested":
+        raise SystemExit("Stance status is not not_tested.")
+    if emotion.get("selected_method") is not False:
+        raise SystemExit("Emotion was marked as a selected method.")
+
+    def topic_row(name: str) -> dict:
+        return next(row for row in readers["topics"] if row["name"] == name)
+
+    def views(name: str, edition: str) -> int:
+        row = next(item for item in topic_row(name)["rows"] if item["edition"] == edition)
+        return int(row["views"])
+
+    def edits(name: str, edition: str) -> int:
+        row = next(item for item in topic_row(name)["rows"] if item["edition"] == edition)
+        return int(row["edits"])
+
+    hindi = next(page for page in independence["pages"] if page["overlap"]["edition"] == "hi")
+    urdu = next(page for page in independence["pages"] if page["overlap"]["edition"] == "ur")
+    hindi_sentences = hindi["sentences"]
+    urdu_overlap = urdu["overlap"]
+    urdu_sentences = urdu["sentences"]
+
+    def page_cell(family: str, edition: str) -> dict:
+        topic = next(row for row in pages["topics"] if row["name"] == family)
+        return next(row for row in topic["editions"] if row["edition"] == edition)
+
+    en_topics = topics["editions"]["en"]
+    hi_topics = topics["editions"]["hi"]
+    ur_topics = topics["editions"]["ur"]
+    en_counts = stance["by_edition"]["en"]["stance_counts"]
+    note = recurrence["persistence_note"]
+    version_bits = ", ".join(
+        f"{row['line_id']} {row['n_versions']} wording{'s' if row['n_versions'] != 1 else ''}"
+        for row in recurrence["claims"]
+    )
+    returns = sum(len(row.get("same_string_returns") or []) for row in recurrence["claims"])
+    pairs = sum(len(row.get("similar_pairs") or []) for row in recurrence["claims"])
+    war_en = page_cell("war", "en")
+    pah_en = page_cell("pahalgam", "en")
+    pah_hi = page_cell("pahalgam", "hi")
+    pah_ur = page_cell("pahalgam", "ur")
+    return [
+        (
+            "Readers are not two camps.",
+            "READERS",
+            [
+                readers["note"],
+                (
+                    f"Pahalgam views: English {views('Pahalgam', 'en'):,}, "
+                    f"Hindi {views('Pahalgam', 'hi'):,}, Urdu {views('Pahalgam', 'ur'):,}."
+                ),
+                (
+                    f"Indian Air Force views: English {views('Indian Air Force', 'en'):,}, "
+                    f"Hindi {views('Indian Air Force', 'hi'):,}, Urdu {views('Indian Air Force', 'ur'):,}."
+                ),
+                (
+                    f"Pakistan Air Force views: English {views('Pakistan Air Force', 'en'):,}, "
+                    f"Hindi {views('Pakistan Air Force', 'hi'):,} with {edits('Pakistan Air Force', 'hi')} edits, "
+                    f"Urdu {views('Pakistan Air Force', 'ur'):,}."
+                ),
+                "A star on the figure marks a thin edit count. The ranking is not a national camp.",
+            ],
+            "Read the rows. English is ahead on Pahalgam and the Indian Air Force page. "
+            "On the Pakistan Air Force page, Urdu has more views than Hindi, and Hindi has 9 edits. "
+            "That ratio is a thin count. This is not two camps.",
+        ),
+        (
+            "Themes come from the words on the page.",
+            "TOPICS",
+            [
+                "The lead was read first. Then each language got its own word list and its own LDA. Negation stays in the text.",
+                (
+                    f"English uses {en_topics['chosen_k']} topics, chosen because that count had the highest coherence. "
+                    f"The words include pakistan, india, attack, kashmir, strikes, and aircraft."
+                ),
+                (
+                    f"Hindi uses {hi_topics['chosen_k']} topics. Urdu uses {ur_topics['chosen_k']}. "
+                    "The lists overlap, and Hindi and Urdu still contain grammar words such as ने, कि, and کہ."
+                ),
+                "A label is those words. It is not a name brought in from outside, and it is not a camp.",
+                f"Sentences whose top two topics are close: English {en_topics['n_overlap']}, Hindi {hi_topics['n_overlap']}, Urdu {ur_topics['n_overlap']}.",
+            ],
+            "I do not call a topic economy or terrorism. The label is the words the fit returned. "
+            "Hindi still shows नहीं, so negation was not stripped. Topics overlap. This is unsigned.",
+        ),
+        (
+            "Stance is not the same as sentiment.",
+            "STANCE",
+            [
+                "Stance asks which account a sentence lines up with. The window is the sentence before, the sentence, and the sentence after.",
+                (
+                    f"The cue list is English. Out of {stance['by_edition']['en']['n']} English sentences, "
+                    f"Indian-account cues: {en_counts['favors_indian_account']}. "
+                    f"Pakistani-account cues: {en_counts['favors_pakistani_account']}. "
+                    f"Sentences that name the conflict without a side cue: {en_counts['attributes_both_or_neither']}."
+                ),
+                (
+                    f"Hindi {stance['by_edition']['hi']['n']} and Urdu {stance['by_edition']['ur']['n']} "
+                    "fired no side cue. That is the limit of an English list, not a finding that the pages agree."
+                ),
+                "The idea that English and Hindi align while Urdu differs is not tested.",
+                (
+                    f"Emotion is a separate exploratory count: anger {emotion['counts']['anger']}, "
+                    f"excitement {emotion['counts']['excitement']}, low mood {emotion['counts']['low_mood']}. "
+                    "It is not a chosen method."
+                ),
+            ],
+            "A method example: India's strikes destroyed the port, and India's strikes did not destroy the port, are different stances. "
+            "The page counts are unsigned. Sentiment of a neighbor does not set the target. "
+            "Do not say the Urdu hypothesis was supported.",
+        ),
+        (
+            "A sentence can stay, or it can come back.",
+            "TIME",
+            [
+                (
+                    f"How long one wording stayed: false middle {note['false_middle_seconds']} seconds, n={note['false_n']}. "
+                    f"True middle {note['true_middle_minutes']} minutes, n={note['true_n']}. "
+                    "Both groups are under 10. Not a test."
+                ),
+                "That clock is not how far a sentence travelled. Wikipedia edits are not posts passed along.",
+                f"A second look compares at most {recurrence['n_claims']} claims across later edits. Embeddings: {recurrence['embeddings']}.",
+                f"Wordings found: {version_bits}.",
+                f"Same-string returns: {returns}. Similar later wordings: {pairs}. This is a proxy, not a measure of travel.",
+            ],
+            "Left is persistence. Right would be the version timeline. "
+            "50.5 seconds and 28 minutes are the middles of two short lists. "
+            "They are not a test, and they are not how far the sentence travelled. "
+            "The handful of versions is exploratory.",
+        ),
+        (
+            "Three pages, not one translation.",
+            "LANGUAGES",
+            [
+                (
+                    f"The Hindi war page was created on 12 May 2025. Its first save shares "
+                    f"{hindi['overlap']['shared_domains']} of {hindi['overlap']['english_domains']} cited sites with English. "
+                    "The translation tag is false."
+                ),
+                (
+                    f"Of {hindi_sentences['sentences_on_last_save']} sentences on the last Hindi save, "
+                    f"{hindi_sentences['sentences_on_last_that_were_not_on_first']} were not on the first save. "
+                    f"{hindi_sentences['wording']['new_wording']} are new wording."
+                ),
+                (
+                    f"The Urdu war page was created on 7 May 2025 with {urdu_sentences['sentences_on_first_save']} sentences "
+                    f"and {urdu_overlap.get('first_save_citations', 0)} citations. "
+                    f"The last save has {urdu_sentences['sentences_on_last_save']} sentences."
+                ),
+                (
+                    f"Pahalgam was opened during the attack in each language. Last-save sentences: "
+                    f"English {pah_en['last_sentence_count']}, Hindi {pah_hi['last_sentence_count']}, "
+                    f"Urdu {pah_ur['last_sentence_count']}."
+                ),
+                "The English war page has "
+                f"{war_en['last_sentence_count']} sentences on the last save. Keep the three pages separate.",
+            ],
+            "The Hindi page began from English sources and was then rewritten. "
+            "Urdu started smaller, earlier, and with no citations. "
+            "Pahalgam is a different size in each language. Do not call these translations.",
+        ),
+    ]
+
+
+def add_finalize_slides(path: Path = OUT) -> Path:
+    """Insert the 30 Nov slides before the close. A second run updates them in place.
+
+    Does not call build().
+    """
+    deck = Presentation(path)
+    if _slide_has(deck, "Where the paper stands.") is None:
+        raise SystemExit("Could not find the closing slide.")
+    for title, label, lines, notes in _finalize_lines():
+        closing = _slide_has(deck, "Where the paper stands.")
+        _upsert_prose(deck, title, label, lines, closing, notes, size=14)
+    _renumber(deck)
     deck.save(path)
     return path
 
@@ -1483,6 +2164,12 @@ if __name__ == "__main__":
         print(fix_chart_slides())
     elif "--add-country-slide" in sys.argv:
         print(add_country_slide())
+    elif "--meeting-slides" in sys.argv:
+        print(fix_meeting_slides())
+    elif "--gap-slides" in sys.argv:
+        print(fix_gap_slides())
+    elif "--finalize-slides" in sys.argv:
+        print(add_finalize_slides())
     elif "--rebuild" in sys.argv:
         print(build())
     else:

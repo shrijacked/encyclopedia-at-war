@@ -1,0 +1,37 @@
+{
+  "what_this_is": "Where a fact-checker and the Wikipedia page meet, using the signed assertion scan and the signed coding summary. A line with no stated sentence is not an agreement. user_verified is false on this file because it is a rearrangement, not a new reading.",
+  "user_verified": false,
+  "conflict_page_stated_as_fact": {
+    "n": 2,
+    "line_ids": [
+      "L020",
+      "L038"
+    ],
+    "clocks": 4,
+    "label": "conflict"
+  },
+  "factchecker_false_no_wikipedia_sentence": {
+    "n": 23,
+    "of": 25,
+    "label": "no Wikipedia sentence, so no agreement and no conflict"
+  },
+  "disputed_inconclusive": {
+    "n": 11,
+    "label": "inconclusive"
+  },
+  "outside_this_table": {
+    "not_a_claim": 22,
+    "artifact": 33
+  },
+  "keyword_hits_not_a_reading_of_all_113": {
+    "n": 21,
+    "verdicts": {
+      "asserted_then_removed": 1,
+      "denied": 7,
+      "asserted_disputed": 1,
+      "true_underlying": 2,
+      "false_positive": 8,
+      "attributed": 2
+    }
+  }
+}
